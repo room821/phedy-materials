@@ -1,0 +1,4 @@
+models/**/*.glb.js
+models/**/meta.js
+node_modules/
+*.tgz

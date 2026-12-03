@@ -1,7 +1,9 @@
 # phedy-materials
 
 수업 자료를 만들 때 AI 가 가져다 쓰는 재료(3D 모형, 그림, 계산 부품) 모음입니다.
-파일은 jsDelivr 로 받습니다: `https://cdn.jsdelivr.net/gh/room821/phedy-materials@<버전>/<경로>`
+파일은 jsDelivr npm 으로 받습니다: `https://cdn.jsdelivr.net/npm/phedy-materials@<버전>/<경로>`
+모형은 `.glb.js`(base64 를 담은 JS 모듈), 이름표는 `meta.js` 로 냅니다. Claude 게시형 아티팩트가 jsDelivr npm 스크립트만 열고 fetch 를 막아서입니다(2026-12-04).
+원본 `.glb`·`meta.json` 은 이 저장소와 옛 주소 `https://cdn.jsdelivr.net/gh/room821/phedy-materials@v2/<경로>` 에 그대로 있습니다.
 목록 정본은 index.json 입니다.
 
 3D 해부 모형 (출처 BodyParts3D, CC BY 4.0)
@@ -16,6 +18,9 @@
 심장 말고는 부위 이름이 영어뿐입니다(meta.json 의 name_en).
 
 부품
-- parts/model-viewer/v1: 3D 모형을 화면에 띄우고 누른 부위 이름을 돌려주는 부품
+- parts/model-viewer/v2: 3D 모형을 화면에 띄우고 누른 부위 이름을 돌려주는 부품(three.js 도 jsDelivr npm 에서 받음)
+- parts/model-viewer/v1: 옛 판(three.js 를 esm.sh 에서 받음, 게시형 아티팩트에서는 막힘)
+
+npm 으로 낼 때: `npm publish` (prepack 이 scripts/build-npm.mjs 로 .glb.js·meta.js 를 만든다)
 
 라이선스는 LICENSE.md (코드: 비상업 사용만, 모형: CC BY 4.0).

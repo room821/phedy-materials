@@ -1,12 +1,12 @@
 {
  "version": 1,
- "cdn_base": "https://cdn.jsdelivr.net/gh/room821/phedy-materials",
- "note": "재료 목록 정본. 항목을 더하면 연결(MCP)이 배포 없이 찾는다. 파일 주소 = cdn_base@ref/path",
+ "cdn_base": "https://cdn.jsdelivr.net/npm/phedy-materials",
+ "note": "재료 목록 정본. 항목을 더하면 연결(MCP)이 배포 없이 찾는다. 파일 주소 = cdn_base@ref/path. 12-04부터 npm 판(모형은 .glb.js 모듈): Claude 게시형 아티팩트가 jsDelivr npm 스크립트만 열어서. 옛 gh 판은 @v1·@v2 태그에 그대로 있다.",
  "materials": [
   {
    "id": "heart-3d",
    "kind": "model3d",
-   "ref": "v1",
+   "ref": "1.0.0",
    "title_ko": "심장(방·판막·관상혈관·큰 혈관)",
    "title_en": "Heart (chambers, valves, coronary vessels, great vessels)",
    "subject_ko": [
@@ -44,8 +44,8 @@
     "심낭"
    ],
    "files": {
-    "model": "models/heart/v1/heart.glb",
-    "meta": "models/heart/v1/meta.json"
+    "model": "models/heart/v1/heart.glb.js",
+    "meta": "models/heart/v1/meta.js"
    },
    "use_with": "model-viewer",
    "parts_ko": [
@@ -81,7 +81,7 @@
   {
    "id": "skeleton-3d",
    "kind": "model3d",
-   "ref": "v2",
+   "ref": "1.0.0",
    "title_ko": "뼈대(전신 뼈·갈비연골·척추사이원반)",
    "title_en": "Skeleton (whole body)",
    "subject_ko": [
@@ -134,11 +134,11 @@
     "skull"
    ],
    "files": {
-    "model": "models/skeleton/v1/skeleton.glb",
-    "meta": "models/skeleton/v1/meta.json"
+    "model": "models/skeleton/v1/skeleton.glb.js",
+    "meta": "models/skeleton/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta.json 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -150,7 +150,7 @@
   {
    "id": "digestive-3d",
    "kind": "model3d",
-   "ref": "v2",
+   "ref": "1.0.0",
    "title_ko": "소화계통(식도·위·장·간·이자·쓸개)",
    "title_en": "Digestive system",
    "subject_ko": [
@@ -199,11 +199,11 @@
     "gallbladder"
    ],
    "files": {
-    "model": "models/digestive/v1/digestive.glb",
-    "meta": "models/digestive/v1/meta.json"
+    "model": "models/digestive/v1/digestive.glb.js",
+    "meta": "models/digestive/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta.json 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -215,7 +215,7 @@
   {
    "id": "respiratory-3d",
    "kind": "model3d",
-   "ref": "v2",
+   "ref": "1.0.0",
    "title_ko": "호흡계통(기관·기관지 가지·폐혈관·가로막)",
    "title_en": "Respiratory tree (trachea, bronchi, pulmonary vessels)",
    "subject_ko": [
@@ -246,11 +246,11 @@
     "diaphragm"
    ],
    "files": {
-    "model": "models/respiratory/v1/respiratory.glb",
-    "meta": "models/respiratory/v1/meta.json"
+    "model": "models/respiratory/v1/respiratory.glb.js",
+    "meta": "models/respiratory/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta.json 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -262,7 +262,7 @@
   {
    "id": "brain-3d",
    "kind": "model3d",
-   "ref": "v2",
+   "ref": "1.0.0",
    "title_ko": "뇌(이랑·뇌실·뇌줄기·소뇌)",
    "title_en": "Brain (gyri, ventricles, brainstem, cerebellum)",
    "subject_ko": [
@@ -303,11 +303,11 @@
     "hypothalamus"
    ],
    "files": {
-    "model": "models/brain/v1/brain.glb",
-    "meta": "models/brain/v1/meta.json"
+    "model": "models/brain/v1/brain.glb.js",
+    "meta": "models/brain/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta.json 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -320,7 +320,7 @@
   {
    "id": "urinary-3d",
    "kind": "model3d",
-   "ref": "v2",
+   "ref": "1.0.0",
    "title_ko": "비뇨계통(콩팥·요관·방광·요도)",
    "title_en": "Urinary system",
    "subject_ko": [
@@ -344,11 +344,11 @@
     "urethra"
    ],
    "files": {
-    "model": "models/urinary/v1/urinary.glb",
-    "meta": "models/urinary/v1/meta.json"
+    "model": "models/urinary/v1/urinary.glb.js",
+    "meta": "models/urinary/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta.json 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -359,7 +359,7 @@
   {
    "id": "eye-3d",
    "kind": "model3d",
-   "ref": "v2",
+   "ref": "1.0.0",
    "title_ko": "눈(안구·눈물기관·바깥눈근육)",
    "title_en": "Eye (eyeball, lacrimal apparatus, extraocular muscles)",
    "subject_ko": [
@@ -398,11 +398,11 @@
     "extraocular muscle"
    ],
    "files": {
-    "model": "models/eye/v1/eye.glb",
-    "meta": "models/eye/v1/meta.json"
+    "model": "models/eye/v1/eye.glb.js",
+    "meta": "models/eye/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta.json 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -413,7 +413,7 @@
   {
    "id": "model-viewer",
    "kind": "part",
-   "ref": "v1",
+   "ref": "1.0.0",
    "title_ko": "3D 모형 보기 부품",
    "title_en": "3D model viewer part",
    "keywords": [
@@ -422,10 +422,10 @@
     "viewer"
    ],
    "files": {
-    "module": "parts/model-viewer/v1/viewer.js"
+    "module": "parts/model-viewer/v2/viewer.js"
    },
    "usage": "import { mount } from '<module>'; const v = await mount(element, { model: '<model>', meta: '<meta>', onPick: (p) => { /* p.name_ko, p.name_en */ } }); // v.credit 를 화면 아래에 작게 표기",
-   "notes_ko": "three.js 는 부품이 esm.sh 에서 직접 받는다. 화면 요소는 높이를 정해 줘야 한다(예: 420px).",
+   "notes_ko": "model·meta 는 JS 모듈 주소(.glb.js·meta.js)라 fetch 없이 import 로 받는다. three.js 도 jsDelivr npm 에서 받아 Claude 게시형 아티팩트와 대화창 그림 모두에서 열린다. 화면 요소는 높이를 정해 줘야 한다(예: 420px).",
    "license": "PolyForm Noncommercial 1.0.0 (상업 사용은 주식회사 룸821 허락)"
   }
  ]
