@@ -1,0 +1,361 @@
+{
+ "id": "heart",
+ "version": 1,
+ "title_ko": "심장(방·판막·관상혈관·큰 혈관)",
+ "file": "heart.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽",
+ "source": "BodyParts3D (DBCLS)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "심실 벽(심근)은 내강 모양에 두께를 더한 근사. 노드 이름은 BodyParts3D FJ 번호, 한국어 이름은 node.extras.label_ko",
+ "parts": [
+  {
+   "name_ko": "폐동맥판",
+   "group": "valve",
+   "nodes": [
+    "FJ2417",
+    "FJ2427",
+    "FJ2434"
+   ],
+   "subs": [
+    "반달판막"
+   ],
+   "name_en": "Pulmonary valve",
+   "desc_ko": "우심실과 폐동맥 사이 반달판막이에요."
+  },
+  {
+   "name_ko": "좌심실 유두근",
+   "group": "papillary",
+   "nodes": [
+    "FJ2418",
+    "FJ2429"
+   ],
+   "subs": [],
+   "name_en": "Papillary muscles",
+   "desc_ko": "힘줄끈으로 승모판을 붙잡아 피가 거꾸로 가지 않게 해요."
+  },
+  {
+   "name_ko": "우심실 유두근",
+   "group": "papillary",
+   "nodes": [
+    "FJ2419",
+    "FJ2430",
+    "FJ2437"
+   ],
+   "subs": [],
+   "name_en": "Papillary muscles",
+   "desc_ko": "힘줄끈으로 삼첨판을 붙잡아 피가 거꾸로 가지 않게 해요."
+  },
+  {
+   "name_ko": "승모판",
+   "group": "valve",
+   "nodes": [
+    "FJ2420",
+    "FJ2432"
+   ],
+   "subs": [
+    "앞판막엽",
+    "뒤판막엽"
+   ],
+   "name_en": "Mitral valve",
+   "desc_ko": "좌심방과 좌심실 사이 판막이에요. 판막엽이 둘이에요."
+  },
+  {
+   "name_ko": "삼첨판",
+   "group": "valve",
+   "nodes": [
+    "FJ2421",
+    "FJ2433",
+    "FJ2436"
+   ],
+   "subs": [
+    "앞판막엽",
+    "뒤판막엽",
+    "중격판막엽"
+   ],
+   "name_en": "Tricuspid valve",
+   "desc_ko": "우심방과 우심실 사이 판막이에요. 판막엽이 셋이에요."
+  },
+  {
+   "name_ko": "좌심실",
+   "group": "room",
+   "nodes": [
+    "FJ2422",
+    "FJ2422W"
+   ],
+   "subs": [
+    "내강",
+    "심실 벽(심근)"
+   ],
+   "name_en": "Left ventricle",
+   "desc_ko": "피를 대동맥으로 보내 온몸으로 가게 해요. 벽이 가장 두꺼워요."
+  },
+  {
+   "name_ko": "우심실",
+   "group": "room",
+   "nodes": [
+    "FJ2423",
+    "FJ2423W"
+   ],
+   "subs": [
+    "내강",
+    "심실 벽(심근)"
+   ],
+   "name_en": "Right ventricle",
+   "desc_ko": "피를 폐동맥으로 보내 폐로 가게 해요."
+  },
+  {
+   "name_ko": "우심방",
+   "group": "room",
+   "nodes": [
+    "FJ2424",
+    "FJ2439"
+   ],
+   "subs": [
+    "내강",
+    "심방 벽"
+   ],
+   "name_en": "Right atrium",
+   "desc_ko": "온몸을 돈 피가 대정맥으로 들어오는 방이에요."
+  },
+  {
+   "name_ko": "좌심방",
+   "group": "room",
+   "nodes": [
+    "FJ2425",
+    "FJ2438"
+   ],
+   "subs": [
+    "내강",
+    "심방 벽"
+   ],
+   "name_en": "Left atrium",
+   "desc_ko": "폐에서 돌아온 피가 폐정맥으로 들어오는 방이에요."
+  },
+  {
+   "name_ko": "대동맥판",
+   "group": "valve",
+   "nodes": [
+    "FJ2426",
+    "FJ2431",
+    "FJ2435"
+   ],
+   "subs": [
+    "반달판막"
+   ],
+   "name_en": "Aortic valve",
+   "desc_ko": "좌심실과 대동맥 사이 반달판막이에요."
+  },
+  {
+   "name_ko": "좌전하행지",
+   "group": "cartery",
+   "nodes": [
+    "FJ2631",
+    "FJ2632",
+    "FJ2633",
+    "FJ2634",
+    "FJ2635",
+    "FJ2636",
+    "FJ2637",
+    "FJ2638",
+    "FJ2639",
+    "FJ2640",
+    "FJ2641",
+    "FJ2642",
+    "FJ2643",
+    "FJ2644",
+    "FJ2645",
+    "FJ2646",
+    "FJ2647",
+    "FJ2648"
+   ],
+   "subs": [
+    "본줄기",
+    "중격 쪽 가지",
+    "대각지",
+    "원뿔가지"
+   ],
+   "name_en": "Left anterior descending artery",
+   "desc_ko": "앞쪽 심실사이고랑을 따라 내려가며 심실 앞벽에 피를 줘요."
+  },
+  {
+   "name_ko": "회선지",
+   "group": "cartery",
+   "nodes": [
+    "FJ2649",
+    "FJ2650",
+    "FJ2651",
+    "FJ2652",
+    "FJ2653",
+    "FJ2654"
+   ],
+   "subs": [],
+   "name_en": "Circumflex artery",
+   "desc_ko": "방실고랑을 따라 왼쪽 뒤로 돌며 좌심실 옆벽에 피를 줘요."
+  },
+  {
+   "name_ko": "관상정맥동",
+   "group": "cvein",
+   "nodes": [
+    "FJ2655"
+   ],
+   "subs": [],
+   "name_en": "Coronary sinus",
+   "desc_ko": "심장 근육의 정맥 피를 모아 우심방으로 보내요."
+  },
+  {
+   "name_ko": "대심장정맥",
+   "group": "cvein",
+   "nodes": [
+    "FJ2656"
+   ],
+   "subs": [],
+   "name_en": "Great cardiac vein",
+   "desc_ko": "심장 앞쪽 정맥 피를 관상정맥동으로 모아요."
+  },
+  {
+   "name_ko": "우변연지",
+   "group": "cartery",
+   "nodes": [
+    "FJ2667",
+    "FJ2668",
+    "FJ2672",
+    "FJ2674",
+    "FJ2675"
+   ],
+   "subs": [],
+   "name_en": "Right marginal artery",
+   "desc_ko": "우심실 가장자리를 따라 내려가요."
+  },
+  {
+   "name_ko": "원뿔동맥",
+   "group": "cartery",
+   "nodes": [
+    "FJ2670",
+    "FJ2676"
+   ],
+   "subs": [],
+   "name_en": "Conus artery",
+   "desc_ko": "폐동맥으로 이어지는 우심실 위쪽에 피를 줘요."
+  },
+  {
+   "name_ko": "우관상동맥",
+   "group": "cartery",
+   "nodes": [
+    "FJ2671",
+    "FJ2673",
+    "FJ2677",
+    "FJ2714",
+    "FJ2715",
+    "FJ2716",
+    "FJ2717",
+    "FJ2718",
+    "FJ2719",
+    "FJ2720",
+    "FJ2721",
+    "FJ2722",
+    "FJ2723"
+   ],
+   "subs": [
+    "심실가지",
+    "본줄기"
+   ],
+   "name_en": "Right coronary artery",
+   "desc_ko": "오른쪽 방실고랑을 따라 돌며 우심방과 우심실에 피를 줘요."
+  },
+  {
+   "name_ko": "후하행지",
+   "group": "cartery",
+   "nodes": [
+    "FJ2692",
+    "FJ2693",
+    "FJ2694",
+    "FJ2695",
+    "FJ2696",
+    "FJ2697",
+    "FJ2698",
+    "FJ2699",
+    "FJ2700"
+   ],
+   "subs": [],
+   "name_en": "Posterior descending artery",
+   "desc_ko": "뒤쪽 심실사이고랑을 따라 내려가요."
+  },
+  {
+   "name_ko": "소심장정맥",
+   "group": "cvein",
+   "nodes": [
+    "FJ2724",
+    "FJ2731"
+   ],
+   "subs": [],
+   "name_en": "Small cardiac vein",
+   "desc_ko": "심장 오른쪽 정맥 피를 관상정맥동으로 모아요."
+  },
+  {
+   "name_ko": "우변연정맥",
+   "group": "cvein",
+   "nodes": [
+    "FJ2727",
+    "FJ2728",
+    "FJ2729"
+   ],
+   "subs": [],
+   "name_en": "Right marginal vein",
+   "desc_ko": "우심실 가장자리의 정맥 피를 모아요."
+  },
+  {
+   "name_ko": "좌관상동맥 주간",
+   "group": "cartery",
+   "nodes": [
+    "FJ2737"
+   ],
+   "subs": [],
+   "name_en": "Left main coronary artery",
+   "desc_ko": "대동맥 뿌리에서 나와 좌전하행지와 회선지로 갈라져요."
+  },
+  {
+   "name_ko": "폐동맥줄기",
+   "group": "vessel",
+   "nodes": [
+    "FJ2966"
+   ],
+   "subs": [],
+   "name_en": "Pulmonary trunk",
+   "desc_ko": "우심실에서 나와 폐로 피를 보내요."
+  },
+  {
+   "name_ko": "대동맥",
+   "group": "vessel",
+   "nodes": [
+    "FJ3413"
+   ],
+   "subs": [
+    "상행대동맥·대동맥활"
+   ],
+   "name_en": "Aorta",
+   "desc_ko": "좌심실에서 나와 온몸으로 피를 보내요."
+  },
+  {
+   "name_ko": "하대정맥",
+   "group": "vessel",
+   "nodes": [
+    "FJ3441"
+   ],
+   "subs": [],
+   "name_en": "Inferior vena cava",
+   "desc_ko": "아래쪽 몸의 피를 우심방으로 모아요."
+  },
+  {
+   "name_ko": "상대정맥",
+   "group": "vessel",
+   "nodes": [
+    "FJ3645"
+   ],
+   "subs": [],
+   "name_en": "Superior vena cava",
+   "desc_ko": "위쪽 몸의 피를 우심방으로 모아요."
+  }
+ ]
+}
