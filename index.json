@@ -1,0 +1,100 @@
+{
+ "version": 1,
+ "cdn_base": "https://cdn.jsdelivr.net/gh/room821/phedy-materials",
+ "note": "재료 목록 정본. 항목을 더하면 연결(MCP)이 배포 없이 찾는다. 파일 주소 = cdn_base@ref/path",
+ "materials": [
+  {
+   "id": "heart-3d",
+   "kind": "model3d",
+   "ref": "v1",
+   "title_ko": "심장(방·판막·관상혈관·큰 혈관)",
+   "title_en": "Heart (chambers, valves, coronary vessels, great vessels)",
+   "subject_ko": [
+    "해부학",
+    "해부생리학",
+    "생리학",
+    "간호학",
+    "건강사정"
+   ],
+   "keywords": [
+    "심장",
+    "심방",
+    "심실",
+    "판막",
+    "승모판",
+    "삼첨판",
+    "대동맥판",
+    "폐동맥판",
+    "관상동맥",
+    "관상혈관",
+    "대동맥",
+    "대정맥",
+    "유두근",
+    "심근",
+    "혈액 순환",
+    "heart",
+    "cardiac",
+    "atrium",
+    "ventricle",
+    "valve",
+    "coronary"
+   ],
+   "not_included_ko": [
+    "전도계(동방결절·방실결절·히스속·푸르키녜 섬유)",
+    "심낭"
+   ],
+   "files": {
+    "model": "models/heart/v1/heart.glb",
+    "meta": "models/heart/v1/meta.json"
+   },
+   "use_with": "model-viewer",
+   "parts_ko": [
+    "폐동맥판",
+    "좌심실 유두근",
+    "우심실 유두근",
+    "승모판",
+    "삼첨판",
+    "좌심실",
+    "우심실",
+    "우심방",
+    "좌심방",
+    "대동맥판",
+    "좌전하행지",
+    "회선지",
+    "관상정맥동",
+    "대심장정맥",
+    "우변연지",
+    "원뿔동맥",
+    "우관상동맥",
+    "후하행지",
+    "소심장정맥",
+    "우변연정맥",
+    "좌관상동맥 주간",
+    "폐동맥줄기",
+    "대동맥",
+    "하대정맥",
+    "상대정맥"
+   ],
+   "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+   "license": "CC BY 4.0"
+  },
+  {
+   "id": "model-viewer",
+   "kind": "part",
+   "ref": "v1",
+   "title_ko": "3D 모형 보기 부품",
+   "title_en": "3D model viewer part",
+   "keywords": [
+    "3D",
+    "모형 보기",
+    "viewer"
+   ],
+   "files": {
+    "module": "parts/model-viewer/v1/viewer.js"
+   },
+   "usage": "import { mount } from '<module>'; const v = await mount(element, { model: '<model>', meta: '<meta>', onPick: (p) => { /* p.name_ko, p.name_en */ } }); // v.credit 를 화면 아래에 작게 표기",
+   "notes_ko": "three.js 는 부품이 esm.sh 에서 직접 받는다. 화면 요소는 높이를 정해 줘야 한다(예: 420px).",
+   "license": "PolyForm Noncommercial 1.0.0 (상업 사용은 주식회사 룸821 허락)"
+  }
+ ]
+}
