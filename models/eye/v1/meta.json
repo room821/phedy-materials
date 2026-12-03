@@ -1,0 +1,404 @@
+{
+ "id": "eye",
+ "version": 1,
+ "title_ko": "눈(안구·눈물기관·눈근육)",
+ "file": "eye.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽",
+ "source": "BodyParts3D 4.0 (partof)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "triangles_original": 254708,
+ "triangles": 137587,
+ "parts": [
+  {
+   "fma": "FMA58082",
+   "name_en": "anterior chamber of left eyeball",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1282"
+   ]
+  },
+  {
+   "fma": "FMA58300",
+   "name_en": "left choroid",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1285",
+    "FJ1286"
+   ]
+  },
+  {
+   "fma": "FMA58240",
+   "name_en": "left cornea",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1289"
+   ]
+  },
+  {
+   "fma": "FMA49051",
+   "name_en": "left inferior oblique",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1294"
+   ]
+  },
+  {
+   "fma": "FMA49047",
+   "name_en": "left inferior rectus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1295"
+   ]
+  },
+  {
+   "fma": "FMA58237",
+   "name_en": "left iris",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1297"
+   ]
+  },
+  {
+   "fma": "FMA59583",
+   "name_en": "left lacrimal canaliculus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1298"
+   ]
+  },
+  {
+   "fma": "FMA59103",
+   "name_en": "left lacrimal gland",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1299"
+   ]
+  },
+  {
+   "fma": "FMA59542",
+   "name_en": "left lacrimal lake",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1301"
+   ]
+  },
+  {
+   "fma": "FMA59556",
+   "name_en": "left nasolacrimal duct",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1302"
+   ]
+  },
+  {
+   "fma": "FMA49055",
+   "name_en": "left lateral rectus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1304"
+   ]
+  },
+  {
+   "fma": "FMA58243",
+   "name_en": "left lens",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1305"
+   ]
+  },
+  {
+   "fma": "FMA49049",
+   "name_en": "left levator palpebrae superioris",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1306"
+   ]
+  },
+  {
+   "fma": "FMA49057",
+   "name_en": "left medial rectus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1308"
+   ]
+  },
+  {
+   "fma": "FMA59546",
+   "name_en": "left lacrimal sac",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1309"
+   ]
+  },
+  {
+   "fma": "FMA58272",
+   "name_en": "left sclera",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1317"
+   ]
+  },
+  {
+   "fma": "FMA58840",
+   "name_en": "suspensory ligament of left lens",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1320"
+   ]
+  },
+  {
+   "fma": "FMA49053",
+   "name_en": "left superior oblique",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1322"
+   ]
+  },
+  {
+   "fma": "FMA49045",
+   "name_en": "left superior rectus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1323"
+   ]
+  },
+  {
+   "fma": "FMA59092",
+   "name_en": "tarsal plate of left upper eyelid",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1324"
+   ]
+  },
+  {
+   "fma": "FMA54444",
+   "name_en": "left lower eyelid",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1328"
+   ]
+  },
+  {
+   "fma": "FMA58829",
+   "name_en": "left vitreous body",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1331"
+   ]
+  },
+  {
+   "fma": "FMA58299",
+   "name_en": "right choroid",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1336",
+    "FJ1337"
+   ]
+  },
+  {
+   "fma": "FMA58239",
+   "name_en": "right cornea",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1340"
+   ]
+  },
+  {
+   "fma": "FMA49050",
+   "name_en": "right inferior oblique",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1345"
+   ]
+  },
+  {
+   "fma": "FMA49046",
+   "name_en": "right inferior rectus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1346"
+   ]
+  },
+  {
+   "fma": "FMA58236",
+   "name_en": "right iris",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1348"
+   ]
+  },
+  {
+   "fma": "FMA59582",
+   "name_en": "right lacrimal canaliculus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1349"
+   ]
+  },
+  {
+   "fma": "FMA59102",
+   "name_en": "right lacrimal gland",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1350"
+   ]
+  },
+  {
+   "fma": "FMA59541",
+   "name_en": "right lacrimal lake",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1352"
+   ]
+  },
+  {
+   "fma": "FMA59555",
+   "name_en": "right nasolacrimal duct",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1353"
+   ]
+  },
+  {
+   "fma": "FMA49054",
+   "name_en": "right lateral rectus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1355"
+   ]
+  },
+  {
+   "fma": "FMA58242",
+   "name_en": "right lens",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1356"
+   ]
+  },
+  {
+   "fma": "FMA49048",
+   "name_en": "right levator palpebrae superioris",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1357"
+   ]
+  },
+  {
+   "fma": "FMA49056",
+   "name_en": "right medial rectus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1359"
+   ]
+  },
+  {
+   "fma": "FMA59545",
+   "name_en": "right lacrimal sac",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1360"
+   ]
+  },
+  {
+   "fma": "FMA58271",
+   "name_en": "right sclera",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1368"
+   ]
+  },
+  {
+   "fma": "FMA58839",
+   "name_en": "suspensory ligament of right lens",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1371"
+   ]
+  },
+  {
+   "fma": "FMA49052",
+   "name_en": "right superior oblique",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1373"
+   ]
+  },
+  {
+   "fma": "FMA49044",
+   "name_en": "right superior rectus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1374"
+   ]
+  },
+  {
+   "fma": "FMA59091",
+   "name_en": "tarsal plate of right upper eyelid",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1375"
+   ]
+  },
+  {
+   "fma": "FMA54443",
+   "name_en": "right lower eyelid",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1379"
+   ]
+  },
+  {
+   "fma": "FMA58828",
+   "name_en": "right vitreous body",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1382"
+   ]
+  }
+ ]
+}

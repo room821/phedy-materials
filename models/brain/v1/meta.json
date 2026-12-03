@@ -1,0 +1,507 @@
+{
+ "id": "brain",
+ "version": 1,
+ "title_ko": "뇌",
+ "file": "brain.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽",
+ "source": "BodyParts3D 4.0 (partof)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "triangles_original": 322990,
+ "triangles": 132877,
+ "parts": [
+  {
+   "fma": "FMA78454",
+   "name_en": "third ventricle",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1730"
+   ]
+  },
+  {
+   "fma": "FMA78469",
+   "name_en": "fourth ventricle",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1731"
+   ]
+  },
+  {
+   "fma": "FMA72670",
+   "name_en": "left angular gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1732"
+   ]
+  },
+  {
+   "fma": "FMA72669",
+   "name_en": "right angular gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1733"
+   ]
+  },
+  {
+   "fma": "FMA75007",
+   "name_en": "cavity of neuraxis",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1737"
+   ]
+  },
+  {
+   "fma": "FMA78467",
+   "name_en": "cerebral aqueduct",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1738"
+   ]
+  },
+  {
+   "fma": "FMA72718",
+   "name_en": "left cingulate gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1739"
+   ]
+  },
+  {
+   "fma": "FMA72717",
+   "name_en": "right cingulate gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1740"
+   ]
+  },
+  {
+   "fma": "FMA62032",
+   "name_en": "habenula",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1743"
+   ]
+  },
+  {
+   "fma": "FMA72658",
+   "name_en": "left inferior frontal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1744"
+   ]
+  },
+  {
+   "fma": "FMA72657",
+   "name_en": "right inferior frontal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1745"
+   ]
+  },
+  {
+   "fma": "FMA72688",
+   "name_en": "left inferior temporal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1746"
+   ]
+  },
+  {
+   "fma": "FMA72687",
+   "name_en": "right inferior temporal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1747"
+   ]
+  },
+  {
+   "fma": "FMA72978",
+   "name_en": "left insula",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1748"
+   ]
+  },
+  {
+   "fma": "FMA72977",
+   "name_en": "right insula",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1749"
+   ]
+  },
+  {
+   "fma": "FMA72907",
+   "name_en": "left internal capsule",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1750"
+   ]
+  },
+  {
+   "fma": "FMA72906",
+   "name_en": "right internal capsule",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1751"
+   ]
+  },
+  {
+   "fma": "FMA242186",
+   "name_en": "subcortex of left cerebral hemisphere",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1758"
+   ]
+  },
+  {
+   "fma": "FMA242611",
+   "name_en": "left archicortex",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1759"
+   ]
+  },
+  {
+   "fma": "FMA62008",
+   "name_en": "hypothalamus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1760",
+    "FJ1808"
+   ]
+  },
+  {
+   "fma": "FMA73435",
+   "name_en": "left inferior colliculus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1762"
+   ]
+  },
+  {
+   "fma": "FMA78450",
+   "name_en": "left lateral ventricle",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1767"
+   ]
+  },
+  {
+   "fma": "FMA62004",
+   "name_en": "medulla oblongata",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1769",
+    "FJ1831"
+   ]
+  },
+  {
+   "fma": "FMA61993",
+   "name_en": "midbrain",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1770",
+    "FJ1817"
+   ]
+  },
+  {
+   "fma": "FMA67943",
+   "name_en": "pons",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1775",
+    "FJ1822"
+   ]
+  },
+  {
+   "fma": "FMA73423",
+   "name_en": "left superior colliculus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1779"
+   ]
+  },
+  {
+   "fma": "FMA62028",
+   "name_en": "intermediate hypothalamic region",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1780",
+    "FJ1828"
+   ]
+  },
+  {
+   "fma": "FMA67944",
+   "name_en": "cerebellum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1781",
+    "FJ1830"
+   ]
+  },
+  {
+   "fma": "FMA72690",
+   "name_en": "left fusiform gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1783"
+   ]
+  },
+  {
+   "fma": "FMA72689",
+   "name_en": "right fusiform gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1784"
+   ]
+  },
+  {
+   "fma": "FMA72706",
+   "name_en": "left parahippocampal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1785"
+   ]
+  },
+  {
+   "fma": "FMA72705",
+   "name_en": "right parahippocampal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1786"
+   ]
+  },
+  {
+   "fma": "FMA72656",
+   "name_en": "left middle frontal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1787"
+   ]
+  },
+  {
+   "fma": "FMA72655",
+   "name_en": "right middle frontal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1788"
+   ]
+  },
+  {
+   "fma": "FMA72686",
+   "name_en": "left middle temporal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1789"
+   ]
+  },
+  {
+   "fma": "FMA72685",
+   "name_en": "right middle temporal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1790"
+   ]
+  },
+  {
+   "fma": "FMA72976",
+   "name_en": "left occipital lobe",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1791"
+   ]
+  },
+  {
+   "fma": "FMA72975",
+   "name_en": "right occipital lobe",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1792"
+   ]
+  },
+  {
+   "fma": "FMA62033",
+   "name_en": "pineal body",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1795"
+   ]
+  },
+  {
+   "fma": "FMA72666",
+   "name_en": "left postcentral gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1797"
+   ]
+  },
+  {
+   "fma": "FMA72665",
+   "name_en": "right postcentral gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1798"
+   ]
+  },
+  {
+   "fma": "FMA72662",
+   "name_en": "left precentral gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1800"
+   ]
+  },
+  {
+   "fma": "FMA72661",
+   "name_en": "right precentral gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1801"
+   ]
+  },
+  {
+   "fma": "FMA242184",
+   "name_en": "subcortex of right cerebral hemisphere",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1806"
+   ]
+  },
+  {
+   "fma": "FMA242609",
+   "name_en": "right archicortex",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1807"
+   ]
+  },
+  {
+   "fma": "FMA73434",
+   "name_en": "right inferior colliculus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1810"
+   ]
+  },
+  {
+   "fma": "FMA78449",
+   "name_en": "right lateral ventricle",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1814"
+   ]
+  },
+  {
+   "fma": "FMA73422",
+   "name_en": "right superior colliculus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1826"
+   ]
+  },
+  {
+   "fma": "FMA72654",
+   "name_en": "left superior frontal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1833"
+   ]
+  },
+  {
+   "fma": "FMA72653",
+   "name_en": "right superior frontal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1834"
+   ]
+  },
+  {
+   "fma": "FMA72672",
+   "name_en": "left superior parietal lobule",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1835"
+   ]
+  },
+  {
+   "fma": "FMA72671",
+   "name_en": "right superior parietal lobule",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1836"
+   ]
+  },
+  {
+   "fma": "FMA72668",
+   "name_en": "left supramarginal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1841"
+   ]
+  },
+  {
+   "fma": "FMA72667",
+   "name_en": "right supramarginal gyrus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1842"
+   ]
+  }
+ ]
+}

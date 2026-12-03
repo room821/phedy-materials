@@ -1,0 +1,69 @@
+{
+ "id": "urinary",
+ "version": 1,
+ "title_ko": "비뇨계통",
+ "file": "urinary.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽",
+ "source": "BodyParts3D 4.0 (partof)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "triangles_original": 9944,
+ "triangles": 9944,
+ "parts": [
+  {
+   "fma": "FMA15572",
+   "name_en": "left ureter",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3144"
+   ]
+  },
+  {
+   "fma": "FMA7205",
+   "name_en": "left kidney",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3145"
+   ]
+  },
+  {
+   "fma": "FMA15571",
+   "name_en": "right ureter",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3146"
+   ]
+  },
+  {
+   "fma": "FMA7204",
+   "name_en": "right kidney",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3147"
+   ]
+  },
+  {
+   "fma": "FMA19667",
+   "name_en": "urethra",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3148"
+   ]
+  },
+  {
+   "fma": "FMA15900",
+   "name_en": "urinary bladder",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3149"
+   ]
+  }
+ ]
+}

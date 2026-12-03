@@ -1,0 +1,866 @@
+{
+ "id": "digestive",
+ "version": 1,
+ "title_ko": "소화계통",
+ "file": "digestive.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽",
+ "source": "BodyParts3D 4.0 (partof)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "triangles_original": 395980,
+ "triangles": 136111,
+ "parts": [
+  {
+   "fma": "FMA54397",
+   "name_en": "upper jaw",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1252"
+   ]
+  },
+  {
+   "fma": "FMA59764",
+   "name_en": "gingiva of lower jaw",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1253"
+   ]
+  },
+  {
+   "fma": "FMA71889",
+   "name_en": "caudate lobe tributary of left hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1883"
+   ]
+  },
+  {
+   "fma": "FMA15415",
+   "name_en": "left portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ1893",
+    "FJ2404"
+   ]
+  },
+  {
+   "fma": "FMA7198",
+   "name_en": "pancreas",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1895"
+   ]
+  },
+  {
+   "fma": "FMA10419",
+   "name_en": "pancreatic duct",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ1896"
+   ]
+  },
+  {
+   "fma": "FMA15414",
+   "name_en": "right portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ1913",
+    "FJ2405"
+   ]
+  },
+  {
+   "fma": "FMA82706",
+   "name_en": "caudate lobe branch of right portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ1914"
+   ]
+  },
+  {
+   "fma": "FMA70447",
+   "name_en": "caudate lobe branch of right hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ1916",
+    "FJ2386"
+   ]
+  },
+  {
+   "fma": "FMA15745",
+   "name_en": "hepatovenous segment vii",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2409"
+   ]
+  },
+  {
+   "fma": "FMA14339",
+   "name_en": "left hepatic vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2415"
+   ]
+  },
+  {
+   "fma": "FMA14338",
+   "name_en": "right hepatic vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2416"
+   ]
+  },
+  {
+   "fma": "FMA7131",
+   "name_en": "esophagus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2563"
+   ]
+  },
+  {
+   "fma": "FMA7148",
+   "name_en": "stomach",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2564"
+   ]
+  },
+  {
+   "fma": "FMA14542",
+   "name_en": "appendix",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2565"
+   ]
+  },
+  {
+   "fma": "FMA14545",
+   "name_en": "ascending colon",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2566"
+   ]
+  },
+  {
+   "fma": "FMA14547",
+   "name_en": "descending colon",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2567"
+   ]
+  },
+  {
+   "fma": "FMA15044",
+   "name_en": "taenia libera",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2568"
+   ]
+  },
+  {
+   "fma": "FMA15042",
+   "name_en": "taenia mesocolica",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2569"
+   ]
+  },
+  {
+   "fma": "FMA15043",
+   "name_en": "taenia omentalis",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2570"
+   ]
+  },
+  {
+   "fma": "FMA14544",
+   "name_en": "rectum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2571"
+   ]
+  },
+  {
+   "fma": "FMA14546",
+   "name_en": "transverse colon",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2572"
+   ]
+  },
+  {
+   "fma": "FMA7206",
+   "name_en": "duodenum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2573"
+   ]
+  },
+  {
+   "fma": "FMA14964",
+   "name_en": "proximal part of ileum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2574",
+    "FJ2575",
+    "FJ2585",
+    "FJ2596",
+    "FJ2600",
+    "FJ2601",
+    "FJ2602",
+    "FJ2603",
+    "FJ2604",
+    "FJ2605"
+   ]
+  },
+  {
+   "fma": "FMA14965",
+   "name_en": "middle part of ileum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2576",
+    "FJ2577",
+    "FJ2578",
+    "FJ2579",
+    "FJ2580",
+    "FJ2581",
+    "FJ2582",
+    "FJ2583",
+    "FJ2584",
+    "FJ2586"
+   ]
+  },
+  {
+   "fma": "FMA14966",
+   "name_en": "distal part of ileum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2587",
+    "FJ2588",
+    "FJ2589",
+    "FJ2590",
+    "FJ2591",
+    "FJ2592",
+    "FJ2593",
+    "FJ2594",
+    "FJ2595",
+    "FJ2597",
+    "FJ2598"
+   ]
+  },
+  {
+   "fma": "FMA11338",
+   "name_en": "ileocecal junction",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2599"
+   ]
+  },
+  {
+   "fma": "FMA16981",
+   "name_en": "proximal part of jejunum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2606",
+    "FJ2617",
+    "FJ2622",
+    "FJ2623",
+    "FJ2624",
+    "FJ2625",
+    "FJ2626",
+    "FJ2627"
+   ]
+  },
+  {
+   "fma": "FMA16982",
+   "name_en": "middle part of jejunum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2607",
+    "FJ2608",
+    "FJ2609",
+    "FJ2610",
+    "FJ2628"
+   ]
+  },
+  {
+   "fma": "FMA16983",
+   "name_en": "distal part of jejunum",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2611",
+    "FJ2612",
+    "FJ2613",
+    "FJ2614",
+    "FJ2615",
+    "FJ2616",
+    "FJ2618",
+    "FJ2619",
+    "FJ2620",
+    "FJ2621"
+   ]
+  },
+  {
+   "fma": "FMA63120",
+   "name_en": "parenchyma of pancreas",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2629"
+   ]
+  },
+  {
+   "fma": "FMA63103",
+   "name_en": "pancreatic duct tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2630"
+   ]
+  },
+  {
+   "fma": "FMA46729",
+   "name_en": "left levator veli palatini",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2741"
+   ]
+  },
+  {
+   "fma": "FMA46732",
+   "name_en": "left tensor veli palatini",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2748"
+   ]
+  },
+  {
+   "fma": "FMA46728",
+   "name_en": "right levator veli palatini",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2753"
+   ]
+  },
+  {
+   "fma": "FMA46731",
+   "name_en": "right tensor veli palatini",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2760"
+   ]
+  },
+  {
+   "fma": "FMA54640",
+   "name_en": "tongue",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2761"
+   ]
+  },
+  {
+   "fma": "FMA46733",
+   "name_en": "uvular muscle",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2762"
+   ]
+  },
+  {
+   "fma": "FMA59803",
+   "name_en": "left submandibular gland",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2766"
+   ]
+  },
+  {
+   "fma": "FMA59802",
+   "name_en": "right submandibular gland",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2768"
+   ]
+  },
+  {
+   "fma": "FMA13365",
+   "name_en": "caudate lobe of liver",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2816"
+   ]
+  },
+  {
+   "fma": "FMA7202",
+   "name_en": "gallbladder",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2817"
+   ]
+  },
+  {
+   "fma": "FMA15739",
+   "name_en": "hepatovenous segment ii",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2818"
+   ]
+  },
+  {
+   "fma": "FMA15741",
+   "name_en": "hepatovenous segment iii",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2819"
+   ]
+  },
+  {
+   "fma": "FMA15742",
+   "name_en": "hepatovenous segment iv",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2820"
+   ]
+  },
+  {
+   "fma": "FMA15743",
+   "name_en": "hepatovenous segment v",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2821"
+   ]
+  },
+  {
+   "fma": "FMA15744",
+   "name_en": "hepatovenous segment vi",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2822"
+   ]
+  },
+  {
+   "fma": "FMA15746",
+   "name_en": "hepatovenous segment viii",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2823",
+    "FJ2824"
+   ]
+  },
+  {
+   "fma": "FMA71867",
+   "name_en": "anterior superior tributary of right hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3071"
+   ]
+  },
+  {
+   "fma": "FMA71868",
+   "name_en": "anterior inferior tributary of right hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3072"
+   ]
+  },
+  {
+   "fma": "FMA15420",
+   "name_en": "anterior superior segmental branch of right portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3073"
+   ]
+  },
+  {
+   "fma": "FMA15421",
+   "name_en": "anterior inferior segmental branch of right portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3074"
+   ]
+  },
+  {
+   "fma": "FMA70443",
+   "name_en": "anterior inferior segmental hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3075"
+   ]
+  },
+  {
+   "fma": "FMA70442",
+   "name_en": "anterior superior segmental hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3076"
+   ]
+  },
+  {
+   "fma": "FMA70455",
+   "name_en": "caudate lobe branch of left hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3077"
+   ]
+  },
+  {
+   "fma": "FMA14668",
+   "name_en": "common hepatic duct",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3079"
+   ]
+  },
+  {
+   "fma": "FMA14539",
+   "name_en": "cystic duct",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3080"
+   ]
+  },
+  {
+   "fma": "FMA14772",
+   "name_en": "hepatic artery proper",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3081"
+   ]
+  },
+  {
+   "fma": "FMA15800",
+   "name_en": "anterior inferior segmental tributary of middle hepatic vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3083",
+    "FJ3086"
+   ]
+  },
+  {
+   "fma": "FMA71887",
+   "name_en": "lateral superior tributary of left hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3088",
+    "FJ3090"
+   ]
+  },
+  {
+   "fma": "FMA71888",
+   "name_en": "lateral inferior tributary of left hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3089"
+   ]
+  },
+  {
+   "fma": "FMA70452",
+   "name_en": "lateral superior segmental hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3091",
+    "FJ3093"
+   ]
+  },
+  {
+   "fma": "FMA70453",
+   "name_en": "lateral inferior segmental hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3092"
+   ]
+  },
+  {
+   "fma": "FMA70457",
+   "name_en": "trunk of left hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3095"
+   ]
+  },
+  {
+   "fma": "FMA14670",
+   "name_en": "left hepatic duct",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3096"
+   ]
+  },
+  {
+   "fma": "FMA82697",
+   "name_en": "trunk of left portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3102"
+   ]
+  },
+  {
+   "fma": "FMA71886",
+   "name_en": "medial inferior tributary of left hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3103"
+   ]
+  },
+  {
+   "fma": "FMA71885",
+   "name_en": "medial superior tributary of left hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3104",
+    "FJ3105"
+   ]
+  },
+  {
+   "fma": "FMA70450",
+   "name_en": "medial inferior segmental hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3106"
+   ]
+  },
+  {
+   "fma": "FMA70449",
+   "name_en": "medial superior segmental hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3107"
+   ]
+  },
+  {
+   "fma": "FMA71870",
+   "name_en": "posterior inferior tributary of right hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3108"
+   ]
+  },
+  {
+   "fma": "FMA71869",
+   "name_en": "posterior superior tributary of right hepatic biliary tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3109",
+    "FJ3110"
+   ]
+  },
+  {
+   "fma": "FMA15424",
+   "name_en": "posterior inferior segmental branch of right portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3111"
+   ]
+  },
+  {
+   "fma": "FMA15423",
+   "name_en": "posterior superior segmental branch of right portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3112",
+    "FJ3113"
+   ]
+  },
+  {
+   "fma": "FMA70446",
+   "name_en": "posterior inferior segmental hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3114"
+   ]
+  },
+  {
+   "fma": "FMA70445",
+   "name_en": "posterior superior segmental hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3115",
+    "FJ3116"
+   ]
+  },
+  {
+   "fma": "FMA70456",
+   "name_en": "trunk of right hepatic artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3117"
+   ]
+  },
+  {
+   "fma": "FMA82695",
+   "name_en": "trunk of right portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3122"
+   ]
+  },
+  {
+   "fma": "FMA14669",
+   "name_en": "right hepatic duct",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3123"
+   ]
+  },
+  {
+   "fma": "FMA15425",
+   "name_en": "caudate lobe branch of left portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3124"
+   ]
+  },
+  {
+   "fma": "FMA15432",
+   "name_en": "lateral inferior segmental branch of left portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3125"
+   ]
+  },
+  {
+   "fma": "FMA15431",
+   "name_en": "lateral superior segmental branch of left portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3126"
+   ]
+  },
+  {
+   "fma": "FMA15428",
+   "name_en": "medial superior segmental branch of left portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3127"
+   ]
+  },
+  {
+   "fma": "FMA15429",
+   "name_en": "medial inferior segmental branch of left portal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3128"
+   ]
+  },
+  {
+   "fma": "FMA52748",
+   "name_en": "mandible",
+   "name_ko": null,
+   "kind": "bone",
+   "nodes": [
+    "FJ3289"
+   ]
+  },
+  {
+   "fma": "FMA14643",
+   "name_en": "mesentery of small intestine",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3396"
+   ]
+  },
+  {
+   "fma": "FMA16549",
+   "name_en": "mesoappendix",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3397"
+   ]
+  },
+  {
+   "fma": "FMA14647",
+   "name_en": "transverse mesocolon",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3398"
+   ]
+  }
+ ]
+}

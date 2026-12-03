@@ -1,0 +1,931 @@
+{
+ "id": "respiratory",
+ "version": 1,
+ "title_ko": "호흡계통(폐·기관지·혈관)",
+ "file": "respiratory.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽",
+ "source": "BodyParts3D 4.0 (partof)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "triangles_original": 196872,
+ "triangles": 146689,
+ "parts": [
+  {
+   "fma": "FMA8620",
+   "name_en": "right anterior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2041",
+    "FJ2044"
+   ]
+  },
+  {
+   "fma": "FMA68227",
+   "name_en": "inferior lingular bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2441",
+    "FJ2475"
+   ]
+  },
+  {
+   "fma": "FMA68230",
+   "name_en": "left medial basal segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2442",
+    "FJ2537"
+   ]
+  },
+  {
+   "fma": "FMA68222",
+   "name_en": "left anterior segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2443",
+    "FJ2467",
+    "FJ2468",
+    "FJ2469",
+    "FJ2471",
+    "FJ2472",
+    "FJ2473",
+    "FJ2474"
+   ]
+  },
+  {
+   "fma": "FMA68223",
+   "name_en": "left apical segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2444",
+    "FJ2460",
+    "FJ2461",
+    "FJ2462",
+    "FJ2463",
+    "FJ2464"
+   ]
+  },
+  {
+   "fma": "FMA68232",
+   "name_en": "left lateral basal segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2445",
+    "FJ2532",
+    "FJ2533",
+    "FJ2534"
+   ]
+  },
+  {
+   "fma": "FMA68233",
+   "name_en": "left posterior basal segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2446",
+    "FJ2527",
+    "FJ2528",
+    "FJ2529",
+    "FJ2530",
+    "FJ2531"
+   ]
+  },
+  {
+   "fma": "FMA68225",
+   "name_en": "left posterior segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2447",
+    "FJ2465",
+    "FJ2466"
+   ]
+  },
+  {
+   "fma": "FMA68228",
+   "name_en": "left superior segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2448",
+    "FJ2479",
+    "FJ2480",
+    "FJ2482",
+    "FJ2483",
+    "FJ2484",
+    "FJ2485"
+   ]
+  },
+  {
+   "fma": "FMA68215",
+   "name_en": "lateral segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2449",
+    "FJ2503",
+    "FJ2504",
+    "FJ2505"
+   ]
+  },
+  {
+   "fma": "FMA7396",
+   "name_en": "left main bronchus",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2450"
+   ]
+  },
+  {
+   "fma": "FMA68214",
+   "name_en": "medial segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2451",
+    "FJ2506",
+    "FJ2507",
+    "FJ2508"
+   ]
+  },
+  {
+   "fma": "FMA68321",
+   "name_en": "right anterior basal segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2452",
+    "FJ2493",
+    "FJ2494"
+   ]
+  },
+  {
+   "fma": "FMA68212",
+   "name_en": "right anterior segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2453",
+    "FJ2509",
+    "FJ2510",
+    "FJ2511",
+    "FJ2512",
+    "FJ2513",
+    "FJ2514"
+   ]
+  },
+  {
+   "fma": "FMA68211",
+   "name_en": "right apical segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2454",
+    "FJ2520",
+    "FJ2521",
+    "FJ2522",
+    "FJ2523",
+    "FJ2524",
+    "FJ2525",
+    "FJ2526"
+   ]
+  },
+  {
+   "fma": "FMA68220",
+   "name_en": "right lateral basal segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2455",
+    "FJ2490",
+    "FJ2491",
+    "FJ2492"
+   ]
+  },
+  {
+   "fma": "FMA68218",
+   "name_en": "right medial basal segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2456",
+    "FJ2488"
+   ]
+  },
+  {
+   "fma": "FMA68221",
+   "name_en": "right posterior basal segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2457",
+    "FJ2470",
+    "FJ2481",
+    "FJ2486",
+    "FJ2487",
+    "FJ2489"
+   ]
+  },
+  {
+   "fma": "FMA68213",
+   "name_en": "right posterior segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2458",
+    "FJ2515",
+    "FJ2516",
+    "FJ2517",
+    "FJ2518",
+    "FJ2519"
+   ]
+  },
+  {
+   "fma": "FMA68216",
+   "name_en": "right superior segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2459",
+    "FJ2495",
+    "FJ2496",
+    "FJ2497",
+    "FJ2498",
+    "FJ2499",
+    "FJ2500",
+    "FJ2501",
+    "FJ2502"
+   ]
+  },
+  {
+   "fma": "FMA68226",
+   "name_en": "superior lingular bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2476",
+    "FJ2477",
+    "FJ2478",
+    "FJ2540"
+   ]
+  },
+  {
+   "fma": "FMA68231",
+   "name_en": "left anterior basal segmental bronchial tree",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2535",
+    "FJ2536",
+    "FJ2538"
+   ]
+  },
+  {
+   "fma": "FMA68418",
+   "name_en": "right main bronchus proper",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2539"
+   ]
+  },
+  {
+   "fma": "FMA7394",
+   "name_en": "trachea",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ2541"
+   ]
+  },
+  {
+   "fma": "FMA8647",
+   "name_en": "left posterior basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2881",
+    "FJ2892",
+    "FJ2903",
+    "FJ2914",
+    "FJ2919",
+    "FJ2920"
+   ]
+  },
+  {
+   "fma": "FMA8646",
+   "name_en": "left lateral basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2882",
+    "FJ2921",
+    "FJ2922",
+    "FJ2923"
+   ]
+  },
+  {
+   "fma": "FMA8645",
+   "name_en": "left anterior basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2883",
+    "FJ2886",
+    "FJ2887"
+   ]
+  },
+  {
+   "fma": "FMA8644",
+   "name_en": "left medial basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2884",
+    "FJ2885"
+   ]
+  },
+  {
+   "fma": "FMA8642",
+   "name_en": "left superior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2888",
+    "FJ2889",
+    "FJ2890",
+    "FJ2891",
+    "FJ2893",
+    "FJ2894",
+    "FJ2895"
+   ]
+  },
+  {
+   "fma": "FMA8640",
+   "name_en": "inferior lingular artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2896",
+    "FJ2897"
+   ]
+  },
+  {
+   "fma": "FMA8639",
+   "name_en": "superior lingular artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2898",
+    "FJ2899",
+    "FJ2900",
+    "FJ2901"
+   ]
+  },
+  {
+   "fma": "FMA13279",
+   "name_en": "left anterior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2902",
+    "FJ2904",
+    "FJ2905",
+    "FJ2906",
+    "FJ2907",
+    "FJ2908",
+    "FJ2909",
+    "FJ2910"
+   ]
+  },
+  {
+   "fma": "FMA8635",
+   "name_en": "left posterior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2911",
+    "FJ2912",
+    "FJ2913"
+   ]
+  },
+  {
+   "fma": "FMA8634",
+   "name_en": "left apical segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2915",
+    "FJ2916",
+    "FJ2917",
+    "FJ2918"
+   ]
+  },
+  {
+   "fma": "FMA9438",
+   "name_en": "left posterior segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2926",
+    "FJ2927",
+    "FJ2928",
+    "FJ2929",
+    "FJ2939",
+    "FJ2940",
+    "FJ2941",
+    "FJ2942",
+    "FJ2943",
+    "FJ2965"
+   ]
+  },
+  {
+   "fma": "FMA8667",
+   "name_en": "left anterior segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2930",
+    "FJ2931",
+    "FJ2932"
+   ]
+  },
+  {
+   "fma": "FMA8669",
+   "name_en": "inferior lingular vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2934",
+    "FJ2935"
+   ]
+  },
+  {
+   "fma": "FMA9437",
+   "name_en": "left apical segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2936",
+    "FJ2947",
+    "FJ2958",
+    "FJ2961",
+    "FJ2962",
+    "FJ2963",
+    "FJ2964"
+   ]
+  },
+  {
+   "fma": "FMA8668",
+   "name_en": "superior lingular vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2937",
+    "FJ2938"
+   ]
+  },
+  {
+   "fma": "FMA8679",
+   "name_en": "left inferior basal vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2945",
+    "FJ2946",
+    "FJ2948",
+    "FJ2949"
+   ]
+  },
+  {
+   "fma": "FMA9450",
+   "name_en": "left lateral basal segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2951",
+    "FJ2952",
+    "FJ2953",
+    "FJ2954"
+   ]
+  },
+  {
+   "fma": "FMA8678",
+   "name_en": "left anterior basal segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ2956",
+    "FJ2957",
+    "FJ2959",
+    "FJ2960"
+   ]
+  },
+  {
+   "fma": "FMA68662",
+   "name_en": "apical part of right apical segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2967",
+    "FJ3015",
+    "FJ3016",
+    "FJ3017"
+   ]
+  },
+  {
+   "fma": "FMA68670",
+   "name_en": "apical part of right posterior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2968",
+    "FJ2969",
+    "FJ3018"
+   ]
+  },
+  {
+   "fma": "FMA68673",
+   "name_en": "posterior part of right posterior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2970",
+    "FJ2971",
+    "FJ2972"
+   ]
+  },
+  {
+   "fma": "FMA68197",
+   "name_en": "right upper lobar artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2973"
+   ]
+  },
+  {
+   "fma": "FMA68677",
+   "name_en": "posterior branch of right anterior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2974",
+    "FJ2980",
+    "FJ2981"
+   ]
+  },
+  {
+   "fma": "FMA68683",
+   "name_en": "anterior branch of right anterior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2975",
+    "FJ2976",
+    "FJ2977",
+    "FJ2979"
+   ]
+  },
+  {
+   "fma": "FMA68665",
+   "name_en": "anterior part of right apical segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2978",
+    "FJ2989",
+    "FJ3000",
+    "FJ3011"
+   ]
+  },
+  {
+   "fma": "FMA68691",
+   "name_en": "anterior branch of lateral segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2982",
+    "FJ2985"
+   ]
+  },
+  {
+   "fma": "FMA68690",
+   "name_en": "posterior branch of lateral segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2983",
+    "FJ2984"
+   ]
+  },
+  {
+   "fma": "FMA68693",
+   "name_en": "superior branch of medial segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2986",
+    "FJ2990"
+   ]
+  },
+  {
+   "fma": "FMA68694",
+   "name_en": "inferior branch of medial segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2987",
+    "FJ2988"
+   ]
+  },
+  {
+   "fma": "FMA68712",
+   "name_en": "lateral branch of right superior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2991",
+    "FJ2992",
+    "FJ2993"
+   ]
+  },
+  {
+   "fma": "FMA68706",
+   "name_en": "medial branch of right superior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2994",
+    "FJ2995",
+    "FJ2996"
+   ]
+  },
+  {
+   "fma": "FMA68709",
+   "name_en": "superior branch of right superior segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ2997",
+    "FJ2998",
+    "FJ2999"
+   ]
+  },
+  {
+   "fma": "FMA68725",
+   "name_en": "lateral branch of right anterior basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3001"
+   ]
+  },
+  {
+   "fma": "FMA68723",
+   "name_en": "basal branch of right anterior basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3002",
+    "FJ3003"
+   ]
+  },
+  {
+   "fma": "FMA68728",
+   "name_en": "lateral branch of right lateral basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3004",
+    "FJ3005",
+    "FJ3006",
+    "FJ3007"
+   ]
+  },
+  {
+   "fma": "FMA68741",
+   "name_en": "mediobasal branch of right posterior basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3008",
+    "FJ3012"
+   ]
+  },
+  {
+   "fma": "FMA68735",
+   "name_en": "accessory subsuperior branch of right posterior basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3009",
+    "FJ3010"
+   ]
+  },
+  {
+   "fma": "FMA68738",
+   "name_en": "laterobasal branch of right posterior basal segmental artery",
+   "name_ko": null,
+   "kind": "artery",
+   "nodes": [
+    "FJ3013",
+    "FJ3014"
+   ]
+  },
+  {
+   "fma": "FMA68928",
+   "name_en": "inferior part of right anterior segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3021"
+   ]
+  },
+  {
+   "fma": "FMA8663",
+   "name_en": "right posterior segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3022",
+    "FJ3023",
+    "FJ3024",
+    "FJ3025",
+    "FJ3026",
+    "FJ3069",
+    "FJ3070"
+   ]
+  },
+  {
+   "fma": "FMA68926",
+   "name_en": "superior part of right anterior segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3027"
+   ]
+  },
+  {
+   "fma": "FMA8662",
+   "name_en": "right anterior segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3028",
+    "FJ3029"
+   ]
+  },
+  {
+   "fma": "FMA68982",
+   "name_en": "superior part of medial segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3030"
+   ]
+  },
+  {
+   "fma": "FMA68880",
+   "name_en": "trunk of right apical segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3031"
+   ]
+  },
+  {
+   "fma": "FMA68983",
+   "name_en": "inferior part of medial segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3032",
+    "FJ3033"
+   ]
+  },
+  {
+   "fma": "FMA68945",
+   "name_en": "anterior part of lateral segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3034",
+    "FJ3035",
+    "FJ3036"
+   ]
+  },
+  {
+   "fma": "FMA68944",
+   "name_en": "posterior part of lateral segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3037",
+    "FJ3038",
+    "FJ3039"
+   ]
+  },
+  {
+   "fma": "FMA9428",
+   "name_en": "right posterior basal segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3041",
+    "FJ3043",
+    "FJ3044",
+    "FJ3045",
+    "FJ3046",
+    "FJ3047",
+    "FJ3048",
+    "FJ3057",
+    "FJ3058"
+   ]
+  },
+  {
+   "fma": "FMA68921",
+   "name_en": "anterior part of right apical segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3042",
+    "FJ3053"
+   ]
+  },
+  {
+   "fma": "FMA8673",
+   "name_en": "right anterior basal segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3049",
+    "FJ3056"
+   ]
+  },
+  {
+   "fma": "FMA8670",
+   "name_en": "right superior segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3050",
+    "FJ3051",
+    "FJ3052",
+    "FJ3063",
+    "FJ3065",
+    "FJ3066"
+   ]
+  },
+  {
+   "fma": "FMA9422",
+   "name_en": "right medial basal segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3054",
+    "FJ3055"
+   ]
+  },
+  {
+   "fma": "FMA9425",
+   "name_en": "right lateral basal segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3059",
+    "FJ3060",
+    "FJ3061",
+    "FJ3062"
+   ]
+  },
+  {
+   "fma": "FMA8681",
+   "name_en": "apical part of right apical segmental vein",
+   "name_ko": null,
+   "kind": "vein",
+   "nodes": [
+    "FJ3064",
+    "FJ3067",
+    "FJ3068"
+   ]
+  },
+  {
+   "fma": "FMA13295",
+   "name_en": "diaphragm",
+   "name_ko": null,
+   "kind": "default",
+   "nodes": [
+    "FJ3131"
+   ]
+  }
+ ]
+}
