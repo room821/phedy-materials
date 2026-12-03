@@ -1,11 +1,25 @@
 {
   "name": "phedy-materials",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "수업 자료용 재료(3D 해부 모형, 보기 부품). Claude 아티팩트 등에서 jsDelivr npm 주소로 바로 불러 쓴다.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE.md",
-  "repository": { "type": "git", "url": "git+https://github.com/room821/phedy-materials.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/room821/phedy-materials.git"
+  },
   "homepage": "https://github.com/room821/phedy-materials",
-  "files": ["models/**/*.glb.js", "models/**/meta.js", "models/**/meta.json", "parts/", "index.json", "LICENSE.md", "README.md"],
-  "scripts": { "build": "node scripts/build-npm.mjs", "prepack": "node scripts/build-npm.mjs" }
+  "files": [
+    "models/**/*.glb.js",
+    "models/**/meta.js",
+    "models/**/meta.json",
+    "parts/",
+    "index.json",
+    "LICENSE.md",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build-npm.mjs",
+    "prepack": "node scripts/build-npm.mjs"
+  }
 }

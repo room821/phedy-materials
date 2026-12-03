@@ -18,7 +18,8 @@
 심장 말고는 부위 이름이 영어뿐입니다(meta.json 의 name_en).
 
 부품
-- parts/model-viewer/v2: 3D 모형을 화면에 띄우고 누른 부위 이름을 돌려주는 부품(three.js 도 jsDelivr npm 에서 받음)
+- parts/model-viewer/v3: 3D 모형을 띄우고 부위를 다루는 부품. 강조·비치게·감추기·그것만 보기·시점 옮기기·이름표, 누른 부위 이름. 수업 도식과 이어 쓰는 용도
+- parts/model-viewer/v2: 띄우기와 누른 부위 이름만(three.js 는 jsDelivr npm)
 - parts/model-viewer/v1: 옛 판(three.js 를 esm.sh 에서 받음, 게시형 아티팩트에서는 막힘)
 
 npm 으로 낼 때: `npm publish` (prepack 이 scripts/build-npm.mjs 로 .glb.js·meta.js 를 만든다)

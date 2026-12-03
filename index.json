@@ -6,7 +6,7 @@
   {
    "id": "heart-3d",
    "kind": "model3d",
-   "ref": "1.0.0",
+   "ref": "1.1.0",
    "title_ko": "심장(방·판막·관상혈관·큰 혈관)",
    "title_en": "Heart (chambers, valves, coronary vessels, great vessels)",
    "subject_ko": [
@@ -76,12 +76,13 @@
     "상대정맥"
    ],
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
-   "license": "CC BY 4.0"
+   "license": "CC BY 4.0",
+   "notes_ko": "묶음(group): valve 판막, room 방(벽 포함), vessel 큰 혈관, cartery 관상동맥, cvein 심장정맥, papillary 유두근. 판막은 안쪽이라 ghost('group:room') 뒤에 보인다."
   },
   {
    "id": "skeleton-3d",
    "kind": "model3d",
-   "ref": "1.0.0",
+   "ref": "1.1.0",
    "title_ko": "뼈대(전신 뼈·갈비연골·척추사이원반)",
    "title_en": "Skeleton (whole body)",
    "subject_ko": [
@@ -138,7 +139,7 @@
     "meta": "models/skeleton/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다. 묶음은 meta 의 kind 값으로 고른다(예: group:bone, group:artery).",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -150,7 +151,7 @@
   {
    "id": "digestive-3d",
    "kind": "model3d",
-   "ref": "1.0.0",
+   "ref": "1.1.0",
    "title_ko": "소화계통(식도·위·장·간·이자·쓸개)",
    "title_en": "Digestive system",
    "subject_ko": [
@@ -203,7 +204,7 @@
     "meta": "models/digestive/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다. 묶음은 meta 의 kind 값으로 고른다(예: group:bone, group:artery).",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -215,7 +216,7 @@
   {
    "id": "respiratory-3d",
    "kind": "model3d",
-   "ref": "1.0.0",
+   "ref": "1.1.0",
    "title_ko": "호흡계통(기관·기관지 가지·폐혈관·가로막)",
    "title_en": "Respiratory tree (trachea, bronchi, pulmonary vessels)",
    "subject_ko": [
@@ -250,7 +251,7 @@
     "meta": "models/respiratory/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다. 묶음은 meta 의 kind 값으로 고른다(예: group:bone, group:artery).",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -262,7 +263,7 @@
   {
    "id": "brain-3d",
    "kind": "model3d",
-   "ref": "1.0.0",
+   "ref": "1.1.0",
    "title_ko": "뇌(이랑·뇌실·뇌줄기·소뇌)",
    "title_en": "Brain (gyri, ventricles, brainstem, cerebellum)",
    "subject_ko": [
@@ -307,7 +308,7 @@
     "meta": "models/brain/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다. 묶음은 meta 의 kind 값으로 고른다(예: group:bone, group:artery).",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -320,7 +321,7 @@
   {
    "id": "urinary-3d",
    "kind": "model3d",
-   "ref": "1.0.0",
+   "ref": "1.1.0",
    "title_ko": "비뇨계통(콩팥·요관·방광·요도)",
    "title_en": "Urinary system",
    "subject_ko": [
@@ -348,7 +349,7 @@
     "meta": "models/urinary/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다. 묶음은 meta 의 kind 값으로 고른다(예: group:bone, group:artery).",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -359,7 +360,7 @@
   {
    "id": "eye-3d",
    "kind": "model3d",
-   "ref": "1.0.0",
+   "ref": "1.1.0",
    "title_ko": "눈(안구·눈물기관·바깥눈근육)",
    "title_en": "Eye (eyeball, lacrimal apparatus, extraocular muscles)",
    "subject_ko": [
@@ -402,7 +403,7 @@
     "meta": "models/eye/v1/meta.js"
    },
    "use_with": "model-viewer",
-   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다.",
+   "notes_ko": "부위 이름은 meta 의 영어(name_en)뿐이다. 학생 화면에는 한국 해부학 용어로 옮겨 적는다. 묶음은 meta 의 kind 값으로 고른다(예: group:bone, group:artery).",
    "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
    "license": "CC BY 4.0",
    "not_included_ko": [
@@ -413,7 +414,7 @@
   {
    "id": "model-viewer",
    "kind": "part",
-   "ref": "1.0.0",
+   "ref": "1.1.0",
    "title_ko": "3D 모형 보기 부품",
    "title_en": "3D model viewer part",
    "keywords": [
@@ -422,10 +423,10 @@
     "viewer"
    ],
    "files": {
-    "module": "parts/model-viewer/v2/viewer.js"
+    "module": "parts/model-viewer/v3/viewer.js"
    },
-   "usage": "import { mount } from '<module>'; const v = await mount(element, { model: '<model>', meta: '<meta>', onPick: (p) => { /* p.name_ko, p.name_en */ } }); // v.credit 를 화면 아래에 작게 표기",
-   "notes_ko": "model·meta 는 JS 모듈 주소(.glb.js·meta.js)라 fetch 없이 import 로 받는다. three.js 도 jsDelivr npm 에서 받아 Claude 게시형 아티팩트와 대화창 그림 모두에서 열린다. 화면 요소는 높이를 정해 줘야 한다(예: 420px).",
+   "usage": "import { mount } from '<module>'; const v = await mount(element, { model: '<model>', meta: '<meta>', onPick: (p) => { /* p.key, p.name_ko, p.name_en, p.group */ } }); v.parts; v.ghost('group:room', 0.15); v.highlight('승모판'); v.focus('승모판'); v.label(['승모판','대동맥판']); v.isolate('group:valve'); v.hide(q); v.show(q); v.reset(); // q = 부위 이름(한국어·영어) | 'group:<묶음>' | 배열 | (part)=>bool. v.credit 를 화면 아래에 작게 표기",
+   "notes_ko": "수업 도식과 이어 쓰는 부품: 원리·움직임은 코드 도식으로 그리고, 도식에서 고른 것을 3D 에서 같이 보여 준다(도식에서 승모판을 누르면 v.reset().ghost('group:room',0.15).highlight('승모판').focus('승모판').label('승모판')). 안쪽 부위(판막 등)는 겉을 ghost 로 비치게 해야 보이고 눌린다(비친 부위는 눌리지 않고 지나친다). model·meta 는 JS 모듈 주소라 fetch 없이 import 로 받고, three.js 도 jsDelivr npm 에서 받아 Claude 게시형 아티팩트와 대화창 그림 모두에서 열린다. 화면 요소는 높이를 정해 줘야 한다(예: 420px). 만드는 쪽 환경이 인터넷이 막혀 3D 를 못 봤으면 그렇다고 적는다.",
    "license": "PolyForm Noncommercial 1.0.0 (상업 사용은 주식회사 룸821 허락)"
   }
  ]
