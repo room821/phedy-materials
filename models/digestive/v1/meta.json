@@ -14,217 +14,339 @@
   {
    "fma": "FMA54397",
    "name_en": "upper jaw",
-   "name_ko": null,
+   "name_ko": "위턱",
    "kind": "default",
    "nodes": [
     "FJ1252"
-   ]
+   ],
+   "aliases_ko": [
+    "상악"
+   ],
+   "group": "jaw",
+   "desc_ko": "윗니가 박혀 있고 입천장 앞쪽을 이루는 위쪽 턱 부분이에요."
   },
   {
    "fma": "FMA59764",
    "name_en": "gingiva of lower jaw",
-   "name_ko": null,
+   "name_ko": "아래턱 잇몸",
    "kind": "default",
    "nodes": [
     "FJ1253"
-   ]
+   ],
+   "aliases_ko": [
+    "하악 잇몸",
+    "하악 치은"
+   ],
+   "group": "jaw",
+   "desc_ko": "아랫니 뿌리 둘레의 아래턱뼈를 덮는 점막이에요."
   },
   {
    "fma": "FMA71889",
    "name_en": "caudate lobe tributary of left hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "왼간관 꼬리엽 가지",
    "kind": "default",
    "nodes": [
     "FJ1883"
-   ]
+   ],
+   "aliases_ko": [
+    "꼬리엽 담관 가지(왼쪽)"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 꼬리엽(1구역)의 쓸개즙을 왼간관 쪽으로 모아요."
   },
   {
    "fma": "FMA15415",
    "name_en": "left portal vein",
-   "name_ko": null,
+   "name_ko": "왼간문맥",
    "kind": "vein",
    "nodes": [
     "FJ1893",
     "FJ2404"
-   ]
+   ],
+   "aliases_ko": [
+    "간문맥 왼가지",
+    "좌간문맥"
+   ],
+   "group": "portal",
+   "desc_ko": "간문맥 피를 간 왼쪽 구역들(2·3·4구역)로 보내는 가지예요."
   },
   {
    "fma": "FMA7198",
    "name_en": "pancreas",
-   "name_ko": null,
+   "name_ko": "이자",
    "kind": "default",
    "nodes": [
     "FJ1895"
-   ]
+   ],
+   "aliases_ko": [
+    "췌장"
+   ],
+   "group": "pancreas",
+   "desc_ko": "소화효소가 든 이자액과 인슐린 같은 호르몬을 만들어요."
   },
   {
    "fma": "FMA10419",
    "name_en": "pancreatic duct",
-   "name_ko": null,
+   "name_ko": "이자관",
    "kind": "default",
    "nodes": [
     "FJ1896"
-   ]
+   ],
+   "aliases_ko": [
+    "주췌관",
+    "췌관",
+    "이자관(주이자관)"
+   ],
+   "group": "pancreas",
+   "desc_ko": "이자액을 모아 샘창자로 보내는 이자 속 큰 관이에요."
   },
   {
    "fma": "FMA15414",
    "name_en": "right portal vein",
-   "name_ko": null,
+   "name_ko": "오른간문맥",
    "kind": "vein",
    "nodes": [
     "FJ1913",
     "FJ2405"
-   ]
+   ],
+   "aliases_ko": [
+    "간문맥 오른가지",
+    "우간문맥"
+   ],
+   "group": "portal",
+   "desc_ko": "간문맥 피를 간 오른쪽 구역들(5~8구역)로 보내는 가지예요."
   },
   {
    "fma": "FMA82706",
    "name_en": "caudate lobe branch of right portal vein",
-   "name_ko": null,
+   "name_ko": "오른간문맥 꼬리엽 가지",
    "kind": "vein",
    "nodes": [
     "FJ1914"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 꼬리엽 가지(오른쪽)"
+   ],
+   "group": "portal",
+   "desc_ko": "오른간문맥에서 나와 간 꼬리엽에 간문맥 피를 보내요."
   },
   {
    "fma": "FMA70447",
    "name_en": "caudate lobe branch of right hepatic artery",
-   "name_ko": null,
+   "name_ko": "오른간동맥 꼬리엽 가지",
    "kind": "artery",
    "nodes": [
     "FJ1916",
     "FJ2386"
-   ]
+   ],
+   "aliases_ko": [
+    "간동맥 꼬리엽 가지(오른쪽)"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "오른간동맥에서 나와 간 꼬리엽에 동맥피를 대 줘요."
   },
   {
    "fma": "FMA15745",
    "name_en": "hepatovenous segment vii",
-   "name_ko": null,
+   "name_ko": "간 7구역",
    "kind": "default",
    "nodes": [
     "FJ2409"
-   ]
+   ],
+   "aliases_ko": [
+    "S7",
+    "제7구역",
+    "오른뒤위구역"
+   ],
+   "group": "liver",
+   "desc_ko": "간 오른쪽 뒤 위 구역이에요(Couinaud 7구역)."
   },
   {
    "fma": "FMA14339",
    "name_en": "left hepatic vein",
-   "name_ko": null,
+   "name_ko": "왼간정맥",
    "kind": "vein",
    "nodes": [
     "FJ2415"
-   ]
+   ],
+   "aliases_ko": [
+    "좌간정맥"
+   ],
+   "group": "hepaticvein",
+   "desc_ko": "간 왼쪽에서 쓰고 난 피를 모아 아래대정맥으로 보내요."
   },
   {
    "fma": "FMA14338",
    "name_en": "right hepatic vein",
-   "name_ko": null,
+   "name_ko": "오른간정맥",
    "kind": "vein",
    "nodes": [
     "FJ2416"
-   ]
+   ],
+   "aliases_ko": [
+    "우간정맥"
+   ],
+   "group": "hepaticvein",
+   "desc_ko": "간 오른쪽에서 쓰고 난 피를 모아 아래대정맥으로 보내요."
   },
   {
    "fma": "FMA7131",
    "name_en": "esophagus",
-   "name_ko": null,
+   "name_ko": "식도",
    "kind": "default",
    "nodes": [
     "FJ2563"
-   ]
+   ],
+   "aliases_ko": [],
+   "group": "esophagus",
+   "desc_ko": "꿈틀운동으로 삼킨 음식을 인두에서 위로 내려보내요."
   },
   {
    "fma": "FMA7148",
    "name_en": "stomach",
-   "name_ko": null,
+   "name_ko": "위",
    "kind": "default",
    "nodes": [
     "FJ2564"
-   ]
+   ],
+   "aliases_ko": [
+    "위장"
+   ],
+   "group": "stomach",
+   "desc_ko": "음식을 잠시 담아 위액과 섞고 조금씩 샘창자로 내보내요."
   },
   {
    "fma": "FMA14542",
    "name_en": "appendix",
-   "name_ko": null,
+   "name_ko": "막창자꼬리",
    "kind": "default",
    "nodes": [
     "FJ2565"
-   ]
+   ],
+   "aliases_ko": [
+    "충수",
+    "맹장 꼬리",
+    "충수돌기"
+   ],
+   "group": "colon",
+   "desc_ko": "막창자 아래에 달린 가는 막대 모양 관이에요."
   },
   {
    "fma": "FMA14545",
    "name_en": "ascending colon",
-   "name_ko": null,
+   "name_ko": "오름잘록창자",
    "kind": "default",
    "nodes": [
     "FJ2566"
-   ]
+   ],
+   "aliases_ko": [
+    "상행결장"
+   ],
+   "group": "colon",
+   "desc_ko": "오른쪽 배에서 내용물을 위로 올려 보내며 물을 빨아들여요."
   },
   {
    "fma": "FMA14547",
    "name_en": "descending colon",
-   "name_ko": null,
+   "name_ko": "내림잘록창자",
    "kind": "default",
    "nodes": [
     "FJ2567"
-   ]
+   ],
+   "aliases_ko": [
+    "하행결장"
+   ],
+   "group": "colon",
+   "desc_ko": "왼쪽 배에서 내용물을 아래로 내려보내 곧창자 쪽으로 보내요."
   },
   {
    "fma": "FMA15044",
    "name_en": "taenia libera",
-   "name_ko": null,
+   "name_ko": "자유띠",
    "kind": "default",
    "nodes": [
     "FJ2568"
-   ]
+   ],
+   "aliases_ko": [
+    "자유결장띠"
+   ],
+   "group": "taenia",
+   "desc_ko": "잘록창자 겉을 세로로 달리는 세 근육띠 가운데 간막·그물막이 붙지 않는 띠예요."
   },
   {
    "fma": "FMA15042",
    "name_en": "taenia mesocolica",
-   "name_ko": null,
+   "name_ko": "잘록창자간막띠",
    "kind": "default",
    "nodes": [
     "FJ2569"
-   ]
+   ],
+   "aliases_ko": [
+    "간막결장띠"
+   ],
+   "group": "taenia",
+   "desc_ko": "잘록창자 겉 세 근육띠 가운데 간막이 붙는 쪽 띠예요."
   },
   {
    "fma": "FMA15043",
    "name_en": "taenia omentalis",
-   "name_ko": null,
+   "name_ko": "그물막띠",
    "kind": "default",
    "nodes": [
     "FJ2570"
-   ]
+   ],
+   "aliases_ko": [
+    "대망결장띠"
+   ],
+   "group": "taenia",
+   "desc_ko": "잘록창자 겉 세 근육띠 가운데 큰그물막이 붙는 쪽 띠예요."
   },
   {
    "fma": "FMA14544",
    "name_en": "rectum",
-   "name_ko": null,
+   "name_ko": "곧창자",
    "kind": "default",
    "nodes": [
     "FJ2571"
-   ]
+   ],
+   "aliases_ko": [
+    "직장"
+   ],
+   "group": "rectum",
+   "desc_ko": "대변을 모아 두었다가 배변 때 항문관으로 내보내요."
   },
   {
    "fma": "FMA14546",
    "name_en": "transverse colon",
-   "name_ko": null,
+   "name_ko": "가로잘록창자",
    "kind": "default",
    "nodes": [
     "FJ2572"
-   ]
+   ],
+   "aliases_ko": [
+    "횡행결장"
+   ],
+   "group": "colon",
+   "desc_ko": "배 위쪽을 오른쪽에서 왼쪽으로 가로질러 내용물을 옮겨요."
   },
   {
    "fma": "FMA7206",
    "name_en": "duodenum",
-   "name_ko": null,
+   "name_ko": "샘창자",
    "kind": "default",
    "nodes": [
     "FJ2573"
-   ]
+   ],
+   "aliases_ko": [
+    "십이지장"
+   ],
+   "group": "duodenum",
+   "desc_ko": "위에서 온 음식에 쓸개즙과 이자액이 섞이는 작은창자 첫 부분이에요."
   },
   {
    "fma": "FMA14964",
    "name_en": "proximal part of ileum",
-   "name_ko": null,
+   "name_ko": "돌창자 첫 부분",
    "kind": "default",
    "nodes": [
     "FJ2574",
@@ -237,12 +359,18 @@
     "FJ2603",
     "FJ2604",
     "FJ2605"
-   ]
+   ],
+   "aliases_ko": [
+    "회장 근위부",
+    "회장 앞부분"
+   ],
+   "group": "ileum",
+   "desc_ko": "빈창자에 이어지는 돌창자 앞쪽 고리들로 영양분을 흡수해요."
   },
   {
    "fma": "FMA14965",
    "name_en": "middle part of ileum",
-   "name_ko": null,
+   "name_ko": "돌창자 가운데 부분",
    "kind": "default",
    "nodes": [
     "FJ2576",
@@ -255,12 +383,17 @@
     "FJ2583",
     "FJ2584",
     "FJ2586"
-   ]
+   ],
+   "aliases_ko": [
+    "회장 중간부"
+   ],
+   "group": "ileum",
+   "desc_ko": "돌창자 가운데 고리들로 영양분을 흡수해요."
   },
   {
    "fma": "FMA14966",
    "name_en": "distal part of ileum",
-   "name_ko": null,
+   "name_ko": "돌창자 끝 부분",
    "kind": "default",
    "nodes": [
     "FJ2587",
@@ -274,21 +407,34 @@
     "FJ2595",
     "FJ2597",
     "FJ2598"
-   ]
+   ],
+   "aliases_ko": [
+    "회장 원위부",
+    "회장 끝"
+   ],
+   "group": "ileum",
+   "desc_ko": "큰창자 바로 앞 돌창자 고리들로 비타민 B12와 쓸개즙산을 흡수해요."
   },
   {
    "fma": "FMA11338",
    "name_en": "ileocecal junction",
-   "name_ko": null,
+   "name_ko": "돌막창자 이음부",
    "kind": "default",
    "nodes": [
     "FJ2599"
-   ]
+   ],
+   "aliases_ko": [
+    "회맹부",
+    "회맹판 부위",
+    "돌막창자판 부위"
+   ],
+   "group": "colon",
+   "desc_ko": "돌창자가 막창자로 이어지는 곳으로, 내용물이 거꾸로 가지 않게 막아요."
   },
   {
    "fma": "FMA16981",
    "name_en": "proximal part of jejunum",
-   "name_ko": null,
+   "name_ko": "빈창자 첫 부분",
    "kind": "default",
    "nodes": [
     "FJ2606",
@@ -299,12 +445,18 @@
     "FJ2625",
     "FJ2626",
     "FJ2627"
-   ]
+   ],
+   "aliases_ko": [
+    "공장 근위부",
+    "공장 앞부분"
+   ],
+   "group": "jejunum",
+   "desc_ko": "샘창자에 이어지는 빈창자 앞쪽 고리들로 영양분을 흡수해요."
   },
   {
    "fma": "FMA16982",
    "name_en": "middle part of jejunum",
-   "name_ko": null,
+   "name_ko": "빈창자 가운데 부분",
    "kind": "default",
    "nodes": [
     "FJ2607",
@@ -312,12 +464,17 @@
     "FJ2609",
     "FJ2610",
     "FJ2628"
-   ]
+   ],
+   "aliases_ko": [
+    "공장 중간부"
+   ],
+   "group": "jejunum",
+   "desc_ko": "빈창자 가운데 고리들로 영양분을 흡수해요."
   },
   {
    "fma": "FMA16983",
    "name_en": "distal part of jejunum",
-   "name_ko": null,
+   "name_ko": "빈창자 끝 부분",
    "kind": "default",
    "nodes": [
     "FJ2611",
@@ -330,537 +487,864 @@
     "FJ2619",
     "FJ2620",
     "FJ2621"
-   ]
+   ],
+   "aliases_ko": [
+    "공장 원위부"
+   ],
+   "group": "jejunum",
+   "desc_ko": "돌창자로 넘어가기 전 빈창자 고리들로 영양분을 흡수해요."
   },
   {
    "fma": "FMA63120",
    "name_en": "parenchyma of pancreas",
-   "name_ko": null,
+   "name_ko": "이자 실질",
    "kind": "default",
    "nodes": [
     "FJ2629"
-   ]
+   ],
+   "aliases_ko": [
+    "췌장 실질"
+   ],
+   "group": "pancreas",
+   "desc_ko": "이자관을 뺀 이자 조직 자체로, 이자액과 호르몬을 만드는 세포가 있어요."
   },
   {
    "fma": "FMA63103",
    "name_en": "pancreatic duct tree",
-   "name_ko": null,
+   "name_ko": "이자관 가지 전체",
    "kind": "default",
    "nodes": [
     "FJ2630"
-   ]
+   ],
+   "aliases_ko": [
+    "췌관 가지",
+    "이자관 나무"
+   ],
+   "group": "pancreas",
+   "desc_ko": "이자 곳곳의 작은 관이 모여 이자관으로 이어지는 관 전체예요."
   },
   {
    "fma": "FMA46729",
    "name_en": "left levator veli palatini",
-   "name_ko": null,
+   "name_ko": "왼쪽 입천장올림근",
    "kind": "default",
    "nodes": [
     "FJ2741"
-   ]
+   ],
+   "aliases_ko": [
+    "구개범거근(왼쪽)"
+   ],
+   "group": "palate",
+   "desc_ko": "삼킬 때 물렁입천장을 끌어올려 코 쪽 길을 막아요."
   },
   {
    "fma": "FMA46732",
    "name_en": "left tensor veli palatini",
-   "name_ko": null,
+   "name_ko": "왼쪽 입천장긴장근",
    "kind": "default",
    "nodes": [
     "FJ2748"
-   ]
+   ],
+   "aliases_ko": [
+    "구개범장근(왼쪽)"
+   ],
+   "group": "palate",
+   "desc_ko": "물렁입천장을 팽팽하게 하고 삼킬 때 귀관을 열어 줘요."
   },
   {
    "fma": "FMA46728",
    "name_en": "right levator veli palatini",
-   "name_ko": null,
+   "name_ko": "오른쪽 입천장올림근",
    "kind": "default",
    "nodes": [
     "FJ2753"
-   ]
+   ],
+   "aliases_ko": [
+    "구개범거근(오른쪽)"
+   ],
+   "group": "palate",
+   "desc_ko": "삼킬 때 물렁입천장을 끌어올려 코 쪽 길을 막아요."
   },
   {
    "fma": "FMA46731",
    "name_en": "right tensor veli palatini",
-   "name_ko": null,
+   "name_ko": "오른쪽 입천장긴장근",
    "kind": "default",
    "nodes": [
     "FJ2760"
-   ]
+   ],
+   "aliases_ko": [
+    "구개범장근(오른쪽)"
+   ],
+   "group": "palate",
+   "desc_ko": "물렁입천장을 팽팽하게 하고 삼킬 때 귀관을 열어 줘요."
   },
   {
    "fma": "FMA54640",
    "name_en": "tongue",
-   "name_ko": null,
+   "name_ko": "혀",
    "kind": "default",
    "nodes": [
     "FJ2761"
-   ]
+   ],
+   "aliases_ko": [],
+   "group": "mouth",
+   "desc_ko": "음식을 씹을 때 섞고 삼킬 때 목 안쪽으로 밀어 넣어요."
   },
   {
    "fma": "FMA46733",
    "name_en": "uvular muscle",
-   "name_ko": null,
+   "name_ko": "목젖근",
    "kind": "default",
    "nodes": [
     "FJ2762"
-   ]
+   ],
+   "aliases_ko": [
+    "구개수근"
+   ],
+   "group": "palate",
+   "desc_ko": "목젖을 줄이고 들어 올려 물렁입천장 뒤쪽을 받쳐요."
   },
   {
    "fma": "FMA59803",
    "name_en": "left submandibular gland",
-   "name_ko": null,
+   "name_ko": "왼쪽 턱밑샘",
    "kind": "default",
    "nodes": [
     "FJ2766"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 악하선"
+   ],
+   "group": "salivary",
+   "desc_ko": "침을 만들어 입안 바닥으로 내보내는 침샘이에요."
   },
   {
    "fma": "FMA59802",
    "name_en": "right submandibular gland",
-   "name_ko": null,
+   "name_ko": "오른쪽 턱밑샘",
    "kind": "default",
    "nodes": [
     "FJ2768"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 악하선"
+   ],
+   "group": "salivary",
+   "desc_ko": "침을 만들어 입안 바닥으로 내보내는 침샘이에요."
   },
   {
    "fma": "FMA13365",
    "name_en": "caudate lobe of liver",
-   "name_ko": null,
+   "name_ko": "간 꼬리엽",
    "kind": "default",
    "nodes": [
     "FJ2816"
-   ]
+   ],
+   "aliases_ko": [
+    "꼬리엽",
+    "미상엽",
+    "간 1구역",
+    "S1"
+   ],
+   "group": "liver",
+   "desc_ko": "간 뒤쪽 아래대정맥 옆에 있는 작은 엽으로 Couinaud 1구역이에요."
   },
   {
    "fma": "FMA7202",
    "name_en": "gallbladder",
-   "name_ko": null,
+   "name_ko": "쓸개주머니",
    "kind": "default",
    "nodes": [
     "FJ2817"
-   ]
+   ],
+   "aliases_ko": [
+    "담낭",
+    "쓸개"
+   ],
+   "group": "bile",
+   "desc_ko": "간에서 온 쓸개즙을 모아 진하게 만들었다가 식사 뒤 짜내요."
   },
   {
    "fma": "FMA15739",
    "name_en": "hepatovenous segment ii",
-   "name_ko": null,
+   "name_ko": "간 2구역",
    "kind": "default",
    "nodes": [
     "FJ2818"
-   ]
+   ],
+   "aliases_ko": [
+    "S2",
+    "제2구역",
+    "왼가쪽위구역"
+   ],
+   "group": "liver",
+   "desc_ko": "간 왼엽 가쪽 위 구역이에요(Couinaud 2구역)."
   },
   {
    "fma": "FMA15741",
    "name_en": "hepatovenous segment iii",
-   "name_ko": null,
+   "name_ko": "간 3구역",
    "kind": "default",
    "nodes": [
     "FJ2819"
-   ]
+   ],
+   "aliases_ko": [
+    "S3",
+    "제3구역",
+    "왼가쪽아래구역"
+   ],
+   "group": "liver",
+   "desc_ko": "간 왼엽 가쪽 아래 구역이에요(Couinaud 3구역)."
   },
   {
    "fma": "FMA15742",
    "name_en": "hepatovenous segment iv",
-   "name_ko": null,
+   "name_ko": "간 4구역",
    "kind": "default",
    "nodes": [
     "FJ2820"
-   ]
+   ],
+   "aliases_ko": [
+    "S4",
+    "제4구역"
+   ],
+   "group": "liver",
+   "desc_ko": "간 왼쪽 안쪽 구역으로 쓸개주머니 왼쪽에 있어요(Couinaud 4구역)."
   },
   {
    "fma": "FMA15743",
    "name_en": "hepatovenous segment v",
-   "name_ko": null,
+   "name_ko": "간 5구역",
    "kind": "default",
    "nodes": [
     "FJ2821"
-   ]
+   ],
+   "aliases_ko": [
+    "S5",
+    "제5구역",
+    "오른앞아래구역"
+   ],
+   "group": "liver",
+   "desc_ko": "간 오른쪽 앞 아래 구역으로 쓸개주머니 오른쪽에 있어요(Couinaud 5구역)."
   },
   {
    "fma": "FMA15744",
    "name_en": "hepatovenous segment vi",
-   "name_ko": null,
+   "name_ko": "간 6구역",
    "kind": "default",
    "nodes": [
     "FJ2822"
-   ]
+   ],
+   "aliases_ko": [
+    "S6",
+    "제6구역",
+    "오른뒤아래구역"
+   ],
+   "group": "liver",
+   "desc_ko": "간 오른쪽 뒤 아래 구역이에요(Couinaud 6구역)."
   },
   {
    "fma": "FMA15746",
    "name_en": "hepatovenous segment viii",
-   "name_ko": null,
+   "name_ko": "간 8구역",
    "kind": "default",
    "nodes": [
     "FJ2823",
     "FJ2824"
-   ]
+   ],
+   "aliases_ko": [
+    "S8",
+    "제8구역",
+    "오른앞위구역"
+   ],
+   "group": "liver",
+   "desc_ko": "간 오른쪽 앞 위 구역이에요(Couinaud 8구역)."
   },
   {
    "fma": "FMA71867",
    "name_en": "anterior superior tributary of right hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "쓸개관 8구역 가지",
    "kind": "default",
    "nodes": [
     "FJ3071"
-   ]
+   ],
+   "aliases_ko": [
+    "담관 8구역 가지",
+    "S8 담관"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 8구역에서 만든 쓸개즙을 모아 간관 쪽으로 보내요(오른쪽 앞 위 구역 쓸개관 가지)."
   },
   {
    "fma": "FMA71868",
    "name_en": "anterior inferior tributary of right hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "쓸개관 5구역 가지",
    "kind": "default",
    "nodes": [
     "FJ3072"
-   ]
+   ],
+   "aliases_ko": [
+    "담관 5구역 가지",
+    "S5 담관"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 5구역에서 만든 쓸개즙을 모아 간관 쪽으로 보내요(오른쪽 앞 아래 구역 쓸개관 가지)."
   },
   {
    "fma": "FMA15420",
    "name_en": "anterior superior segmental branch of right portal vein",
-   "name_ko": null,
+   "name_ko": "간문맥 8구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3073"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 8구역 가지",
+    "S8 문맥 가지"
+   ],
+   "group": "portal",
+   "desc_ko": "창자에서 온 간문맥 피를 간 8구역으로 나눠 보내요(오른쪽 앞 위 구역 가지)."
   },
   {
    "fma": "FMA15421",
    "name_en": "anterior inferior segmental branch of right portal vein",
-   "name_ko": null,
+   "name_ko": "간문맥 5구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3074"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 5구역 가지",
+    "S5 문맥 가지"
+   ],
+   "group": "portal",
+   "desc_ko": "창자에서 온 간문맥 피를 간 5구역으로 나눠 보내요(오른쪽 앞 아래 구역 가지)."
   },
   {
    "fma": "FMA70443",
    "name_en": "anterior inferior segmental hepatic artery",
-   "name_ko": null,
+   "name_ko": "간동맥 5구역 가지",
    "kind": "artery",
    "nodes": [
     "FJ3075"
-   ]
+   ],
+   "aliases_ko": [
+    "S5 간동맥 가지"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "산소가 많은 동맥피를 간 5구역에 대 줘요(오른쪽 앞 아래 구역 가지)."
   },
   {
    "fma": "FMA70442",
    "name_en": "anterior superior segmental hepatic artery",
-   "name_ko": null,
+   "name_ko": "간동맥 8구역 가지",
    "kind": "artery",
    "nodes": [
     "FJ3076"
-   ]
+   ],
+   "aliases_ko": [
+    "S8 간동맥 가지"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "산소가 많은 동맥피를 간 8구역에 대 줘요(오른쪽 앞 위 구역 가지)."
   },
   {
    "fma": "FMA70455",
    "name_en": "caudate lobe branch of left hepatic artery",
-   "name_ko": null,
+   "name_ko": "왼간동맥 꼬리엽 가지",
    "kind": "artery",
    "nodes": [
     "FJ3077"
-   ]
+   ],
+   "aliases_ko": [
+    "간동맥 꼬리엽 가지(왼쪽)"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "왼간동맥에서 나와 간 꼬리엽에 동맥피를 대 줘요."
   },
   {
    "fma": "FMA14668",
    "name_en": "common hepatic duct",
-   "name_ko": null,
+   "name_ko": "온간관",
    "kind": "default",
    "nodes": [
     "FJ3079"
-   ]
+   ],
+   "aliases_ko": [
+    "총간관"
+   ],
+   "group": "bile",
+   "desc_ko": "오른간관과 왼간관이 합쳐진 관으로 쓸개즙을 아래로 내려보내요."
   },
   {
    "fma": "FMA14539",
    "name_en": "cystic duct",
-   "name_ko": null,
+   "name_ko": "쓸개주머니관",
    "kind": "default",
    "nodes": [
     "FJ3080"
-   ]
+   ],
+   "aliases_ko": [
+    "담낭관"
+   ],
+   "group": "bile",
+   "desc_ko": "쓸개주머니와 온간관을 잇는 관으로 쓸개즙이 양쪽으로 드나들어요."
   },
   {
    "fma": "FMA14772",
    "name_en": "hepatic artery proper",
-   "name_ko": null,
+   "name_ko": "고유간동맥",
    "kind": "artery",
    "nodes": [
     "FJ3081"
-   ]
+   ],
+   "aliases_ko": [],
+   "group": "hepaticartery",
+   "desc_ko": "간으로 들어가는 동맥 줄기로, 오른·왼간동맥으로 갈라져요."
   },
   {
    "fma": "FMA15800",
    "name_en": "anterior inferior segmental tributary of middle hepatic vein",
-   "name_ko": null,
+   "name_ko": "중간간정맥 5구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3083",
     "FJ3086"
-   ]
+   ],
+   "aliases_ko": [
+    "중간간정맥 S5 가지"
+   ],
+   "group": "hepaticvein",
+   "desc_ko": "간 5구역의 피를 모아 중간간정맥으로 보내는 가지예요(중간간정맥 본줄기는 없음)."
   },
   {
    "fma": "FMA71887",
    "name_en": "lateral superior tributary of left hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "쓸개관 2구역 가지",
    "kind": "default",
    "nodes": [
     "FJ3088",
     "FJ3090"
-   ]
+   ],
+   "aliases_ko": [
+    "담관 2구역 가지",
+    "S2 담관"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 2구역에서 만든 쓸개즙을 모아 간관 쪽으로 보내요(왼쪽 가쪽 위 구역 쓸개관 가지)."
   },
   {
    "fma": "FMA71888",
    "name_en": "lateral inferior tributary of left hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "쓸개관 3구역 가지",
    "kind": "default",
    "nodes": [
     "FJ3089"
-   ]
+   ],
+   "aliases_ko": [
+    "담관 3구역 가지",
+    "S3 담관"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 3구역에서 만든 쓸개즙을 모아 간관 쪽으로 보내요(왼쪽 가쪽 아래 구역 쓸개관 가지)."
   },
   {
    "fma": "FMA70452",
    "name_en": "lateral superior segmental hepatic artery",
-   "name_ko": null,
+   "name_ko": "간동맥 2구역 가지",
    "kind": "artery",
    "nodes": [
     "FJ3091",
     "FJ3093"
-   ]
+   ],
+   "aliases_ko": [
+    "S2 간동맥 가지"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "산소가 많은 동맥피를 간 2구역에 대 줘요(왼쪽 가쪽 위 구역 가지)."
   },
   {
    "fma": "FMA70453",
    "name_en": "lateral inferior segmental hepatic artery",
-   "name_ko": null,
+   "name_ko": "간동맥 3구역 가지",
    "kind": "artery",
    "nodes": [
     "FJ3092"
-   ]
+   ],
+   "aliases_ko": [
+    "S3 간동맥 가지"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "산소가 많은 동맥피를 간 3구역에 대 줘요(왼쪽 가쪽 아래 구역 가지)."
   },
   {
    "fma": "FMA70457",
    "name_en": "trunk of left hepatic artery",
-   "name_ko": null,
+   "name_ko": "왼간동맥 줄기",
    "kind": "artery",
    "nodes": [
     "FJ3095"
-   ]
+   ],
+   "aliases_ko": [
+    "왼간동맥",
+    "좌간동맥"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "고유간동맥에서 갈라져 간 왼쪽 구역으로 가는 동맥 줄기예요."
   },
   {
    "fma": "FMA14670",
    "name_en": "left hepatic duct",
-   "name_ko": null,
+   "name_ko": "왼간관",
    "kind": "default",
    "nodes": [
     "FJ3096"
-   ]
+   ],
+   "aliases_ko": [
+    "좌간관"
+   ],
+   "group": "bile",
+   "desc_ko": "간 왼쪽 구역들의 쓸개즙을 모아 온간관으로 보내요."
   },
   {
    "fma": "FMA82697",
    "name_en": "trunk of left portal vein",
-   "name_ko": null,
+   "name_ko": "왼간문맥 줄기",
    "kind": "vein",
    "nodes": [
     "FJ3102"
-   ]
+   ],
+   "aliases_ko": [
+    "간문맥 왼가지 줄기"
+   ],
+   "group": "portal",
+   "desc_ko": "간문에서 왼쪽으로 가는 간문맥 가지의 시작 부분이에요."
   },
   {
    "fma": "FMA71886",
    "name_en": "medial inferior tributary of left hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "쓸개관 4b구역 가지",
    "kind": "default",
    "nodes": [
     "FJ3103"
-   ]
+   ],
+   "aliases_ko": [
+    "담관 4b구역 가지",
+    "S4b 담관"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 4b구역에서 만든 쓸개즙을 모아 간관 쪽으로 보내요(왼쪽 안쪽 아래 구역 쓸개관 가지)."
   },
   {
    "fma": "FMA71885",
    "name_en": "medial superior tributary of left hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "쓸개관 4a구역 가지",
    "kind": "default",
    "nodes": [
     "FJ3104",
     "FJ3105"
-   ]
+   ],
+   "aliases_ko": [
+    "담관 4a구역 가지",
+    "S4a 담관"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 4a구역에서 만든 쓸개즙을 모아 간관 쪽으로 보내요(왼쪽 안쪽 위 구역 쓸개관 가지)."
   },
   {
    "fma": "FMA70450",
    "name_en": "medial inferior segmental hepatic artery",
-   "name_ko": null,
+   "name_ko": "간동맥 4b구역 가지",
    "kind": "artery",
    "nodes": [
     "FJ3106"
-   ]
+   ],
+   "aliases_ko": [
+    "S4b 간동맥 가지"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "산소가 많은 동맥피를 간 4b구역에 대 줘요(왼쪽 안쪽 아래 구역 가지)."
   },
   {
    "fma": "FMA70449",
    "name_en": "medial superior segmental hepatic artery",
-   "name_ko": null,
+   "name_ko": "간동맥 4a구역 가지",
    "kind": "artery",
    "nodes": [
     "FJ3107"
-   ]
+   ],
+   "aliases_ko": [
+    "S4a 간동맥 가지"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "산소가 많은 동맥피를 간 4a구역에 대 줘요(왼쪽 안쪽 위 구역 가지)."
   },
   {
    "fma": "FMA71870",
    "name_en": "posterior inferior tributary of right hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "쓸개관 6구역 가지",
    "kind": "default",
    "nodes": [
     "FJ3108"
-   ]
+   ],
+   "aliases_ko": [
+    "담관 6구역 가지",
+    "S6 담관"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 6구역에서 만든 쓸개즙을 모아 간관 쪽으로 보내요(오른쪽 뒤 아래 구역 쓸개관 가지)."
   },
   {
    "fma": "FMA71869",
    "name_en": "posterior superior tributary of right hepatic biliary tree",
-   "name_ko": null,
+   "name_ko": "쓸개관 7구역 가지",
    "kind": "default",
    "nodes": [
     "FJ3109",
     "FJ3110"
-   ]
+   ],
+   "aliases_ko": [
+    "담관 7구역 가지",
+    "S7 담관"
+   ],
+   "group": "bileduct",
+   "desc_ko": "간 7구역에서 만든 쓸개즙을 모아 간관 쪽으로 보내요(오른쪽 뒤 위 구역 쓸개관 가지)."
   },
   {
    "fma": "FMA15424",
    "name_en": "posterior inferior segmental branch of right portal vein",
-   "name_ko": null,
+   "name_ko": "간문맥 6구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3111"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 6구역 가지",
+    "S6 문맥 가지"
+   ],
+   "group": "portal",
+   "desc_ko": "창자에서 온 간문맥 피를 간 6구역으로 나눠 보내요(오른쪽 뒤 아래 구역 가지)."
   },
   {
    "fma": "FMA15423",
    "name_en": "posterior superior segmental branch of right portal vein",
-   "name_ko": null,
+   "name_ko": "간문맥 7구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3112",
     "FJ3113"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 7구역 가지",
+    "S7 문맥 가지"
+   ],
+   "group": "portal",
+   "desc_ko": "창자에서 온 간문맥 피를 간 7구역으로 나눠 보내요(오른쪽 뒤 위 구역 가지)."
   },
   {
    "fma": "FMA70446",
    "name_en": "posterior inferior segmental hepatic artery",
-   "name_ko": null,
+   "name_ko": "간동맥 6구역 가지",
    "kind": "artery",
    "nodes": [
     "FJ3114"
-   ]
+   ],
+   "aliases_ko": [
+    "S6 간동맥 가지"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "산소가 많은 동맥피를 간 6구역에 대 줘요(오른쪽 뒤 아래 구역 가지)."
   },
   {
    "fma": "FMA70445",
    "name_en": "posterior superior segmental hepatic artery",
-   "name_ko": null,
+   "name_ko": "간동맥 7구역 가지",
    "kind": "artery",
    "nodes": [
     "FJ3115",
     "FJ3116"
-   ]
+   ],
+   "aliases_ko": [
+    "S7 간동맥 가지"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "산소가 많은 동맥피를 간 7구역에 대 줘요(오른쪽 뒤 위 구역 가지)."
   },
   {
    "fma": "FMA70456",
    "name_en": "trunk of right hepatic artery",
-   "name_ko": null,
+   "name_ko": "오른간동맥 줄기",
    "kind": "artery",
    "nodes": [
     "FJ3117"
-   ]
+   ],
+   "aliases_ko": [
+    "오른간동맥",
+    "우간동맥"
+   ],
+   "group": "hepaticartery",
+   "desc_ko": "고유간동맥에서 갈라져 간 오른쪽 구역으로 가는 동맥 줄기예요."
   },
   {
    "fma": "FMA82695",
    "name_en": "trunk of right portal vein",
-   "name_ko": null,
+   "name_ko": "오른간문맥 줄기",
    "kind": "vein",
    "nodes": [
     "FJ3122"
-   ]
+   ],
+   "aliases_ko": [
+    "간문맥 오른가지 줄기"
+   ],
+   "group": "portal",
+   "desc_ko": "간문에서 오른쪽으로 가는 간문맥 가지의 시작 부분이에요."
   },
   {
    "fma": "FMA14669",
    "name_en": "right hepatic duct",
-   "name_ko": null,
+   "name_ko": "오른간관",
    "kind": "default",
    "nodes": [
     "FJ3123"
-   ]
+   ],
+   "aliases_ko": [
+    "우간관"
+   ],
+   "group": "bile",
+   "desc_ko": "간 오른쪽 구역들의 쓸개즙을 모아 온간관으로 보내요."
   },
   {
    "fma": "FMA15425",
    "name_en": "caudate lobe branch of left portal vein",
-   "name_ko": null,
+   "name_ko": "왼간문맥 꼬리엽 가지",
    "kind": "vein",
    "nodes": [
     "FJ3124"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 꼬리엽 가지(왼쪽)"
+   ],
+   "group": "portal",
+   "desc_ko": "왼간문맥에서 나와 간 꼬리엽에 간문맥 피를 보내요."
   },
   {
    "fma": "FMA15432",
    "name_en": "lateral inferior segmental branch of left portal vein",
-   "name_ko": null,
+   "name_ko": "간문맥 3구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3125"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 3구역 가지",
+    "S3 문맥 가지"
+   ],
+   "group": "portal",
+   "desc_ko": "창자에서 온 간문맥 피를 간 3구역으로 나눠 보내요(왼쪽 가쪽 아래 구역 가지)."
   },
   {
    "fma": "FMA15431",
    "name_en": "lateral superior segmental branch of left portal vein",
-   "name_ko": null,
+   "name_ko": "간문맥 2구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3126"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 2구역 가지",
+    "S2 문맥 가지"
+   ],
+   "group": "portal",
+   "desc_ko": "창자에서 온 간문맥 피를 간 2구역으로 나눠 보내요(왼쪽 가쪽 위 구역 가지)."
   },
   {
    "fma": "FMA15428",
    "name_en": "medial superior segmental branch of left portal vein",
-   "name_ko": null,
+   "name_ko": "간문맥 4a구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3127"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 4a구역 가지",
+    "S4a 문맥 가지"
+   ],
+   "group": "portal",
+   "desc_ko": "창자에서 온 간문맥 피를 간 4a구역으로 나눠 보내요(왼쪽 안쪽 위 구역 가지)."
   },
   {
    "fma": "FMA15429",
    "name_en": "medial inferior segmental branch of left portal vein",
-   "name_ko": null,
+   "name_ko": "간문맥 4b구역 가지",
    "kind": "vein",
    "nodes": [
     "FJ3128"
-   ]
+   ],
+   "aliases_ko": [
+    "문맥 4b구역 가지",
+    "S4b 문맥 가지"
+   ],
+   "group": "portal",
+   "desc_ko": "창자에서 온 간문맥 피를 간 4b구역으로 나눠 보내요(왼쪽 안쪽 아래 구역 가지)."
   },
   {
    "fma": "FMA52748",
    "name_en": "mandible",
-   "name_ko": null,
+   "name_ko": "아래턱뼈",
    "kind": "bone",
    "nodes": [
     "FJ3289"
-   ]
+   ],
+   "aliases_ko": [
+    "하악골",
+    "아래턱"
+   ],
+   "group": "jaw",
+   "desc_ko": "아랫니가 박히고 씹을 때 위아래로 움직이는 턱뼈예요."
   },
   {
    "fma": "FMA14643",
    "name_en": "mesentery of small intestine",
-   "name_ko": null,
+   "name_ko": "작은창자간막",
    "kind": "default",
    "nodes": [
     "FJ3396"
-   ]
+   ],
+   "aliases_ko": [
+    "장간막",
+    "소장간막"
+   ],
+   "group": "mesentery",
+   "desc_ko": "빈창자·돌창자를 뒤 배벽에 매달고 혈관·신경이 지나는 막이에요."
   },
   {
    "fma": "FMA16549",
    "name_en": "mesoappendix",
-   "name_ko": null,
+   "name_ko": "막창자꼬리간막",
    "kind": "default",
    "nodes": [
     "FJ3397"
-   ]
+   ],
+   "aliases_ko": [
+    "충수간막"
+   ],
+   "group": "mesentery",
+   "desc_ko": "막창자꼬리를 매달고 그 혈관이 지나는 막이에요."
   },
   {
    "fma": "FMA14647",
    "name_en": "transverse mesocolon",
-   "name_ko": null,
+   "name_ko": "가로잘록창자간막",
    "kind": "default",
    "nodes": [
     "FJ3398"
-   ]
+   ],
+   "aliases_ko": [
+    "횡행결장간막"
+   ],
+   "group": "mesentery",
+   "desc_ko": "가로잘록창자를 뒤 배벽에 매다는 막이에요."
   }
  ]
 }

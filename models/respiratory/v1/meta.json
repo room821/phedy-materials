@@ -14,37 +14,55 @@
   {
    "fma": "FMA8620",
    "name_en": "right anterior segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2041",
     "FJ2044"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전구역동맥",
+    "오른쪽 A3"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 위엽의 앞구역(오른쪽 S3)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요. 이 부위의 모양은 가로막 아래 배 쪽에 놓여 있어 실제 자리와 맞지 않아요."
   },
   {
    "fma": "FMA68227",
    "name_en": "inferior lingular bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 아래혀구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2441",
     "FJ2475"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 하설구역기관지",
+    "왼쪽 B5"
+   ],
+   "group": "bronchus-lul",
+   "desc_ko": "왼쪽 위엽의 아래혀구역(왼쪽 S5)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68230",
    "name_en": "left medial basal segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 안쪽바닥구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2442",
     "FJ2537"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 내측폐저구역기관지",
+    "왼쪽 B7"
+   ],
+   "group": "bronchus-lll",
+   "desc_ko": "왼쪽 아래엽의 안쪽바닥구역(왼쪽 S7)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68222",
    "name_en": "left anterior segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 앞구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2443",
@@ -55,12 +73,18 @@
     "FJ2472",
     "FJ2473",
     "FJ2474"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 전구역기관지",
+    "왼쪽 B3"
+   ],
+   "group": "bronchus-lul",
+   "desc_ko": "왼쪽 위엽의 앞구역(왼쪽 S3)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68223",
    "name_en": "left apical segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 꼭대기구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2444",
@@ -69,24 +93,36 @@
     "FJ2462",
     "FJ2463",
     "FJ2464"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 첨구역기관지",
+    "왼쪽 B1"
+   ],
+   "group": "bronchus-lul",
+   "desc_ko": "왼쪽 위엽의 꼭대기구역(왼쪽 S1)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68232",
    "name_en": "left lateral basal segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 가쪽바닥구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2445",
     "FJ2532",
     "FJ2533",
     "FJ2534"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 외측폐저구역기관지",
+    "왼쪽 B9"
+   ],
+   "group": "bronchus-lll",
+   "desc_ko": "왼쪽 아래엽의 가쪽바닥구역(왼쪽 S9)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68233",
    "name_en": "left posterior basal segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 뒤바닥구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2446",
@@ -95,23 +131,35 @@
     "FJ2529",
     "FJ2530",
     "FJ2531"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 후폐저구역기관지",
+    "왼쪽 B10"
+   ],
+   "group": "bronchus-lll",
+   "desc_ko": "왼쪽 아래엽의 뒤바닥구역(왼쪽 S10)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68225",
    "name_en": "left posterior segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 뒤구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2447",
     "FJ2465",
     "FJ2466"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 후구역기관지",
+    "왼쪽 B2"
+   ],
+   "group": "bronchus-lul",
+   "desc_ko": "왼쪽 위엽의 뒤구역(왼쪽 S2)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68228",
    "name_en": "left superior segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 위구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2448",
@@ -121,56 +169,87 @@
     "FJ2483",
     "FJ2484",
     "FJ2485"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 상구역기관지",
+    "왼쪽 B6"
+   ],
+   "group": "bronchus-lll",
+   "desc_ko": "왼쪽 아래엽의 위구역(왼쪽 S6)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68215",
    "name_en": "lateral segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2449",
     "FJ2503",
     "FJ2504",
     "FJ2505"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측구역기관지",
+    "오른쪽 B4"
+   ],
+   "group": "bronchus-rml",
+   "desc_ko": "오른쪽 중간엽의 가쪽구역(오른쪽 S4)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA7396",
    "name_en": "left main bronchus",
-   "name_ko": null,
+   "name_ko": "왼쪽 주기관지",
    "kind": "default",
    "nodes": [
     "FJ2450"
-   ]
+   ],
+   "aliases_ko": [
+    "왼주기관지",
+    "좌주기관지",
+    "왼쪽 일차기관지"
+   ],
+   "group": "bronchus",
+   "desc_ko": "기관에서 갈라져 왼쪽 폐로 공기를 보내는 굵은 기관지로, 오른쪽보다 길고 더 비스듬해요."
   },
   {
    "fma": "FMA68214",
    "name_en": "medial segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 안쪽구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2451",
     "FJ2506",
     "FJ2507",
     "FJ2508"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 내측구역기관지",
+    "오른쪽 B5"
+   ],
+   "group": "bronchus-rml",
+   "desc_ko": "오른쪽 중간엽의 안쪽구역(오른쪽 S5)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68321",
    "name_en": "right anterior basal segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞바닥구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2452",
     "FJ2493",
     "FJ2494"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전폐저구역기관지",
+    "오른쪽 B8"
+   ],
+   "group": "bronchus-rll",
+   "desc_ko": "오른쪽 아래엽의 앞바닥구역(오른쪽 S8)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68212",
    "name_en": "right anterior segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2453",
@@ -180,12 +259,18 @@
     "FJ2512",
     "FJ2513",
     "FJ2514"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전구역기관지",
+    "오른쪽 B3"
+   ],
+   "group": "bronchus-rul",
+   "desc_ko": "오른쪽 위엽의 앞구역(오른쪽 S3)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68211",
    "name_en": "right apical segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 꼭대기구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2454",
@@ -196,34 +281,52 @@
     "FJ2524",
     "FJ2525",
     "FJ2526"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 첨구역기관지",
+    "오른쪽 B1"
+   ],
+   "group": "bronchus-rul",
+   "desc_ko": "오른쪽 위엽의 꼭대기구역(오른쪽 S1)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68220",
    "name_en": "right lateral basal segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽바닥구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2455",
     "FJ2490",
     "FJ2491",
     "FJ2492"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측폐저구역기관지",
+    "오른쪽 B9"
+   ],
+   "group": "bronchus-rll",
+   "desc_ko": "오른쪽 아래엽의 가쪽바닥구역(오른쪽 S9)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68218",
    "name_en": "right medial basal segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 안쪽바닥구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2456",
     "FJ2488"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 내측폐저구역기관지",
+    "오른쪽 B7"
+   ],
+   "group": "bronchus-rll",
+   "desc_ko": "오른쪽 아래엽의 안쪽바닥구역(오른쪽 S7)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68221",
    "name_en": "right posterior basal segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤바닥구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2457",
@@ -232,12 +335,18 @@
     "FJ2486",
     "FJ2487",
     "FJ2489"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후폐저구역기관지",
+    "오른쪽 B10"
+   ],
+   "group": "bronchus-rll",
+   "desc_ko": "오른쪽 아래엽의 뒤바닥구역(오른쪽 S10)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68213",
    "name_en": "right posterior segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2458",
@@ -246,12 +355,18 @@
     "FJ2517",
     "FJ2518",
     "FJ2519"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후구역기관지",
+    "오른쪽 B2"
+   ],
+   "group": "bronchus-rul",
+   "desc_ko": "오른쪽 위엽의 뒤구역(오른쪽 S2)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68216",
    "name_en": "right superior segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "오른쪽 위구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2459",
@@ -263,53 +378,83 @@
     "FJ2500",
     "FJ2501",
     "FJ2502"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 상구역기관지",
+    "오른쪽 B6"
+   ],
+   "group": "bronchus-rll",
+   "desc_ko": "오른쪽 아래엽의 위구역(오른쪽 S6)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68226",
    "name_en": "superior lingular bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 위혀구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2476",
     "FJ2477",
     "FJ2478",
     "FJ2540"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 상설구역기관지",
+    "왼쪽 B4"
+   ],
+   "group": "bronchus-lul",
+   "desc_ko": "왼쪽 위엽의 위혀구역(왼쪽 S4)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68231",
    "name_en": "left anterior basal segmental bronchial tree",
-   "name_ko": null,
+   "name_ko": "왼쪽 앞바닥구역기관지",
    "kind": "default",
    "nodes": [
     "FJ2535",
     "FJ2536",
     "FJ2538"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 전폐저구역기관지",
+    "왼쪽 B8"
+   ],
+   "group": "bronchus-lll",
+   "desc_ko": "왼쪽 아래엽의 앞바닥구역(왼쪽 S8)으로 공기를 나르는 구역기관지와 그 가지들이에요."
   },
   {
    "fma": "FMA68418",
    "name_en": "right main bronchus proper",
-   "name_ko": null,
+   "name_ko": "오른쪽 주기관지",
    "kind": "default",
    "nodes": [
     "FJ2539"
-   ]
+   ],
+   "aliases_ko": [
+    "오른주기관지",
+    "우주기관지",
+    "오른쪽 일차기관지"
+   ],
+   "group": "bronchus",
+   "desc_ko": "기관에서 갈라져 오른쪽 폐로 공기를 보내는 굵은 기관지로, 왼쪽보다 짧고 굵고 더 곧게 내려가요."
   },
   {
    "fma": "FMA7394",
    "name_en": "trachea",
-   "name_ko": null,
+   "name_ko": "기관",
    "kind": "default",
    "nodes": [
     "FJ2541"
-   ]
+   ],
+   "aliases_ko": [
+    "숨통"
+   ],
+   "group": "trachea",
+   "desc_ko": "후두 아래에서 가슴 안으로 내려가 두 주기관지로 갈라지는 공기 길이에요."
   },
   {
    "fma": "FMA8647",
    "name_en": "left posterior basal segmental artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 뒤바닥구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2881",
@@ -318,45 +463,69 @@
     "FJ2914",
     "FJ2919",
     "FJ2920"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 후폐저구역동맥",
+    "왼쪽 A10"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 아래엽의 뒤바닥구역(왼쪽 S10)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA8646",
    "name_en": "left lateral basal segmental artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 가쪽바닥구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2882",
     "FJ2921",
     "FJ2922",
     "FJ2923"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 외측폐저구역동맥",
+    "왼쪽 A9"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 아래엽의 가쪽바닥구역(왼쪽 S9)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA8645",
    "name_en": "left anterior basal segmental artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 앞바닥구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2883",
     "FJ2886",
     "FJ2887"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 전폐저구역동맥",
+    "왼쪽 A8"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 아래엽의 앞바닥구역(왼쪽 S8)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA8644",
    "name_en": "left medial basal segmental artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 안쪽바닥구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2884",
     "FJ2885"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 내측폐저구역동맥",
+    "왼쪽 A7"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 아래엽의 안쪽바닥구역(왼쪽 S7)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA8642",
    "name_en": "left superior segmental artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 위구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2888",
@@ -366,34 +535,52 @@
     "FJ2893",
     "FJ2894",
     "FJ2895"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 상구역동맥",
+    "왼쪽 A6"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 아래엽의 위구역(왼쪽 S6)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA8640",
    "name_en": "inferior lingular artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 아래혀구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2896",
     "FJ2897"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 하설구역동맥",
+    "왼쪽 A5"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 위엽의 아래혀구역(왼쪽 S5)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA8639",
    "name_en": "superior lingular artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 위혀구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2898",
     "FJ2899",
     "FJ2900",
     "FJ2901"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 상설구역동맥",
+    "왼쪽 A4"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 위엽의 위혀구역(왼쪽 S4)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA13279",
    "name_en": "left anterior segmental artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 앞구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2902",
@@ -404,35 +591,53 @@
     "FJ2908",
     "FJ2909",
     "FJ2910"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 전구역동맥",
+    "왼쪽 A3"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 위엽의 앞구역(왼쪽 S3)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA8635",
    "name_en": "left posterior segmental artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 뒤구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2911",
     "FJ2912",
     "FJ2913"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 후구역동맥",
+    "왼쪽 A2"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 위엽의 뒤구역(왼쪽 S2)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA8634",
    "name_en": "left apical segmental artery",
-   "name_ko": null,
+   "name_ko": "왼쪽 꼭대기구역동맥",
    "kind": "artery",
    "nodes": [
     "FJ2915",
     "FJ2916",
     "FJ2917",
     "FJ2918"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 첨구역동맥",
+    "왼쪽 A1"
+   ],
+   "group": "artery",
+   "desc_ko": "왼쪽 위엽의 꼭대기구역(왼쪽 S1)으로 이산화탄소가 많은 피를 보내는 폐동맥 가지로, 같은 구역기관지와 나란히 가요."
   },
   {
    "fma": "FMA9438",
    "name_en": "left posterior segmental vein",
-   "name_ko": null,
+   "name_ko": "왼쪽 뒤구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ2926",
@@ -445,33 +650,51 @@
     "FJ2942",
     "FJ2943",
     "FJ2965"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 후구역정맥",
+    "왼쪽 V2"
+   ],
+   "group": "vein",
+   "desc_ko": "왼쪽 위엽의 뒤구역(왼쪽 S2) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA8667",
    "name_en": "left anterior segmental vein",
-   "name_ko": null,
+   "name_ko": "왼쪽 앞구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ2930",
     "FJ2931",
     "FJ2932"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 전구역정맥",
+    "왼쪽 V3"
+   ],
+   "group": "vein",
+   "desc_ko": "왼쪽 위엽의 앞구역(왼쪽 S3) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA8669",
    "name_en": "inferior lingular vein",
-   "name_ko": null,
+   "name_ko": "왼쪽 아래혀구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ2934",
     "FJ2935"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 하설구역정맥",
+    "왼쪽 V5"
+   ],
+   "group": "vein",
+   "desc_ko": "왼쪽 위엽의 아래혀구역(왼쪽 S5) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA9437",
    "name_en": "left apical segmental vein",
-   "name_ko": null,
+   "name_ko": "왼쪽 꼭대기구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ2936",
@@ -481,279 +704,434 @@
     "FJ2962",
     "FJ2963",
     "FJ2964"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 첨구역정맥",
+    "왼쪽 V1"
+   ],
+   "group": "vein",
+   "desc_ko": "왼쪽 위엽의 꼭대기구역(왼쪽 S1) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA8668",
    "name_en": "superior lingular vein",
-   "name_ko": null,
+   "name_ko": "왼쪽 위혀구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ2937",
     "FJ2938"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 상설구역정맥",
+    "왼쪽 V4"
+   ],
+   "group": "vein",
+   "desc_ko": "왼쪽 위엽의 위혀구역(왼쪽 S4) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA8679",
    "name_en": "left inferior basal vein",
-   "name_ko": null,
+   "name_ko": "왼쪽 아래바닥정맥",
    "kind": "vein",
    "nodes": [
     "FJ2945",
     "FJ2946",
     "FJ2948",
     "FJ2949"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 하폐저정맥"
+   ],
+   "group": "vein",
+   "desc_ko": "왼쪽 아래엽 바닥 쪽 구역들에서 산소를 받은 피를 모아 아래폐정맥 쪽으로 보내는 정맥이에요(원문 left inferior basal vein)."
   },
   {
    "fma": "FMA9450",
    "name_en": "left lateral basal segmental vein",
-   "name_ko": null,
+   "name_ko": "왼쪽 가쪽바닥구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ2951",
     "FJ2952",
     "FJ2953",
     "FJ2954"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 외측폐저구역정맥",
+    "왼쪽 V9"
+   ],
+   "group": "vein",
+   "desc_ko": "왼쪽 아래엽의 가쪽바닥구역(왼쪽 S9) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA8678",
    "name_en": "left anterior basal segmental vein",
-   "name_ko": null,
+   "name_ko": "왼쪽 앞바닥구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ2956",
     "FJ2957",
     "FJ2959",
     "FJ2960"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 전폐저구역정맥",
+    "왼쪽 V8"
+   ],
+   "group": "vein",
+   "desc_ko": "왼쪽 아래엽의 앞바닥구역(왼쪽 S8) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA68662",
    "name_en": "apical part of right apical segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 꼭대기구역동맥 꼭대기쪽 부분",
    "kind": "artery",
    "nodes": [
     "FJ2967",
     "FJ3015",
     "FJ3016",
     "FJ3017"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 첨구역동맥 꼭대기쪽 부분",
+    "오른쪽 A1 꼭대기쪽 부분"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 위엽 꼭대기구역(오른쪽 S1)으로 가는 구역동맥의 꼭대기쪽 부분이에요(원문 apical part of right apical segmental artery)."
   },
   {
    "fma": "FMA68670",
    "name_en": "apical part of right posterior segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤구역동맥 꼭대기쪽 부분",
    "kind": "artery",
    "nodes": [
     "FJ2968",
     "FJ2969",
     "FJ3018"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후구역동맥 꼭대기쪽 부분",
+    "오른쪽 A2 꼭대기쪽 부분"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 위엽 뒤구역(오른쪽 S2)으로 가는 구역동맥의 꼭대기쪽 부분이에요(원문 apical part of right posterior segmental artery)."
   },
   {
    "fma": "FMA68673",
    "name_en": "posterior part of right posterior segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤구역동맥 뒤쪽 부분",
    "kind": "artery",
    "nodes": [
     "FJ2970",
     "FJ2971",
     "FJ2972"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후구역동맥 뒤쪽 부분",
+    "오른쪽 A2 뒤쪽 부분"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 위엽 뒤구역(오른쪽 S2)으로 가는 구역동맥의 뒤쪽 부분이에요(원문 posterior part of right posterior segmental artery)."
   },
   {
    "fma": "FMA68197",
    "name_en": "right upper lobar artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 위엽동맥",
    "kind": "artery",
    "nodes": [
     "FJ2973"
-   ]
+   ],
+   "aliases_ko": [
+    "앞줄기",
+    "오른쪽 상엽동맥"
+   ],
+   "group": "artery",
+   "desc_ko": "오른폐동맥에서 처음 갈라져 오른쪽 위엽의 구역동맥들로 피를 나눠 주는 줄기예요."
   },
   {
    "fma": "FMA68677",
    "name_en": "posterior branch of right anterior segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞구역동맥 뒤가지",
    "kind": "artery",
    "nodes": [
     "FJ2974",
     "FJ2980",
     "FJ2981"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전구역동맥 뒤가지",
+    "오른쪽 A3 뒤가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 위엽 앞구역(오른쪽 S3)으로 가는 구역동맥의 뒤가지예요(원문 posterior branch of right anterior segmental artery)."
   },
   {
    "fma": "FMA68683",
    "name_en": "anterior branch of right anterior segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞구역동맥 앞가지",
    "kind": "artery",
    "nodes": [
     "FJ2975",
     "FJ2976",
     "FJ2977",
     "FJ2979"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전구역동맥 앞가지",
+    "오른쪽 A3 앞가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 위엽 앞구역(오른쪽 S3)으로 가는 구역동맥의 앞가지예요(원문 anterior branch of right anterior segmental artery)."
   },
   {
    "fma": "FMA68665",
    "name_en": "anterior part of right apical segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 꼭대기구역동맥 앞쪽 부분",
    "kind": "artery",
    "nodes": [
     "FJ2978",
     "FJ2989",
     "FJ3000",
     "FJ3011"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 첨구역동맥 앞쪽 부분",
+    "오른쪽 A1 앞쪽 부분"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 위엽 꼭대기구역(오른쪽 S1)으로 가는 구역동맥의 앞쪽 부분이에요(원문 anterior part of right apical segmental artery)."
   },
   {
    "fma": "FMA68691",
    "name_en": "anterior branch of lateral segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽구역동맥 앞가지",
    "kind": "artery",
    "nodes": [
     "FJ2982",
     "FJ2985"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측구역동맥 앞가지",
+    "오른쪽 A4 앞가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 중간엽 가쪽구역(오른쪽 S4)으로 가는 구역동맥의 앞가지예요(원문 anterior branch of lateral segmental artery)."
   },
   {
    "fma": "FMA68690",
    "name_en": "posterior branch of lateral segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽구역동맥 뒤가지",
    "kind": "artery",
    "nodes": [
     "FJ2983",
     "FJ2984"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측구역동맥 뒤가지",
+    "오른쪽 A4 뒤가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 중간엽 가쪽구역(오른쪽 S4)으로 가는 구역동맥의 뒤가지예요(원문 posterior branch of lateral segmental artery)."
   },
   {
    "fma": "FMA68693",
    "name_en": "superior branch of medial segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 안쪽구역동맥 위가지",
    "kind": "artery",
    "nodes": [
     "FJ2986",
     "FJ2990"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 내측구역동맥 위가지",
+    "오른쪽 A5 위가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 중간엽 안쪽구역(오른쪽 S5)으로 가는 구역동맥의 위가지예요(원문 superior branch of medial segmental artery)."
   },
   {
    "fma": "FMA68694",
    "name_en": "inferior branch of medial segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 안쪽구역동맥 아래가지",
    "kind": "artery",
    "nodes": [
     "FJ2987",
     "FJ2988"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 내측구역동맥 아래가지",
+    "오른쪽 A5 아래가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 중간엽 안쪽구역(오른쪽 S5)으로 가는 구역동맥의 아래가지예요(원문 inferior branch of medial segmental artery)."
   },
   {
    "fma": "FMA68712",
    "name_en": "lateral branch of right superior segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 위구역동맥 가쪽가지",
    "kind": "artery",
    "nodes": [
     "FJ2991",
     "FJ2992",
     "FJ2993"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 상구역동맥 가쪽가지",
+    "오른쪽 A6 가쪽가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 위구역(오른쪽 S6)으로 가는 구역동맥의 가쪽가지예요(원문 lateral branch of right superior segmental artery)."
   },
   {
    "fma": "FMA68706",
    "name_en": "medial branch of right superior segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 위구역동맥 안쪽가지",
    "kind": "artery",
    "nodes": [
     "FJ2994",
     "FJ2995",
     "FJ2996"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 상구역동맥 안쪽가지",
+    "오른쪽 A6 안쪽가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 위구역(오른쪽 S6)으로 가는 구역동맥의 안쪽가지예요(원문 medial branch of right superior segmental artery)."
   },
   {
    "fma": "FMA68709",
    "name_en": "superior branch of right superior segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 위구역동맥 위가지",
    "kind": "artery",
    "nodes": [
     "FJ2997",
     "FJ2998",
     "FJ2999"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 상구역동맥 위가지",
+    "오른쪽 A6 위가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 위구역(오른쪽 S6)으로 가는 구역동맥의 위가지예요(원문 superior branch of right superior segmental artery)."
   },
   {
    "fma": "FMA68725",
    "name_en": "lateral branch of right anterior basal segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞바닥구역동맥 가쪽가지",
    "kind": "artery",
    "nodes": [
     "FJ3001"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전폐저구역동맥 가쪽가지",
+    "오른쪽 A8 가쪽가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 앞바닥구역(오른쪽 S8)으로 가는 구역동맥의 가쪽가지예요(원문 lateral branch of right anterior basal segmental artery)."
   },
   {
    "fma": "FMA68723",
    "name_en": "basal branch of right anterior basal segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞바닥구역동맥 바닥가지",
    "kind": "artery",
    "nodes": [
     "FJ3002",
     "FJ3003"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전폐저구역동맥 바닥가지",
+    "오른쪽 A8 바닥가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 앞바닥구역(오른쪽 S8)으로 가는 구역동맥의 바닥가지예요(원문 basal branch of right anterior basal segmental artery)."
   },
   {
    "fma": "FMA68728",
    "name_en": "lateral branch of right lateral basal segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽바닥구역동맥 가쪽가지",
    "kind": "artery",
    "nodes": [
     "FJ3004",
     "FJ3005",
     "FJ3006",
     "FJ3007"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측폐저구역동맥 가쪽가지",
+    "오른쪽 A9 가쪽가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 가쪽바닥구역(오른쪽 S9)으로 가는 구역동맥의 가쪽가지예요(원문 lateral branch of right lateral basal segmental artery)."
   },
   {
    "fma": "FMA68741",
    "name_en": "mediobasal branch of right posterior basal segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤바닥구역동맥 안쪽바닥가지",
    "kind": "artery",
    "nodes": [
     "FJ3008",
     "FJ3012"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후폐저구역동맥 안쪽바닥가지",
+    "오른쪽 A10 안쪽바닥가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 뒤바닥구역(오른쪽 S10)으로 가는 구역동맥의 안쪽바닥가지예요(원문 mediobasal branch of right posterior basal segmental artery)."
   },
   {
    "fma": "FMA68735",
    "name_en": "accessory subsuperior branch of right posterior basal segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤바닥구역동맥 덧가지",
    "kind": "artery",
    "nodes": [
     "FJ3009",
     "FJ3010"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후폐저구역동맥 덧가지",
+    "오른쪽 A10 덧가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 뒤바닥구역동맥에서 나오는 덧가지로, 위구역 바로 아래 영역(subsuperior)으로 가요(원문 accessory subsuperior branch of right posterior basal segmental artery)."
   },
   {
    "fma": "FMA68738",
    "name_en": "laterobasal branch of right posterior basal segmental artery",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤바닥구역동맥 가쪽바닥가지",
    "kind": "artery",
    "nodes": [
     "FJ3013",
     "FJ3014"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후폐저구역동맥 가쪽바닥가지",
+    "오른쪽 A10 가쪽바닥가지"
+   ],
+   "group": "artery",
+   "desc_ko": "오른쪽 아래엽 뒤바닥구역(오른쪽 S10)으로 가는 구역동맥의 가쪽바닥가지예요(원문 laterobasal branch of right posterior basal segmental artery)."
   },
   {
    "fma": "FMA68928",
    "name_en": "inferior part of right anterior segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞구역정맥 아래쪽 부분",
    "kind": "vein",
    "nodes": [
     "FJ3021"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전구역정맥 아래쪽 부분",
+    "오른쪽 V3 아래쪽 부분"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 위엽 앞구역(오른쪽 S3)에서 나오는 구역정맥의 아래쪽 부분이에요(원문 inferior part of right anterior segmental vein)."
   },
   {
    "fma": "FMA8663",
    "name_en": "right posterior segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ3022",
@@ -763,81 +1141,129 @@
     "FJ3026",
     "FJ3069",
     "FJ3070"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후구역정맥",
+    "오른쪽 V2"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 위엽의 뒤구역(오른쪽 S2) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA68926",
    "name_en": "superior part of right anterior segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞구역정맥 위쪽 부분",
    "kind": "vein",
    "nodes": [
     "FJ3027"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전구역정맥 위쪽 부분",
+    "오른쪽 V3 위쪽 부분"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 위엽 앞구역(오른쪽 S3)에서 나오는 구역정맥의 위쪽 부분이에요(원문 superior part of right anterior segmental vein)."
   },
   {
    "fma": "FMA8662",
    "name_en": "right anterior segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ3028",
     "FJ3029"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전구역정맥",
+    "오른쪽 V3"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 위엽의 앞구역(오른쪽 S3) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA68982",
    "name_en": "superior part of medial segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 안쪽구역정맥 위쪽 부분",
    "kind": "vein",
    "nodes": [
     "FJ3030"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 내측구역정맥 위쪽 부분",
+    "오른쪽 V5 위쪽 부분"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 중간엽 안쪽구역(오른쪽 S5)에서 나오는 구역정맥의 위쪽 부분이에요(원문 superior part of medial segmental vein)."
   },
   {
    "fma": "FMA68880",
    "name_en": "trunk of right apical segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 꼭대기구역정맥 줄기",
    "kind": "vein",
    "nodes": [
     "FJ3031"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 첨구역정맥 줄기",
+    "오른쪽 V1 줄기"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 위엽 꼭대기구역(오른쪽 S1)에서 나오는 구역정맥의 줄기예요(원문 trunk of right apical segmental vein)."
   },
   {
    "fma": "FMA68983",
    "name_en": "inferior part of medial segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 안쪽구역정맥 아래쪽 부분",
    "kind": "vein",
    "nodes": [
     "FJ3032",
     "FJ3033"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 내측구역정맥 아래쪽 부분",
+    "오른쪽 V5 아래쪽 부분"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 중간엽 안쪽구역(오른쪽 S5)에서 나오는 구역정맥의 아래쪽 부분이에요(원문 inferior part of medial segmental vein)."
   },
   {
    "fma": "FMA68945",
    "name_en": "anterior part of lateral segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽구역정맥 앞쪽 부분",
    "kind": "vein",
    "nodes": [
     "FJ3034",
     "FJ3035",
     "FJ3036"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측구역정맥 앞쪽 부분",
+    "오른쪽 V4 앞쪽 부분"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 중간엽 가쪽구역(오른쪽 S4)에서 나오는 구역정맥의 앞쪽 부분이에요(원문 anterior part of lateral segmental vein)."
   },
   {
    "fma": "FMA68944",
    "name_en": "posterior part of lateral segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽구역정맥 뒤쪽 부분",
    "kind": "vein",
    "nodes": [
     "FJ3037",
     "FJ3038",
     "FJ3039"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측구역정맥 뒤쪽 부분",
+    "오른쪽 V4 뒤쪽 부분"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 중간엽 가쪽구역(오른쪽 S4)에서 나오는 구역정맥의 뒤쪽 부분이에요(원문 posterior part of lateral segmental vein)."
   },
   {
    "fma": "FMA9428",
    "name_en": "right posterior basal segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 뒤바닥구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ3041",
@@ -849,32 +1275,50 @@
     "FJ3048",
     "FJ3057",
     "FJ3058"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 후폐저구역정맥",
+    "오른쪽 V10"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 아래엽의 뒤바닥구역(오른쪽 S10) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA68921",
    "name_en": "anterior part of right apical segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 꼭대기구역정맥 앞쪽 부분",
    "kind": "vein",
    "nodes": [
     "FJ3042",
     "FJ3053"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 첨구역정맥 앞쪽 부분",
+    "오른쪽 V1 앞쪽 부분"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 위엽 꼭대기구역(오른쪽 S1)에서 나오는 구역정맥의 앞쪽 부분이에요(원문 anterior part of right apical segmental vein)."
   },
   {
    "fma": "FMA8673",
    "name_en": "right anterior basal segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 앞바닥구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ3049",
     "FJ3056"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 전폐저구역정맥",
+    "오른쪽 V8"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 아래엽의 앞바닥구역(오른쪽 S8) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA8670",
    "name_en": "right superior segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 위구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ3050",
@@ -883,49 +1327,78 @@
     "FJ3063",
     "FJ3065",
     "FJ3066"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 상구역정맥",
+    "오른쪽 V6"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 아래엽의 위구역(오른쪽 S6) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA9422",
    "name_en": "right medial basal segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 안쪽바닥구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ3054",
     "FJ3055"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 내측폐저구역정맥",
+    "오른쪽 V7"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 아래엽의 안쪽바닥구역(오른쪽 S7) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA9425",
    "name_en": "right lateral basal segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽바닥구역정맥",
    "kind": "vein",
    "nodes": [
     "FJ3059",
     "FJ3060",
     "FJ3061",
     "FJ3062"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측폐저구역정맥",
+    "오른쪽 V9"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 아래엽의 가쪽바닥구역(오른쪽 S9) 둘레에서 산소를 받은 피를 모아 폐정맥 쪽으로 보내는 정맥으로, 구역 사이를 지나요."
   },
   {
    "fma": "FMA8681",
    "name_en": "apical part of right apical segmental vein",
-   "name_ko": null,
+   "name_ko": "오른쪽 꼭대기구역정맥 꼭대기쪽 부분",
    "kind": "vein",
    "nodes": [
     "FJ3064",
     "FJ3067",
     "FJ3068"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 첨구역정맥 꼭대기쪽 부분",
+    "오른쪽 V1 꼭대기쪽 부분"
+   ],
+   "group": "vein",
+   "desc_ko": "오른쪽 위엽 꼭대기구역(오른쪽 S1)에서 나오는 구역정맥의 꼭대기쪽 부분이에요(원문 apical part of right apical segmental vein)."
   },
   {
    "fma": "FMA13295",
    "name_en": "diaphragm",
-   "name_ko": null,
+   "name_ko": "가로막",
    "kind": "default",
    "nodes": [
     "FJ3131"
-   ]
+   ],
+   "aliases_ko": [
+    "횡격막"
+   ],
+   "group": "diaphragm",
+   "desc_ko": "가슴안과 배안을 나누는 돔 모양 근육으로, 수축하면 내려가 가슴안을 넓혀 숨을 들이쉬게 해요."
   }
  ]
 }

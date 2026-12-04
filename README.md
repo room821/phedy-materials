@@ -20,6 +20,8 @@
 부품
 - parts/model-viewer/v4: v3 에 움직임을 더한 부품. 부위 수축·이완(pulse), 부위를 지나는 흐름 점(flow), 매 장면 부르기(onFrame), 심장 한 주기(heartCycle: 방·실 수축, 판막 여닫힘 색, 열린 판막으로만 피 흐름). 도식과 같은 시간 t 로 움직인다
 - parts/model-viewer/v5: v4 에서 심장 피 흐름 점도 시간 t 로만 움직이게(멈춤·느린 구간·막대 끌기와 맞음), cyc.slowSpots(), 재생 시계 clock 을 함께 내보냄
+- parts/model-viewer/v6: 기관 전용 코드(heartCycle)를 빼고 어느 모형에나 통하는 손잡이만. 다른 한국어 이름(aliases_ko)으로도 고르고, 모형에 담긴 관 가운데 길을 v.flow('path:<이름>') 로 쓴다
+- models/<이름>/v1/guide.md: 모형마다 쓰는 법(묶음·보이게 하는 법·자주 보여 주는 움직임과 시간표·못 보여 주는 것). scripts/build-guides.mjs 가 index.json 의 notes_ko 로 싣는다(연결이 그대로 돌려줌)
 - parts/playback/v1/clock.js: 재생 시계. 도식과 3D 가 같이 읽는 t 를 돌리고, 막히는 순간만 느리게 하되 앞뒤로 서서히(three 필요 없음)
 - parts/model-viewer/v3: 3D 모형을 띄우고 부위를 다루는 부품. 강조·비치게·감추기·그것만 보기·시점 옮기기·이름표, 누른 부위 이름. 수업 도식과 이어 쓰는 용도
 - parts/model-viewer/v2: 띄우기와 누른 부위 이름만(three.js 는 jsDelivr npm)

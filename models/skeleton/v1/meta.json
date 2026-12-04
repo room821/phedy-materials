@@ -14,2082 +14,3488 @@
   {
    "fma": "FMA52749",
    "name_en": "hyoid bone",
-   "name_ko": null,
+   "name_ko": "목뿔뼈",
    "kind": "bone",
    "nodes": [
     "FJ2772",
     "FJ3201"
-   ]
+   ],
+   "aliases_ko": [
+    "설골"
+   ],
+   "group": "hyoid",
+   "desc_ko": "혀뿌리 아래 목 앞에 떠 있는 뼈로, 다른 뼈와 관절을 이루지 않고 혀와 목 근육이 붙어요."
   },
   {
    "fma": "FMA16582",
    "name_en": "right pelvic girdle",
-   "name_ko": null,
+   "name_ko": "오른쪽 볼기뼈",
    "kind": "bone",
    "nodes": [
     "FJ3152"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 관골",
+    "오른쪽 골반뼈",
+    "오른쪽 엉덩이뼈"
+   ],
+   "group": "pelvis",
+   "desc_ko": "엉덩뼈·궁둥뼈·두덩뼈가 하나로 붙은 뼈로, 엉치뼈와 함께 골반을 이루고 넙다리뼈와 엉덩관절을 만들어요."
   },
   {
    "fma": "FMA7488",
    "name_en": "xiphoid process",
-   "name_ko": null,
+   "name_ko": "칼돌기",
    "kind": "bone",
    "nodes": [
     "FJ3153"
-   ]
+   ],
+   "aliases_ko": [
+    "검상돌기"
+   ],
+   "group": "sternum",
+   "desc_ko": "복장뼈 맨 아래 끝의 작은 돌기로, 가로막과 배 근육 일부가 붙어요."
   },
   {
    "fma": "FMA10037",
    "name_en": "tenth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "열째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3154"
-   ]
+   ],
+   "aliases_ko": [
+    "T10",
+    "제10흉추",
+    "흉추 10번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA10059",
    "name_en": "eleventh thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "열한째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3155"
-   ]
+   ],
+   "aliases_ko": [
+    "T11",
+    "제11흉추",
+    "흉추 11번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "몸통에 붙지 않는 뜬갈비뼈와 관절을 이루는 아래쪽 등뼈로, 허리뼈로 넘어가는 자리예요."
   },
   {
    "fma": "FMA10081",
    "name_en": "twelfth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "열두째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3156"
-   ]
+   ],
+   "aliases_ko": [
+    "T12",
+    "제12흉추",
+    "흉추 12번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "몸통에 붙지 않는 뜬갈비뼈와 관절을 이루는 아래쪽 등뼈로, 허리뼈로 넘어가는 자리예요."
   },
   {
    "fma": "FMA13072",
    "name_en": "first lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "첫째허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3157"
-   ]
+   ],
+   "aliases_ko": [
+    "L1",
+    "제1요추",
+    "요추 1번"
+   ],
+   "group": "lumbar",
+   "desc_ko": "몸통이 가장 큰 허리뼈로, 윗몸 무게를 받치고 허리의 앞굽음을 이뤄요."
   },
   {
    "fma": "FMA9165",
    "name_en": "first thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "첫째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3158"
-   ]
+   ],
+   "aliases_ko": [
+    "T1",
+    "제1흉추",
+    "흉추 1번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA13073",
    "name_en": "second lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "둘째허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3159"
-   ]
+   ],
+   "aliases_ko": [
+    "L2",
+    "제2요추",
+    "요추 2번"
+   ],
+   "group": "lumbar",
+   "desc_ko": "몸통이 가장 큰 허리뼈로, 윗몸 무게를 받치고 허리의 앞굽음을 이뤄요."
   },
   {
    "fma": "FMA9187",
    "name_en": "second thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "둘째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3160"
-   ]
+   ],
+   "aliases_ko": [
+    "T2",
+    "제2흉추",
+    "흉추 2번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA12521",
    "name_en": "third cervical vertebra",
-   "name_ko": null,
+   "name_ko": "셋째목뼈",
    "kind": "bone",
    "nodes": [
     "FJ3161"
-   ]
+   ],
+   "aliases_ko": [
+    "C3",
+    "제3경추",
+    "경추 3번"
+   ],
+   "group": "cervical",
+   "desc_ko": "가로구멍이 있는 작은 목뼈로, 목의 앞굽음을 이루며 머리를 받치고 움직여요."
   },
   {
    "fma": "FMA13074",
    "name_en": "third lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "셋째허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3162"
-   ]
+   ],
+   "aliases_ko": [
+    "L3",
+    "제3요추",
+    "요추 3번"
+   ],
+   "group": "lumbar",
+   "desc_ko": "몸통이 가장 큰 허리뼈로, 윗몸 무게를 받치고 허리의 앞굽음을 이뤄요."
   },
   {
    "fma": "FMA9209",
    "name_en": "third thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "셋째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3163"
-   ]
+   ],
+   "aliases_ko": [
+    "T3",
+    "제3흉추",
+    "흉추 3번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA12522",
    "name_en": "fourth cervical vertebra",
-   "name_ko": null,
+   "name_ko": "넷째목뼈",
    "kind": "bone",
    "nodes": [
     "FJ3164"
-   ]
+   ],
+   "aliases_ko": [
+    "C4",
+    "제4경추",
+    "경추 4번"
+   ],
+   "group": "cervical",
+   "desc_ko": "가로구멍이 있는 작은 목뼈로, 목의 앞굽음을 이루며 머리를 받치고 움직여요."
   },
   {
    "fma": "FMA13075",
    "name_en": "fourth lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "넷째허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3165"
-   ]
+   ],
+   "aliases_ko": [
+    "L4",
+    "제4요추",
+    "요추 4번"
+   ],
+   "group": "lumbar",
+   "desc_ko": "몸통이 가장 큰 허리뼈로, 윗몸 무게를 받치고 허리의 앞굽음을 이뤄요."
   },
   {
    "fma": "FMA9248",
    "name_en": "fourth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "넷째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3166"
-   ]
+   ],
+   "aliases_ko": [
+    "T4",
+    "제4흉추",
+    "흉추 4번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA12523",
    "name_en": "fifth cervical vertebra",
-   "name_ko": null,
+   "name_ko": "다섯째목뼈",
    "kind": "bone",
    "nodes": [
     "FJ3167"
-   ]
+   ],
+   "aliases_ko": [
+    "C5",
+    "제5경추",
+    "경추 5번"
+   ],
+   "group": "cervical",
+   "desc_ko": "가로구멍이 있는 작은 목뼈로, 목의 앞굽음을 이루며 머리를 받치고 움직여요."
   },
   {
    "fma": "FMA13076",
    "name_en": "fifth lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "다섯째허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3168"
-   ]
+   ],
+   "aliases_ko": [
+    "L5",
+    "제5요추",
+    "요추 5번"
+   ],
+   "group": "lumbar",
+   "desc_ko": "몸통이 가장 큰 허리뼈로, 윗몸 무게를 받치고 허리의 앞굽음을 이뤄요."
   },
   {
    "fma": "FMA9922",
    "name_en": "fifth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "다섯째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3169"
-   ]
+   ],
+   "aliases_ko": [
+    "T5",
+    "제5흉추",
+    "흉추 5번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA12524",
    "name_en": "sixth cervical vertebra",
-   "name_ko": null,
+   "name_ko": "여섯째목뼈",
    "kind": "bone",
    "nodes": [
     "FJ3170"
-   ]
+   ],
+   "aliases_ko": [
+    "C6",
+    "제6경추",
+    "경추 6번"
+   ],
+   "group": "cervical",
+   "desc_ko": "가로구멍이 있는 작은 목뼈로, 목의 앞굽음을 이루며 머리를 받치고 움직여요."
   },
   {
    "fma": "FMA9945",
    "name_en": "sixth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "여섯째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3171"
-   ]
+   ],
+   "aliases_ko": [
+    "T6",
+    "제6흉추",
+    "흉추 6번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA12525",
    "name_en": "seventh cervical vertebra",
-   "name_ko": null,
+   "name_ko": "일곱째목뼈",
    "kind": "bone",
    "nodes": [
     "FJ3172"
-   ]
+   ],
+   "aliases_ko": [
+    "C7",
+    "제7경추",
+    "경추 7번",
+    "솟을뼈",
+    "융추"
+   ],
+   "group": "cervical",
+   "desc_ko": "목뼈 중 가장 아래로, 가시돌기가 길어 목 뒤에서 잘 만져지는 목뼈예요(솟을뼈)."
   },
   {
    "fma": "FMA9968",
    "name_en": "seventh thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "일곱째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3173"
-   ]
+   ],
+   "aliases_ko": [
+    "T7",
+    "제7흉추",
+    "흉추 7번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA9991",
    "name_en": "eighth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "여덟째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3174"
-   ]
+   ],
+   "aliases_ko": [
+    "T8",
+    "제8흉추",
+    "흉추 8번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA10014",
    "name_en": "ninth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "아홉째등뼈",
    "kind": "bone",
    "nodes": [
     "FJ3175"
-   ]
+   ],
+   "aliases_ko": [
+    "T9",
+    "제9흉추",
+    "흉추 9번"
+   ],
+   "group": "thoracic",
+   "desc_ko": "갈비뼈와 관절을 이루는 등뼈로, 가슴우리 뒤쪽을 받치고 뒤굽음을 이뤄요."
   },
   {
    "fma": "FMA12519",
    "name_en": "atlas",
-   "name_ko": null,
+   "name_ko": "고리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3176"
-   ]
+   ],
+   "aliases_ko": [
+    "환추",
+    "C1",
+    "첫째목뼈",
+    "제1경추"
+   ],
+   "group": "cervical",
+   "desc_ko": "머리뼈를 받치는 첫째 목뼈로, 몸통 없이 고리 모양이라 고개를 끄덕이는 움직임을 맡아요."
   },
   {
    "fma": "FMA12520",
    "name_en": "axis",
-   "name_ko": null,
+   "name_ko": "중쇠뼈",
    "kind": "bone",
    "nodes": [
     "FJ3177"
-   ]
+   ],
+   "aliases_ko": [
+    "축추",
+    "C2",
+    "둘째목뼈",
+    "제2경추"
+   ],
+   "group": "cervical",
+   "desc_ko": "위로 솟은 치아돌기를 축으로 고리뼈가 돌아 고개를 좌우로 돌리게 해요."
   },
   {
    "fma": "FMA7487",
    "name_en": "body of sternum",
-   "name_ko": null,
+   "name_ko": "복장뼈몸통",
    "kind": "bone",
    "nodes": [
     "FJ3178"
-   ]
+   ],
+   "aliases_ko": [
+    "흉골체",
+    "복장뼈 몸통"
+   ],
+   "group": "sternum",
+   "desc_ko": "복장뼈의 가운데 긴 부분으로, 둘째~일곱째 갈비연골이 붙어요."
   },
   {
    "fma": "FMA32653",
    "name_en": "distal phalanx of left second toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 둘째발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3179"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 둘째발가락 말절골"
+   ],
+   "group": "toe",
+   "desc_ko": "둘째발가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA32655",
    "name_en": "distal phalanx of left third toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 셋째발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3180"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 셋째발가락 말절골"
+   ],
+   "group": "toe",
+   "desc_ko": "셋째발가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA32657",
    "name_en": "distal phalanx of left fourth toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 넷째발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3181"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 넷째발가락 말절골"
+   ],
+   "group": "toe",
+   "desc_ko": "넷째발가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA32651",
    "name_en": "distal phalanx of left big toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 엄지발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3182"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 엄지발가락 말절골",
+    "왼쪽 첫째발가락 끝마디뼈",
+    "왼쪽 무지 끝마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "엄지발가락 맨 끝 마디의 뼈예요. 엄지는 마디가 둘뿐이라 중간마디뼈가 없어요."
   },
   {
    "fma": "FMA23953",
    "name_en": "distal phalanx of left index finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 집게손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3183"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 집게손가락 말절골",
+    "왼쪽 검지 끝마디뼈",
+    "왼쪽 둘째손가락 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "집게손가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA23959",
    "name_en": "distal phalanx of left little finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 새끼손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3184"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 새끼손가락 말절골",
+    "왼쪽 소지 끝마디뼈",
+    "왼쪽 다섯째손가락 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "새끼손가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA32659",
    "name_en": "distal phalanx of left little toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 새끼발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3185"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 새끼발가락 말절골",
+    "왼쪽 다섯째발가락 끝마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "새끼발가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA23955",
    "name_en": "distal phalanx of left middle finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 가운데손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3186"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 가운데손가락 말절골",
+    "왼쪽 중지 끝마디뼈",
+    "왼쪽 셋째손가락 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "가운데손가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA23957",
    "name_en": "distal phalanx of left ring finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 반지손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3187"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 반지손가락 말절골",
+    "왼쪽 약지 끝마디뼈",
+    "왼쪽 넷째손가락 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "반지손가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA23951",
    "name_en": "distal phalanx of left thumb",
-   "name_ko": null,
+   "name_ko": "왼쪽 엄지손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3188"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 엄지손가락 말절골",
+    "왼쪽 엄지 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "엄지손가락 맨 끝 마디의 뼈예요. 엄지는 마디가 둘뿐이라 중간마디뼈가 없어요."
   },
   {
    "fma": "FMA32652",
    "name_en": "distal phalanx of right second toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 둘째발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3189"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 둘째발가락 말절골"
+   ],
+   "group": "toe",
+   "desc_ko": "둘째발가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA32654",
    "name_en": "distal phalanx of right third toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 셋째발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3190"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 셋째발가락 말절골"
+   ],
+   "group": "toe",
+   "desc_ko": "셋째발가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA32656",
    "name_en": "distal phalanx of right fourth toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 넷째발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3191"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 넷째발가락 말절골"
+   ],
+   "group": "toe",
+   "desc_ko": "넷째발가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA32650",
    "name_en": "distal phalanx of right big toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 엄지발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3192"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 엄지발가락 말절골",
+    "오른쪽 첫째발가락 끝마디뼈",
+    "오른쪽 무지 끝마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "엄지발가락 맨 끝 마디의 뼈예요. 엄지는 마디가 둘뿐이라 중간마디뼈가 없어요."
   },
   {
    "fma": "FMA24460",
    "name_en": "distal phalanx of right index finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 집게손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3193"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 집게손가락 말절골",
+    "오른쪽 검지 끝마디뼈",
+    "오른쪽 둘째손가락 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "집게손가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA24463",
    "name_en": "distal phalanx of right little finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 새끼손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3194"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 새끼손가락 말절골",
+    "오른쪽 소지 끝마디뼈",
+    "오른쪽 다섯째손가락 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "새끼손가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA32658",
    "name_en": "distal phalanx of right little toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 새끼발가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3195"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 새끼발가락 말절골",
+    "오른쪽 다섯째발가락 끝마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "새끼발가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA24461",
    "name_en": "distal phalanx of right middle finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 가운데손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3196"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 가운데손가락 말절골",
+    "오른쪽 중지 끝마디뼈",
+    "오른쪽 셋째손가락 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "가운데손가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA24462",
    "name_en": "distal phalanx of right ring finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 반지손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3197"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 반지손가락 말절골",
+    "오른쪽 약지 끝마디뼈",
+    "오른쪽 넷째손가락 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "반지손가락 맨 끝 마디의 뼈예요."
   },
   {
    "fma": "FMA24459",
    "name_en": "distal phalanx of right thumb",
-   "name_ko": null,
+   "name_ko": "오른쪽 엄지손가락 끝마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3198"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 엄지손가락 말절골",
+    "오른쪽 엄지 끝마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "엄지손가락 맨 끝 마디의 뼈예요. 엄지는 마디가 둘뿐이라 중간마디뼈가 없어요."
   },
   {
    "fma": "FMA52734",
    "name_en": "frontal bone",
-   "name_ko": null,
+   "name_ko": "이마뼈",
    "kind": "bone",
    "nodes": [
     "FJ3200"
-   ]
+   ],
+   "aliases_ko": [
+    "전두골"
+   ],
+   "group": "cranium",
+   "desc_ko": "이마와 눈확 위쪽을 이루고 앞쪽 뇌를 감싸는 뼈예요."
   },
   {
    "fma": "FMA25058",
    "name_en": "intervertebral disk of axis",
-   "name_ko": null,
+   "name_ko": "척추사이원반 C2-C3",
    "kind": "bone",
    "nodes": [
     "FJ3202"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 C2-C3",
+    "디스크 C2-C3",
+    "C2-C3 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "C2·C3 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13501",
    "name_en": "intervertebral disk of fourth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T4-T5",
    "kind": "bone",
    "nodes": [
     "FJ3203"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T4-T5",
+    "디스크 T4-T5",
+    "T4-T5 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T4·T5 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13502",
    "name_en": "intervertebral disk of fifth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T5-T6",
    "kind": "bone",
    "nodes": [
     "FJ3204"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T5-T6",
+    "디스크 T5-T6",
+    "T5-T6 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T5·T6 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13503",
    "name_en": "intervertebral disk of sixth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T6-T7",
    "kind": "bone",
    "nodes": [
     "FJ3205"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T6-T7",
+    "디스크 T6-T7",
+    "T6-T7 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T6·T7 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13504",
    "name_en": "intervertebral disk of seventh thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T7-T8",
    "kind": "bone",
    "nodes": [
     "FJ3206"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T7-T8",
+    "디스크 T7-T8",
+    "T7-T8 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T7·T8 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13505",
    "name_en": "intervertebral disk of eighth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T8-T9",
    "kind": "bone",
    "nodes": [
     "FJ3207"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T8-T9",
+    "디스크 T8-T9",
+    "T8-T9 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T8·T9 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13506",
    "name_en": "intervertebral disk of ninth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T9-T10",
    "kind": "bone",
    "nodes": [
     "FJ3208"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T9-T10",
+    "디스크 T9-T10",
+    "T9-T10 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T9·T10 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13507",
    "name_en": "intervertebral disk of tenth thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T10-T11",
    "kind": "bone",
    "nodes": [
     "FJ3209"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T10-T11",
+    "디스크 T10-T11",
+    "T10-T11 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T10·T11 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13508",
    "name_en": "intervertebral disk of eleventh thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T11-T12",
    "kind": "bone",
    "nodes": [
     "FJ3210"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T11-T12",
+    "디스크 T11-T12",
+    "T11-T12 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T11·T12 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA10446",
    "name_en": "intervertebral disk",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T12-L1",
    "kind": "default",
    "nodes": [
     "FJ3211"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T12-L1",
+    "디스크 T12-L1",
+    "T12-L1 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T12·L1 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA16033",
    "name_en": "intervertebral disk of first lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 L1-L2",
    "kind": "bone",
    "nodes": [
     "FJ3212"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 L1-L2",
+    "디스크 L1-L2",
+    "L1-L2 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "L1·L2 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13896",
    "name_en": "intervertebral disk of third cervical vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 C3-C4",
    "kind": "bone",
    "nodes": [
     "FJ3213"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 C3-C4",
+    "디스크 C3-C4",
+    "C3-C4 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "C3·C4 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA16034",
    "name_en": "intervertebral disk of second lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 L2-L3",
    "kind": "bone",
    "nodes": [
     "FJ3214"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 L2-L3",
+    "디스크 L2-L3",
+    "L2-L3 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "L2·L3 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA16035",
    "name_en": "intervertebral disk of third lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 L3-L4",
    "kind": "bone",
    "nodes": [
     "FJ3215"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 L3-L4",
+    "디스크 L3-L4",
+    "L3-L4 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "L3·L4 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA16036",
    "name_en": "intervertebral disk of fourth lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 L4-L5",
    "kind": "bone",
    "nodes": [
     "FJ3216"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 L4-L5",
+    "디스크 L4-L5",
+    "L4-L5 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "L4·L5 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA16037",
    "name_en": "intervertebral disk of fifth lumbar vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 L5-S1",
    "kind": "bone",
    "nodes": [
     "FJ3217"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 L5-S1",
+    "디스크 L5-S1",
+    "L5-S1 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "L5·S1 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13897",
    "name_en": "intervertebral disk of fourth cervical vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 C4-C5",
    "kind": "bone",
    "nodes": [
     "FJ3218"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 C4-C5",
+    "디스크 C4-C5",
+    "C4-C5 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "C4·C5 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13898",
    "name_en": "intervertebral disk of fifth cervical vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 C5-C6",
    "kind": "bone",
    "nodes": [
     "FJ3219"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 C5-C6",
+    "디스크 C5-C6",
+    "C5-C6 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "C5·C6 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13899",
    "name_en": "intervertebral disk of sixth cervical vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 C6-C7",
    "kind": "bone",
    "nodes": [
     "FJ3220"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 C6-C7",
+    "디스크 C6-C7",
+    "C6-C7 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "C6·C7 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13900",
    "name_en": "intervertebral disk of seventh cervical vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 C7-T1",
    "kind": "bone",
    "nodes": [
     "FJ3221"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 C7-T1",
+    "디스크 C7-T1",
+    "C7-T1 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "C7·T1 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA10458",
    "name_en": "intervertebral disk of first thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T1-T2",
    "kind": "bone",
    "nodes": [
     "FJ3222"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T1-T2",
+    "디스크 T1-T2",
+    "T1-T2 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T1·T2 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13495",
    "name_en": "intervertebral disk of second thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T2-T3",
    "kind": "bone",
    "nodes": [
     "FJ3223"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T2-T3",
+    "디스크 T2-T3",
+    "T2-T3 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T2·T3 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA13500",
    "name_en": "intervertebral disk of third thoracic vertebra",
-   "name_ko": null,
+   "name_ko": "척추사이원반 T3-T4",
    "kind": "bone",
    "nodes": [
     "FJ3224"
-   ]
+   ],
+   "aliases_ko": [
+    "추간판 T3-T4",
+    "디스크 T3-T4",
+    "T3-T4 디스크"
+   ],
+   "group": "disk",
+   "desc_ko": "T3·T4 척추뼈몸통 사이의 섬유연골 원반으로, 충격을 받아 주고 척주가 굽고 돌게 해요."
   },
   {
    "fma": "FMA8472",
    "name_en": "left tenth rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 열째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3225"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 10번 갈비뼈",
+    "왼쪽 제10늑골",
+    "왼쪽 10번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "갈비연골이 위 갈비연골에 이어져 복장뼈에 간접으로 붙는 거짓갈비뼈예요."
   },
   {
    "fma": "FMA8532",
    "name_en": "left eleventh rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 열한째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3226"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 11번 갈비뼈",
+    "왼쪽 제11늑골",
+    "왼쪽 11번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "앞끝이 복장뼈에 닿지 않고 배벽 속에서 끝나는 뜬갈비뼈예요."
   },
   {
    "fma": "FMA8534",
    "name_en": "left twelfth rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 열두째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3227"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 12번 갈비뼈",
+    "왼쪽 제12늑골",
+    "왼쪽 12번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "앞끝이 복장뼈에 닿지 않고 배벽 속에서 끝나는 뜬갈비뼈예요."
   },
   {
    "fma": "FMA7987",
    "name_en": "left first rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 첫째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3228"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 1번 갈비뼈",
+    "왼쪽 제1늑골",
+    "왼쪽 1번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "가장 짧고 넓적한 첫째 갈비뼈로, 복장뼈자루에 붙고 위로 빗장밑 혈관·팔신경얼기가 지나가요."
   },
   {
    "fma": "FMA8012",
    "name_en": "left second rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 둘째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3229"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 2번 갈비뼈",
+    "왼쪽 제2늑골",
+    "왼쪽 2번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8039",
    "name_en": "left third rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 셋째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3230"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 3번 갈비뼈",
+    "왼쪽 제3늑골",
+    "왼쪽 3번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8148",
    "name_en": "left fourth rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 넷째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3231"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 4번 갈비뼈",
+    "왼쪽 제4늑골",
+    "왼쪽 4번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8093",
    "name_en": "left fifth rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 다섯째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3232"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 5번 갈비뼈",
+    "왼쪽 제5늑골",
+    "왼쪽 5번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8202",
    "name_en": "left sixth rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 여섯째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3233"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 6번 갈비뼈",
+    "왼쪽 제6늑골",
+    "왼쪽 6번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8256",
    "name_en": "left seventh rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 일곱째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3234"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 7번 갈비뼈",
+    "왼쪽 제7늑골",
+    "왼쪽 7번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8310",
    "name_en": "left eighth rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 여덟째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3235"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 8번 갈비뼈",
+    "왼쪽 제8늑골",
+    "왼쪽 8번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "갈비연골이 위 갈비연골에 이어져 복장뼈에 간접으로 붙는 거짓갈비뼈예요."
   },
   {
    "fma": "FMA8391",
    "name_en": "left ninth rib",
-   "name_ko": null,
+   "name_ko": "왼쪽 아홉째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3236"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 9번 갈비뼈",
+    "왼쪽 제9늑골",
+    "왼쪽 9번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "갈비연골이 위 갈비연골에 이어져 복장뼈에 간접으로 붙는 거짓갈비뼈예요."
   },
   {
    "fma": "FMA13323",
    "name_en": "left clavicle",
-   "name_ko": null,
+   "name_ko": "왼쪽 빗장뼈",
    "kind": "bone",
    "nodes": [
     "FJ3237"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 쇄골"
+   ],
+   "group": "shoulder",
+   "desc_ko": "복장뼈와 어깨뼈를 잇는 S자 뼈로, 팔을 몸통에 이어 주는 유일한 뼈 버팀대예요."
   },
   {
    "fma": "FMA8005",
    "name_en": "left first costal cartilage",
-   "name_ko": null,
+   "name_ko": "왼쪽 첫째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3239"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 1번 갈비연골",
+    "왼쪽 제1늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "첫째 갈비뼈를 복장뼈자루에 잇는 갈비연골이에요."
   },
   {
    "fma": "FMA24465",
    "name_en": "left first metacarpal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 첫째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3240"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제1중수골",
+    "왼쪽 1번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 엄지손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24508",
    "name_en": "left first metatarsal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 첫째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3241"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제1중족골",
+    "왼쪽 1번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 엄지발가락 첫마디뼈를 잇는 뼈예요. 머리가 체중을 많이 받아요."
   },
   {
    "fma": "FMA8031",
    "name_en": "left second costal cartilage",
-   "name_ko": null,
+   "name_ko": "왼쪽 둘째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3242"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 2번 갈비연골",
+    "왼쪽 제2늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "둘째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA24467",
    "name_en": "left second metacarpal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 둘째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3243"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제2중수골",
+    "왼쪽 2번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 집게손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24510",
    "name_en": "left second metatarsal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 둘째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3244"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제2중족골",
+    "왼쪽 2번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 둘째발가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA8058",
    "name_en": "left third costal cartilage",
-   "name_ko": null,
+   "name_ko": "왼쪽 셋째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3245"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 3번 갈비연골",
+    "왼쪽 제3늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "셋째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA24469",
    "name_en": "left third metacarpal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 셋째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3246"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제3중수골",
+    "왼쪽 3번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 가운데손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24512",
    "name_en": "left third metatarsal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 셋째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3247"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제3중족골",
+    "왼쪽 3번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 셋째발가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA8167",
    "name_en": "left fourth costal cartilage",
-   "name_ko": null,
+   "name_ko": "왼쪽 넷째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3248"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 4번 갈비연골",
+    "왼쪽 제4늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "넷째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA24471",
    "name_en": "left fourth metacarpal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 넷째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3249"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제4중수골",
+    "왼쪽 4번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 반지손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24514",
    "name_en": "left fourth metatarsal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 넷째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3250"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제4중족골",
+    "왼쪽 4번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 넷째발가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA8112",
    "name_en": "left fifth costal cartilage",
-   "name_ko": null,
+   "name_ko": "왼쪽 다섯째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3251"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 5번 갈비연골",
+    "왼쪽 제5늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "다섯째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA24473",
    "name_en": "left fifth metacarpal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 다섯째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3252"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제5중수골",
+    "왼쪽 5번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 새끼손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24516",
    "name_en": "left fifth metatarsal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 다섯째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3253"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 제5중족골",
+    "왼쪽 5번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 새끼발가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA8221",
    "name_en": "left sixth costal cartilage",
-   "name_ko": null,
+   "name_ko": "왼쪽 여섯째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3254"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 6번 갈비연골",
+    "왼쪽 제6늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "여섯째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA8275",
    "name_en": "left seventh costal cartilage",
-   "name_ko": null,
+   "name_ko": "왼쪽 일곱째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3255"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 7번 갈비연골",
+    "왼쪽 제7늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "일곱째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA24498",
    "name_en": "left calcaneus",
-   "name_ko": null,
+   "name_ko": "왼쪽 발꿈치뼈",
    "kind": "bone",
    "nodes": [
     "FJ3256"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 종골",
+    "왼쪽 뒤꿈치뼈"
+   ],
+   "group": "tarsal",
+   "desc_ko": "발꿈치를 이루는 가장 큰 발목뼈로, 아킬레스힘줄(발꿈치힘줄)이 붙어요."
   },
   {
    "fma": "FMA24447",
    "name_en": "left capitate",
-   "name_ko": null,
+   "name_ko": "왼쪽 알머리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3257"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 유두골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 중 가장 큰 뼈로, 먼쪽 줄 가운데에서 셋째 손허리뼈를 받쳐요."
   },
   {
    "fma": "FMA24529",
    "name_en": "left cuboid bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 입방뼈",
    "kind": "bone",
    "nodes": [
     "FJ3258"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 입방골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "발 가쪽에서 발꿈치뼈와 넷째·다섯째 발허리뼈 사이에 있는 발목뼈예요."
   },
   {
    "fma": "FMA24475",
    "name_en": "left femur",
-   "name_ko": null,
+   "name_ko": "왼쪽 넙다리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3259"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 대퇴골",
+    "왼쪽 허벅지뼈"
+   ],
+   "group": "leg",
+   "desc_ko": "몸에서 가장 긴 뼈로, 위로 볼기뼈와 엉덩관절, 아래로 정강뼈와 무릎관절을 이뤄요."
   },
   {
    "fma": "FMA24481",
    "name_en": "left fibula",
-   "name_ko": null,
+   "name_ko": "왼쪽 종아리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3260"
-   ]
+   ],
+   "aliases_ko": [],
+   "group": "leg",
+   "desc_ko": "종아리 가쪽의 가는 뼈로, 체중은 거의 받지 않고 근육이 붙고 발목 가쪽을 받쳐요."
   },
   {
    "fma": "FMA24449",
    "name_en": "left hamate",
-   "name_ko": null,
+   "name_ko": "왼쪽 갈고리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3261"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 유구골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 먼쪽 줄의 새끼 쪽 뼈로, 손바닥 쪽 갈고리가 손목굴의 새끼 쪽 벽을 이뤄요."
   },
   {
    "fma": "FMA23131",
    "name_en": "left humerus",
-   "name_ko": null,
+   "name_ko": "왼쪽 위팔뼈",
    "kind": "bone",
    "nodes": [
     "FJ3262"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 상완골"
+   ],
+   "group": "arm",
+   "desc_ko": "어깨에서 팔꿈치까지 이어지는 위팔의 긴뼈예요."
   },
   {
    "fma": "FMA24524",
    "name_en": "left intermediate cuneiform bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 중간쐐기뼈",
    "kind": "bone",
    "nodes": [
     "FJ3264"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 중간설상골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "세 쐐기뼈 중 가운데로, 둘째 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA53646",
    "name_en": "left lacrimal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 눈물뼈",
    "kind": "bone",
    "nodes": [
     "FJ3265"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 누골"
+   ],
+   "group": "face",
+   "desc_ko": "눈확 안쪽 벽의 작은 뼈로, 눈물이 코로 내려가는 길을 이뤄요."
   },
   {
    "fma": "FMA24526",
    "name_en": "left lateral cuneiform bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 가쪽쐐기뼈",
    "kind": "bone",
    "nodes": [
     "FJ3267"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 외측설상골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "세 쐐기뼈 중 가장 가쪽으로, 셋째 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA24438",
    "name_en": "left lunate",
-   "name_ko": null,
+   "name_ko": "왼쪽 반달뼈",
    "kind": "bone",
    "nodes": [
     "FJ3268"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 월상골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 몸쪽 줄 가운데의 반달 모양 뼈로, 노뼈와 손목관절을 이뤄요."
   },
   {
    "fma": "FMA53650",
    "name_en": "left maxilla",
-   "name_ko": null,
+   "name_ko": "왼쪽 위턱뼈",
    "kind": "bone",
    "nodes": [
     "FJ3269"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 상악골"
+   ],
+   "group": "face",
+   "desc_ko": "위쪽 치아가 박히고 입천장 앞쪽과 눈확 바닥을 이루는 뼈예요."
   },
   {
    "fma": "FMA24522",
    "name_en": "left medial cuneiform bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 안쪽쐐기뼈",
    "kind": "bone",
    "nodes": [
     "FJ3271"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 내측설상골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "발배뼈 앞 세 쐐기뼈 중 가장 안쪽으로, 첫째 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA53648",
    "name_en": "left nasal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 코뼈",
    "kind": "bone",
    "nodes": [
     "FJ3272"
-   ]
+   ],
+   "aliases_ko": [],
+   "group": "face",
+   "desc_ko": "콧등 위쪽을 이루는 작은 뼈로, 좌우 한 쌍이 가운데서 만나요."
   },
   {
    "fma": "FMA53656",
    "name_en": "left palatine bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 입천장뼈",
    "kind": "bone",
    "nodes": [
     "FJ3273"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 구개골"
+   ],
+   "group": "face",
+   "desc_ko": "입천장 뒤쪽과 코안 바닥 뒤쪽을 이루는 뼈예요."
   },
   {
    "fma": "FMA52789",
    "name_en": "left parietal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 마루뼈",
    "kind": "bone",
    "nodes": [
     "FJ3274"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 두정골"
+   ],
+   "group": "cranium",
+   "desc_ko": "머리 꼭대기와 옆을 덮는 뼈로, 좌우 한 쌍이 시상봉합에서 만나요."
   },
   {
    "fma": "FMA24487",
    "name_en": "left patella",
-   "name_ko": null,
+   "name_ko": "왼쪽 무릎뼈",
    "kind": "bone",
    "nodes": [
     "FJ3275"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 슬개골"
+   ],
+   "group": "leg",
+   "desc_ko": "넙다리네갈래근 힘줄 안에 생긴 종자뼈로, 무릎을 펴는 힘을 지렛대처럼 키워요."
   },
   {
    "fma": "FMA24442",
    "name_en": "left pisiform",
-   "name_ko": null,
+   "name_ko": "왼쪽 콩알뼈",
    "kind": "bone",
    "nodes": [
     "FJ3276"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 두상골"
+   ],
+   "group": "carpal",
+   "desc_ko": "세모뼈 앞에 얹힌 작은 종자뼈로, 손목 새끼 쪽에서 만져져요."
   },
   {
    "fma": "FMA23465",
    "name_en": "left radius",
-   "name_ko": null,
+   "name_ko": "왼쪽 노뼈",
    "kind": "bone",
    "nodes": [
     "FJ3277"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 요골"
+   ],
+   "group": "arm",
+   "desc_ko": "아래팔의 엄지 쪽 뼈로, 자뼈 둘레를 돌아 손바닥을 뒤집게 해요(엎침·뒤침)."
   },
   {
    "fma": "FMA24436",
    "name_en": "left scaphoid",
-   "name_ko": null,
+   "name_ko": "왼쪽 손배뼈",
    "kind": "bone",
    "nodes": [
     "FJ3278"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 주상골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 몸쪽 줄의 엄지 쪽 뼈로, 넘어질 때 잘 부러지는 손목뼈예요."
   },
   {
    "fma": "FMA13396",
    "name_en": "left scapula",
-   "name_ko": null,
+   "name_ko": "왼쪽 어깨뼈",
    "kind": "bone",
    "nodes": [
     "FJ3279"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑골"
+   ],
+   "group": "shoulder",
+   "desc_ko": "등 위쪽의 넓은 세모 뼈로, 위팔뼈와 어깨관절을 이루고 많은 어깨 근육이 붙어요."
   },
   {
    "fma": "FMA24483",
    "name_en": "left talus",
-   "name_ko": null,
+   "name_ko": "왼쪽 목말뼈",
    "kind": "bone",
    "nodes": [
     "FJ3280"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 거골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "정강뼈·종아리뼈 아래에 끼어 발목관절을 이루고 체중을 발로 나눠 주는 뼈예요."
   },
   {
    "fma": "FMA52739",
    "name_en": "left temporal bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 관자뼈",
    "kind": "bone",
    "nodes": [
     "FJ3281"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 측두골"
+   ],
+   "group": "cranium",
+   "desc_ko": "머리 옆 아래를 이루고 귀의 구조를 담으며 아래턱뼈와 턱관절을 만들어요."
   },
   {
    "fma": "FMA24478",
    "name_en": "left tibia",
-   "name_ko": null,
+   "name_ko": "왼쪽 정강뼈",
    "kind": "bone",
    "nodes": [
     "FJ3282"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 경골"
+   ],
+   "group": "leg",
+   "desc_ko": "종아리 안쪽의 굵은 뼈로, 몸무게를 넙다리뼈에서 발목으로 전해요."
   },
   {
    "fma": "FMA24444",
    "name_en": "left trapezium",
-   "name_ko": null,
+   "name_ko": "왼쪽 큰마름뼈",
    "kind": "bone",
    "nodes": [
     "FJ3283"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 대능형골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 먼쪽 줄의 엄지 쪽 뼈로, 첫째 손허리뼈와 안장관절을 이뤄 엄지를 맞서게 해요."
   },
   {
    "fma": "FMA24440",
    "name_en": "left triquetral",
-   "name_ko": null,
+   "name_ko": "왼쪽 세모뼈",
    "kind": "bone",
    "nodes": [
     "FJ3285"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 삼각골",
+    "왼쪽 삼각뼈"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 몸쪽 줄의 새끼 쪽 뼈로, 앞에 콩알뼈가 얹혀요."
   },
   {
    "fma": "FMA23468",
    "name_en": "left ulna",
-   "name_ko": null,
+   "name_ko": "왼쪽 자뼈",
    "kind": "bone",
    "nodes": [
     "FJ3286"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 척골"
+   ],
+   "group": "arm",
+   "desc_ko": "아래팔의 새끼손가락 쪽 뼈로, 위팔뼈와 팔꿈치관절의 경첩을 이뤄요."
   },
   {
    "fma": "FMA52893",
    "name_en": "left zygomatic bone",
-   "name_ko": null,
+   "name_ko": "왼쪽 광대뼈",
    "kind": "bone",
    "nodes": [
     "FJ3287"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 협골"
+   ],
+   "group": "face",
+   "desc_ko": "뺨의 튀어나온 부분과 눈확 가쪽 벽을 이루는 뼈예요."
   },
   {
    "fma": "FMA16583",
    "name_en": "left pelvic girdle",
-   "name_ko": null,
+   "name_ko": "왼쪽 볼기뼈",
    "kind": "bone",
    "nodes": [
     "FJ3288"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 관골",
+    "왼쪽 골반뼈",
+    "왼쪽 엉덩이뼈"
+   ],
+   "group": "pelvis",
+   "desc_ko": "엉덩뼈·궁둥뼈·두덩뼈가 하나로 붙은 뼈로, 엉치뼈와 함께 골반을 이루고 넙다리뼈와 엉덩관절을 만들어요."
   },
   {
    "fma": "FMA52748",
    "name_en": "mandible",
-   "name_ko": null,
+   "name_ko": "아래턱뼈",
    "kind": "bone",
    "nodes": [
     "FJ3289"
-   ]
+   ],
+   "aliases_ko": [
+    "하악골",
+    "턱뼈"
+   ],
+   "group": "face",
+   "desc_ko": "얼굴뼈 중 유일하게 움직이는 뼈로, 관자뼈와 턱관절을 이뤄 씹고 말하게 해요."
   },
   {
    "fma": "FMA7486",
    "name_en": "manubrium",
-   "name_ko": null,
+   "name_ko": "복장뼈자루",
    "kind": "bone",
    "nodes": [
     "FJ3290"
-   ]
+   ],
+   "aliases_ko": [
+    "흉골병",
+    "복장뼈 자루"
+   ],
+   "group": "sternum",
+   "desc_ko": "복장뼈 맨 위 부분으로, 빗장뼈와 첫째 갈비연골이 붙어요."
   },
   {
    "fma": "FMA23942",
    "name_en": "middle phalanx of left ring finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 반지손가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3291"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 반지손가락 중절골",
+    "왼쪽 약지 중간마디뼈",
+    "왼쪽 넷째손가락 중간마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "반지손가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA24457",
    "name_en": "middle phalanx of right ring finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 반지손가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3292"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 반지손가락 중절골",
+    "오른쪽 약지 중간마디뼈",
+    "오른쪽 넷째손가락 중간마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "반지손가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA32643",
    "name_en": "middle phalanx of left second toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 둘째발가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3293"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 둘째발가락 중절골"
+   ],
+   "group": "toe",
+   "desc_ko": "둘째발가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA32645",
    "name_en": "middle phalanx of left third toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 셋째발가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3294"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 셋째발가락 중절골"
+   ],
+   "group": "toe",
+   "desc_ko": "셋째발가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA32647",
    "name_en": "middle phalanx of left fourth toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 넷째발가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3295"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 넷째발가락 중절골"
+   ],
+   "group": "toe",
+   "desc_ko": "넷째발가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA23938",
    "name_en": "middle phalanx of left index finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 집게손가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3296"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 집게손가락 중절골",
+    "왼쪽 검지 중간마디뼈",
+    "왼쪽 둘째손가락 중간마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "집게손가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA23944",
    "name_en": "middle phalanx of left little finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 새끼손가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3297"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 새끼손가락 중절골",
+    "왼쪽 소지 중간마디뼈",
+    "왼쪽 다섯째손가락 중간마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "새끼손가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA230988",
    "name_en": "middle phalanx of left little toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 새끼발가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3298"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 새끼발가락 중절골",
+    "왼쪽 다섯째발가락 중간마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "새끼발가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA23940",
    "name_en": "middle phalanx of left middle finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 가운데손가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3299"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 가운데손가락 중절골",
+    "왼쪽 중지 중간마디뼈",
+    "왼쪽 셋째손가락 중간마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "가운데손가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA32642",
    "name_en": "middle phalanx of right second toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 둘째발가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3300"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 둘째발가락 중절골"
+   ],
+   "group": "toe",
+   "desc_ko": "둘째발가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA32644",
    "name_en": "middle phalanx of right third toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 셋째발가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3301"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 셋째발가락 중절골"
+   ],
+   "group": "toe",
+   "desc_ko": "셋째발가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA32646",
    "name_en": "middle phalanx of right fourth toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 넷째발가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3302"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 넷째발가락 중절골"
+   ],
+   "group": "toe",
+   "desc_ko": "넷째발가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA24455",
    "name_en": "middle phalanx of right index finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 집게손가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3303"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 집게손가락 중절골",
+    "오른쪽 검지 중간마디뼈",
+    "오른쪽 둘째손가락 중간마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "집게손가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA24458",
    "name_en": "middle phalanx of right little finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 새끼손가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3304"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 새끼손가락 중절골",
+    "오른쪽 소지 중간마디뼈",
+    "오른쪽 다섯째손가락 중간마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "새끼손가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA230986",
    "name_en": "middle phalanx of right little toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 새끼발가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3305"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 새끼발가락 중절골",
+    "오른쪽 다섯째발가락 중간마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "새끼발가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA24456",
    "name_en": "middle phalanx of right middle finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 가운데손가락 중간마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3306"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 가운데손가락 중절골",
+    "오른쪽 중지 중간마디뼈",
+    "오른쪽 셋째손가락 중간마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "가운데손가락의 가운데 마디 뼈예요."
   },
   {
    "fma": "FMA24501",
    "name_en": "navicular bone of left foot",
-   "name_ko": null,
+   "name_ko": "왼쪽 발배뼈",
    "kind": "bone",
    "nodes": [
     "FJ3307"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 족주상골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "발 안쪽에서 목말뼈와 세 쐐기뼈 사이에 있는 배 모양 발목뼈예요."
   },
   {
    "fma": "FMA24500",
    "name_en": "navicular bone of right foot",
-   "name_ko": null,
+   "name_ko": "오른쪽 발배뼈",
    "kind": "bone",
    "nodes": [
     "FJ3308"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 족주상골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "발 안쪽에서 목말뼈와 세 쐐기뼈 사이에 있는 배 모양 발목뼈예요."
   },
   {
    "fma": "FMA43253",
    "name_en": "proximal phalanx of right big toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 엄지발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3310"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 엄지발가락 기절골",
+    "오른쪽 첫째발가락 첫마디뼈",
+    "오른쪽 무지 첫마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "엄지발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요. 엄지는 마디가 둘뿐이라 중간마디뼈가 없어요."
   },
   {
    "fma": "FMA32637",
    "name_en": "proximal phalanx of left third toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 셋째발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3311"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 셋째발가락 기절골"
+   ],
+   "group": "toe",
+   "desc_ko": "셋째발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA32639",
    "name_en": "proximal phalanx of left fourth toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 넷째발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3312"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 넷째발가락 기절골"
+   ],
+   "group": "toe",
+   "desc_ko": "넷째발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA71915",
    "name_en": "proximal phalanx of left index finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 집게손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3313"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 집게손가락 기절골",
+    "왼쪽 검지 첫마디뼈",
+    "왼쪽 둘째손가락 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "집게손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA66791",
    "name_en": "proximal phalanx of left little finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 새끼손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3314"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 새끼손가락 기절골",
+    "왼쪽 소지 첫마디뼈",
+    "왼쪽 다섯째손가락 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "새끼손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA32641",
    "name_en": "proximal phalanx of left little toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 새끼발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3315"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 새끼발가락 기절골",
+    "왼쪽 다섯째발가락 첫마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "새끼발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA71908",
    "name_en": "proximal phalanx of left middle finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 가운데손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3316"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 가운데손가락 기절골",
+    "왼쪽 중지 첫마디뼈",
+    "왼쪽 셋째손가락 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "가운데손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA71916",
    "name_en": "proximal phalanx of left ring finger",
-   "name_ko": null,
+   "name_ko": "왼쪽 반지손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3317"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 반지손가락 기절골",
+    "왼쪽 약지 첫마디뼈",
+    "왼쪽 넷째손가락 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "반지손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA65470",
    "name_en": "proximal phalanx of left thumb",
-   "name_ko": null,
+   "name_ko": "왼쪽 엄지손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3318"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 엄지손가락 기절골",
+    "왼쪽 엄지 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "엄지손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요. 엄지는 마디가 둘뿐이라 중간마디뼈가 없어요."
   },
   {
    "fma": "FMA32634",
    "name_en": "proximal phalanx of right second toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 둘째발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3319"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 둘째발가락 기절골"
+   ],
+   "group": "toe",
+   "desc_ko": "둘째발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA32636",
    "name_en": "proximal phalanx of right third toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 셋째발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3320"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 셋째발가락 기절골"
+   ],
+   "group": "toe",
+   "desc_ko": "셋째발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA32638",
    "name_en": "proximal phalanx of right fourth toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 넷째발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3321"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 넷째발가락 기절골"
+   ],
+   "group": "toe",
+   "desc_ko": "넷째발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA24451",
    "name_en": "proximal phalanx of right index finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 집게손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3322"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 집게손가락 기절골",
+    "오른쪽 검지 첫마디뼈",
+    "오른쪽 둘째손가락 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "집게손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA24454",
    "name_en": "proximal phalanx of right little finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 새끼손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3323"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 새끼손가락 기절골",
+    "오른쪽 소지 첫마디뼈",
+    "오른쪽 다섯째손가락 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "새끼손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA32640",
    "name_en": "proximal phalanx of right little toe",
-   "name_ko": null,
+   "name_ko": "오른쪽 새끼발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3324"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 새끼발가락 기절골",
+    "오른쪽 다섯째발가락 첫마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "새끼발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA24452",
    "name_en": "proximal phalanx of right middle finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 가운데손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3325"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 가운데손가락 기절골",
+    "오른쪽 중지 첫마디뼈",
+    "오른쪽 셋째손가락 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "가운데손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA24453",
    "name_en": "proximal phalanx of right ring finger",
-   "name_ko": null,
+   "name_ko": "오른쪽 반지손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3326"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 반지손가락 기절골",
+    "오른쪽 약지 첫마디뼈",
+    "오른쪽 넷째손가락 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "반지손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA24450",
    "name_en": "proximal phalanx of right thumb",
-   "name_ko": null,
+   "name_ko": "오른쪽 엄지손가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3327"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 엄지손가락 기절골",
+    "오른쪽 엄지 첫마디뼈"
+   ],
+   "group": "finger",
+   "desc_ko": "엄지손가락의 몸쪽 첫 마디 뼈로, 손허리뼈와 관절을 이뤄요. 엄지는 마디가 둘뿐이라 중간마디뼈가 없어요."
   },
   {
    "fma": "FMA32635",
    "name_en": "proximal phalanx of left second toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 둘째발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3328"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 둘째발가락 기절골"
+   ],
+   "group": "toe",
+   "desc_ko": "둘째발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA43254",
    "name_en": "proximal phalanx of left big toe",
-   "name_ko": null,
+   "name_ko": "왼쪽 엄지발가락 첫마디뼈",
    "kind": "bone",
    "nodes": [
     "FJ3329"
-   ]
+   ],
+   "aliases_ko": [
+    "왼쪽 엄지발가락 기절골",
+    "왼쪽 첫째발가락 첫마디뼈",
+    "왼쪽 무지 첫마디뼈"
+   ],
+   "group": "toe",
+   "desc_ko": "엄지발가락의 몸쪽 첫 마디 뼈로, 발허리뼈와 관절을 이뤄요. 엄지는 마디가 둘뿐이라 중간마디뼈가 없어요."
   },
   {
    "fma": "FMA8445",
    "name_en": "right tenth rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 열째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3330"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 10번 갈비뼈",
+    "오른쪽 제10늑골",
+    "오른쪽 10번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "갈비연골이 위 갈비연골에 이어져 복장뼈에 간접으로 붙는 거짓갈비뼈예요."
   },
   {
    "fma": "FMA8531",
    "name_en": "right eleventh rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 열한째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3331"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 11번 갈비뼈",
+    "오른쪽 제11늑골",
+    "오른쪽 11번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "앞끝이 복장뼈에 닿지 않고 배벽 속에서 끝나는 뜬갈비뼈예요."
   },
   {
    "fma": "FMA8533",
    "name_en": "right twelfth rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 열두째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3332"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 12번 갈비뼈",
+    "오른쪽 제12늑골",
+    "오른쪽 12번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "앞끝이 복장뼈에 닿지 않고 배벽 속에서 끝나는 뜬갈비뼈예요."
   },
   {
    "fma": "FMA7875",
    "name_en": "right first costal cartilage",
-   "name_ko": null,
+   "name_ko": "오른쪽 첫째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3333"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 1번 갈비연골",
+    "오른쪽 제1늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "첫째 갈비뼈를 복장뼈자루에 잇는 갈비연골이에요."
   },
   {
    "fma": "FMA7857",
    "name_en": "right first rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 첫째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3334"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 1번 갈비뼈",
+    "오른쪽 제1늑골",
+    "오른쪽 1번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "가장 짧고 넓적한 첫째 갈비뼈로, 복장뼈자루에 붙고 위로 빗장밑 혈관·팔신경얼기가 지나가요."
   },
   {
    "fma": "FMA7886",
    "name_en": "right second costal cartilage",
-   "name_ko": null,
+   "name_ko": "오른쪽 둘째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3335"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 2번 갈비연골",
+    "오른쪽 제2늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "둘째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA7882",
    "name_en": "right second rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 둘째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3336"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 2번 갈비뼈",
+    "오른쪽 제2늑골",
+    "오른쪽 2번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA7913",
    "name_en": "right third costal cartilage",
-   "name_ko": null,
+   "name_ko": "오른쪽 셋째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3337"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 3번 갈비연골",
+    "오른쪽 제3늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "셋째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA7909",
    "name_en": "right third rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 셋째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3338"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 3번 갈비뼈",
+    "오른쪽 제3늑골",
+    "오른쪽 3번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA7976",
    "name_en": "right fourth costal cartilage",
-   "name_ko": null,
+   "name_ko": "오른쪽 넷째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3339"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 4번 갈비연골",
+    "오른쪽 제4늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "넷째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA7957",
    "name_en": "right fourth rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 넷째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3340"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 4번 갈비뼈",
+    "오른쪽 제4늑골",
+    "오른쪽 4번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8070",
    "name_en": "right fifth costal cartilage",
-   "name_ko": null,
+   "name_ko": "오른쪽 다섯째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3341"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 5번 갈비연골",
+    "오른쪽 제5늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "다섯째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA8066",
    "name_en": "right fifth rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 다섯째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3342"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 5번 갈비뼈",
+    "오른쪽 제5늑골",
+    "오른쪽 5번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8194",
    "name_en": "right sixth costal cartilage",
-   "name_ko": null,
+   "name_ko": "오른쪽 여섯째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3343"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 6번 갈비연골",
+    "오른쪽 제6늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "여섯째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA8175",
    "name_en": "right sixth rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 여섯째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3344"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 6번 갈비뼈",
+    "오른쪽 제6늑골",
+    "오른쪽 6번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8248",
    "name_en": "right seventh costal cartilage",
-   "name_ko": null,
+   "name_ko": "오른쪽 일곱째갈비연골",
    "kind": "default",
    "nodes": [
     "FJ3345"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 7번 갈비연골",
+    "오른쪽 제7늑연골"
+   ],
+   "group": "cartilage",
+   "desc_ko": "일곱째 갈비뼈 앞끝을 복장뼈에 잇는 연골로, 숨쉴 때 가슴우리가 휘게 해 줘요."
   },
   {
    "fma": "FMA8229",
    "name_en": "right seventh rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 일곱째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3346"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 7번 갈비뼈",
+    "오른쪽 제7늑골",
+    "오른쪽 7번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "자기 갈비연골로 복장뼈에 바로 붙는 참갈비뼈예요."
   },
   {
    "fma": "FMA8283",
    "name_en": "right eighth rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 여덟째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3347"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 8번 갈비뼈",
+    "오른쪽 제8늑골",
+    "오른쪽 8번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "갈비연골이 위 갈비연골에 이어져 복장뼈에 간접으로 붙는 거짓갈비뼈예요."
   },
   {
    "fma": "FMA8364",
    "name_en": "right ninth rib",
-   "name_ko": null,
+   "name_ko": "오른쪽 아홉째갈비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3348"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 9번 갈비뼈",
+    "오른쪽 제9늑골",
+    "오른쪽 9번 늑골"
+   ],
+   "group": "rib",
+   "desc_ko": "갈비연골이 위 갈비연골에 이어져 복장뼈에 간접으로 붙는 거짓갈비뼈예요."
   },
   {
    "fma": "FMA23464",
    "name_en": "right radius",
-   "name_ko": null,
+   "name_ko": "오른쪽 노뼈",
    "kind": "bone",
    "nodes": [
     "FJ3349"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 요골"
+   ],
+   "group": "arm",
+   "desc_ko": "아래팔의 엄지 쪽 뼈로, 자뼈 둘레를 돌아 손바닥을 뒤집게 해요(엎침·뒤침)."
   },
   {
    "fma": "FMA24464",
    "name_en": "right first metacarpal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 첫째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3350"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제1중수골",
+    "오른쪽 1번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 엄지손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24507",
    "name_en": "right first metatarsal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 첫째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3351"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제1중족골",
+    "오른쪽 1번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 엄지발가락 첫마디뼈를 잇는 뼈예요. 머리가 체중을 많이 받아요."
   },
   {
    "fma": "FMA24466",
    "name_en": "right second metacarpal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 둘째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3352"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제2중수골",
+    "오른쪽 2번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 집게손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24509",
    "name_en": "right second metatarsal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 둘째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3353"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제2중족골",
+    "오른쪽 2번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 둘째발가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24468",
    "name_en": "right third metacarpal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 셋째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3354"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제3중수골",
+    "오른쪽 3번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 가운데손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24511",
    "name_en": "right third metatarsal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 셋째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3355"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제3중족골",
+    "오른쪽 3번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 셋째발가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24470",
    "name_en": "right fourth metacarpal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 넷째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3356"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제4중수골",
+    "오른쪽 4번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 반지손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24513",
    "name_en": "right fourth metatarsal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 넷째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3357"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제4중족골",
+    "오른쪽 4번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 넷째발가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24472",
    "name_en": "right fifth metacarpal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 다섯째손허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3358"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제5중수골",
+    "오른쪽 5번 손허리뼈"
+   ],
+   "group": "metacarpal",
+   "desc_ko": "손바닥 속에서 손목뼈와 새끼손가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24515",
    "name_en": "right fifth metatarsal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 다섯째발허리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3359"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 제5중족골",
+    "오른쪽 5번 발허리뼈"
+   ],
+   "group": "metatarsal",
+   "desc_ko": "발등 속에서 발목뼈와 새끼발가락 첫마디뼈를 잇는 뼈예요."
   },
   {
    "fma": "FMA24497",
    "name_en": "right calcaneus",
-   "name_ko": null,
+   "name_ko": "오른쪽 발꿈치뼈",
    "kind": "bone",
    "nodes": [
     "FJ3360"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 종골",
+    "오른쪽 뒤꿈치뼈"
+   ],
+   "group": "tarsal",
+   "desc_ko": "발꿈치를 이루는 가장 큰 발목뼈로, 아킬레스힘줄(발꿈치힘줄)이 붙어요."
   },
   {
    "fma": "FMA24446",
    "name_en": "right capitate",
-   "name_ko": null,
+   "name_ko": "오른쪽 알머리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3361"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 유두골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 중 가장 큰 뼈로, 먼쪽 줄 가운데에서 셋째 손허리뼈를 받쳐요."
   },
   {
    "fma": "FMA13322",
    "name_en": "right clavicle",
-   "name_ko": null,
+   "name_ko": "오른쪽 빗장뼈",
    "kind": "bone",
    "nodes": [
     "FJ3362"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 쇄골"
+   ],
+   "group": "shoulder",
+   "desc_ko": "복장뼈와 어깨뼈를 잇는 S자 뼈로, 팔을 몸통에 이어 주는 유일한 뼈 버팀대예요."
   },
   {
    "fma": "FMA24528",
    "name_en": "right cuboid bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 입방뼈",
    "kind": "bone",
    "nodes": [
     "FJ3364"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 입방골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "발 가쪽에서 발꿈치뼈와 넷째·다섯째 발허리뼈 사이에 있는 발목뼈예요."
   },
   {
    "fma": "FMA24474",
    "name_en": "right femur",
-   "name_ko": null,
+   "name_ko": "오른쪽 넙다리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3365"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 대퇴골",
+    "오른쪽 허벅지뼈"
+   ],
+   "group": "leg",
+   "desc_ko": "몸에서 가장 긴 뼈로, 위로 볼기뼈와 엉덩관절, 아래로 정강뼈와 무릎관절을 이뤄요."
   },
   {
    "fma": "FMA24480",
    "name_en": "right fibula",
-   "name_ko": null,
+   "name_ko": "오른쪽 종아리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3366"
-   ]
+   ],
+   "aliases_ko": [],
+   "group": "leg",
+   "desc_ko": "종아리 가쪽의 가는 뼈로, 체중은 거의 받지 않고 근육이 붙고 발목 가쪽을 받쳐요."
   },
   {
    "fma": "FMA24448",
    "name_en": "right hamate",
-   "name_ko": null,
+   "name_ko": "오른쪽 갈고리뼈",
    "kind": "bone",
    "nodes": [
     "FJ3367"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 유구골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 먼쪽 줄의 새끼 쪽 뼈로, 손바닥 쪽 갈고리가 손목굴의 새끼 쪽 벽을 이뤄요."
   },
   {
    "fma": "FMA23130",
    "name_en": "right humerus",
-   "name_ko": null,
+   "name_ko": "오른쪽 위팔뼈",
    "kind": "bone",
    "nodes": [
     "FJ3368"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 상완골"
+   ],
+   "group": "arm",
+   "desc_ko": "어깨에서 팔꿈치까지 이어지는 위팔의 긴뼈예요."
   },
   {
    "fma": "FMA24523",
    "name_en": "right intermediate cuneiform bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 중간쐐기뼈",
    "kind": "bone",
    "nodes": [
     "FJ3370"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 중간설상골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "세 쐐기뼈 중 가운데로, 둘째 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA53645",
    "name_en": "right lacrimal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 눈물뼈",
    "kind": "bone",
    "nodes": [
     "FJ3371"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 누골"
+   ],
+   "group": "face",
+   "desc_ko": "눈확 안쪽 벽의 작은 뼈로, 눈물이 코로 내려가는 길을 이뤄요."
   },
   {
    "fma": "FMA24525",
    "name_en": "right lateral cuneiform bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 가쪽쐐기뼈",
    "kind": "bone",
    "nodes": [
     "FJ3373"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 외측설상골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "세 쐐기뼈 중 가장 가쪽으로, 셋째 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA24437",
    "name_en": "right lunate",
-   "name_ko": null,
+   "name_ko": "오른쪽 반달뼈",
    "kind": "bone",
    "nodes": [
     "FJ3374"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 월상골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 몸쪽 줄 가운데의 반달 모양 뼈로, 노뼈와 손목관절을 이뤄요."
   },
   {
    "fma": "FMA53649",
    "name_en": "right maxilla",
-   "name_ko": null,
+   "name_ko": "오른쪽 위턱뼈",
    "kind": "bone",
    "nodes": [
     "FJ3375"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 상악골"
+   ],
+   "group": "face",
+   "desc_ko": "위쪽 치아가 박히고 입천장 앞쪽과 눈확 바닥을 이루는 뼈예요."
   },
   {
    "fma": "FMA24521",
    "name_en": "right medial cuneiform bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 안쪽쐐기뼈",
    "kind": "bone",
    "nodes": [
     "FJ3377"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 내측설상골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "발배뼈 앞 세 쐐기뼈 중 가장 안쪽으로, 첫째 발허리뼈와 관절을 이뤄요."
   },
   {
    "fma": "FMA53647",
    "name_en": "right nasal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 코뼈",
    "kind": "bone",
    "nodes": [
     "FJ3378"
-   ]
+   ],
+   "aliases_ko": [],
+   "group": "face",
+   "desc_ko": "콧등 위쪽을 이루는 작은 뼈로, 좌우 한 쌍이 가운데서 만나요."
   },
   {
    "fma": "FMA53655",
    "name_en": "right palatine bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 입천장뼈",
    "kind": "bone",
    "nodes": [
     "FJ3379"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 구개골"
+   ],
+   "group": "face",
+   "desc_ko": "입천장 뒤쪽과 코안 바닥 뒤쪽을 이루는 뼈예요."
   },
   {
    "fma": "FMA52788",
    "name_en": "right parietal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 마루뼈",
    "kind": "bone",
    "nodes": [
     "FJ3380"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 두정골"
+   ],
+   "group": "cranium",
+   "desc_ko": "머리 꼭대기와 옆을 덮는 뼈로, 좌우 한 쌍이 시상봉합에서 만나요."
   },
   {
    "fma": "FMA24486",
    "name_en": "right patella",
-   "name_ko": null,
+   "name_ko": "오른쪽 무릎뼈",
    "kind": "bone",
    "nodes": [
     "FJ3381"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 슬개골"
+   ],
+   "group": "leg",
+   "desc_ko": "넙다리네갈래근 힘줄 안에 생긴 종자뼈로, 무릎을 펴는 힘을 지렛대처럼 키워요."
   },
   {
    "fma": "FMA24441",
    "name_en": "right pisiform",
-   "name_ko": null,
+   "name_ko": "오른쪽 콩알뼈",
    "kind": "bone",
    "nodes": [
     "FJ3382"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 두상골"
+   ],
+   "group": "carpal",
+   "desc_ko": "세모뼈 앞에 얹힌 작은 종자뼈로, 손목 새끼 쪽에서 만져져요."
   },
   {
    "fma": "FMA24435",
    "name_en": "right scaphoid",
-   "name_ko": null,
+   "name_ko": "오른쪽 손배뼈",
    "kind": "bone",
    "nodes": [
     "FJ3383"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 주상골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 몸쪽 줄의 엄지 쪽 뼈로, 넘어질 때 잘 부러지는 손목뼈예요."
   },
   {
    "fma": "FMA13395",
    "name_en": "right scapula",
-   "name_ko": null,
+   "name_ko": "오른쪽 어깨뼈",
    "kind": "bone",
    "nodes": [
     "FJ3384"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑골"
+   ],
+   "group": "shoulder",
+   "desc_ko": "등 위쪽의 넓은 세모 뼈로, 위팔뼈와 어깨관절을 이루고 많은 어깨 근육이 붙어요."
   },
   {
    "fma": "FMA24482",
    "name_en": "right talus",
-   "name_ko": null,
+   "name_ko": "오른쪽 목말뼈",
    "kind": "bone",
    "nodes": [
     "FJ3385"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 거골"
+   ],
+   "group": "tarsal",
+   "desc_ko": "정강뼈·종아리뼈 아래에 끼어 발목관절을 이루고 체중을 발로 나눠 주는 뼈예요."
   },
   {
    "fma": "FMA52738",
    "name_en": "right temporal bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 관자뼈",
    "kind": "bone",
    "nodes": [
     "FJ3386"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 측두골"
+   ],
+   "group": "cranium",
+   "desc_ko": "머리 옆 아래를 이루고 귀의 구조를 담으며 아래턱뼈와 턱관절을 만들어요."
   },
   {
    "fma": "FMA24477",
    "name_en": "right tibia",
-   "name_ko": null,
+   "name_ko": "오른쪽 정강뼈",
    "kind": "bone",
    "nodes": [
     "FJ3387"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 경골"
+   ],
+   "group": "leg",
+   "desc_ko": "종아리 안쪽의 굵은 뼈로, 몸무게를 넙다리뼈에서 발목으로 전해요."
   },
   {
    "fma": "FMA24443",
    "name_en": "right trapezium",
-   "name_ko": null,
+   "name_ko": "오른쪽 큰마름뼈",
    "kind": "bone",
    "nodes": [
     "FJ3388"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 대능형골"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 먼쪽 줄의 엄지 쪽 뼈로, 첫째 손허리뼈와 안장관절을 이뤄 엄지를 맞서게 해요."
   },
   {
    "fma": "FMA24439",
    "name_en": "right triquetral",
-   "name_ko": null,
+   "name_ko": "오른쪽 세모뼈",
    "kind": "bone",
    "nodes": [
     "FJ3390"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 삼각골",
+    "오른쪽 삼각뼈"
+   ],
+   "group": "carpal",
+   "desc_ko": "손목뼈 몸쪽 줄의 새끼 쪽 뼈로, 앞에 콩알뼈가 얹혀요."
   },
   {
    "fma": "FMA23467",
    "name_en": "right ulna",
-   "name_ko": null,
+   "name_ko": "오른쪽 자뼈",
    "kind": "bone",
    "nodes": [
     "FJ3391"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 척골"
+   ],
+   "group": "arm",
+   "desc_ko": "아래팔의 새끼손가락 쪽 뼈로, 위팔뼈와 팔꿈치관절의 경첩을 이뤄요."
   },
   {
    "fma": "FMA52892",
    "name_en": "right zygomatic bone",
-   "name_ko": null,
+   "name_ko": "오른쪽 광대뼈",
    "kind": "bone",
    "nodes": [
     "FJ3392"
-   ]
+   ],
+   "aliases_ko": [
+    "오른쪽 협골"
+   ],
+   "group": "face",
+   "desc_ko": "뺨의 튀어나온 부분과 눈확 가쪽 벽을 이루는 뼈예요."
   },
   {
    "fma": "FMA16202",
    "name_en": "sacrum",
-   "name_ko": null,
+   "name_ko": "엉치뼈",
    "kind": "default",
    "nodes": [
     "FJ3393"
-   ]
+   ],
+   "aliases_ko": [
+    "천골"
+   ],
+   "group": "sacrum",
+   "desc_ko": "다섯 개의 엉치척추뼈가 하나로 붙은 뼈로, 척주의 무게를 양쪽 볼기뼈로 넘겨요."
   },
   {
    "fma": "FMA52736",
    "name_en": "sphenoid bone",
-   "name_ko": null,
+   "name_ko": "나비뼈",
    "kind": "bone",
    "nodes": [
     "FJ3394"
-   ]
+   ],
+   "aliases_ko": [
+    "접형골"
+   ],
+   "group": "cranium",
+   "desc_ko": "머리뼈 바닥 가운데에 나비 모양으로 끼어 여러 머리뼈를 잇고 뇌하수체를 받쳐요."
   }
  ]
 }
