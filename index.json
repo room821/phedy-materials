@@ -6,7 +6,7 @@
     {
       "id": "heart-3d",
       "kind": "model3d",
-      "ref": "1.2.0",
+      "ref": "1.3.0",
       "title_ko": "심장(방·판막·관상혈관·큰 혈관)",
       "title_en": "Heart (chambers, valves, coronary vessels, great vessels)",
       "subject_ko": [
@@ -77,12 +77,12 @@
       ],
       "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
       "license": "CC BY 4.0",
-      "notes_ko": "묶음(group): valve 판막, room 방(벽 포함), vessel 큰 혈관, cartery 관상동맥, cvein 심장정맥, papillary 유두근. 판막은 안쪽이라 ghost('group:room') 뒤에 보인다. 박동·판막 여닫힘·피 흐름은 보기 부품의 v.heartCycle() 하나로: 도식의 시간 t 로 cyc.set(t). 시점(phases)을 도식과 맞추려면 v.heartCycle({ phases: { atrialEnd, ivcStart, ejectStart, ejectEnd, ivrEnd } }) (모두 0~1)."
+      "notes_ko": "묶음(group): valve 판막, room 방(벽 포함), vessel 큰 혈관, cartery 관상동맥, cvein 심장정맥, papillary 유두근. 판막은 안쪽이라 ghost('group:room') 뒤에 보인다. 박동·판막 여닫힘·피 흐름은 보기 부품의 v.heartCycle() 하나로: 도식의 시간 t 로 cyc.set(t). 시점(phases)을 도식과 맞추려면 v.heartCycle({ phases: { atrialEnd, ivcStart, ejectStart, ejectEnd, ivrEnd } }) (모두 0~1). 재생은 보기 부품의 clock 에 slow: cyc.slowSpots(0.25) 를 주면 등용적 두 구간만 서서히 느려진다."
     },
     {
       "id": "skeleton-3d",
       "kind": "model3d",
-      "ref": "1.2.0",
+      "ref": "1.3.0",
       "title_ko": "뼈대(전신 뼈·갈비연골·척추사이원반)",
       "title_en": "Skeleton (whole body)",
       "subject_ko": [
@@ -151,7 +151,7 @@
     {
       "id": "digestive-3d",
       "kind": "model3d",
-      "ref": "1.2.0",
+      "ref": "1.3.0",
       "title_ko": "소화계통(식도·위·장·간·이자·쓸개)",
       "title_en": "Digestive system",
       "subject_ko": [
@@ -216,7 +216,7 @@
     {
       "id": "respiratory-3d",
       "kind": "model3d",
-      "ref": "1.2.0",
+      "ref": "1.3.0",
       "title_ko": "호흡계통(기관·기관지 가지·폐혈관·가로막)",
       "title_en": "Respiratory tree (trachea, bronchi, pulmonary vessels)",
       "subject_ko": [
@@ -263,7 +263,7 @@
     {
       "id": "brain-3d",
       "kind": "model3d",
-      "ref": "1.2.0",
+      "ref": "1.3.0",
       "title_ko": "뇌(이랑·뇌실·뇌줄기·소뇌)",
       "title_en": "Brain (gyri, ventricles, brainstem, cerebellum)",
       "subject_ko": [
@@ -321,7 +321,7 @@
     {
       "id": "urinary-3d",
       "kind": "model3d",
-      "ref": "1.2.0",
+      "ref": "1.3.0",
       "title_ko": "비뇨계통(콩팥·요관·방광·요도)",
       "title_en": "Urinary system",
       "subject_ko": [
@@ -360,7 +360,7 @@
     {
       "id": "eye-3d",
       "kind": "model3d",
-      "ref": "1.2.0",
+      "ref": "1.3.0",
       "title_ko": "눈(안구·눈물기관·바깥눈근육)",
       "title_en": "Eye (eyeball, lacrimal apparatus, extraocular muscles)",
       "subject_ko": [
@@ -414,7 +414,7 @@
     {
       "id": "model-viewer",
       "kind": "part",
-      "ref": "1.2.0",
+      "ref": "1.3.0",
       "title_ko": "3D 모형 보기 부품",
       "title_en": "3D model viewer part",
       "keywords": [
@@ -423,10 +423,32 @@
         "viewer"
       ],
       "files": {
-        "module": "parts/model-viewer/v4/viewer.js"
+        "module": "parts/model-viewer/v5/viewer.js"
       },
-      "usage": "import { mount } from '<module>'; const v = await mount(element, { model: '<model>', meta: '<meta>', onPick: (p) => { /* p.key, p.name_ko, p.name_en, p.group, p.label_ko */ } }); // 모양 다루기: v.ghost('group:room', 0.15); v.highlight('승모판', { color }); v.focus('승모판'); v.label(['승모판','대동맥판']); v.isolate('group:valve'); v.hide(q); v.show(q); v.reset(); // 움직이기: v.pulse(q, 0.88, { about: [부위들] }) 수축·이완(1 이면 원래); const f = v.flow(['좌심방','승모판','좌심실'], { color, speed }) 부위를 지나는 흐름 점, f.setSpeed(0)·f.setVisible(false)·f.setProgress(u); v.onFrame((dt, now) => {}) 매 장면; v.anchor(q, [0.5,1,0.5]) 부위 상자 안의 점. // 심장 모형 전용: const cyc = v.heartCycle(); cyc.set(t) // t = 도식이 쓰는 한 주기 0~1, 방·실 수축 + 판막 열림(초록)·닫힘(빨강) + 열린 판막으로만 피 흐름; cyc.state() → { phase, avOpen, slOpen }; cyc.play(800) 저절로; cyc.stop(). // q = 부위 이름(한국어·영어) | 'group:<묶음>' | 배열 | (part)=>bool. v.credit 를 화면 아래에",
-      "notes_ko": "3D 도 도식과 같은 시간으로 움직여야 한다. 모형을 띄워 강조만 하면 재료를 그대로 띄운 것에 그친다. 도식이 시간 t(한 주기 0~1)로 움직이면 그 t 를 3D 에 그대로 넘긴다(심장은 cyc.set(t), 다른 모형은 v.pulse·v.flow 를 t 로). 흐름(피·공기·음식·소변·빛)은 v.flow 로 부위를 잇는 길에 점을 흘리고, 닫힌 곳에선 f.setSpeed(0) 로 멈춘다. 수축·확장은 v.pulse, 붙은 부위는 about 로 한 점 중심. 안쪽 부위는 겉을 ghost 로 비치게 해야 보인다(heartCycle 은 알아서 비침). 도식에서 고른 부위는 3D 에서 highlight·focus·label. model·meta 는 JS 모듈 주소라 fetch 없이 import 로 받고 three.js 도 jsDelivr npm 에서 받아 Claude 게시형 아티팩트·대화창 그림·페디 학생 화면에서 열린다. 화면 요소는 높이를 정해 줘야 한다(예: 420px). 만드는 쪽에서 3D 를 못 봤으면 그렇다고 적는다.",
+      "usage": "import { mount, clock } from '<module>'; const v = await mount(element, { model: '<model>', meta: '<meta>', onPick: (p) => { /* p.key, p.name_ko, p.name_en, p.group, p.label_ko */ } }); // 모양 다루기: v.ghost('group:room', 0.15); v.highlight('승모판', { color }); v.focus('승모판'); v.label(['승모판','대동맥판']); v.isolate('group:valve'); v.hide(q); v.show(q); v.reset(); // 움직이기: v.pulse(q, 0.88, { about: [부위들] }) 수축·이완(1 이면 원래); const f = v.flow(['좌심방','승모판','좌심실'], { color, speed }) 부위를 지나는 흐름 점, f.setSpeed(0)·f.setVisible(false)·f.setProgress(u); v.onFrame((dt, now) => {}) 매 장면; v.anchor(q, [0.5,1,0.5]) 부위 상자 안의 점. // 심장 모형 전용: const cyc = v.heartCycle(); cyc.set(t) // t = 도식이 쓰는 한 주기 0~1, 방·실 수축 + 판막 열림(초록)·닫힘(빨강) + 열린 판막으로만 피 흐름; cyc.state() → { phase, avOpen, slOpen }; cyc.slowSpots(0.25) → 판막 넷이 다 닫힌 두 구간. // 재생: const clk = clock({ periodMs: 4000, slow: cyc.slowSpots(0.25), onTime: (t) => { drawDiagram(t); cyc.set(t); } }); clk.toggle() 재생·멈춤, clk.seek(x) 막대로 옮기기, clk.onTime((t) => slider.value = t*1000). 느린 구간 앞뒤로 속도가 서서히 바뀐다. 흐름 점도 t 로만 움직여 멈추면 멈추고 느린 구간에선 같이 느려진다. // q = 부위 이름(한국어·영어) | 'group:<묶음>' | 배열 | (part)=>bool. v.credit 를 화면 아래에",
+      "notes_ko": "3D 도 도식과 같은 시간으로 움직여야 한다. 모형을 띄워 강조만 하면 재료를 그대로 띄운 것에 그친다. 도식이 시간 t(한 주기 0~1)로 움직이면 그 t 를 3D 에 그대로 넘긴다(심장은 cyc.set(t), 다른 모형은 v.pulse·v.flow 를 t 로). 흐름(피·공기·음식·소변·빛)은 v.flow 로 부위를 잇는 길에 점을 흘리고, 닫힌 곳에선 f.setSpeed(0) 로 멈춘다. 수축·확장은 v.pulse, 붙은 부위는 about 로 한 점 중심. 안쪽 부위는 겉을 ghost 로 비치게 해야 보인다(heartCycle 은 알아서 비침). 도식에서 고른 부위는 3D 에서 highlight·focus·label. model·meta 는 JS 모듈 주소라 fetch 없이 import 로 받고 three.js 도 jsDelivr npm 에서 받아 Claude 게시형 아티팩트·대화창 그림·페디 학생 화면에서 열린다. 화면 요소는 높이를 정해 줘야 한다(예: 420px). 재생은 clock 하나로 돌리고 도식과 3D 를 그 onTime 에서 같이 부른다(requestAnimationFrame 을 따로 짜지 않는다). 막히는 순간을 느리게 보여 줄 땐 clock 의 slow 로 주고 속도를 툭 바꾸지 않는다(심장은 cyc.slowSpots()). 다 만든 뒤 재생해서 움직임을 본다: 한 주기를 이어 찍어(또는 녹화해) 갑자기 서거나 빨라지는 곳, 도식과 3D 가 어긋나는 곳, 너무 빨라 못 보는 순간이 없는지. 만드는 쪽에서 3D·움직임을 못 봤으면 그렇다고 적는다.",
+      "license": "PolyForm Noncommercial 1.0.0 (상업 사용은 주식회사 룸821 허락)"
+    },
+    {
+      "id": "playback-clock",
+      "kind": "part",
+      "ref": "1.3.0",
+      "title_ko": "재생 시계 부품",
+      "title_en": "Playback clock part",
+      "keywords": [
+        "재생",
+        "시간 막대",
+        "느리게",
+        "속도",
+        "playback",
+        "clock",
+        "slow motion"
+      ],
+      "files": {
+        "module": "parts/playback/v1/clock.js"
+      },
+      "usage": "import { clock } from '<module>'; const clk = clock({ periodMs: 4000, slow: [{ from: 0.13, to: 0.19, rate: 0.25 }], onTime: (t) => setTime(t) }); clk.toggle(); clk.seek(t); clk.onTime(fn); clk.setPeriod(ms); clk.rateAt(t); clk.t; clk.playing. ramp(기본 0.04)으로 느린 구간 앞뒤 속도가 서서히 바뀐다. loop: false 면 한 번만.",
+      "notes_ko": "3D 없이도 쓴다(three.js 필요 없음). 시간으로 움직이는 도식이면 재생·시간 막대를 이 시계 하나로 돌린다. 막히는 순간만 느리게 보여 줄 때 속도를 툭 바꾸면 끊겨 보인다 — slow 로 주면 서서히 바뀐다. 보기 부품(model-viewer v5)에서도 같은 clock 을 내보낸다.",
       "license": "PolyForm Noncommercial 1.0.0 (상업 사용은 주식회사 룸821 허락)"
     }
   ]
