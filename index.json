@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": 1,
   "cdn_base": "https://cdn.jsdelivr.net/npm/phedy-materials",
   "note": "재료 목록 정본. 항목을 더하면 연결(MCP)이 배포 없이 찾는다. 파일 주소 = cdn_base@ref/path. 12-04부터 npm 판(모형은 .glb.js 모듈): Claude 게시형 아티팩트가 jsDelivr npm 스크립트만 열어서. 옛 gh 판은 @v1·@v2 태그에 그대로 있다. 12-04 오후: 기관별 움직임은 부품 코드가 아니라 모형마다 쓰는 법(guide.md → notes_ko)에 둔다.",
   "materials": [
@@ -4676,11 +4676,9 @@
       "files": {
         "model": "models/sarcomere/v1/sarcomere-relaxed.glb.js",
         "meta": "models/sarcomere/v1/meta.js",
-        "models": [
-          "models/sarcomere/v1/sarcomere-contracted.glb.js",
-          "models/sarcomere/v1/sarcomere-relaxed.glb.js"
-        ],
-        "guide": "models/sarcomere/v1/guide.md"
+        "guide": "models/sarcomere/v1/guide.md",
+        "model_contracted": "models/sarcomere/v1/sarcomere-contracted.glb.js",
+        "model_relaxed": "models/sarcomere/v1/sarcomere-relaxed.glb.js"
       },
       "use_with": "model-viewer",
       "parts_ko": [
