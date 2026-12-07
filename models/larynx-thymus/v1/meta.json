@@ -1,0 +1,796 @@
+{
+ "id": "hub-larynx-thymus-3d",
+ "version": 1,
+ "title_ko": "후두(연골 7, Visible Human 실측)·후두 근육·인대(BodyParts3D)·후두 속공간 점막·성대주름·안뜰주름·탄력원뿔·네모막(만든 근사)·가슴샘(Visible Human 실측), 몸 좌표에 맞춤",
+ "file": "hub-larynx-thymus.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "후두 연골: HuBMAP 기준 장기(VH 남성 후두)를 BodyParts3D 방패·반지·모뿔연골에 고른 배율·ICP(닮음)로 맞춤, 모양은 실측 그대로. 후두 근육·인대·쐐기연골: BodyParts3D 메시를 맞춘 연골 쪽으로 부드럽게 옮김(목뿔뼈·기관은 고정). 후두 속공간 점막(후두안뜰·후두실·성문아래공간)·성대주름·안뜰주름·탄력원뿔·네모막(made: true): 원본 둘 다에 없어 room821 이 Gray 954 이마 단면 비율의 단면 윤곽을 성대인대를 따라 앞뒤로 쌓아 만든 근사. 이 속공간에 들어간 BodyParts3D 근육·인대 꼭짓점은 밖으로 밀어냄. 가슴샘: HuBMAP VH 남성 가슴샘(성인, 지방으로 바뀌어 작음)을 hub-lungs 와 같은 가슴 변환으로 놓고 큰혈관과 덜 겹치게 몇 mm 옮김",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library (Visible Human male larynx·thymus), CC BY 4.0 / BodyParts3D 4.0 (DBCLS), CC BY 4.0 / 몸 좌표 맞춤·주름 근사 room821",
+ "fit": {
+  "larynx_fit": {
+   "abs_scale": 0.758,
+   "thyroid cartilage_mm": [
+    1.6,
+    1.9
+   ],
+   "cricoid cartilage_mm": [
+    1.5,
+    1.1
+   ],
+   "left arytenoid cartilage_mm": [
+    2.5,
+    1.1
+   ],
+   "right arytenoid cartilage_mm": [
+    2.5,
+    1.1
+   ]
+  },
+  "soft_warp_mm": {
+   "mean": 0.77,
+   "p95": 2.77
+  },
+  "lumen": {
+   "vocal_fold_z_mm": [
+    101.8,
+    113.1
+   ],
+   "vestibular_above_vocal_mm": 3.4,
+   "soft_vertices_moved_out_of_lumen": {
+    "왼쪽 가쪽반지모뿔근": 744,
+    "오른쪽 가쪽반지모뿔근": 721,
+    "왼쪽 방패모뿔근": 2759,
+    "오른쪽 방패모뿔근": 1507,
+    "왼쪽 성대근": 85,
+    "오른쪽 성대근": 1,
+    "가로모뿔근": 497,
+    "왼쪽 빗모뿔근": 539,
+    "오른쪽 빗모뿔근": 673,
+    "왼쪽 모뿔후두덮개근": 312,
+    "오른쪽 모뿔후두덮개근": 105,
+    "왼쪽 성대인대": 220,
+    "오른쪽 성대인대": 35,
+    "반지방패인대": 120,
+    "목뿔후두덮개인대": 49,
+    "방패후두덮개인대": 274
+   }
+  },
+  "thymus_fit": {
+   "transform": "hub-lungs 가슴 변환(배율 0.974) + 평행이동 [0.0, -4.0, 6.0] mm",
+   "max_penetration_mm(lobe order)": {
+    "manubrium": [
+     0.9,
+     0.0
+    ],
+    "arch of aorta": [
+     3.0,
+     0.0
+    ],
+    "left brachiocephalic vein": [
+     0.0,
+     5.2
+    ],
+    "volume_cm3": [
+     2.4,
+     3.8
+    ]
+   },
+   "lobe_order": [
+    "왼쪽 가슴샘엽",
+    "오른쪽 가슴샘엽"
+   ]
+  }
+ },
+ "parts": [
+  {
+   "name_ko": "방패연골",
+   "name_en": "thyroid cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_thyroid_cartilage"
+   ],
+   "aliases_ko": [
+    "갑상연골",
+    "후두융기",
+    "방패"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "반지연골",
+   "name_en": "cricoid cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_cricoid_cartilage"
+   ],
+   "aliases_ko": [
+    "윤상연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "후두덮개연골",
+   "name_en": "epiglottic cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_epiglottic_cartilage"
+   ],
+   "aliases_ko": [
+    "후두개연골",
+    "후두덮개",
+    "후두개"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 모뿔연골",
+   "name_en": "left arytenoid cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_arytenoid_cartilage_L"
+   ],
+   "aliases_ko": [
+    "모뿔연골",
+    "피열연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 모뿔연골",
+   "name_en": "right arytenoid cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_arytenoid_cartilage_R"
+   ],
+   "aliases_ko": [
+    "모뿔연골",
+    "피열연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 잔뿔연골",
+   "name_en": "left corniculate cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_corniculate_cartilage_L"
+   ],
+   "aliases_ko": [
+    "잔뿔연골",
+    "소각연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 잔뿔연골",
+   "name_en": "right corniculate cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_corniculate_cartilage_R"
+   ],
+   "aliases_ko": [
+    "잔뿔연골",
+    "소각연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 쐐기연골",
+   "name_en": "left cuneiform cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "BP_cuneiform_cartilage_L"
+   ],
+   "aliases_ko": [
+    "쐐기연골",
+    "설상연골"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 쐐기연골",
+   "name_en": "right cuneiform cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "BP_cuneiform_cartilage_R"
+   ],
+   "aliases_ko": [
+    "쐐기연골",
+    "설상연골"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 반지방패근",
+   "name_en": "left cricothyroid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_cricothyroid_L"
+   ],
+   "aliases_ko": [
+    "반지방패근",
+    "윤상갑상근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 반지방패근",
+   "name_en": "right cricothyroid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_cricothyroid_R"
+   ],
+   "aliases_ko": [
+    "반지방패근",
+    "윤상갑상근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 뒤반지모뿔근",
+   "name_en": "left posterior cricoarytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_post_cricoarytenoid_L"
+   ],
+   "aliases_ko": [
+    "뒤반지모뿔근",
+    "후윤상피열근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 뒤반지모뿔근",
+   "name_en": "right posterior cricoarytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_post_cricoarytenoid_R"
+   ],
+   "aliases_ko": [
+    "뒤반지모뿔근",
+    "후윤상피열근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 가쪽반지모뿔근",
+   "name_en": "left lateral cricoarytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_lat_cricoarytenoid_L"
+   ],
+   "aliases_ko": [
+    "가쪽반지모뿔근",
+    "외측윤상피열근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 가쪽반지모뿔근",
+   "name_en": "right lateral cricoarytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_lat_cricoarytenoid_R"
+   ],
+   "aliases_ko": [
+    "가쪽반지모뿔근",
+    "외측윤상피열근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 방패모뿔근",
+   "name_en": "left thyroarytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_thyroarytenoid_L"
+   ],
+   "aliases_ko": [
+    "방패모뿔근",
+    "갑상피열근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 방패모뿔근",
+   "name_en": "right thyroarytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_thyroarytenoid_R"
+   ],
+   "aliases_ko": [
+    "방패모뿔근",
+    "갑상피열근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 성대근",
+   "name_en": "left vocalis muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_vocalis_L"
+   ],
+   "aliases_ko": [
+    "성대근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 성대근",
+   "name_en": "right vocalis muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_vocalis_R"
+   ],
+   "aliases_ko": [
+    "성대근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "가로모뿔근",
+   "name_en": "transverse arytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_transverse_arytenoid"
+   ],
+   "aliases_ko": [
+    "횡피열근",
+    "모뿔근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 빗모뿔근",
+   "name_en": "left oblique arytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_oblique_arytenoid_L"
+   ],
+   "aliases_ko": [
+    "빗모뿔근",
+    "사피열근",
+    "모뿔근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 빗모뿔근",
+   "name_en": "right oblique arytenoid muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_oblique_arytenoid_R"
+   ],
+   "aliases_ko": [
+    "빗모뿔근",
+    "사피열근",
+    "모뿔근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 모뿔후두덮개근",
+   "name_en": "left aryepiglottic muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_aryepiglottic_L"
+   ],
+   "aliases_ko": [
+    "모뿔후두덮개근",
+    "피열후두개근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 모뿔후두덮개근",
+   "name_en": "right aryepiglottic muscle",
+   "group": "muscle",
+   "nodes": [
+    "BP_aryepiglottic_R"
+   ],
+   "aliases_ko": [
+    "모뿔후두덮개근",
+    "피열후두개근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 성대인대",
+   "name_en": "left vocal ligament",
+   "group": "ligament",
+   "nodes": [
+    "BP_vocal_ligament_L"
+   ],
+   "aliases_ko": [
+    "성대인대"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 성대인대",
+   "name_en": "right vocal ligament",
+   "group": "ligament",
+   "nodes": [
+    "BP_vocal_ligament_R"
+   ],
+   "aliases_ko": [
+    "성대인대"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "반지방패인대",
+   "name_en": "median cricothyroid ligament",
+   "group": "ligament",
+   "nodes": [
+    "BP_median_cricothyroid_ligament"
+   ],
+   "aliases_ko": [
+    "정중반지방패인대",
+    "윤상갑상인대",
+    "반지방패막"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 방패목뿔막",
+   "name_en": "left thyrohyoid membrane (ligament sheet)",
+   "group": "ligament",
+   "nodes": [
+    "BP_thyrohyoid_membrane_L"
+   ],
+   "aliases_ko": [
+    "방패목뿔막",
+    "갑상설골막"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 방패목뿔막",
+   "name_en": "right thyrohyoid membrane (ligament sheet)",
+   "group": "ligament",
+   "nodes": [
+    "BP_thyrohyoid_membrane_R"
+   ],
+   "aliases_ko": [
+    "방패목뿔막",
+    "갑상설골막"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "정중방패목뿔인대",
+   "name_en": "median thyrohyoid ligament",
+   "group": "ligament",
+   "nodes": [
+    "BP_median_thyrohyoid_ligament"
+   ],
+   "aliases_ko": [
+    "방패목뿔인대",
+    "정중갑상설골인대"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "왼쪽 가쪽방패목뿔인대",
+   "name_en": "left lateral thyrohyoid ligament",
+   "group": "ligament",
+   "nodes": [
+    "BP_lat_thyrohyoid_ligament_L"
+   ],
+   "aliases_ko": [
+    "가쪽방패목뿔인대",
+    "외측갑상설골인대"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "오른쪽 가쪽방패목뿔인대",
+   "name_en": "right lateral thyrohyoid ligament",
+   "group": "ligament",
+   "nodes": [
+    "BP_lat_thyrohyoid_ligament_R"
+   ],
+   "aliases_ko": [
+    "가쪽방패목뿔인대",
+    "외측갑상설골인대"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "목뿔후두덮개인대",
+   "name_en": "hyoepiglottic ligament",
+   "group": "ligament",
+   "nodes": [
+    "BP_hyoepiglottic_ligament"
+   ],
+   "aliases_ko": [
+    "설골후두개인대"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "방패후두덮개인대",
+   "name_en": "thyroepiglottic ligament",
+   "group": "ligament",
+   "nodes": [
+    "BP_thyroepiglottic_ligament"
+   ],
+   "aliases_ko": [
+    "갑상후두개인대"
+   ],
+   "made": false,
+   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
+  },
+  {
+   "name_ko": "후두안뜰 점막",
+   "name_en": "laryngeal vestibule mucosa (supraglottic)",
+   "group": "mucosa",
+   "nodes": [
+    "mucosa_vestibule"
+   ],
+   "aliases_ko": [
+    "후두안뜰",
+    "후두 점막",
+    "성문위"
+   ],
+   "made": true,
+   "note": "만든 근사: 후두 속공간(공기)의 둘레 점막(두께 0.6 mm). 이마면 단면 윤곽(Gray 954 비율: 후두안뜰 -> 안뜰주름 -> 후두실과 위로 솟은 후두실주머니 -> 성대주름 날카로운 모서리 -> 탄력원뿔 밑면 -> 반지연골 속)을 성대인대 길이를 따라 앞뒤로 쌓아 만듦"
+  },
+  {
+   "name_ko": "왼쪽 후두실",
+   "name_en": "left laryngeal sinus and saccule mucosa",
+   "group": "mucosa",
+   "nodes": [
+    "mucosa_ventricle_L"
+   ],
+   "aliases_ko": [
+    "후두실",
+    "후두실주머니",
+    "후두 점막",
+    "모르가니방"
+   ],
+   "made": true,
+   "note": "만든 근사: 후두 속공간(공기)의 둘레 점막(두께 0.6 mm). 이마면 단면 윤곽(Gray 954 비율: 후두안뜰 -> 안뜰주름 -> 후두실과 위로 솟은 후두실주머니 -> 성대주름 날카로운 모서리 -> 탄력원뿔 밑면 -> 반지연골 속)을 성대인대 길이를 따라 앞뒤로 쌓아 만듦"
+  },
+  {
+   "name_ko": "오른쪽 후두실",
+   "name_en": "right laryngeal sinus and saccule mucosa",
+   "group": "mucosa",
+   "nodes": [
+    "mucosa_ventricle_R"
+   ],
+   "aliases_ko": [
+    "후두실",
+    "후두실주머니",
+    "후두 점막",
+    "모르가니방"
+   ],
+   "made": true,
+   "note": "만든 근사: 후두 속공간(공기)의 둘레 점막(두께 0.6 mm). 이마면 단면 윤곽(Gray 954 비율: 후두안뜰 -> 안뜰주름 -> 후두실과 위로 솟은 후두실주머니 -> 성대주름 날카로운 모서리 -> 탄력원뿔 밑면 -> 반지연골 속)을 성대인대 길이를 따라 앞뒤로 쌓아 만듦"
+  },
+  {
+   "name_ko": "성문아래공간 점막",
+   "name_en": "infraglottic cavity mucosa (subglottic)",
+   "group": "mucosa",
+   "nodes": [
+    "mucosa_infraglottic"
+   ],
+   "aliases_ko": [
+    "성문아래공간",
+    "성문하",
+    "후두 점막"
+   ],
+   "made": true,
+   "note": "만든 근사: 후두 속공간(공기)의 둘레 점막(두께 0.6 mm). 이마면 단면 윤곽(Gray 954 비율: 후두안뜰 -> 안뜰주름 -> 후두실과 위로 솟은 후두실주머니 -> 성대주름 날카로운 모서리 -> 탄력원뿔 밑면 -> 반지연골 속)을 성대인대 길이를 따라 앞뒤로 쌓아 만듦"
+  },
+  {
+   "name_ko": "왼쪽 성대주름",
+   "name_en": "left vocal fold (mucosa)",
+   "group": "fold",
+   "nodes": [
+    "vocal_fold_L"
+   ],
+   "aliases_ko": [
+    "성대주름",
+    "성대",
+    "참성대"
+   ],
+   "made": true,
+   "note": "만든 근사: 앞뒤로 긴 날카로운 자유모서리(삼각 단면), 성대인대가 그 모서리 속. 위면은 후두실 바닥, 가쪽 아래는 비워 방패모뿔근·성대근(BodyParts3D)이 붙는 자리"
+  },
+  {
+   "name_ko": "오른쪽 성대주름",
+   "name_en": "right vocal fold (mucosa)",
+   "group": "fold",
+   "nodes": [
+    "vocal_fold_R"
+   ],
+   "aliases_ko": [
+    "성대주름",
+    "성대",
+    "참성대"
+   ],
+   "made": true,
+   "note": "만든 근사: 앞뒤로 긴 날카로운 자유모서리(삼각 단면), 성대인대가 그 모서리 속. 위면은 후두실 바닥, 가쪽 아래는 비워 방패모뿔근·성대근(BodyParts3D)이 붙는 자리"
+  },
+  {
+   "name_ko": "왼쪽 안뜰주름",
+   "name_en": "left vestibular fold (mucosa)",
+   "group": "fold",
+   "nodes": [
+    "vestibular_fold_L"
+   ],
+   "aliases_ko": [
+    "안뜰주름",
+    "거짓성대",
+    "가성대",
+    "실주름",
+    "전정주름"
+   ],
+   "made": true,
+   "note": "만든 근사: 성대주름 모서리보다 3.4 mm 위·1.4 mm 가쪽의 두툼하고 둥근 주름. 가쪽에 후두실주머니가 위로 솟음, 속에 네모막"
+  },
+  {
+   "name_ko": "오른쪽 안뜰주름",
+   "name_en": "right vestibular fold (mucosa)",
+   "group": "fold",
+   "nodes": [
+    "vestibular_fold_R"
+   ],
+   "aliases_ko": [
+    "안뜰주름",
+    "거짓성대",
+    "가성대",
+    "실주름",
+    "전정주름"
+   ],
+   "made": true,
+   "note": "만든 근사: 성대주름 모서리보다 3.4 mm 위·1.4 mm 가쪽의 두툼하고 둥근 주름. 가쪽에 후두실주머니가 위로 솟음, 속에 네모막"
+  },
+  {
+   "name_ko": "왼쪽 탄력원뿔",
+   "name_en": "left conus elasticus (cricovocal membrane, elastic ligament)",
+   "group": "ligament",
+   "nodes": [
+    "conus_elasticus_L"
+   ],
+   "aliases_ko": [
+    "탄력원뿔",
+    "반지성대막",
+    "윤상성대막"
+   ],
+   "made": true,
+   "note": "만든 근사: 반지연골 위 테두리 안쪽에서 성대인대로 올라가는 얇은 막(0.3 mm), 성대주름 아래면 바로 밖"
+  },
+  {
+   "name_ko": "오른쪽 탄력원뿔",
+   "name_en": "right conus elasticus (cricovocal membrane, elastic ligament)",
+   "group": "ligament",
+   "nodes": [
+    "conus_elasticus_R"
+   ],
+   "aliases_ko": [
+    "탄력원뿔",
+    "반지성대막",
+    "윤상성대막"
+   ],
+   "made": true,
+   "note": "만든 근사: 반지연골 위 테두리 안쪽에서 성대인대로 올라가는 얇은 막(0.3 mm), 성대주름 아래면 바로 밖"
+  },
+  {
+   "name_ko": "왼쪽 네모막",
+   "name_en": "left quadrangular membrane (ligament sheet)",
+   "group": "ligament",
+   "nodes": [
+    "quadrangular_membrane_L"
+   ],
+   "aliases_ko": [
+    "네모막",
+    "사각막"
+   ],
+   "made": true,
+   "note": "만든 근사: 안뜰주름 속 아래 끝(안뜰인대)에서 후두안뜰 벽을 따라 후두 입구까지 올라가는 얇은 막(0.3 mm)"
+  },
+  {
+   "name_ko": "오른쪽 네모막",
+   "name_en": "right quadrangular membrane (ligament sheet)",
+   "group": "ligament",
+   "nodes": [
+    "quadrangular_membrane_R"
+   ],
+   "aliases_ko": [
+    "네모막",
+    "사각막"
+   ],
+   "made": true,
+   "note": "만든 근사: 안뜰주름 속 아래 끝(안뜰인대)에서 후두안뜰 벽을 따라 후두 입구까지 올라가는 얇은 막(0.3 mm)"
+  },
+  {
+   "name_ko": "왼쪽 가슴샘엽",
+   "name_en": "left lobe of thymus",
+   "group": "thymus",
+   "nodes": [
+    "VH_M_thymus_lobe_R"
+   ],
+   "aliases_ko": [
+    "가슴샘엽",
+    "가슴샘",
+    "흉선"
+   ],
+   "made": false,
+   "note": "원본 노드 이름(VH_M_thymus_lobe_R)과 좌우가 반대: 원본 좌표에서 이 엽이 환자 왼쪽에 있어 자리대로 이름 붙임"
+  },
+  {
+   "name_ko": "오른쪽 가슴샘엽",
+   "name_en": "right lobe of thymus",
+   "group": "thymus",
+   "nodes": [
+    "VH_M_thymus_lobe_L"
+   ],
+   "aliases_ko": [
+    "가슴샘엽",
+    "가슴샘",
+    "흉선"
+   ],
+   "made": false,
+   "note": "원본 노드 이름(VH_M_thymus_lobe_L)과 좌우가 반대: 원본 좌표에서 이 엽이 환자 오른쪽에 있어 자리대로 이름 붙임"
+  }
+ ]
+}

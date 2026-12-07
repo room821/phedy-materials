@@ -31,6 +31,13 @@ export function tissueOf(o) {
   if (has(/cortex of kidney|renal cortex|renal column|kcortex/) || (has(/\bcolumn\b/) && renal)) return 'kcortex';
   if (has(/medulla\b/) && renal && !has(/oblongata|adrenal|suprarenal/)) return 'medulla';
   if (has(/calyx|renal pelvis|ureter/)) return 'mucosa';
+  // 말이집·슈반세포: 흰빛. 세포핵·핵소체·니슬소체: 헤마톡실린 보라(척추 속질핵 pulposus 는 제외)
+  if (has(/myelin|schwann/) && !has(/schwann cell nucle|nucleus of schwann/)) return 'white';
+  if (has(/\bnucle(us|i|olus)\b|nissl|chromatin/) && !has(/pulposus|nucleus of solitary|nuclei of/) && !/brain|nucle/.test(g)) return 'nucleus';
+  // 림프관·암죽관: 교과서 관례대로 옅은 연두(림프절·림프소절은 장기로)
+  if (has(/lacteal|lymphatic|lymph vessel|lymph capillar|thoracic duct|cisterna chyli/) && !has(/node|follicle|nodule|endolymph|perilymph/)) return 'lymph';
+  // 담관·담세관: 교과서 관례대로 초록빛 노랑
+  if (has(/\bbile\b|biliary|hering/)) return 'bile';
   if (has(/tendon|aponeuros|intersection|ligament|fascia/)) return 'tendon';
   if (has(/enamel/)) return 'enamel';
   if (has(/dentin|cementum/)) return 'dentin';
@@ -52,13 +59,13 @@ export function tissueOf(o) {
 const ATLAS = { muscle: 0xb5463c, tendon: 0xece3cf, bone: 0xe8dfc8, cartilage: 0xcfe0e6, artery: 0xc8322b, vein: 0x3b5aa8, nerve: 0xf0d050,
   valve: 0xf1e6cf, brain: 0xc9a99c, lung: 0xe9a5a0, organ: 0xb9786a, enamel: 0xf6f3ea, dentin: 0xeadbb2, pulp: 0xc9474f, mucosa: 0xe39a9c,
   kcortex: 0xb8604c, medulla: 0x8e3434, papilla: 0xd9a48c, capsule: 0xe9e0d2, fat: 0xf0d58a, spongy: 0xcf9a78,
-  white: 0xf3ece2, grey: 0xb39184, csf: 0x7fb6d9, clear: 0xdcecf2, sclera: 0xf4f1ea, uvea: 0x6b4a3a, retina: 0xe0956e };
+  white: 0xf3ece2, grey: 0xb39184, csf: 0x7fb6d9, clear: 0xdcecf2, sclera: 0xf4f1ea, uvea: 0x6b4a3a, retina: 0xe0956e, lymph: 0xc9dc8a, bile: 0x9cbf3a, nucleus: 0x5b4a8a };
 // 투명 매질(각막·수정체·유리체·방수): 겉보기 모두에서 비치게
 const CLEAR_OPACITY = 0.28;
 const REAL = { muscle: 0x8e2a24, tendon: 0xeee6d2, bone: 0xe3d7bc, cartilage: 0xd5e2e4, artery: 0xa3221d, vein: 0x4b3f6e, nerve: 0xf2e2b0,
   valve: 0xf0e2c8, brain: 0xd9b7a9, lung: 0xd88d8a, organ: 0x8a3d2f, enamel: 0xf4efe2, dentin: 0xe6d3a3, pulp: 0xb33a40, mucosa: 0xd9817f,
   kcortex: 0x9a4a38, medulla: 0x6e2226, papilla: 0xc98e78, capsule: 0xe6dccb, fat: 0xe8c66e, spongy: 0xb47a62,
-  white: 0xeee3d3, grey: 0xa88676, csf: 0x9cc4dc, clear: 0xe6f0f4, sclera: 0xf0ebe0, uvea: 0x4e3226, retina: 0xc9744f };
+  white: 0xeee3d3, grey: 0xa88676, csf: 0x9cc4dc, clear: 0xe6f0f4, sclera: 0xf0ebe0, uvea: 0x4e3226, retina: 0xc9744f, lymph: 0xe2e0b0, bile: 0x8aa83e, nucleus: 0x4f3f78 };
 
 // 부위 모양에서 결 방향: 긴 축, 그리고 한쪽 끝이 좁으면(부채꼴) 그 끝(닿는 곳)으로 모이는 방향
 function fiberInfo(geo, cone = false) {
@@ -94,7 +101,12 @@ const GLSL_NOISE = `
 float hsh(vec3 p){ p = fract(p*0.3183099+.1); p *= 17.0; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
 float vnoise(vec3 x){ vec3 i = floor(x), f = fract(x); f = f*f*(3.0-2.0*f);
   return mix(mix(mix(hsh(i+vec3(0,0,0)),hsh(i+vec3(1,0,0)),f.x),mix(hsh(i+vec3(0,1,0)),hsh(i+vec3(1,1,0)),f.x),f.y),
-             mix(mix(hsh(i+vec3(0,0,1)),hsh(i+vec3(1,0,1)),f.x),mix(hsh(i+vec3(0,1,1)),hsh(i+vec3(1,1,1)),f.x),f.y),f.z); }`;
+             mix(mix(hsh(i+vec3(0,0,1)),hsh(i+vec3(1,0,1)),f.x),mix(hsh(i+vec3(0,1,1)),hsh(i+vec3(1,1,1)),f.x),f.y),f.z); }
+vec2 worley(vec3 x){ vec3 i = floor(x), f = fract(x); float d1 = 9.0, d2 = 9.0;
+  for (int a=-1;a<=1;a++) for (int b=-1;b<=1;b++) for (int c=-1;c<=1;c++) { vec3 g = vec3(a,b,c);
+    vec3 o = vec3(hsh(i+g), hsh(i+g+17.3), hsh(i+g+41.7)); float d = length(g + o - f);
+    if (d < d1) { d2 = d1; d1 = d; } else if (d < d2) d2 = d; }
+  return vec2(d1, d2); }`;
 
 // 모형이 결을 알려 주면(glTF extras: fiber_apex [x,y,z] 부위 좌표, 있으면 fiber_axis) 그것을 쓰고, 없으면 모양에서 짐작한다
 function givenFiber(ud, geo) {
@@ -103,7 +115,7 @@ function givenFiber(ud, geo) {
   let axis;
   if (Array.isArray(ud.fiber_axis)) axis = new THREE.Vector3(...ud.fiber_axis).normalize();
   else { geo.computeBoundingBox(); const c = geo.boundingBox.getCenter(new THREE.Vector3()); axis = apex.clone().sub(c).normalize(); }
-  return { axis, apex, fan: 1 };
+  return { axis, apex, fan: ud.fiber_fan === 0 ? 0 : 1 };   // fiber_fan: 0 이면 나란한 결(창자 근육층 등), 없으면 한 점으로 모이는 결(피라미드)
 }
 
 function realMaterial(tissue, geo, ud) {
@@ -112,7 +124,7 @@ function realMaterial(tissue, geo, ud) {
     nerve: [0.45, 0.4, 0.15], enamel: [0.18, 0.2, 0.6], dentin: [0.6, 0.0, 0.0], pulp: [0.5, 0.3, 0.2], mucosa: [0.45, 0.35, 0.25], organ: [0.5, 0.25, 0.2],
     brain: [0.55, 0.25, 0.15], lung: [0.6, 0.2, 0.1], valve: [0.4, 0.4, 0.2], kcortex: [0.6, 0.2, 0.15], medulla: [0.55, 0.2, 0.15], papilla: [0.5, 0.2, 0.2],
     capsule: [0.3, 0.5, 0.5], fat: [0.45, 0.3, 0.3], white: [0.5, 0.3, 0.2], grey: [0.55, 0.25, 0.15], csf: [0.15, 0.1, 0.8],
-    clear: [0.05, 0.0, 1.0], sclera: [0.4, 0.3, 0.5], uvea: [0.6, 0.3, 0.1], retina: [0.5, 0.3, 0.3] }[tissue] || [0.5, 0.2, 0.1];
+    clear: [0.05, 0.0, 1.0], sclera: [0.4, 0.3, 0.5], uvea: [0.6, 0.3, 0.1], retina: [0.5, 0.3, 0.3], lymph: [0.35, 0.3, 0.45], bile: [0.4, 0.3, 0.4], nucleus: [0.5, 0.2, 0.2] }[tissue] || [0.5, 0.2, 0.1];
   const m = new THREE.MeshPhysicalMaterial({ color: col, roughness: P[0], sheen: P[1], sheenColor: new THREE.Color(tissue === 'muscle' ? 0xffb0a0 : 0xffffff), sheenRoughness: 0.5,
     clearcoat: P[2], clearcoatRoughness: 0.35, side: THREE.DoubleSide });
   const fib = ['muscle', 'tendon', 'nerve', 'medulla'].includes(tissue) ? (givenFiber(ud, geo) || fiberInfo(geo, tissue === 'medulla')) : null;   // 피라미드: 유두(좁은 끝)로 모이는 곧은세관 줄무늬
@@ -162,10 +174,14 @@ vec3 fiberDir(){ vec3 a = normalize(uAxis); if (uFan > 0.5) { vec3 d = vObj - uA
     if (uCut > 0.5) diffuseColor.rgb *= 0.9 + 0.18 * vnoise(p * 2.2); }
   else if (uMode == 3) { float g = vnoise(p * 0.15); diffuseColor.rgb *= 0.9 + 0.16 * g;
     if (uCut > 0.5) { float d = vnoise(p * 2.4); diffuseColor.rgb *= 0.92 + 0.08 * g + 0.10 * smoothstep(0.72, 0.9, d); } }
-  else if (uMode == 4) {   // 해면뼈: 뼈잔기둥 사이 골수 구멍(어두운 붉은 점)이 엉긴 그물
-    float n = vnoise(p * 0.9) * 0.65 + vnoise(p * 2.3) * 0.35;
-    float hole = smoothstep(0.52, 0.62, n);
-    diffuseColor.rgb = mix(diffuseColor.rgb * 1.12, diffuseColor.rgb * vec3(0.62, 0.38, 0.34), hole); } }`);
+  else if (uMode == 4) {   // 해면뼈: 크기 고르지 않은 골수 구멍(약 0.5~2 mm)을 가는 뼈잔기둥이 둘러싸고, 기둥이 군데군데 끊겨 구멍끼리 이어진다
+    vec3 q = p * 0.55 + 1.1 * vec3(vnoise(p * 0.22), vnoise(p * 0.22 + 5.0), vnoise(p * 0.22 + 9.0));
+    vec2 w = worley(q); float e = w.y - w.x;
+    float wall = 1.0 - smoothstep(0.04, 0.10 + 0.10 * vnoise(p * 0.9), e);
+    float keep = smoothstep(0.30, 0.45, vnoise(q * 1.7 + 3.0));          // 끊긴 기둥
+    float bone = wall * keep;
+    float marrow = (1.0 - bone) * (0.8 + 0.35 * vnoise(p * 2.6));
+    diffuseColor.rgb = mix(diffuseColor.rgb * vec3(1.22, 1.16, 1.08), diffuseColor.rgb * vec3(0.55, 0.30, 0.27), clamp(marrow, 0.0, 1.0)); } }`);
   };
   m.customProgramCacheKey = () => `phedy-real-${mode}`;
   return m;
@@ -197,6 +213,8 @@ export function applyLook(renderer, scene, meshes, look) {
       transparent: o.userData._schematic.transparent, opacity: o.userData._schematic.opacity });
     else m = realMaterial(t, o.geometry, Object.keys(o.userData).some((k) => k.startsWith('fiber_')) ? o.userData : o.parent && o.parent.userData);
     m.side = THREE.DoubleSide;
+    if (look === 'realistic' && o.userData._schematic.transparent && o.userData._schematic.opacity < 1) {   // 모형이 반투명으로 준 막(시냅스 말단 등)은 사실 보기에서도
+      m.transparent = true; m.opacity = o.userData._schematic.opacity; m.depthWrite = false; }
     if (t === 'clear' && look !== 'schematic') { m.transparent = true; m.opacity = CLEAR_OPACITY; m.depthWrite = false; }
     if (o.material !== o.userData._schematic) o.material.dispose?.();
     o.material = m;

@@ -1,0 +1,963 @@
+{
+ "id": "neuron-3d",
+ "version": 1,
+ "title_ko": "뉴런과 시냅스",
+ "file": "neuron.glb",
+ "units": "m",
+ "axes": "A: X = 축삭 방향(세포체 왼쪽 -> 운동종판 오른쪽), 세포체 가운데가 원점, 근섬유는 축삭 끝 아래(y = -0.078 m)에 X 방향으로 누움. B: 시냅스틈 가운데가 (0.95, -0.02, 0) m, 시냅스앞 말단이 위(+Y), 시냅스뒤 가지돌기가시가 아래. Y 위, +Z 앞(보는 쪽). 몸 좌표 아님(현미경 묶음).",
+ "source": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+ "parts": [
+  {
+   "name_ko": "세포체",
+   "name_en": "Nerve cell body (soma)",
+   "group": "soma",
+   "nodes": [
+    "soma"
+   ],
+   "aliases_ko": [
+    "신경세포체",
+    "핵주위부",
+    "핵周部"
+   ],
+   "made": true,
+   "desc_ko": "핵과 니슬소체가 든 세포의 몸이에요. 척수 앞뿔 운동뉴런은 지름 50 µm 가 넘는 큰 다극뉴런이에요. 가지돌기에서 온 신호가 여기서 모여요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "축삭둔덕",
+   "name_en": "Axon hillock (nerve cell)",
+   "group": "axon",
+   "nodes": [
+    "hillock"
+   ],
+   "aliases_ko": [
+    "축삭기시부",
+    "축삭소구"
+   ],
+   "made": true,
+   "desc_ko": "세포체에서 축삭이 나오는 원뿔 자리예요. 니슬소체가 없어 밝고, 바로 뒤 축삭첫분절에서 활동전위가 시작돼요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "핵",
+   "name_en": "Nucleus of neuron (euchromatic)",
+   "group": "organelle",
+   "nodes": [
+    "nucleus"
+   ],
+   "aliases_ko": [
+    "세포핵",
+    "신경세포 핵"
+   ],
+   "made": true,
+   "desc_ko": "세포체 가운데의 크고 둥근 핵이에요. 염색질이 성겨(진정염색질) 밝게 보여요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "핵소체",
+   "name_en": "Nucleolus",
+   "group": "organelle",
+   "nodes": [
+    "nucleolus"
+   ],
+   "aliases_ko": [
+    "인"
+   ],
+   "made": true,
+   "desc_ko": "핵 안의 진한 알갱이예요. 리보솜 RNA 를 만드는 곳이라 단백질을 많이 만드는 뉴런에서 뚜렷해요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "니슬소체",
+   "name_en": "Nissl bodies (rough endoplasmic reticulum)",
+   "group": "organelle",
+   "nodes": [
+    "nissl"
+   ],
+   "aliases_ko": [
+    "호염기성 소체",
+    "티그로이드",
+    "거친세포질그물"
+   ],
+   "made": true,
+   "desc_ko": "거친세포질그물과 리보솜 덩이예요. 세포체와 가지돌기 밑동에 있고 축삭둔덕과 축삭에는 없어요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "가지돌기",
+   "name_en": "Dendrites (nerve cell)",
+   "group": "dendrite",
+   "nodes": [
+    "dendrite_trunks",
+    "dendrites"
+   ],
+   "aliases_ko": [
+    "수상돌기",
+    "나뭇가지돌기"
+   ],
+   "made": true,
+   "desc_ko": "세포체에서 여러 갈래로 뻗어 다른 뉴런의 신호를 받는 돌기예요. 끝으로 갈수록 가늘어지고 갈라져요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "가지돌기가시",
+   "name_en": "Dendritic spines (nerve cell)",
+   "group": "dendrite",
+   "nodes": [
+    "dendritic_spines"
+   ],
+   "aliases_ko": [
+    "수상돌기가시",
+    "가시"
+   ],
+   "made": true,
+   "desc_ko": "가지돌기 겉의 작은 버섯 모양 돌기예요. 흥분성 시냅스가 주로 여기에 닿아요. 운동뉴런에는 실제로 가시가 적어서 몇 개만 보여 줬어요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "축삭",
+   "name_en": "Axon (nerve fibre)",
+   "group": "axon",
+   "nodes": [
+    "axon"
+   ],
+   "aliases_ko": [
+    "신경돌기",
+    "축삭돌기",
+    "축색"
+   ],
+   "made": true,
+   "desc_ko": "세포체에서 신호를 멀리 보내는 하나뿐인 긴 돌기예요. 세포체 쪽 처음 30 µm 쯤은 말이집이 없는 축삭첫분절이에요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "말이집",
+   "name_en": "Myelin sheath (Schwann cell internodes)",
+   "group": "myelin",
+   "nodes": [
+    "myelin"
+   ],
+   "aliases_ko": [
+    "수초",
+    "미엘린",
+    "미엘린수초",
+    "슈반세포"
+   ],
+   "made": true,
+   "desc_ko": "슈반세포 하나가 축삭 한 마디를 여러 겹 감싼 지방성 막이에요. 전기가 새지 않게 막아 결절에서 결절로 뛰는 도약전도를 만들어요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "말이집 층판(잘라 본 마디)",
+   "name_en": "Myelin lamellae of one Schwann cell internode (unrolled view)",
+   "group": "myelin",
+   "nodes": [
+    "myelin_lamellae"
+   ],
+   "aliases_ko": [
+    "말이집 층",
+    "수초 층판",
+    "겹겹 말린 슈반세포막"
+   ],
+   "made": true,
+   "desc_ko": "가운데 마디 하나를 겹겹 말린 슈반세포막으로 그렸어요. 바깥 바퀴일수록 끝을 짧게 잘라 층이 계단처럼 보여요. 실제는 수십 겹이에요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "슈반세포 핵",
+   "name_en": "Schwann cell nuclei",
+   "group": "myelin",
+   "nodes": [
+    "schwann_nuclei"
+   ],
+   "aliases_ko": [
+    "신경집세포 핵",
+    "슈반 세포핵"
+   ],
+   "made": true,
+   "desc_ko": "말이집 마디마다 바깥쪽에 붙은 슈반세포의 납작한 핵이에요. 말이집 한 마디 = 슈반세포 하나예요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "랑비에결절",
+   "name_en": "Nodes of Ranvier (nerve fibre)",
+   "group": "axon",
+   "nodes": [
+    "nodes_of_ranvier"
+   ],
+   "aliases_ko": [
+    "랑비에 결절",
+    "신경섬유마디"
+   ],
+   "made": true,
+   "desc_ko": "말이집 마디 사이에 축삭이 드러난 좁은 틈이에요. 전압개폐 Na 통로가 몰려 있어 활동전위가 여기서 다시 일어나요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "축삭 끝가지",
+   "name_en": "Axon terminal branches (nerve)",
+   "group": "axon",
+   "nodes": [
+    "terminal_branches"
+   ],
+   "aliases_ko": [
+    "축삭종말가지",
+    "종말가지",
+    "텔로덴드론"
+   ],
+   "made": true,
+   "desc_ko": "근섬유에 닿기 전 말이집이 끝나고 여러 갈래로 갈라진 가는 끝가지예요. 근섬유 겉의 얕은 고랑을 따라 누워요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "축삭종말 단추",
+   "name_en": "Synaptic end bulbs at motor end plate (nerve terminal)",
+   "group": "axon",
+   "nodes": [
+    "terminal_boutons"
+   ],
+   "aliases_ko": [
+    "종말단추",
+    "시냅스단추",
+    "시냅스 끝망울",
+    "종말팽대"
+   ],
+   "made": true,
+   "desc_ko": "끝가지 곳곳의 볼록한 시냅스 끝망울이에요. 아세틸콜린 소포가 들어 있어요(이 배율에선 소포가 안 보임, 오른쪽 확대 그림 참고).",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "골격근섬유",
+   "name_en": "Skeletal muscle fibre (sarcolemma)",
+   "group": "muscle",
+   "nodes": [
+    "muscle_fiber"
+   ],
+   "aliases_ko": [
+    "근섬유",
+    "근육섬유",
+    "근육세포"
+   ],
+   "made": true,
+   "desc_ko": "운동뉴런이 움직이는 골격근세포(근섬유) 한 토막이에요. 실제는 몇 cm 까지 길어요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "운동종판",
+   "name_en": "Motor end plate (junctional folds)",
+   "group": "endplate",
+   "nodes": [
+    "motor_end_plate"
+   ],
+   "aliases_ko": [
+    "접합부 주름",
+    "시냅스뒤 주름",
+    "신경근접합부",
+    "운동끝판",
+    "2차 시냅스틈"
+   ],
+   "made": true,
+   "desc_ko": "신경근접합부에서 근섬유막이 고랑(1차 시냅스틈)을 이루고, 그 바닥이 다시 접합부 주름(2차 시냅스틈)으로 접힌 자리예요. 주름 어깨에 아세틸콜린 수용체가 몰려 있어요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "근육세포 핵",
+   "name_en": "Myonuclei (sarcolemmal and sole-plate nuclei)",
+   "group": "organelle",
+   "nodes": [
+    "myonuclei"
+   ],
+   "aliases_ko": [
+    "근섬유 핵",
+    "근핵"
+   ],
+   "made": true,
+   "desc_ko": "근섬유막 바로 밑의 길쭉한 핵이에요. 운동종판 밑에는 핵이 몇 개 모여 있어요.",
+   "region": "neuron",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "시냅스앞 말단",
+   "name_en": "Presynaptic terminal (axon ending, nerve)",
+   "group": "presynaptic",
+   "nodes": [
+    "presynaptic_terminal"
+   ],
+   "aliases_ko": [
+    "시냅스전 말단",
+    "축삭종말",
+    "시냅스앞 단추",
+    "시냅스앞막"
+   ],
+   "made": true,
+   "desc_ko": "축삭 끝이 부푼 단추예요(오른쪽 확대 그림, 1 µm = 0.25 m). 반투명하게 그려 속의 소포·미토콘드리아가 보여요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "활성대",
+   "name_en": "Active zone (presynaptic dense projections)",
+   "group": "presynaptic",
+   "nodes": [
+    "active_zone"
+   ],
+   "aliases_ko": [
+    "활동대",
+    "시냅스앞 치밀돌기",
+    "방출 자리"
+   ],
+   "made": true,
+   "desc_ko": "시냅스앞막 안쪽의 치밀한 돌기 격자예요. 소포가 그 사이에 붙어(도킹) 있다가 Ca2+ 가 들어오면 막과 합쳐져요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "미토콘드리아",
+   "name_en": "Mitochondria (presynaptic)",
+   "group": "presynaptic",
+   "nodes": [
+    "mitochondria"
+   ],
+   "aliases_ko": [
+    "사립체"
+   ],
+   "made": true,
+   "desc_ko": "말단에 필요한 ATP 를 만드는 세포소기관이에요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "미토콘드리아 능선",
+   "name_en": "Mitochondrial cristae",
+   "group": "presynaptic",
+   "nodes": [
+    "mito_cristae"
+   ],
+   "aliases_ko": [
+    "크리스타",
+    "사립체 능선"
+   ],
+   "made": true,
+   "desc_ko": "미토콘드리아 속막이 접힌 판이에요. 자르기로 보이게 해요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "시냅스소포",
+   "name_en": "Synaptic vesicles",
+   "group": "presynaptic",
+   "nodes": [
+    "synaptic_vesicles"
+   ],
+   "aliases_ko": [
+    "시냅스 소포",
+    "시냅스낭",
+    "신경전달물질 소포"
+   ],
+   "made": true,
+   "desc_ko": "신경전달물질이 든 지름 약 40 nm 의 막 주머니예요. 활성대 가까이에 많이 모여 있어요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "융합하는 시냅스소포",
+   "name_en": "Vesicle fusing with presynaptic membrane (exocytosis)",
+   "group": "presynaptic",
+   "nodes": [
+    "fusing_vesicle"
+   ],
+   "aliases_ko": [
+    "세포밖배출",
+    "세포외유출",
+    "엑소사이토시스"
+   ],
+   "made": true,
+   "desc_ko": "시냅스앞막과 합쳐져 열린 소포예요(세포밖배출). 속의 전달물질이 시냅스틈으로 나가요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "신경전달물질",
+   "name_en": "Neurotransmitter molecules",
+   "group": "cleft",
+   "nodes": [
+    "neurotransmitter"
+   ],
+   "aliases_ko": [
+    "전달물질",
+    "아세틸콜린",
+    "글루탐산"
+   ],
+   "made": true,
+   "desc_ko": "틈으로 퍼져 나가는 전달물질 분자예요. 크기는 보이게 키웠어요(실제 1 nm 안팎).",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "시냅스틈",
+   "name_en": "Synaptic cleft (about 20 nm)",
+   "group": "cleft",
+   "nodes": [
+    "synaptic_cleft"
+   ],
+   "aliases_ko": [
+    "시냅스 간극",
+    "시냅스간격"
+   ],
+   "made": true,
+   "desc_ko": "시냅스앞막과 시냅스뒤막 사이 약 20 nm 의 틈이에요. 반투명 판으로 자리만 표시했어요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "시냅스뒤 가지돌기가시",
+   "name_en": "Postsynaptic dendritic spine head (nerve cell)",
+   "group": "postsynaptic",
+   "nodes": [
+    "postsynaptic_spine"
+   ],
+   "aliases_ko": [
+    "가시 머리",
+    "시냅스후 세포",
+    "시냅스뒤 세포"
+   ],
+   "made": true,
+   "desc_ko": "시냅스를 받는 쪽 뉴런의 가지돌기가시 머리예요. 반투명이라 안쪽의 치밀질이 보여요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "시냅스뒤막",
+   "name_en": "Postsynaptic membrane",
+   "group": "postsynaptic",
+   "nodes": [
+    "postsynaptic_membrane"
+   ],
+   "aliases_ko": [
+    "시냅스후막"
+   ],
+   "made": true,
+   "desc_ko": "틈 맞은편 받는 쪽 세포막이에요. 수용체가 무리 지어 박혀 있어요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "수용체",
+   "name_en": "Postsynaptic receptor clusters (ligand-gated channels)",
+   "group": "postsynaptic",
+   "nodes": [
+    "receptors"
+   ],
+   "aliases_ko": [
+    "리간드개폐통로",
+    "신경전달물질 수용체",
+    "수용체 무리"
+   ],
+   "made": true,
+   "desc_ko": "전달물질이 붙으면 열리는 리간드개폐 이온통로 무리예요. 막에서 틈 쪽으로 조금 튀어나와요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  },
+  {
+   "name_ko": "시냅스뒤치밀질",
+   "name_en": "Postsynaptic density",
+   "group": "postsynaptic",
+   "nodes": [
+    "psd"
+   ],
+   "aliases_ko": [
+    "시냅스후치밀질",
+    "시냅스뒤 치밀부"
+   ],
+   "made": true,
+   "desc_ko": "시냅스뒤막 바로 안쪽의 두꺼운 단백질 판(두께 약 30~50 nm)이에요. 수용체를 붙잡아 무리 짓게 해요.",
+   "region": "synapse",
+   "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+   "license": "CC BY 4.0",
+   "source_note": "조직학·신경해부학 교과서(Ross, Kandel, Gray) 표준 치수로 만든 모형"
+  }
+ ],
+ "scale": "A 와 B 는 배율이 다르다. A: 1 µm = 1 mm (0.001 m). B: 1 nm = 0.25 mm (1 µm = 0.25 m) 로 A 보다 250배 크다. A 굵기는 대략 실제: 세포체 54 x 46 x 40 µm, 핵 지름 19 µm, 축삭 지름 8 µm, 말이집 바깥 지름 14 µm(g 비 약 0.6), 근섬유 지름 50 µm. A 길이는 크게 줄임: 말이집 한 마디 실제 약 1 mm(섬유 지름의 약 100배) -> 90 µm(약 1/11), 랑비에결절 실제 약 1 µm -> 4 µm(보이게 키움), 그래서 마디:결절 길이 비가 실제 약 1000:1 이 아니라 약 22:1. 축삭 전체 실제 길이(척수에서 근육까지 수십 cm~1 m) -> 0.53 mm. 가지돌기는 실제(1 mm 안팎까지 뻗음)보다 짧게 3단만. 종말단추와 근섬유 고랑 사이(1차 시냅스틈) 실제 약 50 nm -> 약 1 µm, 접합부 주름 깊이 실제 약 0.5~1 µm -> 2.8 µm, 간격 2.2 µm 로 키움. B 는 대략 실제: 시냅스틈 20 nm, 소포 지름 40 nm, 말단 지름 약 0.9 µm, 막 두께 7 nm, 시냅스뒤치밀질 두께 약 35 nm, 미토콘드리아 지름 150~170 nm. 수용체·전달물질 분자는 보이게 키움.",
+ "notes": "A(왼쪽): 척수 앞뿔 운동뉴런 하나 - 세포체(핵, 핵소체, 니슬소체), 가지돌기 7줄기(3단 갈래, 가시 몇 개), 축삭둔덕, 축삭, 말이집 5마디(슈반세포 핵, 가운데 마디는 겹겹 말린 층판으로), 랑비에결절 4곳, 축삭 끝가지, 종말단추, 골격근섬유 한 토막과 운동종판(고랑과 접합부 주름). B(오른쪽, 250배 더 크게): 가지돌기가시에 닿는 화학 시냅스 하나 - 시냅스앞 말단(반투명 막), 활성대, 시냅스소포, 융합하는 소포, 미토콘드리아, 시냅스틈, 시냅스뒤막, 수용체, 시냅스뒤치밀질. 길 셋: 활동전위 길, 도약전도 길, 시냅스소포 방출 길.",
+ "paths": {
+  "활동전위 길": [
+   [
+    -0.15128,
+    0.04253,
+    -0.01198
+   ],
+   [
+    -0.14278,
+    0.03938,
+    -0.01303
+   ],
+   [
+    -0.13427,
+    0.03626,
+    -0.01408
+   ],
+   [
+    -0.12653,
+    0.03187,
+    -0.00996
+   ],
+   [
+    -0.11781,
+    0.02937,
+    -0.01028
+   ],
+   [
+    -0.10911,
+    0.02857,
+    -0.00519
+   ],
+   [
+    -0.09862,
+    0.02714,
+    -0.00199
+   ],
+   [
+    -0.08917,
+    0.02524,
+    0.00364
+   ],
+   [
+    -0.07807,
+    0.02584,
+    0.00579
+   ],
+   [
+    -0.0711,
+    0.0209,
+    0.00859
+   ],
+   [
+    -0.06066,
+    0.02164,
+    -0.00077
+   ],
+   [
+    -0.05417,
+    0.01131,
+    0.00719
+   ],
+   [
+    -0.04383,
+    0.01164,
+    0.00689
+   ],
+   [
+    -0.03413,
+    0.01024,
+    0.00512
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.03,
+    0.0,
+    0.0
+   ],
+   [
+    0.075,
+    0.0,
+    0.0
+   ],
+   [
+    0.077,
+    0.0,
+    0.0
+   ],
+   [
+    0.163,
+    0.0,
+    0.0
+   ],
+   [
+    0.171,
+    0.0,
+    0.0
+   ],
+   [
+    0.257,
+    0.0,
+    0.0
+   ],
+   [
+    0.265,
+    0.0,
+    0.0
+   ],
+   [
+    0.351,
+    0.0,
+    0.0
+   ],
+   [
+    0.359,
+    0.0,
+    0.0
+   ],
+   [
+    0.445,
+    0.0,
+    0.0
+   ],
+   [
+    0.453,
+    0.0,
+    0.0
+   ],
+   [
+    0.539,
+    0.0,
+    0.0
+   ],
+   [
+    0.545,
+    0.0,
+    0.0
+   ],
+   [
+    0.55232,
+    -0.00034,
+    0.0
+   ],
+   [
+    0.55927,
+    -0.00196,
+    0.0
+   ],
+   [
+    0.56556,
+    -0.00549,
+    0.0
+   ],
+   [
+    0.57128,
+    -0.01012,
+    0.0
+   ],
+   [
+    0.57652,
+    -0.01517,
+    0.0
+   ],
+   [
+    0.58131,
+    -0.02056,
+    0.0
+   ],
+   [
+    0.58565,
+    -0.0263,
+    0.0
+   ],
+   [
+    0.5896,
+    -0.03235,
+    0.0
+   ],
+   [
+    0.59324,
+    -0.03862,
+    0.0
+   ],
+   [
+    0.59667,
+    -0.045,
+    0.0
+   ],
+   [
+    0.6,
+    -0.0514,
+    0.0
+   ],
+   [
+    0.5985,
+    -0.0524,
+    0.00038
+   ],
+   [
+    0.597,
+    -0.05241,
+    0.00077
+   ],
+   [
+    0.5955,
+    -0.05243,
+    0.00115
+   ],
+   [
+    0.594,
+    -0.05245,
+    0.00154
+   ],
+   [
+    0.5925,
+    -0.05247,
+    0.00192
+   ],
+   [
+    0.591,
+    -0.0525,
+    0.0023
+   ],
+   [
+    0.5895,
+    -0.05254,
+    0.00268
+   ],
+   [
+    0.588,
+    -0.05258,
+    0.00306
+   ],
+   [
+    0.58638,
+    -0.05265,
+    0.00357
+   ],
+   [
+    0.58475,
+    -0.05273,
+    0.00408
+   ],
+   [
+    0.58312,
+    -0.05281,
+    0.00458
+   ],
+   [
+    0.5815,
+    -0.05291,
+    0.00509
+   ],
+   [
+    0.57988,
+    -0.05302,
+    0.00559
+   ],
+   [
+    0.57825,
+    -0.05313,
+    0.00609
+   ],
+   [
+    0.57663,
+    -0.05326,
+    0.00658
+   ],
+   [
+    0.575,
+    -0.0534,
+    0.00707
+   ],
+   [
+    0.57388,
+    -0.05347,
+    0.00732
+   ],
+   [
+    0.57275,
+    -0.05354,
+    0.00757
+   ],
+   [
+    0.57163,
+    -0.05362,
+    0.00781
+   ],
+   [
+    0.5705,
+    -0.0537,
+    0.00805
+   ],
+   [
+    0.56938,
+    -0.05378,
+    0.0083
+   ],
+   [
+    0.56825,
+    -0.05387,
+    0.00854
+   ],
+   [
+    0.56712,
+    -0.05395,
+    0.00878
+   ],
+   [
+    0.566,
+    -0.05404,
+    0.00902
+   ]
+  ],
+  "도약전도 길": [
+   [
+    0.075,
+    0.0,
+    0.0
+   ],
+   [
+    0.167,
+    0.0,
+    0.0
+   ],
+   [
+    0.261,
+    0.0,
+    0.0
+   ],
+   [
+    0.355,
+    0.0,
+    0.0
+   ],
+   [
+    0.449,
+    0.0,
+    0.0
+   ],
+   [
+    0.543,
+    0.0,
+    0.0
+   ],
+   [
+    0.59272,
+    -0.0377,
+    0.0
+   ],
+   [
+    0.6,
+    -0.0514,
+    0.0
+   ]
+  ],
+  "시냅스소포 방출 길": [
+   [
+    0.935,
+    0.0625,
+    0.01
+   ],
+   [
+    0.945,
+    0.03,
+    0.0125
+   ],
+   [
+    0.96,
+    0.0025,
+    0.0175
+   ],
+   [
+    0.97181,
+    -0.00649,
+    0.02738
+   ],
+   [
+    0.97181,
+    -0.01249,
+    0.02738
+   ],
+   [
+    0.97181,
+    -0.01499,
+    0.02738
+   ],
+   [
+    0.96527,
+    -0.0215,
+    0.01916
+   ],
+   [
+    0.96514,
+    -0.02125,
+    0.00642
+   ]
+  ]
+ },
+ "regions": {
+  "neuron": "A 운동뉴런과 신경근접합부(1 µm = 1 mm)",
+  "synapse": "B 화학 시냅스 확대(1 µm = 0.25 m, A 의 250배)"
+ }
+}
