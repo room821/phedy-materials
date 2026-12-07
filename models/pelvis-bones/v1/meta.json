@@ -1,0 +1,289 @@
+{
+ "id": "hub-pelvis-bones-3d",
+ "version": 1,
+ "title_ko": "골반뼈(엉덩뼈·궁둥뼈·두덩뼈 치밀뼈/해면뼈, 엉치뼈, 꼬리뼈; Visible Human 실측을 몸 좌표에 맞춤)",
+ "file": "hub-pelvis-bones.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기(VH 남성 골반)를 BodyParts3D 볼기뼈 둘·엉치뼈에 닮음 변환으로 맞춤(볼기뼈는 한 변환, 엉치뼈+꼬리뼈는 같은 크기로 BodyParts3D 엉치뼈에 다시 맞춤). 모양은 실측 그대로",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤 room821",
+ "parts": [
+  {
+   "name_ko": "오른쪽 궁둥뼈 해면뼈",
+   "name_en": "spongy (cancellous) substance of right ischium",
+   "group": "spongy",
+   "nodes": [
+    "VH_M_ischium_spongy_bone_R"
+   ],
+   "aliases_ko": [
+    "궁둥뼈",
+    "좌골",
+    "오른쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "해면뼈",
+    "갯솜뼈",
+    "해면질",
+    "골수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 궁둥뼈 해면뼈",
+   "name_en": "spongy (cancellous) substance of left ischium",
+   "group": "spongy",
+   "nodes": [
+    "VH_M_ischium_spongy_bone_L"
+   ],
+   "aliases_ko": [
+    "궁둥뼈",
+    "좌골",
+    "왼쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "해면뼈",
+    "갯솜뼈",
+    "해면질",
+    "골수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 궁둥뼈 치밀뼈",
+   "name_en": "compact bone of right ischium",
+   "group": "compact_bone",
+   "nodes": [
+    "VH_M_ischium_compact_bone_R"
+   ],
+   "aliases_ko": [
+    "궁둥뼈",
+    "좌골",
+    "오른쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "치밀뼈",
+    "피질뼈",
+    "치밀질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 궁둥뼈 치밀뼈",
+   "name_en": "compact bone of left ischium",
+   "group": "compact_bone",
+   "nodes": [
+    "VH_M_ischium_compact_bone_L"
+   ],
+   "aliases_ko": [
+    "궁둥뼈",
+    "좌골",
+    "왼쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "치밀뼈",
+    "피질뼈",
+    "치밀질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 엉덩뼈 해면뼈",
+   "name_en": "spongy (cancellous) substance of left ilium",
+   "group": "spongy",
+   "nodes": [
+    "VH_M_ilium_spongy_bone_L"
+   ],
+   "aliases_ko": [
+    "엉덩뼈",
+    "장골",
+    "왼쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "해면뼈",
+    "갯솜뼈",
+    "해면질",
+    "골수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 엉덩뼈 해면뼈",
+   "name_en": "spongy (cancellous) substance of right ilium",
+   "group": "spongy",
+   "nodes": [
+    "VH_M_ilium_spongy_bone_R"
+   ],
+   "aliases_ko": [
+    "엉덩뼈",
+    "장골",
+    "오른쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "해면뼈",
+    "갯솜뼈",
+    "해면질",
+    "골수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 엉덩뼈 치밀뼈",
+   "name_en": "compact bone of right ilium",
+   "group": "compact_bone",
+   "nodes": [
+    "VH_M_ilium_compact_bone_R"
+   ],
+   "aliases_ko": [
+    "엉덩뼈",
+    "장골",
+    "오른쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "치밀뼈",
+    "피질뼈",
+    "치밀질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 엉덩뼈 치밀뼈",
+   "name_en": "compact bone of left ilium",
+   "group": "compact_bone",
+   "nodes": [
+    "VH_M_ilium_compact_bone_L"
+   ],
+   "aliases_ko": [
+    "엉덩뼈",
+    "장골",
+    "왼쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "치밀뼈",
+    "피질뼈",
+    "치밀질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 두덩뼈 해면뼈",
+   "name_en": "spongy (cancellous) substance of right pubis",
+   "group": "spongy",
+   "nodes": [
+    "VH_M_pubis_spongy_bone_R"
+   ],
+   "aliases_ko": [
+    "두덩뼈",
+    "치골",
+    "오른쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "해면뼈",
+    "갯솜뼈",
+    "해면질",
+    "골수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 두덩뼈 해면뼈",
+   "name_en": "spongy (cancellous) substance of left pubis",
+   "group": "spongy",
+   "nodes": [
+    "VH_M_pubis_spongy_bone_L"
+   ],
+   "aliases_ko": [
+    "두덩뼈",
+    "치골",
+    "왼쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "해면뼈",
+    "갯솜뼈",
+    "해면질",
+    "골수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 두덩뼈 치밀뼈",
+   "name_en": "compact bone of right pubis",
+   "group": "compact_bone",
+   "nodes": [
+    "VH_M_pubis_compact_bone_R"
+   ],
+   "aliases_ko": [
+    "두덩뼈",
+    "치골",
+    "오른쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "치밀뼈",
+    "피질뼈",
+    "치밀질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 두덩뼈 치밀뼈",
+   "name_en": "compact bone of left pubis",
+   "group": "compact_bone",
+   "nodes": [
+    "VH_M_pubis_compact_bone_L"
+   ],
+   "aliases_ko": [
+    "두덩뼈",
+    "치골",
+    "왼쪽 볼기뼈",
+    "볼기뼈",
+    "관골",
+    "치밀뼈",
+    "피질뼈",
+    "치밀질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "꼬리뼈",
+   "name_en": "coccyx",
+   "group": "bone",
+   "nodes": [
+    "VH_M_coccyx"
+   ],
+   "aliases_ko": [
+    "미골",
+    "꼬리뼈 척추"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "엉치뼈",
+   "name_en": "sacrum",
+   "group": "bone",
+   "nodes": [
+    "VH_M_sacrum"
+   ],
+   "aliases_ko": [
+    "천골",
+    "천추"
+   ],
+   "made": false
+  }
+ ],
+ "fit": {
+  "hip_L_vs_bp3d_left_hip_bone_mm": [
+   3.2,
+   3.5
+  ],
+  "hip_R_vs_bp3d_right_hip_bone_mm": [
+   2.9,
+   3.6
+  ],
+  "sacrum_coccyx_vs_bp3d_sacrum_mm": [
+   3.4,
+   3.1
+  ],
+  "scale_abs": 0.931,
+  "sacrum_extra_rotation_deg": 11.1
+ }
+}

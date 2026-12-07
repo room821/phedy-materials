@@ -1,0 +1,1540 @@
+{
+ "id": "muscles-lower-limb-3d",
+ "version": 1,
+ "title_ko": "다리 근육(엉덩이 포함)",
+ "file": "muscles-lower-limb.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "BodyParts3D 4.0 에 없는 근육은 들어 있지 않다(쓰는 법 참고).",
+ "parts": [
+  {
+   "name_ko": "오른쪽 첫째벌레근(발)",
+   "name_en": "first lumbrical of right foot",
+   "fma": "FMA37717",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1383"
+   ],
+   "aliases_ko": [
+    "오른쪽 제1충양근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 첫째벌레근(발)",
+   "name_en": "first lumbrical of left foot",
+   "fma": "FMA37718",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1383M"
+   ],
+   "aliases_ko": [
+    "왼쪽 제1충양근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 첫째바닥쪽뼈사이근(발)",
+   "name_en": "first plantar interosseous of right foot",
+   "fma": "FMA37745",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1384"
+   ],
+   "aliases_ko": [
+    "오른쪽 제1족저골간근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 첫째바닥쪽뼈사이근(발)",
+   "name_en": "first plantar interosseous of left foot",
+   "fma": "FMA37746",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1384M"
+   ],
+   "aliases_ko": [
+    "왼쪽 제1족저골간근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 둘째벌레근(발)",
+   "name_en": "second lumbrical of right foot",
+   "fma": "FMA37719",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1385"
+   ],
+   "aliases_ko": [
+    "오른쪽 제2충양근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 둘째벌레근(발)",
+   "name_en": "second lumbrical of left foot",
+   "fma": "FMA37720",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1385M"
+   ],
+   "aliases_ko": [
+    "왼쪽 제2충양근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 둘째바닥쪽뼈사이근(발)",
+   "name_en": "second plantar interosseous of right foot",
+   "fma": "FMA37743",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1386"
+   ],
+   "aliases_ko": [
+    "오른쪽 제2족저골간근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 둘째바닥쪽뼈사이근(발)",
+   "name_en": "second plantar interosseous of left foot",
+   "fma": "FMA37744",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1386M"
+   ],
+   "aliases_ko": [
+    "왼쪽 제2족저골간근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 셋째벌레근(발)",
+   "name_en": "third lumbrical of right foot",
+   "fma": "FMA37485",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1387"
+   ],
+   "aliases_ko": [
+    "오른쪽 제3충양근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 셋째벌레근(발)",
+   "name_en": "third lumbrical of left foot",
+   "fma": "FMA37486",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1387M"
+   ],
+   "aliases_ko": [
+    "왼쪽 제3충양근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 셋째바닥쪽뼈사이근(발)",
+   "name_en": "third plantar interosseous of right foot",
+   "fma": "FMA37741",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1388"
+   ],
+   "aliases_ko": [
+    "오른쪽 제3족저골간근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 셋째바닥쪽뼈사이근(발)",
+   "name_en": "third plantar interosseous of left foot",
+   "fma": "FMA37742",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1388M"
+   ],
+   "aliases_ko": [
+    "왼쪽 제3족저골간근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넷째벌레근(발)",
+   "name_en": "fourth lumbrical of right foot",
+   "fma": "FMA37483",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1389"
+   ],
+   "aliases_ko": [
+    "오른쪽 제4충양근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넷째벌레근(발)",
+   "name_en": "fourth lumbrical of left foot",
+   "fma": "FMA37484",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1389M"
+   ],
+   "aliases_ko": [
+    "왼쪽 제4충양근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 새끼벌림근(발)",
+   "name_en": "abductor digiti minimi of right foot",
+   "fma": "FMA37463",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1390"
+   ],
+   "aliases_ko": [
+    "오른쪽 소지외전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 새끼벌림근(발)",
+   "name_en": "abductor digiti minimi of left foot",
+   "fma": "FMA37464",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1390M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소지외전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은새끼굽힘근(발)",
+   "name_en": "flexor digiti minimi brevis of right foot",
+   "fma": "FMA37471",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1391"
+   ],
+   "aliases_ko": [
+    "오른쪽 단소지굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은새끼굽힘근(발)",
+   "name_en": "flexor digiti minimi brevis of left foot",
+   "fma": "FMA37472",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1391M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단소지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은엄지굽힘근(발) 가쪽갈래",
+   "name_en": "lateral head of right flexor hallucis brevis",
+   "fma": "FMA45973",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1393"
+   ],
+   "aliases_ko": [
+    "오른쪽 단무지굴근 외측두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은엄지굽힘근(발) 가쪽갈래",
+   "name_en": "lateral head of left flexor hallucis brevis",
+   "fma": "FMA45974",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1393M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단무지굴근 외측두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 장딴지근 가쪽갈래",
+   "name_en": "lateral head of right gastrocnemius",
+   "fma": "FMA45960",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1394"
+   ],
+   "aliases_ko": [
+    "오른쪽 비복근 외측두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 장딴지근 가쪽갈래",
+   "name_en": "lateral head of left gastrocnemius",
+   "fma": "FMA45961",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1394M"
+   ],
+   "aliases_ko": [
+    "왼쪽 비복근 외측두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넙다리두갈래근 긴갈래",
+   "name_en": "long head of right biceps femoris",
+   "fma": "FMA45888",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1395"
+   ],
+   "aliases_ko": [
+    "오른쪽 대퇴이두근 장두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넙다리두갈래근 긴갈래",
+   "name_en": "long head of left biceps femoris",
+   "fma": "FMA45889",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1395M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대퇴이두근 장두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은엄지굽힘근(발) 안쪽갈래",
+   "name_en": "medial head of right flexor hallucis brevis",
+   "fma": "FMA45971",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1396"
+   ],
+   "aliases_ko": [
+    "오른쪽 단무지굴근 내측두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은엄지굽힘근(발) 안쪽갈래",
+   "name_en": "medial head of left flexor hallucis brevis",
+   "fma": "FMA45972",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1396M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단무지굴근 내측두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 장딴지근 안쪽갈래",
+   "name_en": "medial head of right gastrocnemius",
+   "fma": "FMA45957",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1397"
+   ],
+   "aliases_ko": [
+    "오른쪽 비복근 내측두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 장딴지근 안쪽갈래",
+   "name_en": "medial head of left gastrocnemius",
+   "fma": "FMA45958",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1397M"
+   ],
+   "aliases_ko": [
+    "왼쪽 비복근 내측두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엄지모음근(발) 빗갈래",
+   "name_en": "oblique head of right adductor hallucis",
+   "fma": "FMA46018",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1398"
+   ],
+   "aliases_ko": [
+    "오른쪽 무지내전근 사두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엄지모음근(발) 빗갈래",
+   "name_en": "oblique head of left adductor hallucis",
+   "fma": "FMA46019",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1398M"
+   ],
+   "aliases_ko": [
+    "왼쪽 무지내전근 사두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 새끼맞섬근(발)",
+   "name_en": "opponens digiti minimi of right foot",
+   "fma": "FMA86034",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1399"
+   ],
+   "aliases_ko": [
+    "오른쪽 소지대립근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 새끼맞섬근(발)",
+   "name_en": "opponens digiti minimi of left foot",
+   "fma": "FMA86035",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1399M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소지대립근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엄지벌림근(발)",
+   "name_en": "right abductor hallucis",
+   "fma": "FMA37459",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1400"
+   ],
+   "aliases_ko": [
+    "오른쪽 무지외전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엄지벌림근(발)",
+   "name_en": "left abductor hallucis",
+   "fma": "FMA37460",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1400M"
+   ],
+   "aliases_ko": [
+    "왼쪽 무지외전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은모음근",
+   "name_en": "right adductor brevis",
+   "fma": "FMA22452",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1401"
+   ],
+   "aliases_ko": [
+    "오른쪽 단내전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은모음근",
+   "name_en": "left adductor brevis",
+   "fma": "FMA22454",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1401M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단내전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴모음근",
+   "name_en": "right adductor longus",
+   "fma": "FMA22456",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1402"
+   ],
+   "aliases_ko": [
+    "오른쪽 장내전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴모음근",
+   "name_en": "left adductor longus",
+   "fma": "FMA22457",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1402M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장내전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰모음근",
+   "name_en": "right adductor magnus",
+   "fma": "FMA22459",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1403"
+   ],
+   "aliases_ko": [
+    "오른쪽 대내전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰모음근",
+   "name_en": "left adductor magnus",
+   "fma": "FMA22460",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1403M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대내전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 작은모음근",
+   "name_en": "right adductor minimus",
+   "fma": "FMA43886",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1404"
+   ],
+   "aliases_ko": [
+    "오른쪽 소내전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 작은모음근",
+   "name_en": "left adductor minimus",
+   "fma": "FMA43887",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1404M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소내전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴발가락폄근",
+   "name_en": "right extensor digitorum longus",
+   "fma": "FMA22548",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1406"
+   ],
+   "aliases_ko": [
+    "오른쪽 장지신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴발가락폄근",
+   "name_en": "left extensor digitorum longus",
+   "fma": "FMA22549",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1406M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장지신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은엄지폄근(발)",
+   "name_en": "right extensor hallucis brevis",
+   "fma": "FMA51144",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1407"
+   ],
+   "aliases_ko": [
+    "오른쪽 단무지신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은엄지폄근(발)",
+   "name_en": "left extensor hallucis brevis",
+   "fma": "FMA51145",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1407M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단무지신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴엄지폄근(발)",
+   "name_en": "right extensor hallucis longus",
+   "fma": "FMA22546",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1408"
+   ],
+   "aliases_ko": [
+    "오른쪽 장무지신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴엄지폄근(발)",
+   "name_en": "left extensor hallucis longus",
+   "fma": "FMA22547",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1408M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장무지신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은종아리근",
+   "name_en": "right fibularis brevis",
+   "fma": "FMA22554",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1409"
+   ],
+   "aliases_ko": [
+    "오른쪽 단비골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은종아리근",
+   "name_en": "left fibularis brevis",
+   "fma": "FMA22555",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1409M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단비골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴종아리근",
+   "name_en": "right fibularis longus",
+   "fma": "FMA22552",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1410"
+   ],
+   "aliases_ko": [
+    "오른쪽 장비골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴종아리근",
+   "name_en": "left fibularis longus",
+   "fma": "FMA22553",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1410M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장비골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 셋째종아리근",
+   "name_en": "right fibularis tertius",
+   "fma": "FMA22550",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1411"
+   ],
+   "aliases_ko": [
+    "오른쪽 제3비골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 셋째종아리근",
+   "name_en": "left fibularis tertius",
+   "fma": "FMA22551",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1411M"
+   ],
+   "aliases_ko": [
+    "왼쪽 제3비골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 발바닥네모근",
+   "name_en": "right flexor accessorius",
+   "fma": "FMA37465",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1412"
+   ],
+   "aliases_ko": [
+    "오른쪽 족저방형근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 발바닥네모근",
+   "name_en": "left flexor accessorius",
+   "fma": "FMA37466",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1412M"
+   ],
+   "aliases_ko": [
+    "왼쪽 족저방형근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은발가락굽힘근",
+   "name_en": "right flexor digitorum brevis",
+   "fma": "FMA37461",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1413"
+   ],
+   "aliases_ko": [
+    "오른쪽 단지굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은발가락굽힘근",
+   "name_en": "left flexor digitorum brevis",
+   "fma": "FMA37462",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1413M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴발가락굽힘근",
+   "name_en": "right flexor digitorum longus",
+   "fma": "FMA65016",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1414"
+   ],
+   "aliases_ko": [
+    "오른쪽 장지굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴발가락굽힘근",
+   "name_en": "left flexor digitorum longus",
+   "fma": "FMA65017",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1414M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴엄지굽힘근(발)",
+   "name_en": "right flexor hallucis longus",
+   "fma": "FMA65014",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1415"
+   ],
+   "aliases_ko": [
+    "오른쪽 장무지굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴엄지굽힘근(발)",
+   "name_en": "left flexor hallucis longus",
+   "fma": "FMA65015",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1415M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장무지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래쌍둥이근",
+   "name_en": "right gemellus inferior",
+   "fma": "FMA22336",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1416"
+   ],
+   "aliases_ko": [
+    "오른쪽 하쌍자근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래쌍둥이근",
+   "name_en": "left gemellus inferior",
+   "fma": "FMA22337",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1416M"
+   ],
+   "aliases_ko": [
+    "왼쪽 하쌍자근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위쌍둥이근",
+   "name_en": "right gemellus superior",
+   "fma": "FMA22334",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1417"
+   ],
+   "aliases_ko": [
+    "오른쪽 상쌍자근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위쌍둥이근",
+   "name_en": "left gemellus superior",
+   "fma": "FMA22335",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1417M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상쌍자근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰볼기근",
+   "name_en": "right gluteus maximus",
+   "fma": "FMA22328",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1418"
+   ],
+   "aliases_ko": [
+    "오른쪽 대둔근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰볼기근",
+   "name_en": "left gluteus maximus",
+   "fma": "FMA22329",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1418M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대둔근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간볼기근",
+   "name_en": "right gluteus medius",
+   "fma": "FMA22330",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1419"
+   ],
+   "aliases_ko": [
+    "오른쪽 중둔근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간볼기근",
+   "name_en": "left gluteus medius",
+   "fma": "FMA22331",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1419M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중둔근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 작은볼기근",
+   "name_en": "right gluteus minimus",
+   "fma": "FMA22332",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1420"
+   ],
+   "aliases_ko": [
+    "오른쪽 소둔근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 작은볼기근",
+   "name_en": "left gluteus minimus",
+   "fma": "FMA22333",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1420M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소둔근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 두덩정강근",
+   "name_en": "right gracilis",
+   "fma": "FMA43883",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1421"
+   ],
+   "aliases_ko": [
+    "오른쪽 박근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 두덩정강근",
+   "name_en": "left gracilis",
+   "fma": "FMA43884",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1421M"
+   ],
+   "aliases_ko": [
+    "왼쪽 박근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엉덩근",
+   "name_en": "right iliacus",
+   "fma": "FMA22322",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1422"
+   ],
+   "aliases_ko": [
+    "오른쪽 장골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엉덩근",
+   "name_en": "left iliacus",
+   "fma": "FMA22323",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1422M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 바깥폐쇄근",
+   "name_en": "right obturator externus",
+   "fma": "FMA22326",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1425"
+   ],
+   "aliases_ko": [
+    "오른쪽 외폐쇄근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 바깥폐쇄근",
+   "name_en": "left obturator externus",
+   "fma": "FMA22327",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1425M"
+   ],
+   "aliases_ko": [
+    "왼쪽 외폐쇄근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 속폐쇄근",
+   "name_en": "right obturator internus",
+   "fma": "FMA22324",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1426"
+   ],
+   "aliases_ko": [
+    "오른쪽 내폐쇄근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 속폐쇄근",
+   "name_en": "left obturator internus",
+   "fma": "FMA22325",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1426M"
+   ],
+   "aliases_ko": [
+    "왼쪽 내폐쇄근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 두덩근",
+   "name_en": "right pectineus",
+   "fma": "FMA22450",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1427"
+   ],
+   "aliases_ko": [
+    "오른쪽 치골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 두덩근",
+   "name_en": "left pectineus",
+   "fma": "FMA22451",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1427M"
+   ],
+   "aliases_ko": [
+    "왼쪽 치골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 궁둥구멍근",
+   "name_en": "right piriformis",
+   "fma": "FMA22340",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1428"
+   ],
+   "aliases_ko": [
+    "오른쪽 이상근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 궁둥구멍근",
+   "name_en": "left piriformis",
+   "fma": "FMA22341",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1428M"
+   ],
+   "aliases_ko": [
+    "왼쪽 이상근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 장딴지빗근",
+   "name_en": "right plantaris",
+   "fma": "FMA22560",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1429"
+   ],
+   "aliases_ko": [
+    "오른쪽 족저근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 장딴지빗근",
+   "name_en": "left plantaris",
+   "fma": "FMA22561",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1429M"
+   ],
+   "aliases_ko": [
+    "왼쪽 족저근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 오금근",
+   "name_en": "right popliteus",
+   "fma": "FMA22591",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1430"
+   ],
+   "aliases_ko": [
+    "오른쪽 슬와근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 오금근",
+   "name_en": "left popliteus",
+   "fma": "FMA22592",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1430M"
+   ],
+   "aliases_ko": [
+    "왼쪽 슬와근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰허리근",
+   "name_en": "right psoas major",
+   "fma": "FMA22342",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1431"
+   ],
+   "aliases_ko": [
+    "오른쪽 대요근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰허리근",
+   "name_en": "left psoas major",
+   "fma": "FMA22343",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1431M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대요근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넙다리네모근",
+   "name_en": "right quadratus femoris",
+   "fma": "FMA22338",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1432"
+   ],
+   "aliases_ko": [
+    "오른쪽 대퇴방형근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넙다리네모근",
+   "name_en": "left quadratus femoris",
+   "fma": "FMA22339",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1432M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대퇴방형근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넙다리곧은근",
+   "name_en": "right rectus femoris",
+   "fma": "FMA38928",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1433"
+   ],
+   "aliases_ko": [
+    "오른쪽 대퇴직근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넙다리곧은근",
+   "name_en": "left rectus femoris",
+   "fma": "FMA38929",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1433M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대퇴직근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넙다리빗근",
+   "name_en": "right sartorius",
+   "fma": "FMA22354",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1434"
+   ],
+   "aliases_ko": [
+    "오른쪽 봉공근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넙다리빗근",
+   "name_en": "left sartorius",
+   "fma": "FMA22355",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1434M"
+   ],
+   "aliases_ko": [
+    "왼쪽 봉공근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 반막근",
+   "name_en": "right semimembranosus",
+   "fma": "FMA22448",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1435"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 반막근",
+   "name_en": "left semimembranosus",
+   "fma": "FMA22449",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1435M"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 반힘줄근",
+   "name_en": "right semitendinosus",
+   "fma": "FMA22358",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1436"
+   ],
+   "aliases_ko": [
+    "오른쪽 반건양근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 반힘줄근",
+   "name_en": "left semitendinosus",
+   "fma": "FMA22359",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1436M"
+   ],
+   "aliases_ko": [
+    "왼쪽 반건양근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가자미근",
+   "name_en": "right soleus",
+   "fma": "FMA22558",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1437"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가자미근",
+   "name_en": "left soleus",
+   "fma": "FMA22559",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1437M"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넙다리근막긴장근",
+   "name_en": "right tensor fasciae latae",
+   "fma": "FMA22425",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1438"
+   ],
+   "aliases_ko": [
+    "오른쪽 대퇴근막장근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넙다리근막긴장근",
+   "name_en": "left tensor fasciae latae",
+   "fma": "FMA22426",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1438M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대퇴근막장근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞정강근",
+   "name_en": "right tibialis anterior",
+   "fma": "FMA22544",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1439"
+   ],
+   "aliases_ko": [
+    "오른쪽 전경골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞정강근",
+   "name_en": "left tibialis anterior",
+   "fma": "FMA22545",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1439M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전경골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤정강근",
+   "name_en": "right tibialis posterior",
+   "fma": "FMA65018",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1440"
+   ],
+   "aliases_ko": [
+    "오른쪽 후경골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤정강근",
+   "name_en": "left tibialis posterior",
+   "fma": "FMA65019",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1440M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후경골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간넓은근",
+   "name_en": "right vastus intermedius",
+   "fma": "FMA38934",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1441"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간광근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간넓은근",
+   "name_en": "left vastus intermedius",
+   "fma": "FMA38935",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1441M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간광근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽넓은근",
+   "name_en": "right vastus lateralis",
+   "fma": "FMA38930",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1442"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측광근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽넓은근",
+   "name_en": "left vastus lateralis",
+   "fma": "FMA38931",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1442M"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측광근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽넓은근",
+   "name_en": "right vastus medialis",
+   "fma": "FMA38932",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1443"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측광근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽넓은근",
+   "name_en": "left vastus medialis",
+   "fma": "FMA38933",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1443M"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측광근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넙다리두갈래근 짧은갈래",
+   "name_en": "short head of right biceps femoris",
+   "fma": "FMA45891",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1444"
+   ],
+   "aliases_ko": [
+    "오른쪽 대퇴이두근 단두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넙다리두갈래근 짧은갈래",
+   "name_en": "short head of left biceps femoris",
+   "fma": "FMA45892",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1444M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대퇴이두근 단두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엄지모음근(발) 가로갈래",
+   "name_en": "transverse head of right adductor hallucis",
+   "fma": "FMA46020",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1445"
+   ],
+   "aliases_ko": [
+    "오른쪽 무지내전근 횡두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엄지모음근(발) 가로갈래",
+   "name_en": "transverse head of left adductor hallucis",
+   "fma": "FMA46021",
+   "group": "muscle",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ1445M"
+   ],
+   "aliases_ko": [
+    "왼쪽 무지내전근 횡두"
+   ]
+  }
+ ]
+}

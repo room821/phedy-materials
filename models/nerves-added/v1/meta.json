@@ -1,0 +1,1109 @@
+{
+ "id": "nerves-added-3d",
+ "version": 1,
+ "title_ko": "말초신경·척수(교과서 경로로 만든 근사)",
+ "file": "nerves-added.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 뼈·동맥 자리를 기준으로 room821 이 만든 근사 경로",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials (BodyParts3D 뼈·동맥을 기준으로 길을 잡음; BodyParts3D, (c) DBCLS, CC BY 4.0)",
+ "parts": [
+  {
+   "name_ko": "척수",
+   "name_en": "spinal cord",
+   "group": "nerve",
+   "nodes": [
+    "spinal_cord"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "말총 1",
+   "name_en": "cauda equina strand 1",
+   "group": "nerve",
+   "nodes": [
+    "cauda_equina_strand_1"
+   ],
+   "aliases_ko": [
+    "말총"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "말총 2",
+   "name_en": "cauda equina strand 2",
+   "group": "nerve",
+   "nodes": [
+    "cauda_equina_strand_2"
+   ],
+   "aliases_ko": [
+    "말총"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "말총 3",
+   "name_en": "cauda equina strand 3",
+   "group": "nerve",
+   "nodes": [
+    "cauda_equina_strand_3"
+   ],
+   "aliases_ko": [
+    "말총"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 팔신경얼기 뿌리 C5",
+   "name_en": "left root of brachial plexus C5",
+   "group": "nerve",
+   "nodes": [
+    "left_root_of_brachial_plexus_C5"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 팔신경얼기 뿌리 C6",
+   "name_en": "left root of brachial plexus C6",
+   "group": "nerve",
+   "nodes": [
+    "left_root_of_brachial_plexus_C6"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 팔신경얼기 뿌리 C7",
+   "name_en": "left root of brachial plexus C7",
+   "group": "nerve",
+   "nodes": [
+    "left_root_of_brachial_plexus_C7"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 팔신경얼기 뿌리 T1",
+   "name_en": "left root of brachial plexus T1",
+   "group": "nerve",
+   "nodes": [
+    "left_root_of_brachial_plexus_T1"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 팔신경얼기 뿌리 C8",
+   "name_en": "left root of brachial plexus C8",
+   "group": "nerve",
+   "nodes": [
+    "left_root_of_brachial_plexus_C8"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 팔신경얼기 줄기·다발",
+   "name_en": "left cords of brachial plexus",
+   "group": "nerve",
+   "nodes": [
+    "left_cords_of_brachial_plexus"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 정중신경",
+   "name_en": "left median nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_median_nerve"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 자신경",
+   "name_en": "left ulnar nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_ulnar_nerve"
+   ],
+   "aliases_ko": [
+    "척골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 노신경",
+   "name_en": "left radial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_radial_nerve"
+   ],
+   "aliases_ko": [
+    "요골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 노신경 얕은가지",
+   "name_en": "left superficial branch of radial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_superficial_branch_of_radial_nerve"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 노신경 깊은가지(뒤뼈사이신경)",
+   "name_en": "left deep branch of radial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_deep_branch_of_radial_nerve"
+   ],
+   "aliases_ko": [
+    "뒤뼈사이신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 근육피부신경",
+   "name_en": "left musculocutaneous nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_musculocutaneous_nerve"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 겨드랑신경",
+   "name_en": "left axillary nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_axillary_nerve"
+   ],
+   "aliases_ko": [
+    "액와신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 넙다리신경",
+   "name_en": "left femoral nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_femoral_nerve"
+   ],
+   "aliases_ko": [
+    "대퇴신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 넙다리신경 근육가지 1",
+   "name_en": "left muscular branch of femoral nerve 1",
+   "group": "nerve",
+   "nodes": [
+    "left_muscular_branch_of_femoral_nerve_1"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 넙다리신경 근육가지 2",
+   "name_en": "left muscular branch of femoral nerve 2",
+   "group": "nerve",
+   "nodes": [
+    "left_muscular_branch_of_femoral_nerve_2"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 넙다리신경 근육가지 3",
+   "name_en": "left muscular branch of femoral nerve 3",
+   "group": "nerve",
+   "nodes": [
+    "left_muscular_branch_of_femoral_nerve_3"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 두렁신경",
+   "name_en": "left saphenous nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_saphenous_nerve"
+   ],
+   "aliases_ko": [
+    "복재신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 폐쇄신경",
+   "name_en": "left obturator nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_obturator_nerve"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 궁둥신경",
+   "name_en": "left sciatic nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_sciatic_nerve"
+   ],
+   "aliases_ko": [
+    "좌골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 정강신경",
+   "name_en": "left tibial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_tibial_nerve"
+   ],
+   "aliases_ko": [
+    "경골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 온종아리신경",
+   "name_en": "left common fibular nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_common_fibular_nerve"
+   ],
+   "aliases_ko": [
+    "총비골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 깊은종아리신경",
+   "name_en": "left deep fibular nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_deep_fibular_nerve"
+   ],
+   "aliases_ko": [
+    "심비골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 얕은종아리신경",
+   "name_en": "left superficial fibular nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_superficial_fibular_nerve"
+   ],
+   "aliases_ko": [
+    "천비골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 1",
+   "name_en": "left intercostal nerve 1",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_1"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 2",
+   "name_en": "left intercostal nerve 2",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_2"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 3",
+   "name_en": "left intercostal nerve 3",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_3"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 4",
+   "name_en": "left intercostal nerve 4",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_4"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 5",
+   "name_en": "left intercostal nerve 5",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_5"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 6",
+   "name_en": "left intercostal nerve 6",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_6"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 7",
+   "name_en": "left intercostal nerve 7",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_7"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 8",
+   "name_en": "left intercostal nerve 8",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_8"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 9",
+   "name_en": "left intercostal nerve 9",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_9"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 10",
+   "name_en": "left intercostal nerve 10",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_10"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 갈비사이신경 11",
+   "name_en": "left intercostal nerve 11",
+   "group": "nerve",
+   "nodes": [
+    "left_intercostal_nerve_11"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 가로막신경",
+   "name_en": "left phrenic nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_phrenic_nerve"
+   ],
+   "aliases_ko": [
+    "횡격신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 미주신경",
+   "name_en": "left vagus nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_vagus_nerve"
+   ],
+   "aliases_ko": [
+    "열째 뇌신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 교감신경줄기",
+   "name_en": "left sympathetic trunk",
+   "group": "nerve",
+   "nodes": [
+    "left_sympathetic_trunk"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 교감신경절",
+   "name_en": "left sympathetic ganglia",
+   "group": "nerve",
+   "nodes": [
+    "left_sympathetic_ganglia"
+   ],
+   "aliases_ko": [
+    "교감신경절"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 줄기",
+   "name_en": "left trunk of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_trunk_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경",
+    "일곱째 뇌신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 관자가지",
+   "name_en": "left temporal branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_temporal_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 광대가지",
+   "name_en": "left zygomatic branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_zygomatic_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 볼가지",
+   "name_en": "left buccal branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_buccal_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 턱모서리가지",
+   "name_en": "left marginal mandibular branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_marginal_mandibular_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 목가지",
+   "name_en": "left cervical branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "left_cervical_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 팔신경얼기 뿌리 C5",
+   "name_en": "right root of brachial plexus C5",
+   "group": "nerve",
+   "nodes": [
+    "right_root_of_brachial_plexus_C5"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 팔신경얼기 뿌리 C6",
+   "name_en": "right root of brachial plexus C6",
+   "group": "nerve",
+   "nodes": [
+    "right_root_of_brachial_plexus_C6"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 팔신경얼기 뿌리 C7",
+   "name_en": "right root of brachial plexus C7",
+   "group": "nerve",
+   "nodes": [
+    "right_root_of_brachial_plexus_C7"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 팔신경얼기 뿌리 T1",
+   "name_en": "right root of brachial plexus T1",
+   "group": "nerve",
+   "nodes": [
+    "right_root_of_brachial_plexus_T1"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 팔신경얼기 뿌리 C8",
+   "name_en": "right root of brachial plexus C8",
+   "group": "nerve",
+   "nodes": [
+    "right_root_of_brachial_plexus_C8"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 팔신경얼기 줄기·다발",
+   "name_en": "right cords of brachial plexus",
+   "group": "nerve",
+   "nodes": [
+    "right_cords_of_brachial_plexus"
+   ],
+   "aliases_ko": [
+    "팔신경얼기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 정중신경",
+   "name_en": "right median nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_median_nerve"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 자신경",
+   "name_en": "right ulnar nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_ulnar_nerve"
+   ],
+   "aliases_ko": [
+    "척골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 노신경",
+   "name_en": "right radial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_radial_nerve"
+   ],
+   "aliases_ko": [
+    "요골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 노신경 얕은가지",
+   "name_en": "right superficial branch of radial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_superficial_branch_of_radial_nerve"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 노신경 깊은가지(뒤뼈사이신경)",
+   "name_en": "right deep branch of radial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_deep_branch_of_radial_nerve"
+   ],
+   "aliases_ko": [
+    "뒤뼈사이신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 근육피부신경",
+   "name_en": "right musculocutaneous nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_musculocutaneous_nerve"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 겨드랑신경",
+   "name_en": "right axillary nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_axillary_nerve"
+   ],
+   "aliases_ko": [
+    "액와신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 넙다리신경",
+   "name_en": "right femoral nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_femoral_nerve"
+   ],
+   "aliases_ko": [
+    "대퇴신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 넙다리신경 근육가지 1",
+   "name_en": "right muscular branch of femoral nerve 1",
+   "group": "nerve",
+   "nodes": [
+    "right_muscular_branch_of_femoral_nerve_1"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 넙다리신경 근육가지 2",
+   "name_en": "right muscular branch of femoral nerve 2",
+   "group": "nerve",
+   "nodes": [
+    "right_muscular_branch_of_femoral_nerve_2"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 넙다리신경 근육가지 3",
+   "name_en": "right muscular branch of femoral nerve 3",
+   "group": "nerve",
+   "nodes": [
+    "right_muscular_branch_of_femoral_nerve_3"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 두렁신경",
+   "name_en": "right saphenous nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_saphenous_nerve"
+   ],
+   "aliases_ko": [
+    "복재신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 폐쇄신경",
+   "name_en": "right obturator nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_obturator_nerve"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 궁둥신경",
+   "name_en": "right sciatic nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_sciatic_nerve"
+   ],
+   "aliases_ko": [
+    "좌골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 정강신경",
+   "name_en": "right tibial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_tibial_nerve"
+   ],
+   "aliases_ko": [
+    "경골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 온종아리신경",
+   "name_en": "right common fibular nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_common_fibular_nerve"
+   ],
+   "aliases_ko": [
+    "총비골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 깊은종아리신경",
+   "name_en": "right deep fibular nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_deep_fibular_nerve"
+   ],
+   "aliases_ko": [
+    "심비골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 얕은종아리신경",
+   "name_en": "right superficial fibular nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_superficial_fibular_nerve"
+   ],
+   "aliases_ko": [
+    "천비골신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 1",
+   "name_en": "right intercostal nerve 1",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_1"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 2",
+   "name_en": "right intercostal nerve 2",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_2"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 3",
+   "name_en": "right intercostal nerve 3",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_3"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 4",
+   "name_en": "right intercostal nerve 4",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_4"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 5",
+   "name_en": "right intercostal nerve 5",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_5"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 6",
+   "name_en": "right intercostal nerve 6",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_6"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 7",
+   "name_en": "right intercostal nerve 7",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_7"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 8",
+   "name_en": "right intercostal nerve 8",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_8"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 9",
+   "name_en": "right intercostal nerve 9",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_9"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 10",
+   "name_en": "right intercostal nerve 10",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_10"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 갈비사이신경 11",
+   "name_en": "right intercostal nerve 11",
+   "group": "nerve",
+   "nodes": [
+    "right_intercostal_nerve_11"
+   ],
+   "aliases_ko": [
+    "늑간신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 가로막신경",
+   "name_en": "right phrenic nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_phrenic_nerve"
+   ],
+   "aliases_ko": [
+    "횡격신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 미주신경",
+   "name_en": "right vagus nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_vagus_nerve"
+   ],
+   "aliases_ko": [
+    "열째 뇌신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 교감신경줄기",
+   "name_en": "right sympathetic trunk",
+   "group": "nerve",
+   "nodes": [
+    "right_sympathetic_trunk"
+   ],
+   "aliases_ko": [],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 교감신경절",
+   "name_en": "right sympathetic ganglia",
+   "group": "nerve",
+   "nodes": [
+    "right_sympathetic_ganglia"
+   ],
+   "aliases_ko": [
+    "교감신경절"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 줄기",
+   "name_en": "right trunk of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_trunk_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경",
+    "일곱째 뇌신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 관자가지",
+   "name_en": "right temporal branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_temporal_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 광대가지",
+   "name_en": "right zygomatic branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_zygomatic_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 볼가지",
+   "name_en": "right buccal branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_buccal_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 턱모서리가지",
+   "name_en": "right marginal mandibular branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_marginal_mandibular_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 목가지",
+   "name_en": "right cervical branch of facial nerve",
+   "group": "nerve",
+   "nodes": [
+    "right_cervical_branch_of_facial_nerve"
+   ],
+   "aliases_ko": [
+    "안면신경"
+   ],
+   "made": true
+  }
+ ]
+}

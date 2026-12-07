@@ -1,0 +1,503 @@
+{
+ "id": "hub-knee-3d",
+ "version": 1,
+ "title_ko": "왼무릎(넙다리뼈·정강뼈·종아리뼈·무릎뼈, 관절연골·안쪽반달·가쪽반달, 관절융기 면·부착부는 Visible Human 실측을 몸 좌표에 맞춤; 십자인대·곁인대·무릎인대 등은 만든 근사)",
+ "file": "hub-knee.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기(VH 남성 왼무릎)를 BodyParts3D 왼쪽 넙다리뼈·정강뼈·종아리뼈에 한 닮음 변환으로, 무릎뼈는 따로 굳은 몸 변환으로 맞춤. 반달은 원본 한 조각(두 덩이)을 안쪽·가쪽으로 나눔. 인대·힘줄(made: true)은 원본에 없어 맞춘 뼈와 원본 부착부 사이에 room821 이 만든 근사(Gray 347-349 참고)",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤·인대 근사 room821",
+ "parts": [
+  {
+   "name_ko": "왼쪽 무릎뼈",
+   "name_en": "left patella",
+   "group": "bone",
+   "nodes": [
+    "VH_M_patella_L"
+   ],
+   "aliases_ko": [
+    "무릎뼈",
+    "슬개골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 정강뼈",
+   "name_en": "left tibia",
+   "group": "bone",
+   "nodes": [
+    "VH_M_tibia_L"
+   ],
+   "aliases_ko": [
+    "정강뼈",
+    "경골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 넙다리뼈",
+   "name_en": "left femur",
+   "group": "bone",
+   "nodes": [
+    "VH_M_femur_L"
+   ],
+   "aliases_ko": [
+    "넙다리뼈",
+    "대퇴골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 넙다리뼈 무릎면",
+   "name_en": "patellar surface of left femur",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_patellar_surface_L"
+   ],
+   "aliases_ko": [
+    "무릎면",
+    "슬개면"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽관절융기 둘레면",
+   "name_en": "medial perichondylar surface of left femur",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_medial_perichondular_surface_L"
+   ],
+   "aliases_ko": [
+    "안쪽위관절융기",
+    "내측상과"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽위관절융기 부착부",
+   "name_en": "medial epicondylar enthesis of left femur",
+   "group": "tendon",
+   "nodes": [
+    "VH_M_medial_epicondylar_enthesis_L"
+   ],
+   "aliases_ko": [
+    "안쪽곁인대 부착부",
+    "정강쪽곁인대 부착부",
+    "부착부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽관절융기 앞쪽 면",
+   "name_en": "medial condyle of left femur, anterior (VH sup)",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_medial_condyle_of_left_femur_sup"
+   ],
+   "aliases_ko": [
+    "안쪽관절융기",
+    "내측과"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽관절융기 뒤쪽 면",
+   "name_en": "medial condyle of left femur, posterior (VH inf)",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_medial_condyle_of_left_femur_inf"
+   ],
+   "aliases_ko": [
+    "안쪽관절융기",
+    "내측과"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽관절융기 가장 아래 끝",
+   "name_en": "distal-most point of medial condyle of left femur",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_distal_most_point_of_medial_condyle_of_femur_L"
+   ],
+   "aliases_ko": [
+    "안쪽관절융기",
+    "내측과"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽관절융기 둘레면",
+   "name_en": "lateral perichondylar surface of left femur",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_lateral_perichondular_surface_L"
+   ],
+   "aliases_ko": [
+    "가쪽위관절융기",
+    "외측상과"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽위관절융기 부착부",
+   "name_en": "lateral epicondylar enthesis of left femur",
+   "group": "tendon",
+   "nodes": [
+    "VH_M_lateral_epicondylar_enthesis_L"
+   ],
+   "aliases_ko": [
+    "가쪽곁인대 부착부",
+    "종아리쪽곁인대 부착부",
+    "부착부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽관절융기 앞쪽 면",
+   "name_en": "lateral condyle of left femur, anterior (VH sup)",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_lateral_condyle_of_femur_sup_L"
+   ],
+   "aliases_ko": [
+    "가쪽관절융기",
+    "외측과"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽관절융기 뒤쪽 면",
+   "name_en": "lateral condyle of left femur, posterior (VH inf)",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_lateral_condyle_of_femur_inf_L"
+   ],
+   "aliases_ko": [
+    "가쪽관절융기",
+    "외측과"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽관절융기 아래 면",
+   "name_en": "lateral condyle of left femur, distal (VH frontal)",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_lateral_condyle_of_femur_frontal_L"
+   ],
+   "aliases_ko": [
+    "가쪽관절융기",
+    "외측과"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 넙다리뼈 융기사이오목",
+   "name_en": "intercondylar fossa of left femur",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_intercondylar_fossa_L"
+   ],
+   "aliases_ko": [
+    "융기사이오목",
+    "과간와"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 뒤십자인대 넙다리뼈 부착부",
+   "name_en": "femoral enthesis of left posterior cruciate ligament",
+   "group": "tendon",
+   "nodes": [
+    "VH_M_posterior_cruciate_enthesis_L"
+   ],
+   "aliases_ko": [
+    "뒤십자인대 부착부",
+    "후방십자인대 부착부",
+    "부착부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 앞십자인대 넙다리뼈 부착부",
+   "name_en": "femoral enthesis of left anterior cruciate ligament",
+   "group": "tendon",
+   "nodes": [
+    "VH_M_anterior_cruciate_enthesis_L"
+   ],
+   "aliases_ko": [
+    "앞십자인대 부착부",
+    "전방십자인대 부착부",
+    "부착부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 무릎 관절연골",
+   "name_en": "articular cartilage of left knee",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_articular_cartilage_of_knee_L"
+   ],
+   "aliases_ko": [
+    "관절연골",
+    "무릎 연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 종아리뼈",
+   "name_en": "left fibula",
+   "group": "bone",
+   "nodes": [
+    "VH_M_fibula_L"
+   ],
+   "aliases_ko": [
+    "종아리뼈",
+    "비골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽반달",
+   "name_en": "left medial meniscus (fibrocartilage)",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_meniscus_L_medial"
+   ],
+   "aliases_ko": [
+    "안쪽반달",
+    "내측반월상연골",
+    "내측 반월판",
+    "반달",
+    "반달연골",
+    "무릎 반달"
+   ],
+   "made": false,
+   "note": "실측(원본 반달 한 조각 가운데 안쪽 덩이)"
+  },
+  {
+   "name_ko": "왼쪽 가쪽반달",
+   "name_en": "left lateral meniscus (fibrocartilage)",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_meniscus_L_lateral"
+   ],
+   "aliases_ko": [
+    "가쪽반달",
+    "외측반월상연골",
+    "외측 반월판",
+    "반달",
+    "반달연골",
+    "무릎 반달"
+   ],
+   "made": false,
+   "note": "실측(원본 반달 한 조각 가운데 가쪽 덩이)"
+  },
+  {
+   "name_ko": "왼쪽 앞십자인대",
+   "name_en": "left anterior cruciate ligament",
+   "group": "ligament",
+   "nodes": [
+    "ACL_L"
+   ],
+   "aliases_ko": [
+    "앞십자인대",
+    "전방십자인대",
+    "전십자인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 정강뼈 앞융기사이구역에서 원본 넙다리뼈 부착부(가쪽관절융기 안쪽 면 뒤쪽)까지, 뒤·위·가쪽으로"
+  },
+  {
+   "name_ko": "왼쪽 뒤십자인대",
+   "name_en": "left posterior cruciate ligament",
+   "group": "ligament",
+   "nodes": [
+    "PCL_L"
+   ],
+   "aliases_ko": [
+    "뒤십자인대",
+    "후방십자인대",
+    "후십자인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 정강뼈 뒤융기사이구역에서 원본 넙다리뼈 부착부(안쪽관절융기 가쪽 면 앞쪽)까지, 앞·위·안쪽으로. 앞십자인대보다 굵게"
+  },
+  {
+   "name_ko": "왼쪽 정강쪽곁인대",
+   "name_en": "left tibial collateral ligament (medial collateral ligament)",
+   "group": "ligament",
+   "nodes": [
+    "TCL_L"
+   ],
+   "aliases_ko": [
+    "정강쪽곁인대",
+    "안쪽곁인대",
+    "내측측부인대",
+    "내측부인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 원본 안쪽위관절융기 부착부에서 정강뼈 안쪽 면(관절선 아래 약 5.5 cm)까지 넓고 납작한 띠. 관절선 높이에서 안쪽반달 바깥 둘레에 붙임(깊은층을 따로 나누지 않음)"
+  },
+  {
+   "name_ko": "왼쪽 종아리쪽곁인대",
+   "name_en": "left fibular collateral ligament (lateral collateral ligament)",
+   "group": "ligament",
+   "nodes": [
+    "FCL_L"
+   ],
+   "aliases_ko": [
+    "종아리쪽곁인대",
+    "가쪽곁인대",
+    "외측측부인대",
+    "외측부인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 원본 가쪽위관절융기 부착부에서 종아리뼈머리 가쪽 면까지 둥근 끈. 가쪽반달·관절주머니와 떨어져 있음"
+  },
+  {
+   "name_ko": "왼쪽 무릎인대",
+   "name_en": "left patellar ligament",
+   "group": "ligament",
+   "nodes": [
+    "PL_L"
+   ],
+   "aliases_ko": [
+    "무릎인대",
+    "슬개인대",
+    "무릎힘줄",
+    "슬개건",
+    "슬개골인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 무릎뼈 꼭대기에서 정강뼈거친면까지 넓은 띠. 이 묶음의 무릎뼈가 낮게 놓여(맞춤) 실제보다 짧다"
+  },
+  {
+   "name_ko": "왼쪽 넙다리네갈래근힘줄",
+   "name_en": "left quadriceps tendon (cut stub)",
+   "group": "ligament",
+   "nodes": [
+    "QT_L"
+   ],
+   "aliases_ko": [
+    "넙다리네갈래근힘줄",
+    "대퇴사두건",
+    "사두근힘줄"
+   ],
+   "made": true,
+   "note": "만든 근사: 무릎뼈 바닥에서 위로 약 4.5 cm 만 두고 자름(근육은 muscles-lower_limb 묶음)"
+  },
+  {
+   "name_ko": "왼쪽 무릎가로인대",
+   "name_en": "left transverse ligament of knee",
+   "group": "ligament",
+   "nodes": [
+    "TLK_L"
+   ],
+   "aliases_ko": [
+    "무릎가로인대",
+    "횡인대",
+    "반달가로인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 안쪽반달·가쪽반달 앞 가장자리를 잇는 끈(사람마다 없기도 함)"
+  },
+  {
+   "name_ko": "왼쪽 뒤반달넙다리인대",
+   "name_en": "left posterior meniscofemoral ligament (of Wrisberg)",
+   "group": "ligament",
+   "nodes": [
+    "MFLp_L"
+   ],
+   "aliases_ko": [
+    "뒤반달넙다리인대",
+    "리스버그인대",
+    "반달넙다리인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 가쪽반달 뒤뿔에서 뒤십자인대 뒤를 지나 안쪽관절융기 가쪽 면까지(앞반달넙다리인대는 넣지 않음)"
+  },
+  {
+   "name_ko": "왼쪽 안쪽반달 앞뿔 부착부",
+   "name_en": "anterior horn root ligament of left medial meniscus",
+   "group": "ligament",
+   "nodes": [
+    "MMA_L"
+   ],
+   "aliases_ko": [
+    "안쪽반달 앞뿔 부착부",
+    "반달뿌리",
+    "뿌리인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 원본 반달 뿔 끝에서 정강뼈 융기사이구역까지 짧은 끈(길이 7 mm)"
+  },
+  {
+   "name_ko": "왼쪽 안쪽반달 뒤뿔 부착부",
+   "name_en": "posterior horn root ligament of left medial meniscus",
+   "group": "ligament",
+   "nodes": [
+    "MMP_L"
+   ],
+   "aliases_ko": [
+    "안쪽반달 뒤뿔 부착부",
+    "반달뿌리",
+    "뿌리인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 원본 반달 뿔 끝에서 정강뼈 융기사이구역까지 짧은 끈(길이 8 mm)"
+  },
+  {
+   "name_ko": "왼쪽 가쪽반달 앞뿔 부착부",
+   "name_en": "anterior horn root ligament of left lateral meniscus",
+   "group": "ligament",
+   "nodes": [
+    "LMA_L"
+   ],
+   "aliases_ko": [
+    "가쪽반달 앞뿔 부착부",
+    "반달뿌리",
+    "뿌리인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 원본 반달 뿔 끝에서 정강뼈 융기사이구역까지 짧은 끈(길이 6 mm)"
+  },
+  {
+   "name_ko": "왼쪽 가쪽반달 뒤뿔 부착부",
+   "name_en": "posterior horn root ligament of left lateral meniscus",
+   "group": "ligament",
+   "nodes": [
+    "LMP_L"
+   ],
+   "aliases_ko": [
+    "가쪽반달 뒤뿔 부착부",
+    "반달뿌리",
+    "뿌리인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 원본 반달 뿔 끝에서 정강뼈 융기사이구역까지 짧은 끈(길이 6 mm)"
+  }
+ ],
+ "fit": {
+  "left femur_mm": [
+   7.1,
+   8.3
+  ],
+  "left tibia_mm": [
+   5.9,
+   5.8
+  ],
+  "left fibula_mm": [
+   5.1,
+   5.1
+  ],
+  "left patella_mm": [
+   2.1,
+   2.1
+  ],
+  "scale_abs": 0.918
+ }
+}

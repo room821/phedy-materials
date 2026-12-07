@@ -1,0 +1,780 @@
+{
+ "id": "spinal-cord-3d",
+ "version": 1,
+ "title_ko": "척수 분절 30(C1~S5, Visible Human 실측을 BodyParts3D 척주관에 맞춤)",
+ "file": "spinal-cord.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기(VH 남성 척수)의 가운데 줄을 BodyParts3D 척주관 가운데 줄(척추뼈 단면 구멍 중심)로 옮김. 길이는 키 비 0.944배, 굵기는 그대로, C1 위 끝을 큰구멍 높이(y=1.478)에 둠",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male), CC BY 4.0 / 척주관 맞춤 room821; 척추뼈 BodyParts3D (DBCLS, CC BY 4.0)",
+ "parts": [
+  {
+   "name_ko": "척수 C1분절",
+   "name_en": "C1 segment of spinal cord (cervical)",
+   "group": "cord_cervical",
+   "nodes": [
+    "spinal_cord_C1"
+   ],
+   "aliases_ko": [
+    "C1분절",
+    "첫째목분절",
+    "목분절",
+    "목척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 C2분절",
+   "name_en": "C2 segment of spinal cord (cervical)",
+   "group": "cord_cervical",
+   "nodes": [
+    "spinal_cord_C2"
+   ],
+   "aliases_ko": [
+    "C2분절",
+    "둘째목분절",
+    "목분절",
+    "목척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 C3분절",
+   "name_en": "C3 segment of spinal cord (cervical)",
+   "group": "cord_cervical",
+   "nodes": [
+    "spinal_cord_C3"
+   ],
+   "aliases_ko": [
+    "C3분절",
+    "셋째목분절",
+    "목분절",
+    "목척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 C4분절",
+   "name_en": "C4 segment of spinal cord (cervical)",
+   "group": "cord_cervical",
+   "nodes": [
+    "spinal_cord_C4"
+   ],
+   "aliases_ko": [
+    "C4분절",
+    "넷째목분절",
+    "목분절",
+    "목척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 C5분절",
+   "name_en": "C5 segment of spinal cord (cervical)",
+   "group": "cord_cervical",
+   "nodes": [
+    "spinal_cord_C5"
+   ],
+   "aliases_ko": [
+    "C5분절",
+    "다섯째목분절",
+    "목분절",
+    "목척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 C6분절",
+   "name_en": "C6 segment of spinal cord (cervical)",
+   "group": "cord_cervical",
+   "nodes": [
+    "spinal_cord_C6"
+   ],
+   "aliases_ko": [
+    "C6분절",
+    "여섯째목분절",
+    "목분절",
+    "목척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 C7분절",
+   "name_en": "C7 segment of spinal cord (cervical)",
+   "group": "cord_cervical",
+   "nodes": [
+    "spinal_cord_C7"
+   ],
+   "aliases_ko": [
+    "C7분절",
+    "일곱째목분절",
+    "목분절",
+    "목척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 C8분절",
+   "name_en": "C8 segment of spinal cord (cervical)",
+   "group": "cord_cervical",
+   "nodes": [
+    "spinal_cord_C8"
+   ],
+   "aliases_ko": [
+    "C8분절",
+    "여덟째목분절",
+    "목분절",
+    "목척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T1분절",
+   "name_en": "T1 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T1"
+   ],
+   "aliases_ko": [
+    "T1분절",
+    "첫째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T2분절",
+   "name_en": "T2 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T2"
+   ],
+   "aliases_ko": [
+    "T2분절",
+    "둘째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T3분절",
+   "name_en": "T3 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T3"
+   ],
+   "aliases_ko": [
+    "T3분절",
+    "셋째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T4분절",
+   "name_en": "T4 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T4"
+   ],
+   "aliases_ko": [
+    "T4분절",
+    "넷째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T5분절",
+   "name_en": "T5 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T5"
+   ],
+   "aliases_ko": [
+    "T5분절",
+    "다섯째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T6분절",
+   "name_en": "T6 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T6"
+   ],
+   "aliases_ko": [
+    "T6분절",
+    "여섯째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T7분절",
+   "name_en": "T7 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T7"
+   ],
+   "aliases_ko": [
+    "T7분절",
+    "일곱째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T8분절",
+   "name_en": "T8 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T8"
+   ],
+   "aliases_ko": [
+    "T8분절",
+    "여덟째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T9분절",
+   "name_en": "T9 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T9"
+   ],
+   "aliases_ko": [
+    "T9분절",
+    "아홉째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T10분절",
+   "name_en": "T10 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T10"
+   ],
+   "aliases_ko": [
+    "T10분절",
+    "열째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T11분절",
+   "name_en": "T11 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T11"
+   ],
+   "aliases_ko": [
+    "T11분절",
+    "열한째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 T12분절",
+   "name_en": "T12 segment of spinal cord (thoracic)",
+   "group": "cord_thoracic",
+   "nodes": [
+    "spinal_cord_T12"
+   ],
+   "aliases_ko": [
+    "T12분절",
+    "열두째가슴분절",
+    "가슴분절",
+    "가슴척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 L1분절",
+   "name_en": "L1 segment of spinal cord (lumbar)",
+   "group": "cord_lumbar",
+   "nodes": [
+    "spinal_cord_L1"
+   ],
+   "aliases_ko": [
+    "L1분절",
+    "첫째허리분절",
+    "허리분절",
+    "허리척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 L2분절",
+   "name_en": "L2 segment of spinal cord (lumbar)",
+   "group": "cord_lumbar",
+   "nodes": [
+    "spinal_cord_L2"
+   ],
+   "aliases_ko": [
+    "L2분절",
+    "둘째허리분절",
+    "허리분절",
+    "허리척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 L3분절",
+   "name_en": "L3 segment of spinal cord (lumbar)",
+   "group": "cord_lumbar",
+   "nodes": [
+    "spinal_cord_L3"
+   ],
+   "aliases_ko": [
+    "L3분절",
+    "셋째허리분절",
+    "허리분절",
+    "허리척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 L4분절",
+   "name_en": "L4 segment of spinal cord (lumbar)",
+   "group": "cord_lumbar",
+   "nodes": [
+    "spinal_cord_L4"
+   ],
+   "aliases_ko": [
+    "L4분절",
+    "넷째허리분절",
+    "허리분절",
+    "허리척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 L5분절",
+   "name_en": "L5 segment of spinal cord (lumbar)",
+   "group": "cord_lumbar",
+   "nodes": [
+    "spinal_cord_L5"
+   ],
+   "aliases_ko": [
+    "L5분절",
+    "다섯째허리분절",
+    "허리분절",
+    "허리척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 S1분절",
+   "name_en": "S1 segment of spinal cord (sacral)",
+   "group": "cord_sacral",
+   "nodes": [
+    "spinal_cord_S1"
+   ],
+   "aliases_ko": [
+    "S1분절",
+    "첫째엉치분절",
+    "엉치분절",
+    "엉치척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 S2분절",
+   "name_en": "S2 segment of spinal cord (sacral)",
+   "group": "cord_sacral",
+   "nodes": [
+    "spinal_cord_S2"
+   ],
+   "aliases_ko": [
+    "S2분절",
+    "둘째엉치분절",
+    "엉치분절",
+    "엉치척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 S3분절",
+   "name_en": "S3 segment of spinal cord (sacral)",
+   "group": "cord_sacral",
+   "nodes": [
+    "spinal_cord_S3"
+   ],
+   "aliases_ko": [
+    "S3분절",
+    "셋째엉치분절",
+    "엉치분절",
+    "엉치척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 S4분절",
+   "name_en": "S4 segment of spinal cord (sacral)",
+   "group": "cord_sacral",
+   "nodes": [
+    "spinal_cord_S4"
+   ],
+   "aliases_ko": [
+    "S4분절",
+    "넷째엉치분절",
+    "엉치분절",
+    "엉치척수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "척수 S5분절",
+   "name_en": "S5 segment of spinal cord (sacral)",
+   "group": "cord_sacral",
+   "nodes": [
+    "spinal_cord_S5"
+   ],
+   "aliases_ko": [
+    "S5분절",
+    "다섯째엉치분절",
+    "엉치분절",
+    "엉치척수"
+   ],
+   "made": false
+  }
+ ],
+ "segment_levels": {
+  "C1": {
+   "y_m": [
+    1.4707,
+    1.4768
+   ],
+   "vertebra_at_middle": "C1(고리뼈) 고리"
+  },
+  "C2": {
+   "y_m": [
+    1.465,
+    1.4733
+   ],
+   "vertebra_at_middle": "C1(고리뼈) 고리"
+  },
+  "C3": {
+   "y_m": [
+    1.4498,
+    1.4677
+   ],
+   "vertebra_at_middle": "C2(중쇠뼈)"
+  },
+  "C4": {
+   "y_m": [
+    1.436,
+    1.4516
+   ],
+   "vertebra_at_middle": "C2(중쇠뼈) 아래쪽"
+  },
+  "C5": {
+   "y_m": [
+    1.4196,
+    1.4383
+   ],
+   "vertebra_at_middle": "C3-C4 원반"
+  },
+  "C6": {
+   "y_m": [
+    1.4055,
+    1.4215
+   ],
+   "vertebra_at_middle": "C5 몸통"
+  },
+  "C7": {
+   "y_m": [
+    1.3929,
+    1.4058
+   ],
+   "vertebra_at_middle": "C5/C6 몸통"
+  },
+  "C8": {
+   "y_m": [
+    1.3776,
+    1.3944
+   ],
+   "vertebra_at_middle": "C6 몸통"
+  },
+  "T1": {
+   "y_m": [
+    1.3625,
+    1.3804
+   ],
+   "vertebra_at_middle": "C7 몸통"
+  },
+  "T2": {
+   "y_m": [
+    1.3406,
+    1.3661
+   ],
+   "vertebra_at_middle": "T1/T2 몸통"
+  },
+  "T3": {
+   "y_m": [
+    1.3235,
+    1.343
+   ],
+   "vertebra_at_middle": "T2 몸통"
+  },
+  "T4": {
+   "y_m": [
+    1.2977,
+    1.3256
+   ],
+   "vertebra_at_middle": "T3 몸통"
+  },
+  "T5": {
+   "y_m": [
+    1.2773,
+    1.3007
+   ],
+   "vertebra_at_middle": "T4 몸통"
+  },
+  "T6": {
+   "y_m": [
+    1.251,
+    1.2789
+   ],
+   "vertebra_at_middle": "T5 몸통"
+  },
+  "T7": {
+   "y_m": [
+    1.2255,
+    1.2538
+   ],
+   "vertebra_at_middle": "T6 몸통"
+  },
+  "T8": {
+   "y_m": [
+    1.2025,
+    1.2271
+   ],
+   "vertebra_at_middle": "T7 몸통"
+  },
+  "T9": {
+   "y_m": [
+    1.1842,
+    1.2045
+   ],
+   "vertebra_at_middle": "T8 몸통"
+  },
+  "T10": {
+   "y_m": [
+    1.1601,
+    1.1865
+   ],
+   "vertebra_at_middle": "T9 몸통"
+  },
+  "T11": {
+   "y_m": [
+    1.1451,
+    1.1621
+   ],
+   "vertebra_at_middle": "T9/T10 몸통"
+  },
+  "T12": {
+   "y_m": [
+    1.1303,
+    1.1466
+   ],
+   "vertebra_at_middle": "T10 몸통"
+  },
+  "L1": {
+   "y_m": [
+    1.1156,
+    1.132
+   ],
+   "vertebra_at_middle": "T11 몸통"
+  },
+  "L2": {
+   "y_m": [
+    1.101,
+    1.1174
+   ],
+   "vertebra_at_middle": "T11 몸통"
+  },
+  "L3": {
+   "y_m": [
+    1.0924,
+    1.1045
+   ],
+   "vertebra_at_middle": "T11/T12 몸통"
+  },
+  "L4": {
+   "y_m": [
+    1.0835,
+    1.0955
+   ],
+   "vertebra_at_middle": "T12 몸통"
+  },
+  "L5": {
+   "y_m": [
+    1.0733,
+    1.0859
+   ],
+   "vertebra_at_middle": "T12 몸통"
+  },
+  "S1": {
+   "y_m": [
+    1.0689,
+    1.077
+   ],
+   "vertebra_at_middle": "T12 몸통"
+  },
+  "S2": {
+   "y_m": [
+    1.0608,
+    1.0712
+   ],
+   "vertebra_at_middle": "L1 몸통"
+  },
+  "S3": {
+   "y_m": [
+    1.0524,
+    1.063
+   ],
+   "vertebra_at_middle": "L1 몸통"
+  },
+  "S4": {
+   "y_m": [
+    1.0439,
+    1.0535
+   ],
+   "vertebra_at_middle": "L1 몸통"
+  },
+  "S5": {
+   "y_m": [
+    1.033,
+    1.0445
+   ],
+   "vertebra_at_middle": "L2 몸통"
+  }
+ },
+ "segment_levels_note": "분절 위아래 끝 높이(y)와 그 가운데 높이의 BodyParts3D 척추뼈 몸통(척주관보다 앞쪽 부분의 위아래 끝 기준). 척수원뿔 끝 = S5 아래 끝 = L2 몸통",
+ "vertebral_bodies_y_m": {
+  "C1": [
+   1.4622,
+   1.4814
+  ],
+  "C2": [
+   1.4471,
+   1.4529
+  ],
+  "C3": [
+   1.4312,
+   1.4433
+  ],
+  "C4": [
+   1.4156,
+   1.428
+  ],
+  "C5": [
+   1.3975,
+   1.4167
+  ],
+  "C6": [
+   1.3821,
+   1.4008
+  ],
+  "C7": [
+   1.3662,
+   1.3856
+  ],
+  "T1": [
+   1.3472,
+   1.3697
+  ],
+  "T2": [
+   1.3266,
+   1.3598
+  ],
+  "T3": [
+   1.3054,
+   1.332
+  ],
+  "T4": [
+   1.2835,
+   1.3072
+  ],
+  "T5": [
+   1.2604,
+   1.2827
+  ],
+  "T6": [
+   1.2358,
+   1.2571
+  ],
+  "T7": [
+   1.208,
+   1.232
+  ],
+  "T8": [
+   1.1798,
+   1.2068
+  ],
+  "T9": [
+   1.1534,
+   1.1819
+  ],
+  "T10": [
+   1.1253,
+   1.1559
+  ],
+  "T11": [
+   1.0973,
+   1.1293
+  ],
+  "T12": [
+   1.0683,
+   1.1016
+  ],
+  "L1": [
+   1.039,
+   1.072
+  ],
+  "L2": [
+   1.0081,
+   1.0398
+  ],
+  "L3": [
+   0.9729,
+   1.0054
+  ],
+  "L4": [
+   0.9387,
+   0.9763
+  ],
+  "L5": [
+   0.9046,
+   0.9432
+  ],
+  "S": [
+   0.8805,
+   0.9117
+  ]
+ },
+ "vertebral_bodies_note": "C1 은 고리 전체, C2 는 치아돌기를 뺀 몸통 아래쪽만 잡혀 위 목 높이 대응은 손으로 고침",
+ "canal_fit": "척주관 가운데 줄: skeleton(BodyParts3D) 척추뼈 단면(3 mm 간격)의 정중 구멍 중심을 부드럽게 이은 줄. 척수 꼭짓점이 뼈 속에 든 것 0%"
+}

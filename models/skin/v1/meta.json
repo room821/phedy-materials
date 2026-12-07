@@ -1,0 +1,341 @@
+{
+ "id": "skin-3d",
+ "version": 1,
+ "title_ko": "피부",
+ "file": "skin.glb",
+ "units": "m",
+ "axes": "Y=위(피부 겉), 아래=피부밑조직. Z: 진피·피부밑조직 앞면 z=0 이 자른 면, +Z 가 보는 쪽",
+ "source": "조직학 교과서(Ross, Junqueira) 표준 치수로 만든 모형",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+ "parts": [
+  {
+   "name_ko": "각질층",
+   "name_en": "Stratum corneum",
+   "group": "epidermis",
+   "nodes": [
+    "stratum_corneum"
+   ],
+   "aliases_ko": [
+    "각질 세포층"
+   ],
+   "made": true,
+   "desc_ko": "죽은 각질세포가 납작하게 쌓인 맨 바깥층이에요."
+  },
+  {
+   "name_ko": "과립층",
+   "name_en": "Stratum granulosum",
+   "group": "epidermis",
+   "nodes": [
+    "stratum_granulosum"
+   ],
+   "aliases_ko": [
+    "과립 세포층"
+   ],
+   "made": true,
+   "desc_ko": "케라토히알린 과립이 생기는 층이에요. 여기서 세포가 죽기 시작해요."
+  },
+  {
+   "name_ko": "가시층",
+   "name_en": "Stratum spinosum",
+   "group": "epidermis",
+   "nodes": [
+    "stratum_spinosum"
+   ],
+   "aliases_ko": [
+    "유극층"
+   ],
+   "made": true,
+   "desc_ko": "세포끼리 데스모솜으로 단단히 붙은 두꺼운 층이에요."
+  },
+  {
+   "name_ko": "바닥층",
+   "name_en": "Stratum basale",
+   "group": "epidermis",
+   "nodes": [
+    "stratum_basale"
+   ],
+   "aliases_ko": [
+    "기저층",
+    "배아층"
+   ],
+   "made": true,
+   "desc_ko": "줄기세포가 나뉘어 위층 세포를 만드는 한 줄 층이에요. 멜라닌세포도 여기 있어요."
+  },
+  {
+   "name_ko": "진피 유두층",
+   "name_en": "Papillary layer of dermis",
+   "group": "dermis",
+   "nodes": [
+    "papillary_dermis"
+   ],
+   "aliases_ko": [
+    "유두층",
+    "진피유두"
+   ],
+   "made": true,
+   "desc_ko": "표피 밑으로 손가락처럼 올라온 성긴 결합조직이에요. 모세혈관 고리와 촉각소체가 있어요."
+  },
+  {
+   "name_ko": "진피 그물층",
+   "name_en": "Reticular layer of dermis",
+   "group": "dermis",
+   "nodes": [
+    "reticular_dermis"
+   ],
+   "aliases_ko": [
+    "그물층",
+    "망상층"
+   ],
+   "made": true,
+   "desc_ko": "굵은 아교섬유가 얽힌 치밀결합조직이에요. 피부가 질긴 것은 이 층 덕분이에요."
+  },
+  {
+   "name_ko": "피부밑조직 지방소엽",
+   "name_en": "Hypodermis (subcutaneous fat lobules)",
+   "group": "hypodermis",
+   "nodes": [
+    "fat_lobules"
+   ],
+   "aliases_ko": [
+    "피하조직",
+    "피하지방",
+    "지방소엽"
+   ],
+   "made": true,
+   "desc_ko": "지방세포가 모인 소엽이에요. 얇은 결합조직 사이막으로 나뉘어요."
+  },
+  {
+   "name_ko": "털집",
+   "name_en": "Hair follicle",
+   "group": "hair",
+   "nodes": [
+    "hair_follicle"
+   ],
+   "aliases_ko": [
+    "모낭"
+   ],
+   "made": true,
+   "desc_ko": "털을 싸는 표피성 칼집이에요. 피부 겉에서 진피 깊이까지 비스듬히 내려가요."
+  },
+  {
+   "name_ko": "털망울",
+   "name_en": "Hair bulb",
+   "group": "hair",
+   "nodes": [
+    "hair_bulb"
+   ],
+   "aliases_ko": [
+    "모구"
+   ],
+   "made": true,
+   "desc_ko": "털집 아래 끝이 부푼 곳이에요. 여기서 털이 만들어져요."
+  },
+  {
+   "name_ko": "털유두",
+   "name_en": "Dermal papilla of hair",
+   "group": "hair",
+   "nodes": [
+    "hair_papilla"
+   ],
+   "aliases_ko": [
+    "모유두"
+   ],
+   "made": true,
+   "desc_ko": "털망울 밑에서 파고든 결합조직이에요. 털을 만드는 세포에 영양을 줘요."
+  },
+  {
+   "name_ko": "털줄기",
+   "name_en": "Hair shaft",
+   "group": "hair",
+   "nodes": [
+    "hair_shaft"
+   ],
+   "aliases_ko": [
+    "모간",
+    "털"
+   ],
+   "made": true,
+   "desc_ko": "피부 밖으로 나온 털이에요."
+  },
+  {
+   "name_ko": "피지샘",
+   "name_en": "Sebaceous gland",
+   "group": "gland",
+   "nodes": [
+    "sebaceous_gland"
+   ],
+   "aliases_ko": [
+    "기름샘",
+    "피지선"
+   ],
+   "made": true,
+   "desc_ko": "털집에 붙은 꽈리 모양 샘이에요. 기름(피지)을 털집 안으로 내요."
+  },
+  {
+   "name_ko": "털세움근",
+   "name_en": "Arrector pili muscle",
+   "group": "hair",
+   "nodes": [
+    "arrector_pili"
+   ],
+   "aliases_ko": [
+    "입모근",
+    "털세움 근육"
+   ],
+   "made": true,
+   "desc_ko": "털집과 진피 유두층을 잇는 민무늬근이에요. 줄어들면 털이 서요(소름)."
+  },
+  {
+   "name_ko": "땀샘 분비부",
+   "name_en": "Eccrine sweat gland, secretory coil",
+   "group": "gland",
+   "nodes": [
+    "sweat_coil"
+   ],
+   "aliases_ko": [
+    "에크린땀샘",
+    "땀샘 몸통"
+   ],
+   "made": true,
+   "desc_ko": "진피 깊은 곳에 실타래처럼 감긴 에크린땀샘의 분비 부분이에요."
+  },
+  {
+   "name_ko": "땀샘관",
+   "name_en": "Eccrine sweat duct",
+   "group": "gland",
+   "nodes": [
+    "sweat_duct"
+   ],
+   "aliases_ko": [
+    "땀관",
+    "한관"
+   ],
+   "made": true,
+   "desc_ko": "분비부에서 피부 겉 땀구멍까지 가는 관이에요. 표피 안에서는 꼬여 올라가요."
+  },
+  {
+   "name_ko": "피부 동맥",
+   "name_en": "Cutaneous arteries (deep and subpapillary plexus)",
+   "group": "vessel",
+   "nodes": [
+    "arteries"
+   ],
+   "aliases_ko": [
+    "깊은 혈관얼기",
+    "유두밑 혈관얼기"
+   ],
+   "made": true,
+   "desc_ko": "진피와 피부밑조직 경계(깊은 얼기)와 유두층 밑(얕은 얼기)을 달리는 동맥이에요."
+  },
+  {
+   "name_ko": "피부 정맥",
+   "name_en": "Cutaneous veins (deep and subpapillary plexus)",
+   "group": "vessel",
+   "nodes": [
+    "veins"
+   ],
+   "aliases_ko": [
+    "깊은 혈관얼기",
+    "유두밑 혈관얼기"
+   ],
+   "made": true,
+   "desc_ko": "동맥과 나란히 두 층의 얼기를 이루는 정맥이에요."
+  },
+  {
+   "name_ko": "유두 모세혈관 고리",
+   "name_en": "Capillary loops of dermal papillae",
+   "group": "vessel",
+   "nodes": [
+    "papillary_capillaries"
+   ],
+   "aliases_ko": [
+    "진피유두 모세혈관"
+   ],
+   "made": true,
+   "desc_ko": "진피유두마다 올라갔다 내려오는 모세혈관 고리예요."
+  },
+  {
+   "name_ko": "층판소체",
+   "name_en": "Pacinian (lamellated) corpuscle",
+   "group": "receptor",
+   "nodes": [
+    "pacinian_lamellae"
+   ],
+   "aliases_ko": [
+    "파치니소체",
+    "파터-파치니소체"
+   ],
+   "made": true,
+   "desc_ko": "양파처럼 겹겹이 싼 큰 감각 수용기예요. 진동과 누르는 힘을 느껴요."
+  },
+  {
+   "name_ko": "층판소체 속알",
+   "name_en": "Pacinian corpuscle, inner core",
+   "group": "receptor",
+   "nodes": [
+    "pacinian_core"
+   ],
+   "aliases_ko": [
+    "파치니소체 속알"
+   ],
+   "made": true,
+   "desc_ko": "층판소체 가운데에서 신경 끝을 싸는 부분이에요."
+  },
+  {
+   "name_ko": "촉각소체",
+   "name_en": "Meissner's (tactile) corpuscle",
+   "group": "receptor",
+   "nodes": [
+    "meissner_cells"
+   ],
+   "aliases_ko": [
+    "마이스너소체"
+   ],
+   "made": true,
+   "desc_ko": "진피유두 속에 있는 가벼운 촉각 수용기예요. 납작한 세포가 층층이 쌓여 있어요."
+  },
+  {
+   "name_ko": "촉각소체 피막",
+   "name_en": "Meissner's corpuscle capsule",
+   "group": "receptor",
+   "nodes": [
+    "meissner_capsule"
+   ],
+   "aliases_ko": [
+    "마이스너소체 피막"
+   ],
+   "made": true,
+   "desc_ko": "촉각소체를 싸는 얇은 피막이에요."
+  },
+  {
+   "name_ko": "피부 신경",
+   "name_en": "Cutaneous nerves",
+   "group": "receptor",
+   "nodes": [
+    "nerves"
+   ],
+   "aliases_ko": [
+    "피부신경",
+    "털 둘레 신경종말"
+   ],
+   "made": true,
+   "desc_ko": "피부밑에서 올라와 수용기와 털 둘레로 가는 신경이에요."
+  },
+  {
+   "name_ko": "자유신경종말",
+   "name_en": "Free nerve endings",
+   "group": "receptor",
+   "nodes": [
+    "free_nerve_endings"
+   ],
+   "aliases_ko": [
+    "자유 신경 끝"
+   ],
+   "made": true,
+   "desc_ko": "피막 없이 표피 속으로 들어가는 신경 끝이에요. 통증과 온도를 느껴요."
+  }
+ ],
+ "scale": "1 m = 12 mm (덩어리 가로 3 mm, 깊이 약 1.3 mm, 높이 약 3.5 mm). 표피만 약 2배 두껍게(실제 약 0.1 mm -> 그림 약 0.2 mm). 털집 지름 약 0.2 mm, 땀샘 분비부 관 지름 약 60 µm, 층판소체 길이 약 0.7 mm.",
+ "notes": "털 있는 얇은 피부 덩어리. 표피는 4층(투명층은 손발바닥 두꺼운 피부에만 있어 없음). 진피·피부밑조직은 z<=0 쪽만 있고 앞면(z=0)이 자른 면이라, 털집·샘·혈관·수용기가 앞으로 반쯤 드러나 보임. 털집 속 속뿌리집·겉뿌리집 구분, 멜라닌세포·랑게르한스세포·메르켈세포, 아포크린땀샘은 없음."
+}

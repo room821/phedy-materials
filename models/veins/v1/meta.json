@@ -1,0 +1,2908 @@
+{
+ "id": "veins-3d",
+ "version": 1,
+ "title_ko": "정맥 전신",
+ "file": "veins.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "",
+ "parts": [
+  {
+   "name_ko": "간문맥",
+   "name_en": "hepatic portal vein",
+   "fma": "FMA50735",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1853"
+   ],
+   "aliases_ko": [
+    "문맥"
+   ]
+  },
+  {
+   "name_ko": "중간간정맥 유입정맥",
+   "name_en": "tributary of middle hepatic vein",
+   "fma": "FMA15793",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1867"
+   ],
+   "aliases_ko": [
+    "중간정맥 지류"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 간문맥",
+   "name_en": "left portal vein",
+   "fma": "FMA15415",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1893",
+    "FJ2404"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간문맥",
+   "name_en": "right portal vein",
+   "fma": "FMA15414",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1913",
+    "FJ2405"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간문맥 꼬리엽 가지",
+   "name_en": "caudate lobe branch of right portal vein",
+   "fma": "FMA82706",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1914"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "덧반홀정맥",
+   "name_en": "accessory hemiazygos vein",
+   "fma": "FMA5011",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1981"
+   ],
+   "aliases_ko": [
+    "부반기정맥"
+   ]
+  },
+  {
+   "name_ko": "앞갈비사이정맥",
+   "name_en": "set of anterior intercostal veins",
+   "fma": "FMA70839",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1985",
+    "FJ1994"
+   ],
+   "aliases_ko": [
+    "전늑간정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위갈비사이정맥",
+   "name_en": "left superior intercostal vein",
+   "fma": "FMA4797",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1986"
+   ],
+   "aliases_ko": [
+    "왼쪽 상늑간정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 갈비밑정맥",
+   "name_en": "left subcostal vein",
+   "fma": "FMA4951",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1987"
+   ],
+   "aliases_ko": [
+    "왼쪽 늑하정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 근육가로막정맥",
+   "name_en": "left musculophrenic vein",
+   "fma": "FMA4786",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1988"
+   ],
+   "aliases_ko": [
+    "왼쪽 근횡격정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위갈비사이정맥",
+   "name_en": "right superior intercostal vein",
+   "fma": "FMA4877",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1991"
+   ],
+   "aliases_ko": [
+    "오른쪽 상늑간정맥"
+   ]
+  },
+  {
+   "name_ko": "속가슴정맥",
+   "name_en": "internal thoracic vein",
+   "fma": "FMA4729",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1993"
+   ],
+   "aliases_ko": [
+    "내흉정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 갈비밑정맥",
+   "name_en": "right subcostal vein",
+   "fma": "FMA4844",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1995"
+   ],
+   "aliases_ko": [
+    "오른쪽 늑하정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 근육가로막정맥",
+   "name_en": "right musculophrenic vein",
+   "fma": "FMA4772",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ1996"
+   ],
+   "aliases_ko": [
+    "오른쪽 근횡격정맥"
+   ]
+  },
+  {
+   "name_ko": "속음부정맥 유입정맥",
+   "name_en": "tributary of internal pudendal vein",
+   "fma": "FMA21240",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2056"
+   ],
+   "aliases_ko": [
+    "내음부정맥 지류"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 발등정맥활",
+   "name_en": "dorsal venous arch of left foot",
+   "fma": "FMA44882",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2059",
+    "FJ2060"
+   ],
+   "aliases_ko": [
+    "왼쪽 족배정맥궁"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 발등정맥활",
+   "name_en": "dorsal venous arch of right foot",
+   "fma": "FMA44881",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2061",
+    "FJ2062"
+   ],
+   "aliases_ko": [
+    "오른쪽 족배정맥궁"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞정강정맥",
+   "name_en": "left anterior tibial vein",
+   "fma": "FMA44337",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2097",
+    "FJ2183"
+   ],
+   "aliases_ko": [
+    "왼쪽 전경골정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 깊은넙다리정맥",
+   "name_en": "left deep femoral vein",
+   "fma": "FMA51043",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2099"
+   ],
+   "aliases_ko": [
+    "왼쪽 심대퇴정맥"
+   ]
+  },
+  {
+   "name_ko": "관통정맥",
+   "name_en": "set of perforating veins",
+   "fma": "FMA70922",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2100",
+    "FJ2119",
+    "FJ2138",
+    "FJ2174",
+    "FJ2192"
+   ],
+   "aliases_ko": [
+    "천공정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넙다리정맥",
+   "name_en": "left femoral vein",
+   "fma": "FMA21189",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2102"
+   ],
+   "aliases_ko": [
+    "왼쪽 대퇴정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰두렁정맥",
+   "name_en": "left great saphenous vein",
+   "fma": "FMA21380",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2103"
+   ],
+   "aliases_ko": [
+    "왼쪽 대복재정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 무릎정맥",
+   "name_en": "left genicular vein",
+   "fma": "FMA44888",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2107",
+    "FJ2108",
+    "FJ2124",
+    "FJ2125"
+   ],
+   "aliases_ko": [
+    "왼쪽 슬정맥"
+   ]
+  },
+  {
+   "name_ko": "발바닥정맥활 유입정맥",
+   "name_en": "tributary of plantar venous arch",
+   "fma": "FMA44499",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2113",
+    "FJ2115",
+    "FJ2160",
+    "FJ2165"
+   ],
+   "aliases_ko": [
+    "족저정맥궁 지류"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 오금정맥",
+   "name_en": "left popliteal vein",
+   "fma": "FMA44329",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2117"
+   ],
+   "aliases_ko": [
+    "왼쪽 슬와정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤정강정맥",
+   "name_en": "left posterior tibial vein",
+   "fma": "FMA44339",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2118"
+   ],
+   "aliases_ko": [
+    "왼쪽 후경골정맥"
+   ]
+  },
+  {
+   "name_ko": "바닥쪽발가락정맥",
+   "name_en": "set of plantar digital veins",
+   "fma": "FMA70919",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2120",
+    "FJ2175"
+   ],
+   "aliases_ko": [
+    "족저지정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 작은두렁정맥",
+   "name_en": "left small saphenous vein",
+   "fma": "FMA44335",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2121"
+   ],
+   "aliases_ko": [
+    "왼쪽 소복재정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 얕은배벽정맥",
+   "name_en": "left superficial epigastric vein",
+   "fma": "FMA44341",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2122"
+   ],
+   "aliases_ko": [
+    "왼쪽 천복벽정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 발바닥정맥활",
+   "name_en": "plantar venous arch of left foot",
+   "fma": "FMA44884",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2128"
+   ],
+   "aliases_ko": [
+    "왼쪽 족저정맥궁"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 발바닥정맥활",
+   "name_en": "plantar venous arch of right foot",
+   "fma": "FMA44883",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2129"
+   ],
+   "aliases_ko": [
+    "오른쪽 족저정맥궁"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞정강정맥",
+   "name_en": "right anterior tibial vein",
+   "fma": "FMA44336",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2132",
+    "FJ2193"
+   ],
+   "aliases_ko": [
+    "오른쪽 전경골정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 깊은넙다리정맥",
+   "name_en": "right deep femoral vein",
+   "fma": "FMA51042",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2135"
+   ],
+   "aliases_ko": [
+    "오른쪽 심대퇴정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넙다리정맥",
+   "name_en": "right femoral vein",
+   "fma": "FMA21188",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2144"
+   ],
+   "aliases_ko": [
+    "오른쪽 대퇴정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰두렁정맥",
+   "name_en": "right great saphenous vein",
+   "fma": "FMA21379",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2145"
+   ],
+   "aliases_ko": [
+    "오른쪽 대복재정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 무릎정맥",
+   "name_en": "right genicular vein",
+   "fma": "FMA44887",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2151",
+    "FJ2153",
+    "FJ2181",
+    "FJ2182"
+   ],
+   "aliases_ko": [
+    "오른쪽 슬정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 오금정맥",
+   "name_en": "right popliteal vein",
+   "fma": "FMA44328",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2171"
+   ],
+   "aliases_ko": [
+    "오른쪽 슬와정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤정강정맥",
+   "name_en": "right posterior tibial vein",
+   "fma": "FMA44338",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2173"
+   ],
+   "aliases_ko": [
+    "오른쪽 후경골정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 작은두렁정맥",
+   "name_en": "right small saphenous vein",
+   "fma": "FMA44334",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2176"
+   ],
+   "aliases_ko": [
+    "오른쪽 소복재정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 얕은배벽정맥",
+   "name_en": "right superficial epigastric vein",
+   "fma": "FMA44340",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2178"
+   ],
+   "aliases_ko": [
+    "오른쪽 천복벽정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 종아리정맥",
+   "name_en": "left fibular vein",
+   "fma": "FMA44886",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2184",
+    "FJ2187"
+   ],
+   "aliases_ko": [
+    "왼쪽 비골정맥"
+   ]
+  },
+  {
+   "name_ko": "등쪽손발가락정맥",
+   "name_en": "set of dorsal digital veins",
+   "fma": "FMA70917",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2185",
+    "FJ2198"
+   ],
+   "aliases_ko": [
+    "배측지정맥"
+   ]
+  },
+  {
+   "name_ko": "손등쪽손허리정맥",
+   "name_en": "dorsal metacarpal vein",
+   "fma": "FMA22954",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2186",
+    "FJ2199"
+   ],
+   "aliases_ko": [
+    "배측중수정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽넙다리휘돌이정맥",
+   "name_en": "left lateral circumflex femoral vein",
+   "fma": "FMA44922",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2188"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측대퇴회선정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽넙다리휘돌이정맥",
+   "name_en": "left medial circumflex femoral vein",
+   "fma": "FMA44919",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2189"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측대퇴회선정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 종아리정맥",
+   "name_en": "right fibular vein",
+   "fma": "FMA44885",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2190",
+    "FJ2194",
+    "FJ2200"
+   ],
+   "aliases_ko": [
+    "오른쪽 비골정맥"
+   ]
+  },
+  {
+   "name_ko": "바닥쪽발허리정맥",
+   "name_en": "plantar metatarsal vein",
+   "fma": "FMA44504",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2191",
+    "FJ2207"
+   ],
+   "aliases_ko": [
+    "족저중족정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽넙다리휘돌이정맥",
+   "name_en": "right lateral circumflex femoral vein",
+   "fma": "FMA44920",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2201"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측대퇴회선정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽넙다리휘돌이정맥",
+   "name_en": "right medial circumflex femoral vein",
+   "fma": "FMA44918",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2202"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측대퇴회선정맥"
+   ]
+  },
+  {
+   "name_ko": "얕은바깥음부정맥 유입정맥",
+   "name_en": "tributary of superficial external pudendal vein",
+   "fma": "FMA21383",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2208"
+   ],
+   "aliases_ko": [
+    "천외음부정맥 지류"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞위팔휘돌이정맥",
+   "name_en": "left anterior circumflex humeral vein",
+   "fma": "FMA77955",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2213"
+   ],
+   "aliases_ko": [
+    "왼쪽 전상완회선정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 겨드랑정맥",
+   "name_en": "left axillary vein",
+   "fma": "FMA13331",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2217"
+   ],
+   "aliases_ko": [
+    "왼쪽 액와정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 자쪽피부정맥",
+   "name_en": "left basilic vein",
+   "fma": "FMA22910",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2218"
+   ],
+   "aliases_ko": [
+    "왼쪽 척측피정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 노쪽피부정맥",
+   "name_en": "left cephalic vein",
+   "fma": "FMA13326",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2220"
+   ],
+   "aliases_ko": [
+    "왼쪽 요측피정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨휘돌이정맥",
+   "name_en": "left circumflex scapular vein",
+   "fma": "FMA77950",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2222"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑회선정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 손등정맥그물",
+   "name_en": "dorsal venous network of left hand",
+   "fma": "FMA62507",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2228"
+   ],
+   "aliases_ko": [
+    "왼쪽 수배정맥망"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 깊은손바닥정맥활",
+   "name_en": "left deep palmar venous arch",
+   "fma": "FMA22913",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2229"
+   ],
+   "aliases_ko": [
+    "왼쪽 심장정맥궁"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽가슴정맥",
+   "name_en": "left lateral thoracic vein",
+   "fma": "FMA71212",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2233"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측흉정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래팔중간정맥",
+   "name_en": "left median antebrachial vein",
+   "fma": "FMA22969",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2234"
+   ],
+   "aliases_ko": [
+    "왼쪽 전완정중피정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 팔오금중간정맥",
+   "name_en": "left median cubital vein",
+   "fma": "FMA22965",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2235"
+   ],
+   "aliases_ko": [
+    "왼쪽 주정중피정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 바닥쪽손허리정맥",
+   "name_en": "left palmar metacarpal vein",
+   "fma": "FMA22921",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2238",
+    "FJ2320",
+    "FJ2323"
+   ],
+   "aliases_ko": [
+    "왼쪽 장측중수정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 노정맥",
+   "name_en": "left radial vein",
+   "fma": "FMA22949",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2244"
+   ],
+   "aliases_ko": [
+    "왼쪽 요골정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨밑정맥",
+   "name_en": "left subscapular vein",
+   "fma": "FMA23115",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2247"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑하정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 얕은손바닥정맥활",
+   "name_en": "left superficial palmar venous arch",
+   "fma": "FMA22916",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2249"
+   ],
+   "aliases_ko": [
+    "왼쪽 천장정맥궁"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨위정맥",
+   "name_en": "left suprascapular vein",
+   "fma": "FMA50860",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2250"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑상정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가슴등정맥",
+   "name_en": "left thoracodorsal vein",
+   "fma": "FMA71215",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2254"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉배정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 자정맥",
+   "name_en": "left ulnar vein",
+   "fma": "FMA22952",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2260"
+   ],
+   "aliases_ko": [
+    "왼쪽 척골정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞위팔휘돌이정맥",
+   "name_en": "right anterior circumflex humeral vein",
+   "fma": "FMA77954",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2265"
+   ],
+   "aliases_ko": [
+    "오른쪽 전상완회선정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 겨드랑정맥",
+   "name_en": "right axillary vein",
+   "fma": "FMA13330",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2269"
+   ],
+   "aliases_ko": [
+    "오른쪽 액와정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 자쪽피부정맥",
+   "name_en": "right basilic vein",
+   "fma": "FMA22909",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2270"
+   ],
+   "aliases_ko": [
+    "오른쪽 척측피정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 노쪽피부정맥",
+   "name_en": "right cephalic vein",
+   "fma": "FMA13325",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2272"
+   ],
+   "aliases_ko": [
+    "오른쪽 요측피정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨휘돌이정맥",
+   "name_en": "right circumflex scapular vein",
+   "fma": "FMA77949",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2274"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑회선정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 손등정맥그물",
+   "name_en": "dorsal venous network of right hand",
+   "fma": "FMA62506",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2280"
+   ],
+   "aliases_ko": [
+    "오른쪽 수배정맥망"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 깊은손바닥정맥활",
+   "name_en": "right deep palmar venous arch",
+   "fma": "FMA22912",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2281"
+   ],
+   "aliases_ko": [
+    "오른쪽 심장정맥궁"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽가슴정맥",
+   "name_en": "right lateral thoracic vein",
+   "fma": "FMA71211",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2285"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측흉정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래팔중간정맥",
+   "name_en": "right median antebrachial vein",
+   "fma": "FMA22968",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2286"
+   ],
+   "aliases_ko": [
+    "오른쪽 전완정중피정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 팔오금중간정맥",
+   "name_en": "right median cubital vein",
+   "fma": "FMA22964",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2287"
+   ],
+   "aliases_ko": [
+    "오른쪽 주정중피정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 바닥쪽손허리정맥",
+   "name_en": "right palmar metacarpal vein",
+   "fma": "FMA22920",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2290",
+    "FJ2350",
+    "FJ2353"
+   ],
+   "aliases_ko": [
+    "오른쪽 장측중수정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 노정맥",
+   "name_en": "right radial vein",
+   "fma": "FMA22948",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2296"
+   ],
+   "aliases_ko": [
+    "오른쪽 요골정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨밑정맥",
+   "name_en": "right subscapular vein",
+   "fma": "FMA23114",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2299"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑하정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 얕은손바닥정맥활",
+   "name_en": "right superficial palmar venous arch",
+   "fma": "FMA22915",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2301"
+   ],
+   "aliases_ko": [
+    "오른쪽 천장정맥궁"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨위정맥",
+   "name_en": "right suprascapular vein",
+   "fma": "FMA50859",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2302"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑상정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가슴등정맥",
+   "name_en": "right thoracodorsal vein",
+   "fma": "FMA71214",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2306"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉배정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 자정맥",
+   "name_en": "right ulnar vein",
+   "fma": "FMA22951",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2312"
+   ],
+   "aliases_ko": [
+    "오른쪽 척골정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽위팔정맥",
+   "name_en": "left medial brachial vein",
+   "fma": "FMA22936",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2313"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측상완정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 새끼손가락 고유바닥쪽손가락정맥",
+   "name_en": "proper palmar digital vein of left little finger",
+   "fma": "FMA85103",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2319",
+    "FJ2321",
+    "FJ2329"
+   ],
+   "aliases_ko": [
+    "왼쪽 소지 고유장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "온바닥쪽손가락정맥",
+   "name_en": "common palmar digital vein",
+   "fma": "FMA22923",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2322",
+    "FJ2352"
+   ],
+   "aliases_ko": [
+    "총장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 집게손가락 고유바닥쪽손가락정맥",
+   "name_en": "proper palmar digital vein of left index finger",
+   "fma": "FMA85097",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2324",
+    "FJ2325"
+   ],
+   "aliases_ko": [
+    "왼쪽 시지 고유장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가운데손가락 고유바닥쪽손가락정맥",
+   "name_en": "proper palmar digital vein of left middle finger",
+   "fma": "FMA85099",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2326",
+    "FJ2340"
+   ],
+   "aliases_ko": [
+    "왼쪽 중지 고유장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 반지손가락 고유바닥쪽손가락정맥",
+   "name_en": "proper palmar digital vein of left ring finger",
+   "fma": "FMA85101",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2327",
+    "FJ2328"
+   ],
+   "aliases_ko": [
+    "왼쪽 환지 고유장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽위팔정맥",
+   "name_en": "right medial brachial vein",
+   "fma": "FMA22935",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2341"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측상완정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 새끼손가락 고유바닥쪽손가락정맥",
+   "name_en": "proper palmar digital vein of right little finger",
+   "fma": "FMA85102",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2349",
+    "FJ2351",
+    "FJ2360"
+   ],
+   "aliases_ko": [
+    "오른쪽 소지 고유장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 집게손가락 고유바닥쪽손가락정맥",
+   "name_en": "proper palmar digital vein of right index finger",
+   "fma": "FMA85096",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2354",
+    "FJ2355"
+   ],
+   "aliases_ko": [
+    "오른쪽 시지 고유장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가운데손가락 고유바닥쪽손가락정맥",
+   "name_en": "proper palmar digital vein of right middle finger",
+   "fma": "FMA85098",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2356",
+    "FJ2357"
+   ],
+   "aliases_ko": [
+    "오른쪽 중지 고유장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 반지손가락 고유바닥쪽손가락정맥",
+   "name_en": "proper palmar digital vein of right ring finger",
+   "fma": "FMA85100",
+   "group": "vein",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2358",
+    "FJ2359"
+   ],
+   "aliases_ko": [
+    "오른쪽 환지 고유장측지정맥"
+   ]
+  },
+  {
+   "name_ko": "중간간정맥",
+   "name_en": "middle hepatic vein",
+   "fma": "FMA14340",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2414"
+   ],
+   "aliases_ko": [
+    "중간정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 간정맥",
+   "name_en": "left hepatic vein",
+   "fma": "FMA14339",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2415"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간정맥",
+   "name_en": "right hepatic vein",
+   "fma": "FMA14338",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2416"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "관상정맥동",
+   "name_en": "coronary sinus",
+   "fma": "FMA4706",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2655"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "대심장정맥",
+   "name_en": "great cardiac vein",
+   "fma": "FMA4707",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2656"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "앞심실사이정맥",
+   "name_en": "anterior interventricular vein",
+   "fma": "FMA66403",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2657",
+    "FJ2658",
+    "FJ2659",
+    "FJ2660",
+    "FJ2661",
+    "FJ2662",
+    "FJ2663",
+    "FJ2664",
+    "FJ2665"
+   ],
+   "aliases_ko": [
+    "전심실간정맥",
+    "큰심장정맥"
+   ]
+  },
+  {
+   "name_ko": "중간심장정맥",
+   "name_en": "middle cardiac vein",
+   "fma": "FMA4713",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2678",
+    "FJ2679",
+    "FJ2680",
+    "FJ2681",
+    "FJ2682",
+    "FJ2683",
+    "FJ2684",
+    "FJ2685",
+    "FJ2686",
+    "FJ2687",
+    "FJ2688",
+    "FJ2689",
+    "FJ2690",
+    "FJ2691"
+   ],
+   "aliases_ko": [
+    "중심장정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 왼심실뒤정맥",
+   "name_en": "posterior vein of left ventricle",
+   "fma": "FMA4712",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2701",
+    "FJ2702",
+    "FJ2706",
+    "FJ2707",
+    "FJ2708",
+    "FJ2709",
+    "FJ2710",
+    "FJ2711",
+    "FJ2712",
+    "FJ2713"
+   ],
+   "aliases_ko": [
+    "왼쪽 좌심실후정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 우변연정맥",
+   "name_en": "left marginal vein",
+   "fma": "FMA4708",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2703",
+    "FJ2704",
+    "FJ2705"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "소심장정맥",
+   "name_en": "small cardiac vein",
+   "fma": "FMA4714",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2724",
+    "FJ2731"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "앞심장정맥",
+   "name_en": "anterior cardiac vein",
+   "fma": "FMA76767",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2725",
+    "FJ2730"
+   ],
+   "aliases_ko": [
+    "전심장정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 우변연정맥",
+   "name_en": "right marginal vein",
+   "fma": "FMA4716",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2727",
+    "FJ2728",
+    "FJ2729"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위허파정맥",
+   "name_en": "left superior pulmonary vein",
+   "fma": "FMA49916",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2925",
+    "FJ2933"
+   ],
+   "aliases_ko": [
+    "왼쪽 상폐정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤구역정맥",
+   "name_en": "left posterior segmental vein",
+   "fma": "FMA9438",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2926",
+    "FJ2927",
+    "FJ2928",
+    "FJ2929",
+    "FJ2939",
+    "FJ2940",
+    "FJ2941",
+    "FJ2942",
+    "FJ2943",
+    "FJ2965"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 앞구역정맥",
+   "name_en": "left anterior segmental vein",
+   "fma": "FMA8667",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2930",
+    "FJ2931",
+    "FJ2932"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "아래혀구역정맥",
+   "name_en": "inferior lingular vein",
+   "fma": "FMA8669",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2934",
+    "FJ2935"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "꼭대기구역정맥",
+   "name_en": "apical segmental vein",
+   "fma": "FMA13444",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2936",
+    "FJ2947",
+    "FJ2958",
+    "FJ2961",
+    "FJ2962",
+    "FJ2963",
+    "FJ2964"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "위혀구역정맥",
+   "name_en": "superior lingular vein",
+   "fma": "FMA8668",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2937",
+    "FJ2938"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 아래허파정맥",
+   "name_en": "left inferior pulmonary vein",
+   "fma": "FMA49913",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2944",
+    "FJ2950",
+    "FJ2955"
+   ],
+   "aliases_ko": [
+    "왼쪽 하폐정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤바닥구역정맥",
+   "name_en": "left posterior basal segmental vein",
+   "fma": "FMA9451",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2945",
+    "FJ2946",
+    "FJ2948",
+    "FJ2949"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가쪽바닥구역정맥",
+   "name_en": "left lateral basal segmental vein",
+   "fma": "FMA9450",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2951",
+    "FJ2952",
+    "FJ2953",
+    "FJ2954"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 앞바닥구역정맥",
+   "name_en": "left anterior basal segmental vein",
+   "fma": "FMA8678",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ2956",
+    "FJ2957",
+    "FJ2959",
+    "FJ2960"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위허파정맥",
+   "name_en": "right superior pulmonary vein",
+   "fma": "FMA49914",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3020"
+   ],
+   "aliases_ko": [
+    "오른쪽 상폐정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞구역정맥 아래쪽 부분",
+   "name_en": "inferior part of right anterior segmental vein",
+   "fma": "FMA68928",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3021"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 뒤구역정맥",
+   "name_en": "right posterior segmental vein",
+   "fma": "FMA8663",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3022",
+    "FJ3023",
+    "FJ3024",
+    "FJ3025",
+    "FJ3026",
+    "FJ3069",
+    "FJ3070"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 앞구역정맥 위쪽 부분",
+   "name_en": "superior part of right anterior segmental vein",
+   "fma": "FMA68926",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3027"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 앞구역정맥",
+   "name_en": "right anterior segmental vein",
+   "fma": "FMA8662",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3028",
+    "FJ3029"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "안쪽구역정맥 위쪽 부분",
+   "name_en": "superior part of medial segmental vein",
+   "fma": "FMA68982",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3030"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "허파속정맥 줄기",
+   "name_en": "trunk of intrapulmonary vein",
+   "fma": "FMA24551",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3031"
+   ],
+   "aliases_ko": [
+    "폐내정맥 간부"
+   ]
+  },
+  {
+   "name_ko": "안쪽구역정맥 아래쪽 부분",
+   "name_en": "inferior part of medial segmental vein",
+   "fma": "FMA68983",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3032",
+    "FJ3033"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가쪽구역정맥 앞쪽 부분",
+   "name_en": "anterior part of lateral segmental vein",
+   "fma": "FMA68945",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3034",
+    "FJ3035",
+    "FJ3036"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가쪽구역정맥 뒤쪽 부분",
+   "name_en": "posterior part of lateral segmental vein",
+   "fma": "FMA68944",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3037",
+    "FJ3038",
+    "FJ3039"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아래허파정맥",
+   "name_en": "right inferior pulmonary vein",
+   "fma": "FMA49911",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3040"
+   ],
+   "aliases_ko": [
+    "오른쪽 하폐정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤바닥구역정맥",
+   "name_en": "right posterior basal segmental vein",
+   "fma": "FMA9428",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3041",
+    "FJ3043",
+    "FJ3044",
+    "FJ3045",
+    "FJ3046",
+    "FJ3047",
+    "FJ3048",
+    "FJ3057",
+    "FJ3058"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "꼭대기구역정맥 앞쪽 부분",
+   "name_en": "anterior part of apical segmental vein",
+   "fma": "FMA68920",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3042",
+    "FJ3053"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 앞바닥구역정맥",
+   "name_en": "right anterior basal segmental vein",
+   "fma": "FMA8673",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3049",
+    "FJ3056"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "위구역정맥",
+   "name_en": "superior segmental vein",
+   "fma": "FMA13445",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3050",
+    "FJ3051",
+    "FJ3052",
+    "FJ3063",
+    "FJ3065",
+    "FJ3066"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "안쪽바닥구역정맥",
+   "name_en": "medial basal segmental vein",
+   "fma": "FMA13289",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3054",
+    "FJ3055"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 가쪽바닥구역정맥",
+   "name_en": "right lateral basal segmental vein",
+   "fma": "FMA9425",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3059",
+    "FJ3060",
+    "FJ3061",
+    "FJ3062"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "꼭대기구역정맥 꼭대기쪽 부분",
+   "name_en": "apical part of apical segmental vein",
+   "fma": "FMA68919",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3064",
+    "FJ3067",
+    "FJ3068"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간문맥 8구역 가지",
+   "name_en": "anterior superior segmental branch of right portal vein",
+   "fma": "FMA15420",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3073"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간문맥 5구역 가지",
+   "name_en": "anterior inferior segmental branch of right portal vein",
+   "fma": "FMA15421",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3074"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간문맥 간바깥부분",
+   "name_en": "pre-hepatic portal vein",
+   "fma": "FMA71904",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3082"
+   ],
+   "aliases_ko": [
+    "간외문맥"
+   ]
+  },
+  {
+   "name_ko": "중간간정맥 5구역 가지",
+   "name_en": "anterior inferior segmental tributary of middle hepatic vein",
+   "fma": "FMA15800",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3083",
+    "FJ3086"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "중간간정맥 안쪽아래구역 유입정맥",
+   "name_en": "medial inferior segmental tributary of middle hepatic vein",
+   "fma": "FMA15801",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3084",
+    "FJ3085"
+   ],
+   "aliases_ko": [
+    "중간간정맥 내측하구역 지류"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 간정맥 가쪽아래구역 유입정맥",
+   "name_en": "lateral inferior segmental tributary of left hepatic vein",
+   "fma": "FMA15804",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3097",
+    "FJ3099",
+    "FJ3100"
+   ],
+   "aliases_ko": [
+    "왼쪽 간정맥 외측하구역 지류"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 간정맥 가쪽위구역 유입정맥",
+   "name_en": "lateral superior segmental tributary of left hepatic vein",
+   "fma": "FMA15803",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3098"
+   ],
+   "aliases_ko": [
+    "왼쪽 간정맥 외측상구역 지류"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 간정맥 안쪽위구역 유입정맥",
+   "name_en": "medial superior segmental tributary of left hepatic vein",
+   "fma": "FMA15802",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3101"
+   ],
+   "aliases_ko": [
+    "왼쪽 간정맥 내측상구역 지류"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 간문맥 줄기",
+   "name_en": "trunk of left portal vein",
+   "fma": "FMA82697",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3102"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간문맥 6구역 가지",
+   "name_en": "posterior inferior segmental branch of right portal vein",
+   "fma": "FMA15424",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3111"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간문맥 7구역 가지",
+   "name_en": "posterior superior segmental branch of right portal vein",
+   "fma": "FMA15423",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3112",
+    "FJ3113"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간정맥 뒤아래구역 유입정맥",
+   "name_en": "posterior inferior segmental tributary of right hepatic vein",
+   "fma": "FMA15797",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3118",
+    "FJ3120"
+   ],
+   "aliases_ko": [
+    "오른쪽 간정맥 후하구역 지류"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 간정맥 뒤위구역 유입정맥",
+   "name_en": "posterior superior segmental tributary of right hepatic vein",
+   "fma": "FMA15796",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3119"
+   ],
+   "aliases_ko": [
+    "오른쪽 간정맥 후상구역 지류"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 간정맥 앞위구역 유입정맥",
+   "name_en": "anterior superior segmental tributary of right hepatic vein",
+   "fma": "FMA15798",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3121"
+   ],
+   "aliases_ko": [
+    "오른쪽 간정맥 전상구역 지류"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 간문맥 줄기",
+   "name_en": "trunk of right portal vein",
+   "fma": "FMA82695",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3122"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 간문맥 꼬리엽 가지",
+   "name_en": "caudate lobe branch of left portal vein",
+   "fma": "FMA15425",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3124"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 간문맥 3구역 가지",
+   "name_en": "lateral inferior segmental branch of left portal vein",
+   "fma": "FMA15432",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3125"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 간문맥 2구역 가지",
+   "name_en": "lateral superior segmental branch of left portal vein",
+   "fma": "FMA15431",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3126"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 간문맥 4a구역 가지",
+   "name_en": "medial superior segmental branch of left portal vein",
+   "fma": "FMA15428",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3127"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 간문맥 4b구역 가지",
+   "name_en": "medial inferior segmental branch of left portal vein",
+   "fma": "FMA15429",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3128"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 잘록창자정맥",
+   "name_en": "left colic vein",
+   "fma": "FMA15394",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3400",
+    "FJ3429",
+    "FJ3495"
+   ],
+   "aliases_ko": [
+    "왼쪽 결장정맥"
+   ]
+  },
+  {
+   "name_ko": "돌잘록창자정맥",
+   "name_en": "ileocolic vein",
+   "fma": "FMA15408",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3415",
+    "FJ3440"
+   ],
+   "aliases_ko": [
+    "회결장정맥"
+   ]
+  },
+  {
+   "name_ko": "홀정맥",
+   "name_en": "azygos vein",
+   "fma": "FMA4838",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3416"
+   ],
+   "aliases_ko": [
+    "기정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 얕은음경등정맥",
+   "name_en": "left superficial dorsal vein of penis",
+   "fma": "FMA21386",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3426"
+   ],
+   "aliases_ko": [
+    "왼쪽 천음경배정맥"
+   ]
+  },
+  {
+   "name_ko": "반홀정맥",
+   "name_en": "hemiazygos vein",
+   "fma": "FMA4944",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3434"
+   ],
+   "aliases_ko": [
+    "반기정맥"
+   ]
+  },
+  {
+   "name_ko": "돌창자정맥",
+   "name_en": "ileal vein",
+   "fma": "FMA15405",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3438"
+   ],
+   "aliases_ko": [
+    "회장정맥"
+   ]
+  },
+  {
+   "name_ko": "하대정맥",
+   "name_en": "inferior vena cava",
+   "fma": "FMA10951",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3441",
+    "FJ3659"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "아래창자간막정맥",
+   "name_en": "inferior mesenteric vein",
+   "fma": "FMA15391",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3443"
+   ],
+   "aliases_ko": [
+    "하장간막정맥"
+   ]
+  },
+  {
+   "name_ko": "아래가로막정맥",
+   "name_en": "inferior phrenic vein",
+   "fma": "FMA68068",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3447",
+    "FJ3448",
+    "FJ3449",
+    "FJ3450",
+    "FJ3451",
+    "FJ3452"
+   ],
+   "aliases_ko": [
+    "하횡격정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 온엉덩정맥",
+   "name_en": "left common iliac vein",
+   "fma": "FMA21388",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3465"
+   ],
+   "aliases_ko": [
+    "왼쪽 총장골정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 속엉덩정맥",
+   "name_en": "left internal iliac vein",
+   "fma": "FMA18888",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3469",
+    "FJ3470",
+    "FJ3471"
+   ],
+   "aliases_ko": [
+    "왼쪽 내장골정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥정맥",
+   "name_en": "left renal vein",
+   "fma": "FMA14336",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3477",
+    "FJ3478"
+   ],
+   "aliases_ko": [
+    "왼쪽 신정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 부신정맥",
+   "name_en": "left suprarenal vein",
+   "fma": "FMA14349",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3480"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 팔머리정맥",
+   "name_en": "left brachiocephalic vein",
+   "fma": "FMA4761",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3482"
+   ],
+   "aliases_ko": [
+    "왼쪽 완두정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 바깥엉덩정맥",
+   "name_en": "left external iliac vein",
+   "fma": "FMA18886",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3484",
+    "FJ3522",
+    "FJ3523",
+    "FJ3524"
+   ],
+   "aliases_ko": [
+    "왼쪽 외장골정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 속목정맥",
+   "name_en": "left internal jugular vein",
+   "fma": "FMA4762",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3485"
+   ],
+   "aliases_ko": [
+    "왼쪽 내경정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 빗장밑정맥",
+   "name_en": "left subclavian vein",
+   "fma": "FMA4763",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3486"
+   ],
+   "aliases_ko": [
+    "왼쪽 쇄골하정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 오름허리정맥",
+   "name_en": "left ascending lumbar vein",
+   "fma": "FMA4950",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3493"
+   ],
+   "aliases_ko": [
+    "왼쪽 상행요정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위정맥",
+   "name_en": "left gastric vein",
+   "fma": "FMA15399",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3500"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위그물막정맥",
+   "name_en": "left gastroepiploic vein",
+   "fma": "FMA15390",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3502"
+   ],
+   "aliases_ko": [
+    "왼쪽 위대망정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엉덩허리정맥",
+   "name_en": "left iliolumbar vein",
+   "fma": "FMA18904",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3510"
+   ],
+   "aliases_ko": [
+    "왼쪽 장요정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래배벽정맥",
+   "name_en": "left inferior epigastric vein",
+   "fma": "FMA21164",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3512"
+   ],
+   "aliases_ko": [
+    "왼쪽 하복벽정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래볼기정맥",
+   "name_en": "left inferior gluteal vein",
+   "fma": "FMA18913",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3513"
+   ],
+   "aliases_ko": [
+    "왼쪽 하둔정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 속음부정맥",
+   "name_en": "left internal pudendal vein",
+   "fma": "FMA18919",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3525"
+   ],
+   "aliases_ko": [
+    "왼쪽 내음부정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽엉치정맥",
+   "name_en": "left lateral sacral vein",
+   "fma": "FMA18907",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3526"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측천골정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 폐쇄정맥",
+   "name_en": "left obturator vein",
+   "fma": "FMA18916",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3527"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위배벽정맥",
+   "name_en": "left superior epigastric vein",
+   "fma": "FMA4785",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3530"
+   ],
+   "aliases_ko": [
+    "왼쪽 상복벽정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위볼기정맥",
+   "name_en": "left superior gluteal vein",
+   "fma": "FMA18910",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3531"
+   ],
+   "aliases_ko": [
+    "왼쪽 상둔정맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 고환정맥",
+   "name_en": "left testicular vein",
+   "fma": "FMA14345",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3533"
+   ],
+   "aliases_ko": [
+    "왼쪽 정소정맥"
+   ]
+  },
+  {
+   "name_ko": "정중엉치정맥",
+   "name_en": "median sacral vein",
+   "fma": "FMA77168",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3541"
+   ],
+   "aliases_ko": [
+    "정중천골정맥"
+   ]
+  },
+  {
+   "name_ko": "중간잘록창자정맥",
+   "name_en": "middle colic vein",
+   "fma": "FMA15406",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3543"
+   ],
+   "aliases_ko": [
+    "중결장정맥"
+   ]
+  },
+  {
+   "name_ko": "이자샘창자정맥",
+   "name_en": "pancreaticoduodenal vein",
+   "fma": "FMA15398",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3545",
+    "FJ3646",
+    "FJ3655"
+   ],
+   "aliases_ko": [
+    "췌십이지장정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 온엉덩정맥",
+   "name_en": "right common iliac vein",
+   "fma": "FMA21387",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3566"
+   ],
+   "aliases_ko": [
+    "오른쪽 총장골정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 바깥엉덩정맥",
+   "name_en": "right external iliac vein",
+   "fma": "FMA18885",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3568"
+   ],
+   "aliases_ko": [
+    "오른쪽 외장골정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 속엉덩정맥",
+   "name_en": "right internal iliac vein",
+   "fma": "FMA18887",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3570",
+    "FJ3571",
+    "FJ3572",
+    "FJ3607",
+    "FJ3608",
+    "FJ3609"
+   ],
+   "aliases_ko": [
+    "오른쪽 내장골정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 콩팥정맥",
+   "name_en": "right renal vein",
+   "fma": "FMA14335",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3577",
+    "FJ3578"
+   ],
+   "aliases_ko": [
+    "오른쪽 신정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 부신정맥",
+   "name_en": "right suprarenal vein",
+   "fma": "FMA14343",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3580"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 팔머리정맥",
+   "name_en": "right brachiocephalic vein",
+   "fma": "FMA4751",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3583"
+   ],
+   "aliases_ko": [
+    "오른쪽 완두정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 속목정맥",
+   "name_en": "right internal jugular vein",
+   "fma": "FMA4754",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3585"
+   ],
+   "aliases_ko": [
+    "오른쪽 내경정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 빗장밑정맥",
+   "name_en": "right subclavian vein",
+   "fma": "FMA4755",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3587"
+   ],
+   "aliases_ko": [
+    "오른쪽 쇄골하정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 오름허리정맥",
+   "name_en": "right ascending lumbar vein",
+   "fma": "FMA4843",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3589"
+   ],
+   "aliases_ko": [
+    "오른쪽 상행요정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 잘록창자정맥",
+   "name_en": "right colic vein",
+   "fma": "FMA15407",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3591"
+   ],
+   "aliases_ko": [
+    "오른쪽 결장정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위정맥",
+   "name_en": "right gastric vein",
+   "fma": "FMA15400",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3595"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위그물막정맥",
+   "name_en": "right gastroepiploic vein",
+   "fma": "FMA15397",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3597"
+   ],
+   "aliases_ko": [
+    "오른쪽 위대망정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엉덩허리정맥",
+   "name_en": "right iliolumbar vein",
+   "fma": "FMA18903",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3603"
+   ],
+   "aliases_ko": [
+    "오른쪽 장요정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래배벽정맥",
+   "name_en": "right inferior epigastric vein",
+   "fma": "FMA21163",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3605"
+   ],
+   "aliases_ko": [
+    "오른쪽 하복벽정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래볼기정맥",
+   "name_en": "right inferior gluteal vein",
+   "fma": "FMA18912",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3606"
+   ],
+   "aliases_ko": [
+    "오른쪽 하둔정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 속음부정맥",
+   "name_en": "right internal pudendal vein",
+   "fma": "FMA18918",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3610"
+   ],
+   "aliases_ko": [
+    "오른쪽 내음부정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽엉치정맥",
+   "name_en": "right lateral sacral vein",
+   "fma": "FMA18906",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3611"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측천골정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 폐쇄정맥",
+   "name_en": "right obturator vein",
+   "fma": "FMA18915",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3612"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위배벽정맥",
+   "name_en": "right superior epigastric vein",
+   "fma": "FMA4771",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3615"
+   ],
+   "aliases_ko": [
+    "오른쪽 상복벽정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위볼기정맥",
+   "name_en": "right superior gluteal vein",
+   "fma": "FMA18909",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3616"
+   ],
+   "aliases_ko": [
+    "오른쪽 상둔정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 고환정맥",
+   "name_en": "right testicular vein",
+   "fma": "FMA14341",
+   "group": "vein",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3618"
+   ],
+   "aliases_ko": [
+    "오른쪽 정소정맥"
+   ]
+  },
+  {
+   "name_ko": "허리정맥",
+   "name_en": "lumbar vein",
+   "fma": "FMA15370",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3631",
+    "FJ3635"
+   ],
+   "aliases_ko": [
+    "요정맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 얕은음경등정맥",
+   "name_en": "right superficial dorsal vein of penis",
+   "fma": "FMA21385",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3637"
+   ],
+   "aliases_ko": [
+    "오른쪽 천음경배정맥"
+   ]
+  },
+  {
+   "name_ko": "구불잘록창자정맥",
+   "name_en": "sigmoid vein",
+   "fma": "FMA15395",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3639"
+   ],
+   "aliases_ko": [
+    "S상결장정맥"
+   ]
+  },
+  {
+   "name_ko": "지라정맥",
+   "name_en": "splenic vein",
+   "fma": "FMA14331",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3641"
+   ],
+   "aliases_ko": [
+    "비정맥"
+   ]
+  },
+  {
+   "name_ko": "상대정맥",
+   "name_en": "superior vena cava",
+   "fma": "FMA4720",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3645"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "위창자간막정맥",
+   "name_en": "superior mesenteric vein",
+   "fma": "FMA14332",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3647"
+   ],
+   "aliases_ko": [
+    "상장간막정맥"
+   ]
+  },
+  {
+   "name_ko": "위가로막정맥",
+   "name_en": "superior phrenic vein",
+   "fma": "FMA78121",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3648",
+    "FJ3649",
+    "FJ3650",
+    "FJ3651",
+    "FJ3652",
+    "FJ3653",
+    "FJ3654"
+   ],
+   "aliases_ko": [
+    "상횡격정맥"
+   ]
+  },
+  {
+   "name_ko": "위곧창자정맥",
+   "name_en": "superior rectal vein",
+   "fma": "FMA15393",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3657"
+   ],
+   "aliases_ko": [
+    "상직장정맥"
+   ]
+  },
+  {
+   "name_ko": "오름허리정맥",
+   "name_en": "ascending lumbar vein",
+   "fma": "FMA12858",
+   "group": "vein",
+   "region": "trunk",
+   "nodes": [
+    "FJ3658"
+   ],
+   "aliases_ko": [
+    "상행요정맥"
+   ]
+  }
+ ]
+}

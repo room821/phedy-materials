@@ -1,0 +1,185 @@
+{
+ "id": "alveoli-3d",
+ "version": 1,
+ "title_ko": "폐포",
+ "file": "alveoli.glb",
+ "units": "m",
+ "axes": "Y=위(종말세기관지 쪽), 아래로 갈수록 말단. +Z=앞(잘라 연 폐포 쪽)",
+ "source": "조직학 교과서(Ross, Junqueira) 표준 치수로 만든 모형",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+ "parts": [
+  {
+   "name_ko": "폐포관",
+   "name_en": "Alveolar duct",
+   "group": "acinus",
+   "nodes": [
+    "alveolar_duct_1",
+    "alveolar_duct_2"
+   ],
+   "aliases_ko": [
+    "허파꽈리관"
+   ],
+   "made": true,
+   "desc_ko": "벽이 거의 폐포 입구로만 된 관이에요. 입구 사이에 작은 민무늬근 혹이 있어요."
+  },
+  {
+   "name_ko": "폐포주머니",
+   "name_en": "Alveolar sac",
+   "group": "acinus",
+   "nodes": [
+    "alveolar_sac_ad1_sac0",
+    "alveolar_sac_ad1_sac1",
+    "alveolar_sac_ad2_sac0",
+    "alveolar_sac_ad2_sac1"
+   ],
+   "aliases_ko": [
+    "허파꽈리주머니"
+   ],
+   "made": true,
+   "desc_ko": "폐포관 끝에 폐포들이 포도송이처럼 모인 주머니예요."
+  },
+  {
+   "name_ko": "폐포(잘라 연 것)",
+   "name_en": "Alveolus (opened)",
+   "group": "acinus",
+   "nodes": [
+    "alveolus_cut"
+   ],
+   "aliases_ko": [
+    "허파꽈리",
+    "표시 폐포"
+   ],
+   "made": true,
+   "desc_ko": "앞쪽을 잘라 안쪽 세포를 보이게 한 폐포 하나예요."
+  },
+  {
+   "name_ko": "호흡세기관지",
+   "name_en": "Respiratory bronchiole",
+   "group": "airway",
+   "nodes": [
+    "respiratory_bronchiole"
+   ],
+   "aliases_ko": [
+    "호흡기세기관지"
+   ],
+   "made": true,
+   "desc_ko": "벽 군데군데 폐포가 돋아 기체 교환이 시작되는 세기관지예요."
+  },
+  {
+   "name_ko": "종말세기관지",
+   "name_en": "Terminal bronchiole",
+   "group": "airway",
+   "nodes": [
+    "terminal_bronchiole"
+   ],
+   "aliases_ko": [
+    "말단세기관지"
+   ],
+   "made": true,
+   "desc_ko": "공기만 나르는 마지막 세기관지예요. 벽에 폐포가 없어요."
+  },
+  {
+   "name_ko": "민무늬근",
+   "name_en": "Smooth muscle",
+   "group": "airway",
+   "nodes": [
+    "smooth_muscle"
+   ],
+   "aliases_ko": [
+    "평활근",
+    "기관지 민무늬근"
+   ],
+   "made": true,
+   "desc_ko": "세기관지 벽을 나선으로 감는 근육이에요. 폐포관에서는 입구 테두리에만 남아요."
+  },
+  {
+   "name_ko": "폐포 모세혈관",
+   "name_en": "Alveolar capillary network",
+   "group": "vessel",
+   "nodes": [
+    "alveolar_capillaries"
+   ],
+   "aliases_ko": [
+    "폐포모세혈관",
+    "허파꽈리 모세혈관"
+   ],
+   "made": true,
+   "desc_ko": "폐포 벽 속을 그물처럼 덮는 모세혈관이에요. 여기서 기체 교환이 일어나요."
+  },
+  {
+   "name_ko": "폐동맥 세동맥",
+   "name_en": "Pulmonary arteriole",
+   "group": "vessel",
+   "nodes": [
+    "pulmonary_arteriole"
+   ],
+   "aliases_ko": [
+    "허파동맥 가지",
+    "폐소동맥"
+   ],
+   "made": true,
+   "desc_ko": "기도를 따라 내려와 모세혈관에 정맥혈(산소 적은 피)을 주는 폐동맥 가지예요."
+  },
+  {
+   "name_ko": "폐정맥 세정맥",
+   "name_en": "Pulmonary venule",
+   "group": "vessel",
+   "nodes": [
+    "pulmonary_venule"
+   ],
+   "aliases_ko": [
+    "허파정맥 가지",
+    "폐소정맥"
+   ],
+   "made": true,
+   "desc_ko": "모세혈관에서 산소를 받은 피를 모아 주변 사이막으로 나가는 폐정맥 가지예요."
+  },
+  {
+   "name_ko": "제1형 폐포세포",
+   "name_en": "Type I pneumocytes (alveolar cells)",
+   "group": "cell",
+   "nodes": [
+    "type1_pneumocytes"
+   ],
+   "aliases_ko": [
+    "1형 폐포세포",
+    "편평 폐포세포",
+    "제1형 허파꽈리세포"
+   ],
+   "made": true,
+   "desc_ko": "폐포 겉면 대부분(약 95%)을 덮는 아주 얇은 편평세포예요."
+  },
+  {
+   "name_ko": "제2형 폐포세포",
+   "name_en": "Type II pneumocytes (surfactant-secreting)",
+   "group": "cell",
+   "nodes": [
+    "type2_pneumocytes"
+   ],
+   "aliases_ko": [
+    "2형 폐포세포",
+    "큰 폐포세포",
+    "계면활성제 분비세포"
+   ],
+   "made": true,
+   "desc_ko": "둥근 세포로 표면활성제를 내고, 제1형 세포가 다치면 새로 만들어요."
+  },
+  {
+   "name_ko": "폐포대식세포",
+   "name_en": "Alveolar macrophage (dust cell)",
+   "group": "cell",
+   "nodes": [
+    "alveolar_macrophage"
+   ],
+   "aliases_ko": [
+    "먼지세포",
+    "허파꽈리 대식세포"
+   ],
+   "made": true,
+   "desc_ko": "폐포 안을 돌아다니며 먼지와 세균을 먹는 세포예요."
+  }
+ ],
+ "scale": "1 m = 6 mm (폐포 지름 약 200 µm -> 0.033 m, 종말세기관지 바깥지름 약 360 µm -> 0.06 m). 폐포 사이 벽은 약 18 µm 로 실제(5~15 µm)보다 두껍게, 모세혈관 지름은 약 10 µm.",
+ "notes": "세엽(acinus) 일부만: 종말세기관지 1, 호흡세기관지 1(세대 하나로 줄임), 폐포관 2, 폐포주머니 4. 폐포 사이 벽(사이막)은 이웃 폐포가 나눠 쓰도록 만들었고 속은 비어 있어 clip 으로 자르면 공기 길이 이어져 보임. 모세혈관 그물은 표시 폐포가 있는 주머니와 그 폐포관 끝쪽 폐포 겉에만 얹었음(실제는 모든 사이막 안). 색: 폐동맥 가지는 정맥혈이라 kind=vein(파랑), 폐정맥 가지는 동맥혈이라 kind=artery(빨강)."
+}

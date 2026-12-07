@@ -1,0 +1,333 @@
+{
+ "id": "hub-female-pelvis-3d",
+ "version": 1,
+ "title_ko": "자궁·자궁관·난소(Visible Human 여성 실측 모양, 남성 몸 골반안에 교과서 자리로 놓음)",
+ "file": "hub-female-pelvis.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기(VH 여성 자궁·왼자궁관·왼난소, 실측 모양). 오른자궁관·오른난소는 왼쪽을 자궁 가운데 면에 거울로 비춘 것. 이 몸 좌표는 남성(BodyParts3D)이라 여성 목표가 없어, 뼈 골반(궁둥뼈가시 높이)·방광을 기준으로 교과서 자리에 놓은 만든 자리다. 크기는 실측 그대로(배율 1)",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human female), CC BY 4.0 / 자리 놓기·오른쪽 거울 room821",
+ "parts": [
+  {
+   "name_ko": "자궁목",
+   "name_en": "cervix of uterus",
+   "group": "cervix",
+   "nodes": [
+    "VH_F_cervix"
+   ],
+   "aliases_ko": [
+    "자궁경부",
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁바깥구멍",
+   "name_en": "external os of uterus",
+   "group": "cervix",
+   "nodes": [
+    "VH_F_external_cervical_os"
+   ],
+   "aliases_ko": [
+    "외자궁구",
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁속구멍",
+   "name_en": "internal os of uterus",
+   "group": "cervix",
+   "nodes": [
+    "VH_F_internal_cervical_os"
+   ],
+   "aliases_ko": [
+    "내자궁구",
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁 앞벽",
+   "name_en": "anterior wall of uterus",
+   "group": "uterus",
+   "nodes": [
+    "VH_F_anterior_wall_of_uterus"
+   ],
+   "aliases_ko": [
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁 뒤벽",
+   "name_en": "posterior wall of uterus",
+   "group": "uterus",
+   "nodes": [
+    "VH_F_posterior_wall_of_uterus"
+   ],
+   "aliases_ko": [
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁아래분절",
+   "name_en": "lower uterine segment (isthmus)",
+   "group": "uterus",
+   "nodes": [
+    "VH_F_lower_uterine_segment"
+   ],
+   "aliases_ko": [
+    "자궁잘록",
+    "자궁협부",
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁뿔",
+   "name_en": "cornua of uterus",
+   "group": "uterus",
+   "nodes": [
+    "VH_F_cornua"
+   ],
+   "aliases_ko": [
+    "자궁각",
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁바닥",
+   "name_en": "fundus of uterus",
+   "group": "uterus",
+   "nodes": [
+    "VH_F_fundus_of_uterus"
+   ],
+   "aliases_ko": [
+    "자궁저",
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁몸통",
+   "name_en": "body of uterus",
+   "group": "uterus",
+   "nodes": [
+    "VH_F_body_of_uterus"
+   ],
+   "aliases_ko": [
+    "자궁체부",
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "자궁관 자궁구멍",
+   "name_en": "uterine ostium of uterine tube (VH label: abdominal ostium)",
+   "group": "uterus",
+   "nodes": [
+    "VH_F_abdominal_ostium_of_uterine_tube"
+   ],
+   "aliases_ko": [
+    "자궁관구멍",
+    "난관 자궁구",
+    "자궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 자궁관깔때기",
+   "name_en": "infundibulum of uterine tube, left",
+   "group": "tube",
+   "nodes": [
+    "VH_F_uterine_tube_infundibulum_L"
+   ],
+   "aliases_ko": [
+    "난관깔대기",
+    "자궁관",
+    "난관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 자궁관술",
+   "name_en": "fimbriae of uterine tube, left",
+   "group": "tube",
+   "nodes": [
+    "VH_F_fibria_of_uterine_tube_L"
+   ],
+   "aliases_ko": [
+    "난관채",
+    "자궁관",
+    "난관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 자궁관잘록",
+   "name_en": "isthmus of uterine tube, left",
+   "group": "tube",
+   "nodes": [
+    "VH_F_isthmus_of_fallopian_tube_L"
+   ],
+   "aliases_ko": [
+    "난관협부",
+    "자궁관",
+    "난관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 자궁관팽대",
+   "name_en": "ampulla of uterine tube, left",
+   "group": "tube",
+   "nodes": [
+    "VH_F_ampulla_of_uterine_tube_L"
+   ],
+   "aliases_ko": [
+    "난관팽대부",
+    "자궁관",
+    "난관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 난소",
+   "name_en": "left ovary",
+   "group": "ovary",
+   "nodes": [
+    "VH_F_left_ovary"
+   ],
+   "aliases_ko": [
+    "난소"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 자궁관깔때기",
+   "name_en": "infundibulum of uterine tube, right",
+   "group": "tube",
+   "nodes": [
+    "VH_F_uterine_tube_infundibulum_R_mirrored"
+   ],
+   "aliases_ko": [
+    "난관깔대기",
+    "자궁관",
+    "난관"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 자궁관술",
+   "name_en": "fimbriae of uterine tube, right",
+   "group": "tube",
+   "nodes": [
+    "VH_F_fibria_of_uterine_tube_R_mirrored"
+   ],
+   "aliases_ko": [
+    "난관채",
+    "자궁관",
+    "난관"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 자궁관잘록",
+   "name_en": "isthmus of uterine tube, right",
+   "group": "tube",
+   "nodes": [
+    "VH_F_isthmus_of_fallopian_tube_R_mirrored"
+   ],
+   "aliases_ko": [
+    "난관협부",
+    "자궁관",
+    "난관"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 자궁관팽대",
+   "name_en": "ampulla of uterine tube, right",
+   "group": "tube",
+   "nodes": [
+    "VH_F_ampulla_of_uterine_tube_R_mirrored"
+   ],
+   "aliases_ko": [
+    "난관팽대부",
+    "자궁관",
+    "난관"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 난소",
+   "name_en": "right ovary",
+   "group": "ovary",
+   "nodes": [
+    "VH_F_right_ovary_mirrored"
+   ],
+   "aliases_ko": [
+    "난소"
+   ],
+   "made": true
+  }
+ ],
+ "fit": {
+  "pitch_deg": -5.0,
+  "external_os_at": [
+   0,
+   0.825,
+   0.055
+  ],
+  "adnexa_pulled_medially_mm": 0.0,
+  "scale": 1.0,
+  "penetration_fraction(uterus, adnexa)": {
+   "urinary bladder": [
+    0.041,
+    0.0
+   ],
+   "rectum": [
+    0.057,
+    0.0
+   ],
+   "descending colon": [
+    0.564,
+    0.322
+   ],
+   "left hip bone": [
+    0.0,
+    0.0
+   ],
+   "right hip bone": [
+    0.0,
+    0.0
+   ],
+   "sacrum": [
+    0.0,
+    0.0
+   ],
+   "left seminal vesicle": [
+    0.0,
+    0.0
+   ],
+   "right seminal vesicle": [
+    0.0,
+    0.0
+   ],
+   "prostate": [
+    0.0,
+    0.0
+   ]
+  },
+  "uterus_to_bladder_min_mm": 0.1,
+  "uterus_to_rectum_min_mm": 0.2,
+  "ovary_to_hip_bone_min_mm": [
+   14.5,
+   10.6
+  ]
+ }
+}

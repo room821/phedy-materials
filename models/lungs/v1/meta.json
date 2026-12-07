@@ -1,0 +1,840 @@
+{
+ "id": "lungs-3d",
+ "version": 1,
+ "title_ko": "허파(구역 18·기도·후두 연골, Visible Human 실측을 몸 좌표에 맞춤)",
+ "file": "lungs.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기(VH 남성 허파)를 BodyParts3D 가슴안(가슴우리 안쪽 근사 허파 자리)에 축별 배율·ICP 로 맞춤",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤 room821",
+ "parts": [
+  {
+   "name_ko": "기관지(갈림 부분)",
+   "name_en": "bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_bronchus"
+   ],
+   "aliases_ko": [],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 앞바닥구역기관지",
+   "name_en": "right anterior basal bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_anterior_basal_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 꼭대기구역기관지",
+   "name_en": "right apical bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_apical_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 위구역기관지",
+   "name_en": "right superior bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_superior_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 뒤구역기관지",
+   "name_en": "right posterior bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_posterior_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 뒤바닥구역기관지",
+   "name_en": "right posterior basal",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_posterior_basal"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 안쪽구역기관지",
+   "name_en": "right medial bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_medial_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 안쪽바닥구역기관지",
+   "name_en": "right medial basal bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_medial_basal_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른아래엽기관지",
+   "name_en": "right lower lobar bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_lower_lobar_bronchus"
+   ],
+   "aliases_ko": [
+    "엽기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽구역기관지",
+   "name_en": "right lateral bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_lateral_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽바닥구역기관지",
+   "name_en": "right lateral basal bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_lateral_basal_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 앞구역기관지",
+   "name_en": "right anterior bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_anterior_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른위엽기관지",
+   "name_en": "right superior lobar bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_superior_lobar_bronchus"
+   ],
+   "aliases_ko": [
+    "엽기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른중간엽기관지",
+   "name_en": "right middle lobar bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_middle_lobar_bronchus"
+   ],
+   "aliases_ko": [
+    "엽기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "중간기관지",
+   "name_en": "right intermediate bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_intermediate_bronchus"
+   ],
+   "aliases_ko": [],
+   "made": false
+  },
+  {
+   "name_ko": "오른주기관지",
+   "name_en": "right main bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_right_main_bronchus"
+   ],
+   "aliases_ko": [
+    "주기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 앞바닥구역기관지",
+   "name_en": "left anterior basal bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_anterior_basal_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽바닥구역기관지",
+   "name_en": "left lateral basal bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_lateral_basal_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 아래혀구역기관지",
+   "name_en": "left lingula inferior bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_lingula_inferior_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 위혀구역기관지",
+   "name_en": "left lingula superior bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_lingula_superior_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "혀기관지",
+   "name_en": "left lingular bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_lingular_bronchus"
+   ],
+   "aliases_ko": [
+    "엽기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 앞구역기관지",
+   "name_en": "left anterior bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_anterior_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 꼭대기구역기관지",
+   "name_en": "left apical bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_apical_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽바닥구역기관지",
+   "name_en": "left medial basal bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_medial_basal_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 뒤바닥구역기관지",
+   "name_en": "left posterior basal bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_posterior_basal_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 위구역기관지",
+   "name_en": "left superior bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_superior_bronchus"
+   ],
+   "aliases_ko": [
+    "구역기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼아래엽기관지",
+   "name_en": "left inferior lobar bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_inferior_lobar_bronchus"
+   ],
+   "aliases_ko": [
+    "엽기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼위엽기관지",
+   "name_en": "left superior lobar bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_superior_lobar_bronchus"
+   ],
+   "aliases_ko": [
+    "엽기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼주기관지",
+   "name_en": "left main bronchus",
+   "group": "bronchus",
+   "nodes": [
+    "VH_M_left_main_bronchus"
+   ],
+   "aliases_ko": [
+    "주기관지"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "기관연골",
+   "name_en": "tracheal cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_tracheal_cartilage"
+   ],
+   "aliases_ko": [
+    "기관 연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른잔뿔연골",
+   "name_en": "corniculate cartilage R",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_corniculate_cartilage_R"
+   ],
+   "aliases_ko": [
+    "잔뿔연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼잔뿔연골",
+   "name_en": "corniculate cartilage L",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_corniculate_cartilage_L"
+   ],
+   "aliases_ko": [
+    "잔뿔연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른모뿔연골",
+   "name_en": "arytenoid cartilage R",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_arytenoid_cartilage_R"
+   ],
+   "aliases_ko": [
+    "모뿔연골",
+    "피열연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼모뿔연골",
+   "name_en": "arytenoid cartilage L",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_arytenoid_cartilage_L"
+   ],
+   "aliases_ko": [
+    "모뿔연골",
+    "피열연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "방패연골",
+   "name_en": "thyroid cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_thyroid_cartilage"
+   ],
+   "aliases_ko": [
+    "갑상연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "후두덮개연골",
+   "name_en": "epiglottic cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_epiglottic_cartilage"
+   ],
+   "aliases_ko": [
+    "후두개연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "반지연골",
+   "name_en": "cricoid cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_cricoid_cartilage"
+   ],
+   "aliases_ko": [
+    "윤상연골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "기관용골",
+   "name_en": "carina",
+   "group": "airway",
+   "nodes": [
+    "VH_M_carina"
+   ],
+   "aliases_ko": [
+    "용골"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "기관지 연골",
+   "name_en": "bronchial cartilage",
+   "group": "cartilage",
+   "nodes": [
+    "VH_M_bronchial_cartilage"
+   ],
+   "aliases_ko": [],
+   "made": false
+  },
+  {
+   "name_ko": "기관",
+   "name_en": "trachea",
+   "group": "airway",
+   "nodes": [
+    "VH_M_trachea"
+   ],
+   "aliases_ko": [
+    "숨관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파문",
+   "name_en": "hilum upper R",
+   "group": "hilum",
+   "nodes": [
+    "VH_M_hilum_upper_R",
+    "VH_M_hilum_lower_R",
+    "VH_M_hilum_middle_R",
+    "VH_M_hilum_R"
+   ],
+   "aliases_ko": [
+    "허파문",
+    "폐문"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 앞구역",
+   "name_en": "right anterior bronchopulmonary segment",
+   "group": "segment_right_upper",
+   "nodes": [
+    "VH_M_right_anterior_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 위엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "앞구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 뒤구역",
+   "name_en": "right posterior bronchopulmonary segment",
+   "group": "segment_right_upper",
+   "nodes": [
+    "VH_M_right_posterior_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 위엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "뒤구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 꼭대기구역",
+   "name_en": "right apical bronchopulmonary segment",
+   "group": "segment_right_upper",
+   "nodes": [
+    "VH_M_right_apical_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 위엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "꼭대기구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 위구역",
+   "name_en": "right superior bronchopulmonary segment",
+   "group": "segment_right_lower",
+   "nodes": [
+    "VH_M_right_superior_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 아래엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "위구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 뒤바닥구역",
+   "name_en": "right posterior basal bronchopulmonary segment",
+   "group": "segment_right_lower",
+   "nodes": [
+    "VH_M_right_posterior_basal_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 아래엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "뒤바닥구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 안쪽바닥구역",
+   "name_en": "right medial basal bronchopulmonary segment",
+   "group": "segment_right_lower",
+   "nodes": [
+    "VH_M_right_medial_basal_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 아래엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "안쪽바닥구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 가쪽바닥구역",
+   "name_en": "right lateral basal bronchopulmonary segment",
+   "group": "segment_right_lower",
+   "nodes": [
+    "VH_M_right_lateral_basal_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 아래엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "가쪽바닥구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 앞바닥구역",
+   "name_en": "right anterior basal bronchopulmonary segment",
+   "group": "segment_right_lower",
+   "nodes": [
+    "VH_M_right_anterior_basal_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 아래엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "앞바닥구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 안쪽구역",
+   "name_en": "right medial bronchopulmonary segment",
+   "group": "segment_right_middle",
+   "nodes": [
+    "VH_M_right_medial_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 중간엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "안쪽구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른허파 가쪽구역",
+   "name_en": "right lateral bronchopulmonary segment",
+   "group": "segment_right_middle",
+   "nodes": [
+    "VH_M_right_lateral_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "오른허파 중간엽",
+    "오른허파",
+    "허파",
+    "폐",
+    "가쪽구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 위구역",
+   "name_en": "left superior bronchopulmonary segment",
+   "group": "segment_left_lower",
+   "nodes": [
+    "VH_M_left_superior_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 아래엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "위구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 뒤바닥구역",
+   "name_en": "left posetrior basal bronchopulmonary segment",
+   "group": "segment_left_lower",
+   "nodes": [
+    "VH_M_left_posetrior_basal_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 아래엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "뒤바닥구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 안쪽바닥구역",
+   "name_en": "left medial basal bronchopulmonary segment",
+   "group": "segment_left_lower",
+   "nodes": [
+    "VH_M_left_medial_basal_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 아래엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "안쪽바닥구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 가쪽바닥구역",
+   "name_en": "left lateral basal bronchopulmonary segment",
+   "group": "segment_left_lower",
+   "nodes": [
+    "VH_M_left_lateral_basal_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 아래엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "가쪽바닥구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 앞바닥구역",
+   "name_en": "left anterior basal bronchopulmonary segment",
+   "group": "segment_left_lower",
+   "nodes": [
+    "VH_M_left_anterior_basal_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 아래엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "앞바닥구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파문",
+   "name_en": "hilum lower L",
+   "group": "hilum",
+   "nodes": [
+    "VH_M_hilum_lower_L",
+    "VH_M_hilum_upper_L",
+    "VH_M_hilum_L"
+   ],
+   "aliases_ko": [
+    "허파문",
+    "폐문"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 아래혀구역",
+   "name_en": "left lingula inferior bronchopulmonary segment",
+   "group": "segment_left_upper",
+   "nodes": [
+    "VH_M_left_lingula_inferior_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 위엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "아래혀구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 꼭대기구역",
+   "name_en": "left apical bronchopulmonary segment",
+   "group": "segment_left_upper",
+   "nodes": [
+    "VH_M_left_apical_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 위엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "꼭대기구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 앞구역",
+   "name_en": "left anterior bronchopulmonary segment",
+   "group": "segment_left_upper",
+   "nodes": [
+    "VH_M_left_anterior_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 위엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "앞구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 뒤구역",
+   "name_en": "left posterior bronchopulmonary segment",
+   "group": "segment_left_upper",
+   "nodes": [
+    "VH_M_left_posterior_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 위엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "뒤구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼허파 위혀구역",
+   "name_en": "left lingula superior bronchopulmonary segment",
+   "group": "segment_left_upper",
+   "nodes": [
+    "VH_M_left_lingula_superior_bronchopulmonary_segment"
+   ],
+   "aliases_ko": [
+    "왼허파 위엽",
+    "왼허파",
+    "허파",
+    "폐",
+    "위혀구역"
+   ],
+   "made": false
+  }
+ ]
+}

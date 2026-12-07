@@ -1,0 +1,541 @@
+{
+ "id": "muscles-gap-3d",
+ "version": 1,
+ "title_ko": "원본에 없는 근육(직접 만든 근사): 씹기근·얼굴 근육·넓은등근·배곧은근 등",
+ "file": "muscles-gap.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 뼈·이웃 근육 겉에 room821 이 만든 근사(모양은 교과서 그림 기준)",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials (BodyParts3D 뼈·동맥을 기준으로 길을 잡음; BodyParts3D, (c) DBCLS, CC BY 4.0)",
+ "parts": [
+  {
+   "name_ko": "왼쪽 깨물근",
+   "name_en": "left masseter",
+   "group": "muscle",
+   "nodes": [
+    "left_masseter"
+   ],
+   "aliases_ko": [
+    "깨물근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 관자근",
+   "name_en": "left temporalis",
+   "group": "muscle",
+   "nodes": [
+    "left_temporalis"
+   ],
+   "aliases_ko": [
+    "관자근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 안쪽날개근",
+   "name_en": "left medial pterygoid",
+   "group": "muscle",
+   "nodes": [
+    "left_medial_pterygoid"
+   ],
+   "aliases_ko": [
+    "안쪽날개근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 가쪽날개근",
+   "name_en": "left lateral pterygoid",
+   "group": "muscle",
+   "nodes": [
+    "left_lateral_pterygoid"
+   ],
+   "aliases_ko": [
+    "가쪽날개근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 넓은등근",
+   "name_en": "left latissimus dorsi",
+   "group": "muscle",
+   "nodes": [
+    "left_latissimus_dorsi"
+   ],
+   "aliases_ko": [
+    "넓은등근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 넓은등근 널힘줄(등허리근막)",
+   "name_en": "left thoracolumbar aponeurosis of latissimus dorsi",
+   "group": "tendon",
+   "nodes": [
+    "left_thoracolumbar_aponeurosis_of_latissimus_dorsi"
+   ],
+   "aliases_ko": [
+    "넓은등근 널힘줄(등허리근막)"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 넓은등근 힘줄",
+   "name_en": "left tendon of latissimus dorsi",
+   "group": "tendon",
+   "nodes": [
+    "left_tendon_of_latissimus_dorsi"
+   ],
+   "aliases_ko": [
+    "넓은등근 힘줄"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 배곧은근",
+   "name_en": "left rectus abdominis",
+   "group": "muscle",
+   "nodes": [
+    "left_rectus_abdominis"
+   ],
+   "aliases_ko": [
+    "배곧은근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 배곧은근 나눔힘줄 1",
+   "name_en": "left tendinous intersection 1 of rectus abdominis",
+   "group": "tendon",
+   "nodes": [
+    "left_tendinous_intersection_1_of_rectus_abdominis"
+   ],
+   "aliases_ko": [
+    "배곧은근 나눔힘줄 1"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 배곧은근 나눔힘줄 2",
+   "name_en": "left tendinous intersection 2 of rectus abdominis",
+   "group": "tendon",
+   "nodes": [
+    "left_tendinous_intersection_2_of_rectus_abdominis"
+   ],
+   "aliases_ko": [
+    "배곧은근 나눔힘줄 2"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 배곧은근 나눔힘줄 3",
+   "name_en": "left tendinous intersection 3 of rectus abdominis",
+   "group": "tendon",
+   "nodes": [
+    "left_tendinous_intersection_3_of_rectus_abdominis"
+   ],
+   "aliases_ko": [
+    "배곧은근 나눔힘줄 3"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 배세모근",
+   "name_en": "left pyramidalis",
+   "group": "muscle",
+   "nodes": [
+    "left_pyramidalis"
+   ],
+   "aliases_ko": [
+    "배세모근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 배속빗근",
+   "name_en": "left internal oblique",
+   "group": "muscle",
+   "nodes": [
+    "left_internal_oblique"
+   ],
+   "aliases_ko": [
+    "배속빗근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 배가로근",
+   "name_en": "left transversus abdominis",
+   "group": "muscle",
+   "nodes": [
+    "left_transversus_abdominis"
+   ],
+   "aliases_ko": [
+    "배가로근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 허리네모근",
+   "name_en": "left quadratus lumborum",
+   "group": "muscle",
+   "nodes": [
+    "left_quadratus_lumborum"
+   ],
+   "aliases_ko": [
+    "허리네모근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 깨물근",
+   "name_en": "right masseter",
+   "group": "muscle",
+   "nodes": [
+    "right_masseter"
+   ],
+   "aliases_ko": [
+    "깨물근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 관자근",
+   "name_en": "right temporalis",
+   "group": "muscle",
+   "nodes": [
+    "right_temporalis"
+   ],
+   "aliases_ko": [
+    "관자근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 안쪽날개근",
+   "name_en": "right medial pterygoid",
+   "group": "muscle",
+   "nodes": [
+    "right_medial_pterygoid"
+   ],
+   "aliases_ko": [
+    "안쪽날개근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 가쪽날개근",
+   "name_en": "right lateral pterygoid",
+   "group": "muscle",
+   "nodes": [
+    "right_lateral_pterygoid"
+   ],
+   "aliases_ko": [
+    "가쪽날개근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 넓은등근",
+   "name_en": "right latissimus dorsi",
+   "group": "muscle",
+   "nodes": [
+    "right_latissimus_dorsi"
+   ],
+   "aliases_ko": [
+    "넓은등근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 넓은등근 널힘줄(등허리근막)",
+   "name_en": "right thoracolumbar aponeurosis of latissimus dorsi",
+   "group": "tendon",
+   "nodes": [
+    "right_thoracolumbar_aponeurosis_of_latissimus_dorsi"
+   ],
+   "aliases_ko": [
+    "넓은등근 널힘줄(등허리근막)"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 넓은등근 힘줄",
+   "name_en": "right tendon of latissimus dorsi",
+   "group": "tendon",
+   "nodes": [
+    "right_tendon_of_latissimus_dorsi"
+   ],
+   "aliases_ko": [
+    "넓은등근 힘줄"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 배곧은근",
+   "name_en": "right rectus abdominis",
+   "group": "muscle",
+   "nodes": [
+    "right_rectus_abdominis"
+   ],
+   "aliases_ko": [
+    "배곧은근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 배곧은근 나눔힘줄 1",
+   "name_en": "right tendinous intersection 1 of rectus abdominis",
+   "group": "tendon",
+   "nodes": [
+    "right_tendinous_intersection_1_of_rectus_abdominis"
+   ],
+   "aliases_ko": [
+    "배곧은근 나눔힘줄 1"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 배곧은근 나눔힘줄 2",
+   "name_en": "right tendinous intersection 2 of rectus abdominis",
+   "group": "tendon",
+   "nodes": [
+    "right_tendinous_intersection_2_of_rectus_abdominis"
+   ],
+   "aliases_ko": [
+    "배곧은근 나눔힘줄 2"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 배곧은근 나눔힘줄 3",
+   "name_en": "right tendinous intersection 3 of rectus abdominis",
+   "group": "tendon",
+   "nodes": [
+    "right_tendinous_intersection_3_of_rectus_abdominis"
+   ],
+   "aliases_ko": [
+    "배곧은근 나눔힘줄 3"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 배세모근",
+   "name_en": "right pyramidalis",
+   "group": "muscle",
+   "nodes": [
+    "right_pyramidalis"
+   ],
+   "aliases_ko": [
+    "배세모근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 배속빗근",
+   "name_en": "right internal oblique",
+   "group": "muscle",
+   "nodes": [
+    "right_internal_oblique"
+   ],
+   "aliases_ko": [
+    "배속빗근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 배가로근",
+   "name_en": "right transversus abdominis",
+   "group": "muscle",
+   "nodes": [
+    "right_transversus_abdominis"
+   ],
+   "aliases_ko": [
+    "배가로근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 허리네모근",
+   "name_en": "right quadratus lumborum",
+   "group": "muscle",
+   "nodes": [
+    "right_quadratus_lumborum"
+   ],
+   "aliases_ko": [
+    "허리네모근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "뒤통수이마근 이마힘살",
+   "name_en": "frontal belly of occipitofrontalis",
+   "group": "muscle",
+   "nodes": [
+    "frontal_belly_of_occipitofrontalis"
+   ],
+   "aliases_ko": [
+    "뒤통수이마근 이마힘살"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 눈둘레근",
+   "name_en": "left orbicularis oculi",
+   "group": "muscle",
+   "nodes": [
+    "left_orbicularis_oculi"
+   ],
+   "aliases_ko": [
+    "눈둘레근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 큰광대근",
+   "name_en": "left zygomaticus major",
+   "group": "muscle",
+   "nodes": [
+    "left_zygomaticus_major"
+   ],
+   "aliases_ko": [
+    "큰광대근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 작은광대근",
+   "name_en": "left zygomaticus minor",
+   "group": "muscle",
+   "nodes": [
+    "left_zygomaticus_minor"
+   ],
+   "aliases_ko": [
+    "작은광대근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 윗입술올림근",
+   "name_en": "left levator labii superioris",
+   "group": "muscle",
+   "nodes": [
+    "left_levator_labii_superioris"
+   ],
+   "aliases_ko": [
+    "윗입술올림근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 입꼬리내림근",
+   "name_en": "left depressor anguli oris",
+   "group": "muscle",
+   "nodes": [
+    "left_depressor_anguli_oris"
+   ],
+   "aliases_ko": [
+    "입꼬리내림근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼쪽 볼근",
+   "name_en": "left buccinator",
+   "group": "muscle",
+   "nodes": [
+    "left_buccinator"
+   ],
+   "aliases_ko": [
+    "볼근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 눈둘레근",
+   "name_en": "right orbicularis oculi",
+   "group": "muscle",
+   "nodes": [
+    "right_orbicularis_oculi"
+   ],
+   "aliases_ko": [
+    "눈둘레근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 큰광대근",
+   "name_en": "right zygomaticus major",
+   "group": "muscle",
+   "nodes": [
+    "right_zygomaticus_major"
+   ],
+   "aliases_ko": [
+    "큰광대근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 작은광대근",
+   "name_en": "right zygomaticus minor",
+   "group": "muscle",
+   "nodes": [
+    "right_zygomaticus_minor"
+   ],
+   "aliases_ko": [
+    "작은광대근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 윗입술올림근",
+   "name_en": "right levator labii superioris",
+   "group": "muscle",
+   "nodes": [
+    "right_levator_labii_superioris"
+   ],
+   "aliases_ko": [
+    "윗입술올림근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 입꼬리내림근",
+   "name_en": "right depressor anguli oris",
+   "group": "muscle",
+   "nodes": [
+    "right_depressor_anguli_oris"
+   ],
+   "aliases_ko": [
+    "입꼬리내림근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른쪽 볼근",
+   "name_en": "right buccinator",
+   "group": "muscle",
+   "nodes": [
+    "right_buccinator"
+   ],
+   "aliases_ko": [
+    "볼근"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "입둘레근",
+   "name_en": "orbicularis oris",
+   "group": "muscle",
+   "nodes": [
+    "orbicularis_oris"
+   ],
+   "aliases_ko": [
+    "입둘레근"
+   ],
+   "made": true
+  }
+ ]
+}

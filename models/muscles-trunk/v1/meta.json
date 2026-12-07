@@ -1,0 +1,1040 @@
+{
+ "id": "muscles-trunk-3d",
+ "version": 1,
+ "title_ko": "몸통 근육(가슴·배·등·골반)",
+ "file": "muscles-trunk.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "BodyParts3D 4.0 에 없는 근육은 들어 있지 않다(쓰는 법 참고).",
+ "parts": [
+  {
+   "name_ko": "오른쪽 큰가슴근 배부분",
+   "name_en": "abdominal part of right pectoralis major",
+   "fma": "FMA45874",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1446"
+   ],
+   "aliases_ko": [
+    "오른쪽 대흉근 복부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰가슴근 배부분",
+   "name_en": "abdominal part of left pectoralis major",
+   "fma": "FMA45875",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1446M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대흉근 복부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰가슴근 빗장부분",
+   "name_en": "clavicular part of right pectoralis major",
+   "fma": "FMA34690",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1447"
+   ],
+   "aliases_ko": [
+    "오른쪽 대흉근 쇄골부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰가슴근 빗장부분",
+   "name_en": "clavicular part of left pectoralis major",
+   "fma": "FMA34691",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1447M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대흉근 쇄골부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 꼬리근",
+   "name_en": "left coccygeus",
+   "fma": "FMA46444",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1449M",
+    "FJ2542"
+   ],
+   "aliases_ko": [
+    "왼쪽 미골근"
+   ]
+  },
+  {
+   "name_ko": "얕은샅근",
+   "name_en": "superficial perineal muscle",
+   "fma": "FMA19728",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1450",
+    "FJ1450M",
+    "FJ2543",
+    "FJ2548"
+   ],
+   "aliases_ko": [
+    "천회음근"
+   ]
+  },
+  {
+   "name_ko": "바깥갈비사이근",
+   "name_en": "external intercostal muscle",
+   "fma": "FMA9756",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1451",
+    "FJ1451M"
+   ],
+   "aliases_ko": [
+    "외늑간근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 배바깥빗근",
+   "name_en": "right external oblique",
+   "fma": "FMA13336",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1452"
+   ],
+   "aliases_ko": [
+    "오른쪽 외복사근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 배바깥빗근",
+   "name_en": "left external oblique",
+   "fma": "FMA13337",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1452M"
+   ],
+   "aliases_ko": [
+    "왼쪽 외복사근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엉덩꼬리근",
+   "name_en": "left iliococcygeus",
+   "fma": "FMA45859",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1453M",
+    "FJ2544"
+   ],
+   "aliases_ko": [
+    "왼쪽 장골미골근"
+   ]
+  },
+  {
+   "name_ko": "맨안쪽갈비사이근",
+   "name_en": "innermost intercostal muscle",
+   "fma": "FMA9758",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1454",
+    "FJ1454M"
+   ],
+   "aliases_ko": [
+    "최내늑간근"
+   ]
+  },
+  {
+   "name_ko": "속갈비사이근",
+   "name_en": "internal intercostal muscle",
+   "fma": "FMA9757",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1455",
+    "FJ1455M"
+   ],
+   "aliases_ko": [
+    "내늑간근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 두덩꼬리근",
+   "name_en": "left pubococcygeus",
+   "fma": "FMA45855",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1457M",
+    "FJ2545"
+   ],
+   "aliases_ko": [
+    "왼쪽 치골미골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 두덩곧창자근",
+   "name_en": "left puborectalis",
+   "fma": "FMA45857",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1458M",
+    "FJ2546"
+   ],
+   "aliases_ko": [
+    "왼쪽 치골직장근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가슴가로근",
+   "name_en": "right transversus thoracis",
+   "fma": "FMA9761",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1461"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉횡근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가슴가로근",
+   "name_en": "left transversus thoracis",
+   "fma": "FMA9762",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1461M"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉횡근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰가슴근 복장갈비부분",
+   "name_en": "sternocostal part of right pectoralis major",
+   "fma": "FMA79979",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1464"
+   ],
+   "aliases_ko": [
+    "오른쪽 대흉근 흉늑부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰가슴근 복장갈비부분",
+   "name_en": "sternocostal part of left pectoralis major",
+   "fma": "FMA79980",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1464M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대흉근 흉늑부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 허리돌림근",
+   "name_en": "right lumbar rotator",
+   "fma": "FMA23089",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1522"
+   ],
+   "aliases_ko": [
+    "오른쪽 요회선근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 허리돌림근",
+   "name_en": "left lumbar rotator",
+   "fma": "FMA23090",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1522M"
+   ],
+   "aliases_ko": [
+    "왼쪽 요회선근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 목돌림근",
+   "name_en": "right cervical rotator",
+   "fma": "FMA81752",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1524"
+   ],
+   "aliases_ko": [
+    "오른쪽 경회선근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 목돌림근",
+   "name_en": "left cervical rotator",
+   "fma": "FMA81753",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1524M"
+   ],
+   "aliases_ko": [
+    "왼쪽 경회선근"
+   ]
+  },
+  {
+   "name_ko": "등돌림근",
+   "name_en": "thoracic rotator",
+   "fma": "FMA23083",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1525",
+    "FJ1525M"
+   ],
+   "aliases_ko": [
+    "흉회선근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 목엉덩갈비근",
+   "name_en": "right iliocostalis cervicis",
+   "fma": "FMA22744",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1526"
+   ],
+   "aliases_ko": [
+    "오른쪽 경장늑근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 목엉덩갈비근",
+   "name_en": "left iliocostalis cervicis",
+   "fma": "FMA22745",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1526M"
+   ],
+   "aliases_ko": [
+    "왼쪽 경장늑근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 허리엉덩갈비근",
+   "name_en": "right iliocostalis lumborum",
+   "fma": "FMA22740",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1527"
+   ],
+   "aliases_ko": [
+    "오른쪽 요장늑근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 허리엉덩갈비근",
+   "name_en": "left iliocostalis lumborum",
+   "fma": "FMA22741",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1527M"
+   ],
+   "aliases_ko": [
+    "왼쪽 요장늑근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 등엉덩갈비근",
+   "name_en": "right iliocostalis thoracis",
+   "fma": "FMA22742",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1528"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉장늑근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 등엉덩갈비근",
+   "name_en": "left iliocostalis thoracis",
+   "fma": "FMA22743",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1528M"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉장늑근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 머리가장긴근",
+   "name_en": "right longissimus capitis",
+   "fma": "FMA22754",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1533"
+   ],
+   "aliases_ko": [
+    "오른쪽 두최장근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 머리가장긴근",
+   "name_en": "left longissimus capitis",
+   "fma": "FMA22756",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1533M"
+   ],
+   "aliases_ko": [
+    "왼쪽 두최장근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 목가장긴근",
+   "name_en": "right longissimus cervicis",
+   "fma": "FMA22757",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1534"
+   ],
+   "aliases_ko": [
+    "오른쪽 경최장근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 목가장긴근",
+   "name_en": "left longissimus cervicis",
+   "fma": "FMA22758",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1534M"
+   ],
+   "aliases_ko": [
+    "왼쪽 경최장근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 등가장긴근",
+   "name_en": "right longissimus thoracis",
+   "fma": "FMA22751",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1535"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉최장근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 등가장긴근",
+   "name_en": "left longissimus thoracis",
+   "fma": "FMA22753",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1535M"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉최장근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 머리반가시근",
+   "name_en": "right semispinalis capitis",
+   "fma": "FMA22876",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1538"
+   ],
+   "aliases_ko": [
+    "오른쪽 두반극근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 머리반가시근",
+   "name_en": "left semispinalis capitis",
+   "fma": "FMA22877",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1538M"
+   ],
+   "aliases_ko": [
+    "왼쪽 두반극근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 목반가시근",
+   "name_en": "right semispinalis cervicis",
+   "fma": "FMA22874",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1539"
+   ],
+   "aliases_ko": [
+    "오른쪽 경반극근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 목반가시근",
+   "name_en": "left semispinalis cervicis",
+   "fma": "FMA22875",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1539M"
+   ],
+   "aliases_ko": [
+    "왼쪽 경반극근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 등반가시근",
+   "name_en": "right semispinalis thoracis",
+   "fma": "FMA22872",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1540"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉반극근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 등반가시근",
+   "name_en": "left semispinalis thoracis",
+   "fma": "FMA22873",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1540M"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉반극근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래뒤톱니근",
+   "name_en": "right serratus posterior inferior",
+   "fma": "FMA13405",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1541"
+   ],
+   "aliases_ko": [
+    "오른쪽 하후거근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래뒤톱니근",
+   "name_en": "left serratus posterior inferior",
+   "fma": "FMA13406",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1541M"
+   ],
+   "aliases_ko": [
+    "왼쪽 하후거근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위뒤톱니근",
+   "name_en": "right serratus posterior superior",
+   "fma": "FMA13403",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1542"
+   ],
+   "aliases_ko": [
+    "오른쪽 상후거근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위뒤톱니근",
+   "name_en": "left serratus posterior superior",
+   "fma": "FMA13404",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1542M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상후거근"
+   ]
+  },
+  {
+   "name_ko": "가시근",
+   "name_en": "spinalis",
+   "fma": "FMA77179",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1543",
+    "FJ1543M"
+   ],
+   "aliases_ko": [
+    "극근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 등가시근",
+   "name_en": "right spinalis thoracis",
+   "fma": "FMA22779",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1544"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉극근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 등가시근",
+   "name_en": "left spinalis thoracis",
+   "fma": "FMA22780",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1544M"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉극근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 머리널판근",
+   "name_en": "right splenius capitis",
+   "fma": "FMA22728",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1545"
+   ],
+   "aliases_ko": [
+    "오른쪽 두판상근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 머리널판근",
+   "name_en": "left splenius capitis",
+   "fma": "FMA22729",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1545M"
+   ],
+   "aliases_ko": [
+    "왼쪽 두판상근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 목널판근",
+   "name_en": "right splenius cervicis",
+   "fma": "FMA22726",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1546"
+   ],
+   "aliases_ko": [
+    "오른쪽 경판상근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 목널판근",
+   "name_en": "left splenius cervicis",
+   "fma": "FMA22727",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1546M"
+   ],
+   "aliases_ko": [
+    "왼쪽 경판상근"
+   ]
+  },
+  {
+   "name_ko": "허리가쪽가로돌기사이근",
+   "name_en": "lateral lumbar intertransversarius",
+   "fma": "FMA22850",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1547",
+    "FJ1547M"
+   ],
+   "aliases_ko": [
+    "외측요횡돌간근"
+   ]
+  },
+  {
+   "name_ko": "허리안쪽가로돌기사이근",
+   "name_en": "medial lumbar intertransversarius",
+   "fma": "FMA22851",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1548",
+    "FJ1548M"
+   ],
+   "aliases_ko": [
+    "내측요횡돌간근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 등가시사이근",
+   "name_en": "right interspinalis thoracis",
+   "fma": "FMA22890",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1551"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉극간근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 등가시사이근",
+   "name_en": "left interspinalis thoracis",
+   "fma": "FMA22891",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1551M"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉극간근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 등세모근 가로부분",
+   "name_en": "transverse part of right trapezius",
+   "fma": "FMA33584",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1554"
+   ],
+   "aliases_ko": [
+    "오른쪽 승모근 횡부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 등세모근 가로부분",
+   "name_en": "transverse part of left trapezius",
+   "fma": "FMA33585",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1554M"
+   ],
+   "aliases_ko": [
+    "왼쪽 승모근 횡부"
+   ]
+  },
+  {
+   "name_ko": "긴목근 아래빗부분",
+   "name_en": "inferior oblique part of longus colli",
+   "fma": "FMA46281",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1557"
+   ],
+   "aliases_ko": [
+    "경장근 하사부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴머리근",
+   "name_en": "left longus capitis",
+   "fma": "FMA46310",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1561"
+   ],
+   "aliases_ko": [
+    "왼쪽 두장근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래머리빗근",
+   "name_en": "left obliquus capitis inferior",
+   "fma": "FMA32537",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1563"
+   ],
+   "aliases_ko": [
+    "왼쪽 하두사근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위머리빗근",
+   "name_en": "left obliquus capitis superior",
+   "fma": "FMA32535",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1564"
+   ],
+   "aliases_ko": [
+    "왼쪽 상두사근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞머리곧은근",
+   "name_en": "left rectus capitis anterior",
+   "fma": "FMA46314",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1566"
+   ],
+   "aliases_ko": [
+    "왼쪽 전두직근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰뒤머리곧은근",
+   "name_en": "left rectus capitis posterior major",
+   "fma": "FMA32531",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1567"
+   ],
+   "aliases_ko": [
+    "왼쪽 대후두직근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 작은뒤머리곧은근",
+   "name_en": "left rectus capitis posterior minor",
+   "fma": "FMA32533",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1568"
+   ],
+   "aliases_ko": [
+    "왼쪽 소후두직근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽머리곧은근",
+   "name_en": "left rectus capitis lateralis",
+   "fma": "FMA46318",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1569"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측두직근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴머리근",
+   "name_en": "right longus capitis",
+   "fma": "FMA46309",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1582"
+   ],
+   "aliases_ko": [
+    "오른쪽 두장근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래머리빗근",
+   "name_en": "right obliquus capitis inferior",
+   "fma": "FMA32536",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1584"
+   ],
+   "aliases_ko": [
+    "오른쪽 하두사근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위머리빗근",
+   "name_en": "right obliquus capitis superior",
+   "fma": "FMA32534",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1585"
+   ],
+   "aliases_ko": [
+    "오른쪽 상두사근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞머리곧은근",
+   "name_en": "right rectus capitis anterior",
+   "fma": "FMA46313",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1588"
+   ],
+   "aliases_ko": [
+    "오른쪽 전두직근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰뒤머리곧은근",
+   "name_en": "right rectus capitis posterior major",
+   "fma": "FMA32530",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1589"
+   ],
+   "aliases_ko": [
+    "오른쪽 대후두직근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 작은뒤머리곧은근",
+   "name_en": "right rectus capitis posterior minor",
+   "fma": "FMA32532",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1590"
+   ],
+   "aliases_ko": [
+    "오른쪽 소후두직근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽머리곧은근",
+   "name_en": "right rectus capitis lateralis",
+   "fma": "FMA46317",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ1591"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측두직근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 꼬리근",
+   "name_en": "right coccygeus",
+   "fma": "FMA46443",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ2547"
+   ],
+   "aliases_ko": [
+    "오른쪽 미골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엉덩꼬리근",
+   "name_en": "right iliococcygeus",
+   "fma": "FMA45858",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ2549"
+   ],
+   "aliases_ko": [
+    "오른쪽 장골미골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 두덩꼬리근",
+   "name_en": "right pubococcygeus",
+   "fma": "FMA45854",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ2550"
+   ],
+   "aliases_ko": [
+    "오른쪽 치골미골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 두덩곧창자근",
+   "name_en": "right puborectalis",
+   "fma": "FMA45856",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ2551"
+   ],
+   "aliases_ko": [
+    "오른쪽 치골직장근"
+   ]
+  },
+  {
+   "name_ko": "가로막",
+   "name_en": "diaphragm",
+   "fma": "FMA13295",
+   "group": "muscle",
+   "region": "trunk",
+   "nodes": [
+    "FJ3131"
+   ],
+   "aliases_ko": []
+  }
+ ]
+}

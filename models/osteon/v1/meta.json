@@ -1,0 +1,243 @@
+{
+ "id": "osteon-3d",
+ "version": 1,
+ "title_ko": "골단위(뼈 조직)",
+ "file": "osteon.glb",
+ "units": "m",
+ "axes": "Y=위(뼈막, 뼈 바깥) -> 아래(골수안 쪽), Z=뼈 긴 축(+Z 앞 면이 가로 단면), X=둘레 방향",
+ "source": "조직학 교과서(Ross, Junqueira) 표준 치수로 만든 모형",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+ "parts": [
+  {
+   "name_ko": "뼈막 섬유층",
+   "name_en": "Periosteum, fibrous layer",
+   "group": "periosteum",
+   "nodes": [
+    "periosteum_fibrous"
+   ],
+   "aliases_ko": [
+    "골막 섬유층"
+   ],
+   "made": true,
+   "desc_ko": "뼈 겉을 싸는 질긴 치밀결합조직 층이에요."
+  },
+  {
+   "name_ko": "뼈막 속층",
+   "name_en": "Periosteum, osteogenic (cellular) layer",
+   "group": "periosteum",
+   "nodes": [
+    "periosteum_cellular"
+   ],
+   "aliases_ko": [
+    "뼈형성층",
+    "골막 형성층",
+    "골막 세포층"
+   ],
+   "made": true,
+   "desc_ko": "뼈모세포가 될 세포가 있는 안쪽 층이에요. 뼈가 굵어지고 아물 때 일해요."
+  },
+  {
+   "name_ko": "바깥둘레층판",
+   "name_en": "Outer circumferential lamellae",
+   "group": "lamellae",
+   "nodes": [
+    "outer_circumferential"
+   ],
+   "aliases_ko": [
+    "외환상층판",
+    "바깥 둘레 층판"
+   ],
+   "made": true,
+   "desc_ko": "치밀뼈 바깥을 한 바퀴 두르는 층판이에요."
+  },
+  {
+   "name_ko": "동심층판",
+   "name_en": "Concentric lamellae (osteon)",
+   "group": "osteon",
+   "nodes": [
+    "osteon_1",
+    "osteon_2",
+    "osteon_3",
+    "osteon_4",
+    "osteon_5",
+    "osteon_6",
+    "osteon_7",
+    "osteon_8"
+   ],
+   "aliases_ko": [
+    "뼈단위 층판",
+    "하버스층판",
+    "골단위"
+   ],
+   "made": true,
+   "desc_ko": "중심관을 둘러 나이테처럼 겹친 층판이에요. 한 뼈단위(하버스계)를 이뤄요."
+  },
+  {
+   "name_ko": "사이층판",
+   "name_en": "Interstitial lamellae",
+   "group": "lamellae",
+   "nodes": [
+    "interstitial"
+   ],
+   "aliases_ko": [
+    "간질층판",
+    "사이 층판"
+   ],
+   "made": true,
+   "desc_ko": "뼈단위 사이를 메운, 예전 뼈단위의 남은 조각이에요."
+  },
+  {
+   "name_ko": "속둘레층판",
+   "name_en": "Inner circumferential lamellae",
+   "group": "lamellae",
+   "nodes": [
+    "inner_circumferential"
+   ],
+   "aliases_ko": [
+    "내환상층판"
+   ],
+   "made": true,
+   "desc_ko": "치밀뼈 안쪽(골수안 쪽)을 두르는 층판이에요."
+  },
+  {
+   "name_ko": "뼈속막",
+   "name_en": "Endosteum",
+   "group": "periosteum",
+   "nodes": [
+    "endosteum"
+   ],
+   "aliases_ko": [
+    "골내막"
+   ],
+   "made": true,
+   "desc_ko": "골수안 쪽 뼈 면을 덮는 얇은 세포층이에요."
+  },
+  {
+   "name_ko": "해면뼈",
+   "name_en": "Spongy (trabecular) bone",
+   "group": "spongy",
+   "nodes": [
+    "spongy_bone"
+   ],
+   "aliases_ko": [
+    "뼈잔기둥",
+    "골소주",
+    "해면골"
+   ],
+   "made": true,
+   "desc_ko": "뼈잔기둥이 그물처럼 얽힌 뼈예요. 사이 공간에 골수가 차요."
+  },
+  {
+   "name_ko": "중심관",
+   "name_en": "Central (Haversian) canal",
+   "group": "canal",
+   "nodes": [
+    "central_canals"
+   ],
+   "aliases_ko": [
+    "하버스관"
+   ],
+   "made": true,
+   "desc_ko": "뼈단위 가운데 세로로 난 관이에요. 혈관과 신경이 지나가요."
+  },
+  {
+   "name_ko": "관통관",
+   "name_en": "Perforating (Volkmann) canal",
+   "group": "canal",
+   "nodes": [
+    "perforating_canals"
+   ],
+   "aliases_ko": [
+    "폴크만관"
+   ],
+   "made": true,
+   "desc_ko": "중심관끼리, 또는 뼈막·골수안과 중심관을 가로로 잇는 관이에요."
+  },
+  {
+   "name_ko": "뼈세포",
+   "name_en": "Osteocytes in lacunae",
+   "group": "cell",
+   "nodes": [
+    "osteocytes"
+   ],
+   "aliases_ko": [
+    "골세포",
+    "뼈방",
+    "골소강"
+   ],
+   "made": true,
+   "desc_ko": "층판 사이 뼈방에 들어 있는 세포예요."
+  },
+  {
+   "name_ko": "뼈모세관",
+   "name_en": "Canaliculi",
+   "group": "cell",
+   "nodes": [
+    "canaliculi"
+   ],
+   "aliases_ko": [
+    "골세관",
+    "뼈세관"
+   ],
+   "made": true,
+   "desc_ko": "뼈방에서 사방으로 뻗은 아주 가는 관이에요. 뼈세포 돌기가 들어 있어 영양과 신호를 나눠요."
+  },
+  {
+   "name_ko": "동맥 가지",
+   "name_en": "Arterioles and capillaries",
+   "group": "vessel",
+   "nodes": [
+    "arteries"
+   ],
+   "aliases_ko": [
+    "뼈막 동맥",
+    "중심관 동맥"
+   ],
+   "made": true,
+   "desc_ko": "뼈막과 관통관을 거쳐 중심관으로 들어가는 혈관이에요."
+  },
+  {
+   "name_ko": "정맥 가지",
+   "name_en": "Venules",
+   "group": "vessel",
+   "nodes": [
+    "veins"
+   ],
+   "aliases_ko": [
+    "뼈막 정맥",
+    "중심관 정맥"
+   ],
+   "made": true,
+   "desc_ko": "중심관에서 피를 모아 나오는 혈관이에요."
+  },
+  {
+   "name_ko": "신경섬유",
+   "name_en": "Nerve fibres",
+   "group": "vessel",
+   "nodes": [
+    "nerves"
+   ],
+   "aliases_ko": [
+    "신경"
+   ],
+   "made": true,
+   "desc_ko": "혈관을 따라 중심관으로 들어가는 신경이에요."
+  },
+  {
+   "name_ko": "관통섬유",
+   "name_en": "Perforating (Sharpey's) fibres",
+   "group": "periosteum",
+   "nodes": [
+    "sharpey"
+   ],
+   "aliases_ko": [
+    "샤피섬유"
+   ],
+   "made": true,
+   "desc_ko": "뼈막 섬유가 바깥 층판 속으로 박혀 뼈막을 붙잡는 섬유예요."
+  }
+ ],
+ "scale": "1 m = 5 mm (뼈단위 지름 약 200 µm -> 0.04 m, 중심관 지름 약 50 µm -> 0.0096 m, 뼈방 길이 약 24 µm). 층판 한 장은 약 12 µm 로 실제(3~7 µm)보다 두껍게, 뼈모세관 굵기는 약 2.5 µm 로 크게 그림.",
+ "notes": "긴뼈 몸통 벽 한 조각. 뼈단위 8개(층판 6장씩), 앞쪽으로 안쪽 층판일수록 더 나오게(망원경 모양) 해 고리가 보이게 함. 세 번째 뼈단위(앞줄 가운데 오른쪽)는 앞부분 1/4 을 도려냄. 뼈세포·뼈모세관은 읽기 좋게 성기게 넣음. 시멘트선은 뼈단위와 사이층판 사이 얇은 틈으로만 나타냄. 골수·뼈모세포·뼈파괴세포는 없음."
+}

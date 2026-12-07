@@ -1,0 +1,4531 @@
+{
+ "id": "brain-allen-3d",
+ "version": 1,
+ "title_ko": "뇌 자세히(이랑·시상핵·바닥핵·편도핵·해마·뇌실·뇌줄기·소뇌, 몸 좌표)",
+ "file": "brain-allen.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP CCF v1.2 의 Allen 뇌(Allen Human Reference Atlas 3D 구역)를 BodyParts3D 뇌 자리(머리뼈 안)에 축별 배율·ICP 로 맞추고, 머리뼈 안쪽에 들도록 0.985배·뒤로 3 mm 다듬음. 원본은 한쪽 반구를 거울로 만든 좌우 대칭. 원본 노드 이름 8쌍이 밀려 있어 자리·크기로 바로잡음(meta.relabeled).",
+ "license": "CC BY 4.0",
+ "credit": "Allen Human Brain Atlas 기반 HuBMAP CCF 3D Reference Object Library v1.2 (Allen_M_Brain), CC BY 4.0 / 몸 좌표 맞춤·이름 room821",
+ "relabeled": {
+  "Allen_perirhinal_gyrus_rostral_part_of_FuGt": "atrium_of_lateral_ventricle",
+  "Allen_frontal_pole": "optic_radiation",
+  "Allen_frontomarginal_gyrus": "perirhinal_gyrus_rostral_part_of_FuGt",
+  "Allen_rostral_gyrus": "frontal_pole",
+  "Allen_paracingulate_gyrus": "frontomarginal_gyrus",
+  "Allen_atrium_of_lateral_ventricle": "rostral_gyrus",
+  "Allen_posteroventral_putamen": "paracingulate_gyrus",
+  "Allen_optic_radiation": "posteroventral_putamen"
+ },
+ "parts": [
+  {
+   "name_ko": "오른쪽 가쪽눈확이랑",
+   "name_en": "right lateral orbital gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_lateral_orbital_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 눈확이랑",
+    "오른쪽 이마엽",
+    "눈확이랑",
+    "이마엽",
+    "가쪽눈확이랑",
+    "외측안와회",
+    "안와회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 곧은이랑",
+   "name_en": "right straight gyrus (gyrus rectus)",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_gyrus_rectus_straight_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "곧은이랑",
+    "직회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 뒤중간눈확이랑",
+   "name_en": "right posterior intermediate orbital gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_posterior_intermediate_orbital_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 눈확이랑",
+    "오른쪽 이마엽",
+    "눈확이랑",
+    "이마엽",
+    "뒤중간눈확이랑",
+    "안와회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 띠곁이랑",
+   "name_en": "right paracingulate gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_posteroventral_putamen_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "띠곁이랑",
+    "주변대상회",
+    "방대상회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 부리이랑",
+   "name_en": "right rostral gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_atrium_of_lateral_ventricle_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "부리이랑",
+    "문측회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 아래이마이랑 덮개부분",
+   "name_en": "right inferior frontal gyrus, opercular part",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_inferior_frontal_gyrus_opercular_part_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 아래이마이랑",
+    "오른쪽 이마엽",
+    "오른쪽 브로카영역",
+    "아래이마이랑",
+    "이마엽",
+    "브로카영역",
+    "아래이마이랑 덮개부분",
+    "하전두회 판개부",
+    "브로카 영역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 아래이마이랑 세모부분",
+   "name_en": "right inferior frontal gyrus, triangular part",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_inferior_frontal_gyrus_triangular_part_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 아래이마이랑",
+    "오른쪽 이마엽",
+    "오른쪽 브로카영역",
+    "아래이마이랑",
+    "이마엽",
+    "브로카영역",
+    "아래이마이랑 세모부분",
+    "하전두회 삼각부",
+    "브로카 영역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 안쪽눈확이랑",
+   "name_en": "right medial orbital gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_medial_orbital_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 눈확이랑",
+    "오른쪽 이마엽",
+    "눈확이랑",
+    "이마엽",
+    "안쪽눈확이랑",
+    "내측안와회",
+    "안와회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 앞중간눈확이랑",
+   "name_en": "right anterior intermediate orbital gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_anterior_intermediate_orbital_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 눈확이랑",
+    "오른쪽 이마엽",
+    "눈확이랑",
+    "이마엽",
+    "앞중간눈확이랑",
+    "안와회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 위이마이랑",
+   "name_en": "right superior frontal gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_superior_frontal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "위이마이랑",
+    "상전두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 이마극",
+   "name_en": "right frontal pole",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_rostral_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "이마극",
+    "전두극"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 이마덮개",
+   "name_en": "right frontal operculum",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_frontal_operculum_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "이마덮개",
+    "전두판개"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 이마모서리이랑",
+   "name_en": "right frontomarginal gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_paracingulate_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "이마모서리이랑",
+    "전두연회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 중간이마이랑",
+   "name_en": "right middle frontal gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_middle_frontal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "중간이마이랑",
+    "중전두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 중심곁소엽 앞부분",
+   "name_en": "right paracentral lobule, rostral part",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_paracentral_lobule_rostral_part_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중심곁소엽",
+    "오른쪽 이마엽",
+    "중심곁소엽",
+    "이마엽",
+    "중심곁소엽 앞부분",
+    "방중심소엽",
+    "중심옆소엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 중심앞이랑",
+   "name_en": "right precentral gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_precentral_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 이마엽",
+    "이마엽",
+    "중심앞이랑",
+    "중심전회",
+    "일차운동겉질",
+    "운동피질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽눈확이랑",
+   "name_en": "left lateral orbital gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_lateral_orbital_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 눈확이랑",
+    "왼쪽 이마엽",
+    "눈확이랑",
+    "이마엽",
+    "가쪽눈확이랑",
+    "외측안와회",
+    "안와회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 곧은이랑",
+   "name_en": "left straight gyrus (gyrus rectus)",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_gyrus_rectus_straight_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "곧은이랑",
+    "직회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 뒤중간눈확이랑",
+   "name_en": "left posterior intermediate orbital gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_posterior_intermediate_orbital_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 눈확이랑",
+    "왼쪽 이마엽",
+    "눈확이랑",
+    "이마엽",
+    "뒤중간눈확이랑",
+    "안와회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 띠곁이랑",
+   "name_en": "left paracingulate gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_posteroventral_putamen_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "띠곁이랑",
+    "주변대상회",
+    "방대상회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 부리이랑",
+   "name_en": "left rostral gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_atrium_of_lateral_ventricle_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "부리이랑",
+    "문측회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 아래이마이랑 덮개부분",
+   "name_en": "left inferior frontal gyrus, opercular part",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_inferior_frontal_gyrus_opercular_part_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 아래이마이랑",
+    "왼쪽 이마엽",
+    "왼쪽 브로카영역",
+    "아래이마이랑",
+    "이마엽",
+    "브로카영역",
+    "아래이마이랑 덮개부분",
+    "하전두회 판개부",
+    "브로카 영역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 아래이마이랑 세모부분",
+   "name_en": "left inferior frontal gyrus, triangular part",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_inferior_frontal_gyrus_triangular_part_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 아래이마이랑",
+    "왼쪽 이마엽",
+    "왼쪽 브로카영역",
+    "아래이마이랑",
+    "이마엽",
+    "브로카영역",
+    "아래이마이랑 세모부분",
+    "하전두회 삼각부",
+    "브로카 영역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽눈확이랑",
+   "name_en": "left medial orbital gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_medial_orbital_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 눈확이랑",
+    "왼쪽 이마엽",
+    "눈확이랑",
+    "이마엽",
+    "안쪽눈확이랑",
+    "내측안와회",
+    "안와회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 앞중간눈확이랑",
+   "name_en": "left anterior intermediate orbital gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_anterior_intermediate_orbital_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 눈확이랑",
+    "왼쪽 이마엽",
+    "눈확이랑",
+    "이마엽",
+    "앞중간눈확이랑",
+    "안와회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 위이마이랑",
+   "name_en": "left superior frontal gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_superior_frontal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "위이마이랑",
+    "상전두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 이마극",
+   "name_en": "left frontal pole",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_rostral_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "이마극",
+    "전두극"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 이마덮개",
+   "name_en": "left frontal operculum",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_frontal_operculum_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "이마덮개",
+    "전두판개"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 이마모서리이랑",
+   "name_en": "left frontomarginal gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_paracingulate_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "이마모서리이랑",
+    "전두연회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 중간이마이랑",
+   "name_en": "left middle frontal gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_middle_frontal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "중간이마이랑",
+    "중전두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 중심곁소엽 앞부분",
+   "name_en": "left paracentral lobule, rostral part",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_paracentral_lobule_rostral_part_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중심곁소엽",
+    "왼쪽 이마엽",
+    "중심곁소엽",
+    "이마엽",
+    "중심곁소엽 앞부분",
+    "방중심소엽",
+    "중심옆소엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 중심앞이랑",
+   "name_en": "left precentral gyrus",
+   "group": "gyrus_frontal",
+   "nodes": [
+    "Allen_precentral_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 이마엽",
+    "이마엽",
+    "중심앞이랑",
+    "중심전회",
+    "일차운동겉질",
+    "운동피질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 마루덮개",
+   "name_en": "right parietal operculum",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_parietal_operculum_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 마루엽",
+    "마루엽",
+    "마루덮개",
+    "두정판개"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 모서리위이랑",
+   "name_en": "right supramarginal gyrus",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_supramarginal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 아래마루소엽",
+    "오른쪽 마루엽",
+    "아래마루소엽",
+    "마루엽",
+    "모서리위이랑",
+    "연상회",
+    "변연상회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 모이랑",
+   "name_en": "right angular gyrus",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_angular_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 아래마루소엽",
+    "오른쪽 마루엽",
+    "아래마루소엽",
+    "마루엽",
+    "모이랑",
+    "각회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 쐐기앞소엽",
+   "name_en": "right precuneus",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_precuneus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 마루엽",
+    "마루엽",
+    "쐐기앞소엽",
+    "설전부",
+    "쐐기앞부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 위마루소엽",
+   "name_en": "right superior parietal lobule",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_supraparietal_lobule_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 마루엽",
+    "마루엽",
+    "위마루소엽",
+    "상두정소엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 중심곁소엽 뒤부분",
+   "name_en": "right paracentral lobule, caudal part",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_paracentral_lobule_caudal_part_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중심곁소엽",
+    "오른쪽 마루엽",
+    "중심곁소엽",
+    "마루엽",
+    "중심곁소엽 뒤부분",
+    "방중심소엽",
+    "중심옆소엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 중심뒤이랑",
+   "name_en": "right postcentral gyrus",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_postcentral_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 마루엽",
+    "마루엽",
+    "중심뒤이랑",
+    "중심후회",
+    "일차몸감각겉질",
+    "감각피질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 마루덮개",
+   "name_en": "left parietal operculum",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_parietal_operculum_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 마루엽",
+    "마루엽",
+    "마루덮개",
+    "두정판개"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 모서리위이랑",
+   "name_en": "left supramarginal gyrus",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_supramarginal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 아래마루소엽",
+    "왼쪽 마루엽",
+    "아래마루소엽",
+    "마루엽",
+    "모서리위이랑",
+    "연상회",
+    "변연상회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 모이랑",
+   "name_en": "left angular gyrus",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_angular_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 아래마루소엽",
+    "왼쪽 마루엽",
+    "아래마루소엽",
+    "마루엽",
+    "모이랑",
+    "각회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 쐐기앞소엽",
+   "name_en": "left precuneus",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_precuneus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 마루엽",
+    "마루엽",
+    "쐐기앞소엽",
+    "설전부",
+    "쐐기앞부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 위마루소엽",
+   "name_en": "left superior parietal lobule",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_supraparietal_lobule_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 마루엽",
+    "마루엽",
+    "위마루소엽",
+    "상두정소엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 중심곁소엽 뒤부분",
+   "name_en": "left paracentral lobule, caudal part",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_paracentral_lobule_caudal_part_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중심곁소엽",
+    "왼쪽 마루엽",
+    "중심곁소엽",
+    "마루엽",
+    "중심곁소엽 뒤부분",
+    "방중심소엽",
+    "중심옆소엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 중심뒤이랑",
+   "name_en": "left postcentral gyrus",
+   "group": "gyrus_parietal",
+   "nodes": [
+    "Allen_postcentral_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 마루엽",
+    "마루엽",
+    "중심뒤이랑",
+    "중심후회",
+    "일차몸감각겉질",
+    "감각피질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가로관자이랑",
+   "name_en": "right transverse temporal gyrus (Heschl's gyrus)",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_transverse_temporal_gyrus_Heschls_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 관자엽",
+    "관자엽",
+    "가로관자이랑",
+    "횡측두회",
+    "헤슬이랑",
+    "일차청각겉질",
+    "청각피질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 관자극",
+   "name_en": "right temporal pole",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_temporal_pole_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 관자엽",
+    "관자엽",
+    "관자극",
+    "측두극"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 관자평면",
+   "name_en": "right planum temporale",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_planum_temporale_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 관자엽",
+    "관자엽",
+    "관자평면",
+    "측두평면"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 극평면",
+   "name_en": "right planum polare",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_planum_polare_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 관자엽",
+    "관자엽",
+    "극평면",
+    "측두극평면"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 방추이랑 관자부분",
+   "name_en": "right fusiform gyrus, temporal part",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_occipitotemporal_fusiform_gyrus_temporal_part_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 방추이랑",
+    "오른쪽 관자엽",
+    "방추이랑",
+    "관자엽",
+    "방추이랑 관자부분",
+    "방추상회",
+    "가쪽뒤통수관자이랑"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 아래관자이랑",
+   "name_en": "right inferior temporal gyrus",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_inferior_temporal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 관자엽",
+    "관자엽",
+    "아래관자이랑",
+    "하측두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 위관자이랑",
+   "name_en": "right superior temporal gyrus",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_superior_temporal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 관자엽",
+    "관자엽",
+    "위관자이랑",
+    "상측두회",
+    "베르니케영역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 중간관자이랑",
+   "name_en": "right middle temporal gyrus",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_middle_temporal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 관자엽",
+    "관자엽",
+    "중간관자이랑",
+    "중측두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 후각뇌고랑주위이랑",
+   "name_en": "right perirhinal gyrus (rostral fusiform)",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_frontomarginal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 관자엽",
+    "관자엽",
+    "후각뇌고랑주위이랑",
+    "비주위피질",
+    "후각주위겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가로관자이랑",
+   "name_en": "left transverse temporal gyrus (Heschl's gyrus)",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_transverse_temporal_gyrus_Heschls_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 관자엽",
+    "관자엽",
+    "가로관자이랑",
+    "횡측두회",
+    "헤슬이랑",
+    "일차청각겉질",
+    "청각피질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 관자극",
+   "name_en": "left temporal pole",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_temporal_pole_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 관자엽",
+    "관자엽",
+    "관자극",
+    "측두극"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 관자평면",
+   "name_en": "left planum temporale",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_planum_temporale_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 관자엽",
+    "관자엽",
+    "관자평면",
+    "측두평면"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 극평면",
+   "name_en": "left planum polare",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_planum_polare_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 관자엽",
+    "관자엽",
+    "극평면",
+    "측두극평면"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 방추이랑 관자부분",
+   "name_en": "left fusiform gyrus, temporal part",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_occipitotemporal_fusiform_gyrus_temporal_part_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 방추이랑",
+    "왼쪽 관자엽",
+    "방추이랑",
+    "관자엽",
+    "방추이랑 관자부분",
+    "방추상회",
+    "가쪽뒤통수관자이랑"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 아래관자이랑",
+   "name_en": "left inferior temporal gyrus",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_inferior_temporal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 관자엽",
+    "관자엽",
+    "아래관자이랑",
+    "하측두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 위관자이랑",
+   "name_en": "left superior temporal gyrus",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_superior_temporal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 관자엽",
+    "관자엽",
+    "위관자이랑",
+    "상측두회",
+    "베르니케영역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 중간관자이랑",
+   "name_en": "left middle temporal gyrus",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_middle_temporal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 관자엽",
+    "관자엽",
+    "중간관자이랑",
+    "중측두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 후각뇌고랑주위이랑",
+   "name_en": "left perirhinal gyrus (rostral fusiform)",
+   "group": "gyrus_temporal",
+   "nodes": [
+    "Allen_frontomarginal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 관자엽",
+    "관자엽",
+    "후각뇌고랑주위이랑",
+    "비주위피질",
+    "후각주위겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 뒤통수극",
+   "name_en": "right occipital pole",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_occipital_pole_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 뒤통수엽",
+    "뒤통수엽",
+    "뒤통수극",
+    "후두극"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 방추이랑 뒤통수부분",
+   "name_en": "right fusiform gyrus, occipital part",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_lateral_occipitotemporal_fusiform_gyrus_occipital_part_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 방추이랑",
+    "오른쪽 뒤통수엽",
+    "방추이랑",
+    "뒤통수엽",
+    "방추이랑 뒤통수부분",
+    "방추상회",
+    "가쪽뒤통수관자이랑"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 쐐기소엽",
+   "name_en": "right cuneus",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_cuneus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 뒤통수엽",
+    "오른쪽 일차시각겉질",
+    "오른쪽 시각경로",
+    "뒤통수엽",
+    "일차시각겉질",
+    "시각경로",
+    "쐐기소엽",
+    "설상엽",
+    "쐐기엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 아래뒤통수이랑",
+   "name_en": "right inferior occipital gyrus",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_inferior_occipital_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 뒤통수엽",
+    "뒤통수엽",
+    "아래뒤통수이랑",
+    "하후두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 위뒤통수이랑",
+   "name_en": "right superior occipital gyrus",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_superior_occipital_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 뒤통수엽",
+    "뒤통수엽",
+    "위뒤통수이랑",
+    "상후두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 혀이랑",
+   "name_en": "right lingual gyrus",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_lingual_gyrus_medial_occipitotemporal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 뒤통수엽",
+    "오른쪽 일차시각겉질",
+    "오른쪽 시각경로",
+    "뒤통수엽",
+    "일차시각겉질",
+    "시각경로",
+    "혀이랑",
+    "설상회",
+    "안쪽뒤통수관자이랑"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 뒤통수극",
+   "name_en": "left occipital pole",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_occipital_pole_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 뒤통수엽",
+    "뒤통수엽",
+    "뒤통수극",
+    "후두극"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 방추이랑 뒤통수부분",
+   "name_en": "left fusiform gyrus, occipital part",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_lateral_occipitotemporal_fusiform_gyrus_occipital_part_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 방추이랑",
+    "왼쪽 뒤통수엽",
+    "방추이랑",
+    "뒤통수엽",
+    "방추이랑 뒤통수부분",
+    "방추상회",
+    "가쪽뒤통수관자이랑"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 쐐기소엽",
+   "name_en": "left cuneus",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_cuneus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 뒤통수엽",
+    "왼쪽 일차시각겉질",
+    "왼쪽 시각경로",
+    "뒤통수엽",
+    "일차시각겉질",
+    "시각경로",
+    "쐐기소엽",
+    "설상엽",
+    "쐐기엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 아래뒤통수이랑",
+   "name_en": "left inferior occipital gyrus",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_inferior_occipital_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 뒤통수엽",
+    "뒤통수엽",
+    "아래뒤통수이랑",
+    "하후두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 위뒤통수이랑",
+   "name_en": "left superior occipital gyrus",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_superior_occipital_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 뒤통수엽",
+    "뒤통수엽",
+    "위뒤통수이랑",
+    "상후두회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 혀이랑",
+   "name_en": "left lingual gyrus",
+   "group": "gyrus_occipital",
+   "nodes": [
+    "Allen_lingual_gyrus_medial_occipitotemporal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 뒤통수엽",
+    "왼쪽 일차시각겉질",
+    "왼쪽 시각경로",
+    "뒤통수엽",
+    "일차시각겉질",
+    "시각경로",
+    "혀이랑",
+    "설상회",
+    "안쪽뒤통수관자이랑"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 뇌들보밑이랑",
+   "name_en": "right subcallosal gyrus",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_subcallosal_gyrus_parolfactory_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 변연엽",
+    "변연엽",
+    "뇌들보밑이랑",
+    "뇌량하회",
+    "후각곁이랑",
+    "방후각회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 둘레이랑",
+   "name_en": "right ambient gyrus",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_gyrus_ambiens_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 변연엽",
+    "변연엽",
+    "둘레이랑",
+    "환회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 띠이랑 뒤부분",
+   "name_en": "right cingulate gyrus, posterior part",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_cingulate_gyrus_caudal_posterior_part_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 띠이랑",
+    "오른쪽 변연엽",
+    "띠이랑",
+    "변연엽",
+    "띠이랑 뒤부분",
+    "대상회",
+    "뒤띠겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 띠이랑 앞부분",
+   "name_en": "right cingulate gyrus, anterior part",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_cingulate_gyrus_rostral_anterior_part_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 띠이랑",
+    "오른쪽 변연엽",
+    "띠이랑",
+    "변연엽",
+    "띠이랑 앞부분",
+    "대상회",
+    "앞띠겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 띠이랑잘록",
+   "name_en": "right isthmus of cingulate gyrus",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_ingulo_parahippocampal_isthmus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 띠이랑",
+    "오른쪽 변연엽",
+    "띠이랑",
+    "변연엽",
+    "띠이랑잘록",
+    "대상회협부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 해마곁이랑 뒤부분",
+   "name_en": "right parahippocampal gyrus, posterior part",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_posterior_parahippocampal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 해마곁이랑",
+    "오른쪽 변연엽",
+    "해마곁이랑",
+    "변연엽",
+    "해마곁이랑 뒤부분",
+    "해마방회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 해마곁이랑 앞부분",
+   "name_en": "right parahippocampal gyrus, anterior part",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_anterior_parahippocampal_gyrus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 해마곁이랑",
+    "오른쪽 변연엽",
+    "해마곁이랑",
+    "변연엽",
+    "해마곁이랑 앞부분",
+    "해마방회",
+    "내후각겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 뇌들보밑이랑",
+   "name_en": "left subcallosal gyrus",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_subcallosal_gyrus_parolfactory_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 변연엽",
+    "변연엽",
+    "뇌들보밑이랑",
+    "뇌량하회",
+    "후각곁이랑",
+    "방후각회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 둘레이랑",
+   "name_en": "left ambient gyrus",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_gyrus_ambiens_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 변연엽",
+    "변연엽",
+    "둘레이랑",
+    "환회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 띠이랑 뒤부분",
+   "name_en": "left cingulate gyrus, posterior part",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_cingulate_gyrus_caudal_posterior_part_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 띠이랑",
+    "왼쪽 변연엽",
+    "띠이랑",
+    "변연엽",
+    "띠이랑 뒤부분",
+    "대상회",
+    "뒤띠겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 띠이랑 앞부분",
+   "name_en": "left cingulate gyrus, anterior part",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_cingulate_gyrus_rostral_anterior_part_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 띠이랑",
+    "왼쪽 변연엽",
+    "띠이랑",
+    "변연엽",
+    "띠이랑 앞부분",
+    "대상회",
+    "앞띠겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 띠이랑잘록",
+   "name_en": "left isthmus of cingulate gyrus",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_ingulo_parahippocampal_isthmus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 띠이랑",
+    "왼쪽 변연엽",
+    "띠이랑",
+    "변연엽",
+    "띠이랑잘록",
+    "대상회협부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 해마곁이랑 뒤부분",
+   "name_en": "left parahippocampal gyrus, posterior part",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_posterior_parahippocampal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 해마곁이랑",
+    "왼쪽 변연엽",
+    "해마곁이랑",
+    "변연엽",
+    "해마곁이랑 뒤부분",
+    "해마방회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 해마곁이랑 앞부분",
+   "name_en": "left parahippocampal gyrus, anterior part",
+   "group": "gyrus_limbic",
+   "nodes": [
+    "Allen_anterior_parahippocampal_gyrus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 해마곁이랑",
+    "왼쪽 변연엽",
+    "해마곁이랑",
+    "변연엽",
+    "해마곁이랑 앞부분",
+    "해마방회",
+    "내후각겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 긴섬이랑",
+   "name_en": "right long insular gyrus",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_long_insular_gyri_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 섬엽",
+    "섬엽",
+    "긴섬이랑",
+    "장도회",
+    "뇌섬엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 섬문턱",
+   "name_en": "right limen insulae",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_limen_insula_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 섬엽",
+    "섬엽",
+    "섬문턱",
+    "도역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 섬엽 관자무과립겉질",
+   "name_en": "right temporal agranular insular cortex",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_temporal_agranular_insular_cortex_area_Tl_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 섬엽",
+    "섬엽",
+    "섬엽 관자무과립겉질",
+    "무과립 섬겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 섬엽 이마무과립겉질",
+   "name_en": "right frontal agranular insular cortex",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_frontal_agranular_insular_cortex_area_Fl_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 섬엽",
+    "섬엽",
+    "섬엽 이마무과립겉질",
+    "무과립 섬겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 짧은섬이랑",
+   "name_en": "right short insular gyri",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_short_insular_gyri_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 섬엽",
+    "섬엽",
+    "짧은섬이랑",
+    "단도회",
+    "뇌섬엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 긴섬이랑",
+   "name_en": "left long insular gyrus",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_long_insular_gyri_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 섬엽",
+    "섬엽",
+    "긴섬이랑",
+    "장도회",
+    "뇌섬엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 섬문턱",
+   "name_en": "left limen insulae",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_limen_insula_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 섬엽",
+    "섬엽",
+    "섬문턱",
+    "도역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 섬엽 관자무과립겉질",
+   "name_en": "left temporal agranular insular cortex",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_temporal_agranular_insular_cortex_area_Tl_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 섬엽",
+    "섬엽",
+    "섬엽 관자무과립겉질",
+    "무과립 섬겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 섬엽 이마무과립겉질",
+   "name_en": "left frontal agranular insular cortex",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_frontal_agranular_insular_cortex_area_Fl_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 섬엽",
+    "섬엽",
+    "섬엽 이마무과립겉질",
+    "무과립 섬겉질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 짧은섬이랑",
+   "name_en": "left short insular gyri",
+   "group": "gyrus_insula",
+   "nodes": [
+    "Allen_short_insular_gyri_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 섬엽",
+    "섬엽",
+    "짧은섬이랑",
+    "단도회",
+    "뇌섬엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽후각이랑",
+   "name_en": "right lateral olfactory gyrus",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_lateral_olfactory_gyrus_R"
+   ],
+   "aliases_ko": [
+    "가쪽후각이랑",
+    "외측후각회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 앞후각핵",
+   "name_en": "right anterior olfactory nucleus",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_anterior_olfactory_nucleus_R"
+   ],
+   "aliases_ko": [
+    "앞후각핵",
+    "전후각핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 조롱박겉질",
+   "name_en": "right piriform cortex region",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_piriform_region_R"
+   ],
+   "aliases_ko": [
+    "조롱박겉질",
+    "이상엽",
+    "이상피질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 후각로",
+   "name_en": "right olfactory tract",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_olfactory_tract_R"
+   ],
+   "aliases_ko": [
+    "후각로",
+    "후삭",
+    "후각신경로"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 후각망울",
+   "name_en": "right olfactory bulb",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_olfactory_bulb_R"
+   ],
+   "aliases_ko": [
+    "후각망울",
+    "후구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽후각이랑",
+   "name_en": "left lateral olfactory gyrus",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_lateral_olfactory_gyrus_L"
+   ],
+   "aliases_ko": [
+    "가쪽후각이랑",
+    "외측후각회"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 앞후각핵",
+   "name_en": "left anterior olfactory nucleus",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_anterior_olfactory_nucleus_L"
+   ],
+   "aliases_ko": [
+    "앞후각핵",
+    "전후각핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 조롱박겉질",
+   "name_en": "left piriform cortex region",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_piriform_region_L"
+   ],
+   "aliases_ko": [
+    "조롱박겉질",
+    "이상엽",
+    "이상피질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 후각로",
+   "name_en": "left olfactory tract",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_olfactory_tract_L"
+   ],
+   "aliases_ko": [
+    "후각로",
+    "후삭",
+    "후각신경로"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 후각망울",
+   "name_en": "left olfactory bulb",
+   "group": "olfactory",
+   "nodes": [
+    "Allen_olfactory_bulb_L"
+   ],
+   "aliases_ko": [
+    "후각망울",
+    "후구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 해마꼬리",
+   "name_en": "right tail of hippocampus",
+   "group": "hippocampus",
+   "nodes": [
+    "Allen_tail_of_hippocampus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 해마",
+    "해마",
+    "해마꼬리",
+    "해마미"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 해마머리",
+   "name_en": "right head of hippocampus",
+   "group": "hippocampus",
+   "nodes": [
+    "Allen_head_of_hippocampus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 해마",
+    "해마",
+    "해마머리",
+    "해마두",
+    "해마발"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 해마몸통",
+   "name_en": "right body of hippocampus",
+   "group": "hippocampus",
+   "nodes": [
+    "Allen_body_of_hippocampus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 해마",
+    "해마",
+    "해마몸통",
+    "해마체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 해마꼬리",
+   "name_en": "left tail of hippocampus",
+   "group": "hippocampus",
+   "nodes": [
+    "Allen_tail_of_hippocampus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 해마",
+    "해마",
+    "해마꼬리",
+    "해마미"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 해마머리",
+   "name_en": "left head of hippocampus",
+   "group": "hippocampus",
+   "nodes": [
+    "Allen_head_of_hippocampus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 해마",
+    "해마",
+    "해마머리",
+    "해마두",
+    "해마발"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 해마몸통",
+   "name_en": "left body of hippocampus",
+   "group": "hippocampus",
+   "nodes": [
+    "Allen_body_of_hippocampus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 해마",
+    "해마",
+    "해마몸통",
+    "해마체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 앞편도영역",
+   "name_en": "right anterior amygdaloid area",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_anterior_amygdaloid_area_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "앞편도영역",
+    "전편도영역",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도체 가쪽핵",
+   "name_en": "right lateral nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_lateral_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도체 가쪽핵",
+    "편도 외측핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도체 뒤겉질핵",
+   "name_en": "right posterior cortical nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_posterior_cortical_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도체 뒤겉질핵",
+    "편도 후피질핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도체 바닥가쪽핵",
+   "name_en": "right basolateral (basal) nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_basolateral_nucleus_basal_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도체 바닥가쪽핵",
+    "편도 기저외측핵",
+    "편도 기저핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도체 바닥안쪽핵",
+   "name_en": "right basomedial (accessory basal) nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_basomedial_nucleus_accessory_basal_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도체 바닥안쪽핵",
+    "편도 기저내측핵",
+    "편도 덧바닥핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도체 안쪽핵",
+   "name_en": "right medial nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_medial_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도체 안쪽핵",
+    "편도 내측핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도체 앞겉질핵",
+   "name_en": "right anterior cortical nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_anterior_cortical_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도체 앞겉질핵",
+    "편도 전피질핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도체 중심핵",
+   "name_en": "right central nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_central_nuclear_group_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도체 중심핵",
+    "편도 중심핵군",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도체(나머지)",
+   "name_en": "right amygdaloid complex (rest)",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_amygdaloid_complex_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도체(나머지)",
+    "편도",
+    "편도핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 편도해마영역",
+   "name_en": "right amygdalohippocampal area",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_amygdalohippocampal_area_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도체",
+    "편도체",
+    "편도해마영역",
+    "편도해마이행부",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 앞편도영역",
+   "name_en": "left anterior amygdaloid area",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_anterior_amygdaloid_area_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "앞편도영역",
+    "전편도영역",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도체 가쪽핵",
+   "name_en": "left lateral nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_lateral_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도체 가쪽핵",
+    "편도 외측핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도체 뒤겉질핵",
+   "name_en": "left posterior cortical nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_posterior_cortical_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도체 뒤겉질핵",
+    "편도 후피질핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도체 바닥가쪽핵",
+   "name_en": "left basolateral (basal) nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_basolateral_nucleus_basal_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도체 바닥가쪽핵",
+    "편도 기저외측핵",
+    "편도 기저핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도체 바닥안쪽핵",
+   "name_en": "left basomedial (accessory basal) nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_basomedial_nucleus_accessory_basal_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도체 바닥안쪽핵",
+    "편도 기저내측핵",
+    "편도 덧바닥핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도체 안쪽핵",
+   "name_en": "left medial nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_medial_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도체 안쪽핵",
+    "편도 내측핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도체 앞겉질핵",
+   "name_en": "left anterior cortical nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_anterior_cortical_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도체 앞겉질핵",
+    "편도 전피질핵",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도체 중심핵",
+   "name_en": "left central nucleus of amygdala",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_central_nuclear_group_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도체 중심핵",
+    "편도 중심핵군",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도체(나머지)",
+   "name_en": "left amygdaloid complex (rest)",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_amygdaloid_complex_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도체(나머지)",
+    "편도",
+    "편도핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 편도해마영역",
+   "name_en": "left amygdalohippocampal area",
+   "group": "amygdala",
+   "nodes": [
+    "Allen_amygdalohippocampal_area_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도체",
+    "편도체",
+    "편도해마영역",
+    "편도해마이행부",
+    "편도"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 기댐핵",
+   "name_en": "right nucleus accumbens",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_nucleus_accumbens_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 줄무늬체",
+    "오른쪽 배쪽줄무늬체",
+    "줄무늬체",
+    "배쪽줄무늬체",
+    "기댐핵",
+    "측좌핵",
+    "중격의지핵",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 꼬리핵 꼬리",
+   "name_en": "right tail of caudate nucleus",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_tail_of_caudate_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 꼬리핵",
+    "오른쪽 줄무늬체",
+    "꼬리핵",
+    "줄무늬체",
+    "꼬리핵 꼬리",
+    "미상핵 미부",
+    "미상핵",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 꼬리핵 머리",
+   "name_en": "right head of caudate nucleus",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_head_of_caudate_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 꼬리핵",
+    "오른쪽 줄무늬체",
+    "꼬리핵",
+    "줄무늬체",
+    "꼬리핵 머리",
+    "미상핵 두부",
+    "미상핵",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 꼬리핵 몸통",
+   "name_en": "right body of caudate nucleus",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_body_of_caudate_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 꼬리핵",
+    "오른쪽 줄무늬체",
+    "꼬리핵",
+    "줄무늬체",
+    "꼬리핵 몸통",
+    "미상핵 체부",
+    "미상핵",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 담장",
+   "name_en": "right claustrum",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_claustrum_R"
+   ],
+   "aliases_ko": [
+    "담장",
+    "전장"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상밑핵",
+   "name_en": "right subthalamic nucleus",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_subthalamic_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상밑부",
+    "시상밑부",
+    "시상밑핵",
+    "시상하핵",
+    "루이스체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 조가비핵",
+   "name_en": "right putamen",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_putamen_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 렌즈핵",
+    "오른쪽 줄무늬체",
+    "렌즈핵",
+    "줄무늬체",
+    "조가비핵",
+    "피각",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 조가비핵 뒤배쪽부분",
+   "name_en": "right putamen, posteroventral part",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_optic_radiation_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 조가비핵",
+    "오른쪽 렌즈핵",
+    "오른쪽 줄무늬체",
+    "조가비핵",
+    "렌즈핵",
+    "줄무늬체",
+    "조가비핵 뒤배쪽부분",
+    "피각",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 창백핵 바깥분절",
+   "name_en": "right globus pallidus, external segment",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_external_segment_of_globus_pallidus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 창백핵",
+    "오른쪽 렌즈핵",
+    "창백핵",
+    "렌즈핵",
+    "창백핵 바깥분절",
+    "담창구 외절",
+    "담창구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 창백핵 속분절",
+   "name_en": "right globus pallidus, internal segment",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_internal_segment_of_globus_pallidus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 창백핵",
+    "오른쪽 렌즈핵",
+    "창백핵",
+    "렌즈핵",
+    "창백핵 속분절",
+    "담창구 내절",
+    "담창구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 흑색질",
+   "name_en": "right substantia nigra",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_substantia_nigra_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간뇌",
+    "중간뇌",
+    "흑색질",
+    "흑질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 기댐핵",
+   "name_en": "left nucleus accumbens",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_nucleus_accumbens_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 줄무늬체",
+    "왼쪽 배쪽줄무늬체",
+    "줄무늬체",
+    "배쪽줄무늬체",
+    "기댐핵",
+    "측좌핵",
+    "중격의지핵",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 꼬리핵 꼬리",
+   "name_en": "left tail of caudate nucleus",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_tail_of_caudate_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 꼬리핵",
+    "왼쪽 줄무늬체",
+    "꼬리핵",
+    "줄무늬체",
+    "꼬리핵 꼬리",
+    "미상핵 미부",
+    "미상핵",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 꼬리핵 머리",
+   "name_en": "left head of caudate nucleus",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_head_of_caudate_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 꼬리핵",
+    "왼쪽 줄무늬체",
+    "꼬리핵",
+    "줄무늬체",
+    "꼬리핵 머리",
+    "미상핵 두부",
+    "미상핵",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 꼬리핵 몸통",
+   "name_en": "left body of caudate nucleus",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_body_of_caudate_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 꼬리핵",
+    "왼쪽 줄무늬체",
+    "꼬리핵",
+    "줄무늬체",
+    "꼬리핵 몸통",
+    "미상핵 체부",
+    "미상핵",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 담장",
+   "name_en": "left claustrum",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_claustrum_L"
+   ],
+   "aliases_ko": [
+    "담장",
+    "전장"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상밑핵",
+   "name_en": "left subthalamic nucleus",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_subthalamic_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상밑부",
+    "시상밑부",
+    "시상밑핵",
+    "시상하핵",
+    "루이스체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 조가비핵",
+   "name_en": "left putamen",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_putamen_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 렌즈핵",
+    "왼쪽 줄무늬체",
+    "렌즈핵",
+    "줄무늬체",
+    "조가비핵",
+    "피각",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 조가비핵 뒤배쪽부분",
+   "name_en": "left putamen, posteroventral part",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_optic_radiation_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 조가비핵",
+    "왼쪽 렌즈핵",
+    "왼쪽 줄무늬체",
+    "조가비핵",
+    "렌즈핵",
+    "줄무늬체",
+    "조가비핵 뒤배쪽부분",
+    "피각",
+    "선조체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 창백핵 바깥분절",
+   "name_en": "left globus pallidus, external segment",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_external_segment_of_globus_pallidus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 창백핵",
+    "왼쪽 렌즈핵",
+    "창백핵",
+    "렌즈핵",
+    "창백핵 바깥분절",
+    "담창구 외절",
+    "담창구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 창백핵 속분절",
+   "name_en": "left globus pallidus, internal segment",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_internal_segment_of_globus_pallidus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 창백핵",
+    "왼쪽 렌즈핵",
+    "창백핵",
+    "렌즈핵",
+    "창백핵 속분절",
+    "담창구 내절",
+    "담창구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 흑색질",
+   "name_en": "left substantia nigra",
+   "group": "basal_ganglia",
+   "nodes": [
+    "Allen_substantia_nigra_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간뇌",
+    "중간뇌",
+    "흑색질",
+    "흑질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 바닥앞뇌",
+   "name_en": "right basal forebrain",
+   "group": "basal_forebrain",
+   "nodes": [
+    "Allen_basal_forebrain_R"
+   ],
+   "aliases_ko": [
+    "바닥앞뇌",
+    "기저전뇌",
+    "마이네르트바닥핵",
+    "무명질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 분계섬유줄침대핵",
+   "name_en": "right bed nucleus of stria terminalis",
+   "group": "basal_forebrain",
+   "nodes": [
+    "Allen_bed_nucleus_of_stria_terminalis_R"
+   ],
+   "aliases_ko": [
+    "분계섬유줄침대핵",
+    "분계조침대핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 사이막핵",
+   "name_en": "right septal nuclei",
+   "group": "basal_forebrain",
+   "nodes": [
+    "Allen_septal_nuclei_R"
+   ],
+   "aliases_ko": [
+    "사이막핵",
+    "중격핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 바닥앞뇌",
+   "name_en": "left basal forebrain",
+   "group": "basal_forebrain",
+   "nodes": [
+    "Allen_basal_forebrain_L"
+   ],
+   "aliases_ko": [
+    "바닥앞뇌",
+    "기저전뇌",
+    "마이네르트바닥핵",
+    "무명질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 분계섬유줄침대핵",
+   "name_en": "left bed nucleus of stria terminalis",
+   "group": "basal_forebrain",
+   "nodes": [
+    "Allen_bed_nucleus_of_stria_terminalis_L"
+   ],
+   "aliases_ko": [
+    "분계섬유줄침대핵",
+    "분계조침대핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 사이막핵",
+   "name_en": "left septal nuclei",
+   "group": "basal_forebrain",
+   "nodes": [
+    "Allen_septal_nuclei_L"
+   ],
+   "aliases_ko": [
+    "사이막핵",
+    "중격핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽무릎핵",
+   "name_en": "right lateral geniculate nucleus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_dorsal_lateral_geniculate_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "오른쪽 무릎체",
+    "오른쪽 시각경로",
+    "시상",
+    "무릎체",
+    "시각경로",
+    "가쪽무릎핵",
+    "외측슬상체",
+    "가쪽무릎체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 가쪽뒤핵",
+   "name_en": "right lateral posterior nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_lateral_posterior_nucleus_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상 가쪽뒤핵",
+    "외측후핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 결합핵",
+   "name_en": "right nucleus reuniens of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_reuniens_nucleus_medioventral_nucleus_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "오른쪽 시상 정중선핵",
+    "시상",
+    "시상 정중선핵",
+    "시상 결합핵",
+    "재결합핵",
+    "연합핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 다발곁핵",
+   "name_en": "right parafascicular nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_parafascicular_nucleus_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "오른쪽 시상 속판핵",
+    "시상",
+    "시상 속판핵",
+    "시상 다발곁핵",
+    "속섬유곁핵",
+    "속다발곁핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 등쪽가쪽핵",
+   "name_en": "right lateral dorsal nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_lateral_dorsal_nucleus_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상 등쪽가쪽핵",
+    "배외측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 등쪽안쪽핵",
+   "name_en": "right mediodorsal nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_mediodorsal_nucleus_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상 등쪽안쪽핵",
+    "배내측핵",
+    "내측배측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 배쪽가쪽핵",
+   "name_en": "right ventral lateral nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_ventral_lateral_nucleus_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상 배쪽가쪽핵",
+    "외복측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 배쪽뒤가쪽핵",
+   "name_en": "right ventral posterolateral nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_ventral_posterior_lateral_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상 배쪽뒤가쪽핵",
+    "후외복측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 배쪽뒤안쪽핵",
+   "name_en": "right ventral posteromedial nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_ventral_posterior_medial_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상 배쪽뒤안쪽핵",
+    "후내복측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 배쪽앞핵",
+   "name_en": "right ventral anterior nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_ventral_anterior_nucleus_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상 배쪽앞핵",
+    "전복측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 정중선핵",
+   "name_en": "right midline nuclei of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_midline_nuclear_complex_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상 정중선핵",
+    "정중핵",
+    "시상 정중핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상 중심정중핵",
+   "name_en": "right centromedian nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_centromedian_nucleus_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "오른쪽 시상 속판핵",
+    "시상",
+    "시상 속판핵",
+    "시상 중심정중핵",
+    "중심정중핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상(나머지)",
+   "name_en": "right thalamus (rest)",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상(나머지)"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상베개",
+   "name_en": "right pulvinar of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_pulvinar_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상베개",
+    "시상침",
+    "풀비나"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상앞핵",
+   "name_en": "right anterior nuclei of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_anterior_nuclear_complex_of_thalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "시상",
+    "시상앞핵",
+    "시상전핵",
+    "앞핵무리"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 안쪽무릎핵",
+   "name_en": "right medial geniculate nucleus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_medial_geniculate_nuclei_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상",
+    "오른쪽 무릎체",
+    "시상",
+    "무릎체",
+    "안쪽무릎핵",
+    "내측슬상체",
+    "안쪽무릎체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽무릎핵",
+   "name_en": "left lateral geniculate nucleus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_dorsal_lateral_geniculate_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "왼쪽 무릎체",
+    "왼쪽 시각경로",
+    "시상",
+    "무릎체",
+    "시각경로",
+    "가쪽무릎핵",
+    "외측슬상체",
+    "가쪽무릎체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 가쪽뒤핵",
+   "name_en": "left lateral posterior nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_lateral_posterior_nucleus_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상 가쪽뒤핵",
+    "외측후핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 결합핵",
+   "name_en": "left nucleus reuniens of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_reuniens_nucleus_medioventral_nucleus_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "왼쪽 시상 정중선핵",
+    "시상",
+    "시상 정중선핵",
+    "시상 결합핵",
+    "재결합핵",
+    "연합핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 다발곁핵",
+   "name_en": "left parafascicular nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_parafascicular_nucleus_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "왼쪽 시상 속판핵",
+    "시상",
+    "시상 속판핵",
+    "시상 다발곁핵",
+    "속섬유곁핵",
+    "속다발곁핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 등쪽가쪽핵",
+   "name_en": "left lateral dorsal nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_lateral_dorsal_nucleus_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상 등쪽가쪽핵",
+    "배외측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 등쪽안쪽핵",
+   "name_en": "left mediodorsal nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_mediodorsal_nucleus_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상 등쪽안쪽핵",
+    "배내측핵",
+    "내측배측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 배쪽가쪽핵",
+   "name_en": "left ventral lateral nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_ventral_lateral_nucleus_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상 배쪽가쪽핵",
+    "외복측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 배쪽뒤가쪽핵",
+   "name_en": "left ventral posterolateral nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_ventral_posterior_lateral_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상 배쪽뒤가쪽핵",
+    "후외복측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 배쪽뒤안쪽핵",
+   "name_en": "left ventral posteromedial nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_ventral_posterior_medial_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상 배쪽뒤안쪽핵",
+    "후내복측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 배쪽앞핵",
+   "name_en": "left ventral anterior nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_ventral_anterior_nucleus_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상 배쪽앞핵",
+    "전복측핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 정중선핵",
+   "name_en": "left midline nuclei of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_midline_nuclear_complex_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상 정중선핵",
+    "정중핵",
+    "시상 정중핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상 중심정중핵",
+   "name_en": "left centromedian nucleus of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_centromedian_nucleus_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "왼쪽 시상 속판핵",
+    "시상",
+    "시상 속판핵",
+    "시상 중심정중핵",
+    "중심정중핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상(나머지)",
+   "name_en": "left thalamus (rest)",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상(나머지)"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상베개",
+   "name_en": "left pulvinar of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_pulvinar_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상베개",
+    "시상침",
+    "풀비나"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상앞핵",
+   "name_en": "left anterior nuclei of thalamus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_anterior_nuclear_complex_of_thalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "시상",
+    "시상앞핵",
+    "시상전핵",
+    "앞핵무리"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 안쪽무릎핵",
+   "name_en": "left medial geniculate nucleus",
+   "group": "thalamus",
+   "nodes": [
+    "Allen_medial_geniculate_nuclei_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상",
+    "왼쪽 무릎체",
+    "시상",
+    "무릎체",
+    "안쪽무릎핵",
+    "내측슬상체",
+    "안쪽무릎체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "솔방울샘",
+   "name_en": "pineal body",
+   "group": "epithalamus",
+   "nodes": [
+    "Allen_pineal_body_R",
+    "Allen_pineal_body_L"
+   ],
+   "aliases_ko": [
+    "시상상부",
+    "송과선",
+    "송과체"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 고삐핵",
+   "name_en": "right habenular nuclei",
+   "group": "epithalamus",
+   "nodes": [
+    "Allen_habenular_nuclei_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상상부",
+    "시상상부",
+    "고삐핵",
+    "고삐",
+    "하베눌라",
+    "수강핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 고삐핵",
+   "name_en": "left habenular nuclei",
+   "group": "epithalamus",
+   "nodes": [
+    "Allen_habenular_nuclei_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상상부",
+    "시상상부",
+    "고삐핵",
+    "고삐",
+    "하베눌라",
+    "수강핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상하부 시각앞구역",
+   "name_en": "right preoptic region of hypothalamus",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_preoptic_region_of_HTH_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상하부",
+    "시상하부",
+    "시상하부 시각앞구역",
+    "시각앞부위",
+    "시삭전구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상하부 시각위구역",
+   "name_en": "right supraoptic (anterior) region of hypothalamus",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_supraoptic_region_of_HTH_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상하부",
+    "시상하부",
+    "시상하부 시각위구역",
+    "시각로위구역",
+    "시삭상부",
+    "앞구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상하부 유두체구역",
+   "name_en": "right mammillary region of hypothalamus",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_mammillary_region_of_HTH_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상하부",
+    "오른쪽 유두체",
+    "시상하부",
+    "유두체",
+    "시상하부 유두체구역",
+    "뒤구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상하부 융기구역",
+   "name_en": "right tuberal region of hypothalamus",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_tuberal_region_of_HTH_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상하부",
+    "시상하부",
+    "시상하부 융기구역",
+    "융기부",
+    "중간구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시상하부(나머지)",
+   "name_en": "right hypothalamus (rest)",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_hypothalamus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상하부",
+    "시상하부",
+    "시상하부(나머지)"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상하부 시각앞구역",
+   "name_en": "left preoptic region of hypothalamus",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_preoptic_region_of_HTH_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상하부",
+    "시상하부",
+    "시상하부 시각앞구역",
+    "시각앞부위",
+    "시삭전구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상하부 시각위구역",
+   "name_en": "left supraoptic (anterior) region of hypothalamus",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_supraoptic_region_of_HTH_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상하부",
+    "시상하부",
+    "시상하부 시각위구역",
+    "시각로위구역",
+    "시삭상부",
+    "앞구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상하부 유두체구역",
+   "name_en": "left mammillary region of hypothalamus",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_mammillary_region_of_HTH_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상하부",
+    "왼쪽 유두체",
+    "시상하부",
+    "유두체",
+    "시상하부 유두체구역",
+    "뒤구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상하부 융기구역",
+   "name_en": "left tuberal region of hypothalamus",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_tuberal_region_of_HTH_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상하부",
+    "시상하부",
+    "시상하부 융기구역",
+    "융기부",
+    "중간구역"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시상하부(나머지)",
+   "name_en": "left hypothalamus (rest)",
+   "group": "hypothalamus",
+   "nodes": [
+    "Allen_hypothalamus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상하부",
+    "시상하부",
+    "시상하부(나머지)"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 불확정띠",
+   "name_en": "right zona incerta",
+   "group": "subthalamus",
+   "nodes": [
+    "Allen_zona_incerta_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상밑부",
+    "시상밑부",
+    "불확정띠",
+    "부정대"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 불확정띠",
+   "name_en": "left zona incerta",
+   "group": "subthalamus",
+   "nodes": [
+    "Allen_zona_incerta_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상밑부",
+    "시상밑부",
+    "불확정띠",
+    "부정대"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 대뇌다리",
+   "name_en": "right cerebral crus",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_cerebral_peduncle_crus_cerebri_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간뇌",
+    "중간뇌",
+    "대뇌다리",
+    "대뇌각",
+    "대뇌다리바닥"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 덮개앞구역",
+   "name_en": "right pretectal area",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_pretectal_region_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간뇌",
+    "중간뇌",
+    "덮개앞구역",
+    "시개전역",
+    "덮개앞핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 아래둔덕",
+   "name_en": "right inferior colliculus",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_inferior_colliculus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간뇌",
+    "오른쪽 중간뇌덮개",
+    "중간뇌",
+    "중간뇌덮개",
+    "아래둔덕",
+    "하구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 위둔덕",
+   "name_en": "right superior colliculus",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_superior_colliculus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간뇌",
+    "오른쪽 중간뇌덮개",
+    "중간뇌",
+    "중간뇌덮개",
+    "위둔덕",
+    "상구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 적색핵",
+   "name_en": "right red nucleus",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_red_nucleus_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간뇌",
+    "중간뇌",
+    "적색핵",
+    "적핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 중간뇌 뒤판",
+   "name_en": "right tegmentum of midbrain",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_midbrain_tegmentum_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간뇌",
+    "중간뇌",
+    "중간뇌 뒤판",
+    "중뇌피개",
+    "중간뇌덮개앞부분"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 대뇌다리",
+   "name_en": "left cerebral crus",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_cerebral_peduncle_crus_cerebri_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간뇌",
+    "중간뇌",
+    "대뇌다리",
+    "대뇌각",
+    "대뇌다리바닥"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 덮개앞구역",
+   "name_en": "left pretectal area",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_pretectal_region_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간뇌",
+    "중간뇌",
+    "덮개앞구역",
+    "시개전역",
+    "덮개앞핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 아래둔덕",
+   "name_en": "left inferior colliculus",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_inferior_colliculus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간뇌",
+    "왼쪽 중간뇌덮개",
+    "중간뇌",
+    "중간뇌덮개",
+    "아래둔덕",
+    "하구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 위둔덕",
+   "name_en": "left superior colliculus",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_superior_colliculus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간뇌",
+    "왼쪽 중간뇌덮개",
+    "중간뇌",
+    "중간뇌덮개",
+    "위둔덕",
+    "상구"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 적색핵",
+   "name_en": "left red nucleus",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_red_nucleus_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간뇌",
+    "중간뇌",
+    "적색핵",
+    "적핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 중간뇌 뒤판",
+   "name_en": "left tegmentum of midbrain",
+   "group": "brainstem_midbrain",
+   "nodes": [
+    "Allen_midbrain_tegmentum_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간뇌",
+    "중간뇌",
+    "중간뇌 뒤판",
+    "중뇌피개",
+    "중간뇌덮개앞부분"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 다리뇌 뒤판",
+   "name_en": "right tegmentum of pons",
+   "group": "brainstem_pons",
+   "nodes": [
+    "Allen_pontine_tegmentum_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 다리뇌",
+    "다리뇌",
+    "다리뇌 뒤판",
+    "교피개",
+    "뇌교"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 다리뇌 바닥부분",
+   "name_en": "right basilar part of pons",
+   "group": "brainstem_pons",
+   "nodes": [
+    "Allen_basilar_part_of_pons_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 다리뇌",
+    "다리뇌",
+    "다리뇌 바닥부분",
+    "교저부",
+    "뇌교"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 다리뇌 뒤판",
+   "name_en": "left tegmentum of pons",
+   "group": "brainstem_pons",
+   "nodes": [
+    "Allen_pontine_tegmentum_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 다리뇌",
+    "다리뇌",
+    "다리뇌 뒤판",
+    "교피개",
+    "뇌교"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 다리뇌 바닥부분",
+   "name_en": "left basilar part of pons",
+   "group": "brainstem_pons",
+   "nodes": [
+    "Allen_basilar_part_of_pons_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 다리뇌",
+    "다리뇌",
+    "다리뇌 바닥부분",
+    "교저부",
+    "뇌교"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 숨뇌 뒤판",
+   "name_en": "right tegmentum of medulla oblongata",
+   "group": "brainstem_medulla_oblongata",
+   "nodes": [
+    "Allen_tegmentum_of_medulla_oblongata_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 숨뇌",
+    "숨뇌",
+    "숨뇌 뒤판",
+    "연수피개",
+    "연수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 숨뇌 피라미드",
+   "name_en": "right pyramis of medulla oblongata",
+   "group": "brainstem_medulla_oblongata",
+   "nodes": [
+    "Allen_pyramidal_part_of_medulla_oblongata_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 숨뇌",
+    "숨뇌",
+    "숨뇌 피라미드",
+    "추체",
+    "연수 추체",
+    "연수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 아래올리브",
+   "name_en": "right inferior olive of medulla oblongata",
+   "group": "brainstem_medulla_oblongata",
+   "nodes": [
+    "Allen_inferior_olive_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 숨뇌",
+    "숨뇌",
+    "아래올리브",
+    "하올리브핵",
+    "올리브",
+    "연수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 숨뇌 뒤판",
+   "name_en": "left tegmentum of medulla oblongata",
+   "group": "brainstem_medulla_oblongata",
+   "nodes": [
+    "Allen_tegmentum_of_medulla_oblongata_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 숨뇌",
+    "숨뇌",
+    "숨뇌 뒤판",
+    "연수피개",
+    "연수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 숨뇌 피라미드",
+   "name_en": "left pyramis of medulla oblongata",
+   "group": "brainstem_medulla_oblongata",
+   "nodes": [
+    "Allen_pyramidal_part_of_medulla_oblongata_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 숨뇌",
+    "숨뇌",
+    "숨뇌 피라미드",
+    "추체",
+    "연수 추체",
+    "연수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 아래올리브",
+   "name_en": "left inferior olive of medulla oblongata",
+   "group": "brainstem_medulla_oblongata",
+   "nodes": [
+    "Allen_inferior_olive_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 숨뇌",
+    "숨뇌",
+    "아래올리브",
+    "하올리브핵",
+    "올리브",
+    "연수"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "소뇌벌레",
+   "name_en": "vermis of cerebellum",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_cerebellar_vermis_R",
+    "Allen_cerebellar_vermis_L"
+   ],
+   "aliases_ko": [
+    "소뇌",
+    "충부",
+    "소뇌충부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 소뇌 벌레곁부분",
+   "name_en": "right paravermis of cerebellum",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_paravermis_of_cerebellum_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 소뇌",
+    "오른쪽 소뇌반구",
+    "소뇌",
+    "소뇌반구",
+    "소뇌 벌레곁부분",
+    "중간부",
+    "충부곁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 소뇌반구 가쪽부분",
+   "name_en": "right lateral part of cerebellar hemisphere",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_lateral_hemisphere_of_cerebellum_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 소뇌",
+    "오른쪽 소뇌반구",
+    "소뇌",
+    "소뇌반구",
+    "소뇌반구 가쪽부분",
+    "소뇌반구 외측부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 소뇌핵",
+   "name_en": "right deep cerebellar nuclei",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_cerebellar_deep_nuclei_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 소뇌",
+    "소뇌",
+    "소뇌핵",
+    "소뇌심부핵",
+    "치아핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 아래소뇌다리",
+   "name_en": "right inferior cerebellar peduncle",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_inferior_cerebellar_peduncle_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 소뇌다리",
+    "오른쪽 소뇌",
+    "소뇌다리",
+    "소뇌",
+    "아래소뇌다리",
+    "하소뇌각",
+    "밧줄몸통"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 위소뇌다리",
+   "name_en": "right superior cerebellar peduncle",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_superior_cerebellar_peduncle_brachium_conjunctivum_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 소뇌다리",
+    "오른쪽 소뇌",
+    "소뇌다리",
+    "소뇌",
+    "위소뇌다리",
+    "상소뇌각",
+    "결합팔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 중간소뇌다리",
+   "name_en": "right middle cerebellar peduncle",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_middle_cerebellar_peduncle_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 소뇌다리",
+    "오른쪽 소뇌",
+    "소뇌다리",
+    "소뇌",
+    "중간소뇌다리",
+    "중소뇌각",
+    "다리뇌팔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 소뇌 벌레곁부분",
+   "name_en": "left paravermis of cerebellum",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_paravermis_of_cerebellum_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 소뇌",
+    "왼쪽 소뇌반구",
+    "소뇌",
+    "소뇌반구",
+    "소뇌 벌레곁부분",
+    "중간부",
+    "충부곁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 소뇌반구 가쪽부분",
+   "name_en": "left lateral part of cerebellar hemisphere",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_lateral_hemisphere_of_cerebellum_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 소뇌",
+    "왼쪽 소뇌반구",
+    "소뇌",
+    "소뇌반구",
+    "소뇌반구 가쪽부분",
+    "소뇌반구 외측부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 소뇌핵",
+   "name_en": "left deep cerebellar nuclei",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_cerebellar_deep_nuclei_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 소뇌",
+    "소뇌",
+    "소뇌핵",
+    "소뇌심부핵",
+    "치아핵"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 아래소뇌다리",
+   "name_en": "left inferior cerebellar peduncle",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_inferior_cerebellar_peduncle_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 소뇌다리",
+    "왼쪽 소뇌",
+    "소뇌다리",
+    "소뇌",
+    "아래소뇌다리",
+    "하소뇌각",
+    "밧줄몸통"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 위소뇌다리",
+   "name_en": "left superior cerebellar peduncle",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_superior_cerebellar_peduncle_brachium_conjunctivum_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 소뇌다리",
+    "왼쪽 소뇌",
+    "소뇌다리",
+    "소뇌",
+    "위소뇌다리",
+    "상소뇌각",
+    "결합팔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 중간소뇌다리",
+   "name_en": "left middle cerebellar peduncle",
+   "group": "cerebellum",
+   "nodes": [
+    "Allen_middle_cerebellar_peduncle_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 소뇌다리",
+    "왼쪽 소뇌",
+    "소뇌다리",
+    "소뇌",
+    "중간소뇌다리",
+    "중소뇌각",
+    "다리뇌팔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "넷째뇌실",
+   "name_en": "fourth ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_fourth_ventricle_R",
+    "Allen_fourth_ventricle_L"
+   ],
+   "aliases_ko": [
+    "뇌실",
+    "제4뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "셋째뇌실",
+   "name_en": "third ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_third_ventricle_R",
+    "Allen_third_ventricle_L"
+   ],
+   "aliases_ko": [
+    "뇌실",
+    "제3뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "숨뇌 중심관",
+   "name_en": "central canal of medulla oblongata",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_central_canal_of_medulla_oblongata_R",
+    "Allen_central_canal_of_medulla_oblongata_L"
+   ],
+   "aliases_ko": [
+    "뇌실",
+    "중심관",
+    "연수 중심관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽뇌실 뒤뿔",
+   "name_en": "right posterior horn of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_posterior_horn_of_lateral_ventricle_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 가쪽뇌실",
+    "오른쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 뒤뿔",
+    "측뇌실 후각",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽뇌실 몸통",
+   "name_en": "right body of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_body_of_lateral_ventricle_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 가쪽뇌실",
+    "오른쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 몸통",
+    "측뇌실 체부",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽뇌실 삼각부",
+   "name_en": "right atrium (trigone) of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_perirhinal_gyrus_rostral_part_of_FuGt_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 가쪽뇌실",
+    "오른쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 삼각부",
+    "측뇌실 삼각부",
+    "곁삼각",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽뇌실 아래뿔",
+   "name_en": "right inferior horn of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_inferior_horn_of_lateral_ventricle_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 가쪽뇌실",
+    "오른쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 아래뿔",
+    "측뇌실 하각",
+    "관자뿔",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 가쪽뇌실 앞뿔",
+   "name_en": "right anterior horn of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_anterior_horn_of_lateral_ventricle_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 가쪽뇌실",
+    "오른쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 앞뿔",
+    "측뇌실 전각",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽뇌실 뒤뿔",
+   "name_en": "left posterior horn of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_posterior_horn_of_lateral_ventricle_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 가쪽뇌실",
+    "왼쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 뒤뿔",
+    "측뇌실 후각",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽뇌실 몸통",
+   "name_en": "left body of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_body_of_lateral_ventricle_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 가쪽뇌실",
+    "왼쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 몸통",
+    "측뇌실 체부",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽뇌실 삼각부",
+   "name_en": "left atrium (trigone) of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_perirhinal_gyrus_rostral_part_of_FuGt_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 가쪽뇌실",
+    "왼쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 삼각부",
+    "측뇌실 삼각부",
+    "곁삼각",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽뇌실 아래뿔",
+   "name_en": "left inferior horn of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_inferior_horn_of_lateral_ventricle_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 가쪽뇌실",
+    "왼쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 아래뿔",
+    "측뇌실 하각",
+    "관자뿔",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 가쪽뇌실 앞뿔",
+   "name_en": "left anterior horn of lateral ventricle",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_anterior_horn_of_lateral_ventricle_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 가쪽뇌실",
+    "왼쪽 뇌실",
+    "가쪽뇌실",
+    "뇌실",
+    "가쪽뇌실 앞뿔",
+    "측뇌실 전각",
+    "측뇌실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "중간뇌수도관",
+   "name_en": "cerebral aqueduct",
+   "group": "ventricle",
+   "nodes": [
+    "Allen_cerebral_aqueduct_R",
+    "Allen_cerebral_aqueduct_L"
+   ],
+   "aliases_ko": [
+    "뇌실",
+    "중뇌수도",
+    "실비우스수도관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "뇌들보",
+   "name_en": "corpus callosum",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_corpus_callosum_R",
+    "Allen_corpus_callosum_L"
+   ],
+   "aliases_ko": [
+    "백색질",
+    "맞교차섬유",
+    "뇌량"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "시각교차",
+   "name_en": "optic chiasm",
+   "group": "white_matter",
+   "nodes": [
+    "VH_M_optic_chiasm"
+   ],
+   "aliases_ko": [
+    "시각경로",
+    "시신경교차",
+    "시교차"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "앞맞교차",
+   "name_en": "anterior commissure",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_anterior_commissure_R",
+    "Allen_anterior_commissure_L"
+   ],
+   "aliases_ko": [
+    "백색질",
+    "맞교차섬유",
+    "전교련"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 뇌활",
+   "name_en": "right fornix",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_fornix_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 백색질",
+    "오른쪽 파페즈회로",
+    "백색질",
+    "파페즈회로",
+    "뇌활",
+    "뇌궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 대뇌 백색질(나머지)",
+   "name_en": "right white matter of forebrain (rest)",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_white_matter_of_forebrain_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 백색질",
+    "백색질",
+    "대뇌 백색질(나머지)",
+    "대뇌속질",
+    "속섬유막",
+    "내포",
+    "부챗살관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 소뇌·마름뇌 백색질",
+   "name_en": "right white matter of hindbrain (cerebellar)",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_white_matter_of_hindbrain_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 백색질",
+    "오른쪽 소뇌",
+    "백색질",
+    "소뇌",
+    "소뇌·마름뇌 백색질",
+    "소뇌속질",
+    "소뇌수질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시각로",
+   "name_en": "right optic tract",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_optic_tract_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 백색질",
+    "오른쪽 시각경로",
+    "백색질",
+    "시각경로",
+    "시각로",
+    "시삭"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 시각부챗살",
+   "name_en": "right optic radiation",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_frontal_pole_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 백색질",
+    "오른쪽 시각경로",
+    "백색질",
+    "시각경로",
+    "시각부챗살",
+    "시방선",
+    "시각로부챗살"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 유두시상로",
+   "name_en": "right mammillothalamic tract",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_mammillothalamic_tract_R"
+   ],
+   "aliases_ko": [
+    "오른쪽 백색질",
+    "오른쪽 파페즈회로",
+    "백색질",
+    "파페즈회로",
+    "유두시상로",
+    "유두시상다발",
+    "비크다지르다발"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 뇌활",
+   "name_en": "left fornix",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_fornix_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 백색질",
+    "왼쪽 파페즈회로",
+    "백색질",
+    "파페즈회로",
+    "뇌활",
+    "뇌궁"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 대뇌 백색질(나머지)",
+   "name_en": "left white matter of forebrain (rest)",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_white_matter_of_forebrain_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 백색질",
+    "백색질",
+    "대뇌 백색질(나머지)",
+    "대뇌속질",
+    "속섬유막",
+    "내포",
+    "부챗살관"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 소뇌·마름뇌 백색질",
+   "name_en": "left white matter of hindbrain (cerebellar)",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_white_matter_of_hindbrain_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 백색질",
+    "왼쪽 소뇌",
+    "백색질",
+    "소뇌",
+    "소뇌·마름뇌 백색질",
+    "소뇌속질",
+    "소뇌수질"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시각로",
+   "name_en": "left optic tract",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_optic_tract_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 백색질",
+    "왼쪽 시각경로",
+    "백색질",
+    "시각경로",
+    "시각로",
+    "시삭"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 시각부챗살",
+   "name_en": "left optic radiation",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_frontal_pole_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 백색질",
+    "왼쪽 시각경로",
+    "백색질",
+    "시각경로",
+    "시각부챗살",
+    "시방선",
+    "시각로부챗살"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 유두시상로",
+   "name_en": "left mammillothalamic tract",
+   "group": "white_matter",
+   "nodes": [
+    "Allen_mammillothalamic_tract_L"
+   ],
+   "aliases_ko": [
+    "왼쪽 백색질",
+    "왼쪽 파페즈회로",
+    "백색질",
+    "파페즈회로",
+    "유두시상로",
+    "유두시상다발",
+    "비크다지르다발"
+   ],
+   "made": false
+  }
+ ]
+}

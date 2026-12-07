@@ -1,0 +1,817 @@
+{
+ "id": "brain-body-3d",
+ "version": 1,
+ "title_ko": "뇌(몸 좌표)",
+ "file": "brain-body.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "",
+ "parts": [
+  {
+   "name_ko": "셋째뇌실",
+   "name_en": "third ventricle",
+   "fma": "FMA78454",
+   "group": "brain",
+   "nodes": [
+    "FJ1730"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "넷째뇌실",
+   "name_en": "fourth ventricle",
+   "fma": "FMA78469",
+   "group": "brain",
+   "nodes": [
+    "FJ1731"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 모이랑",
+   "name_en": "left angular gyrus",
+   "fma": "FMA72670",
+   "group": "brain",
+   "nodes": [
+    "FJ1732"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 모이랑",
+   "name_en": "right angular gyrus",
+   "fma": "FMA72669",
+   "group": "brain",
+   "nodes": [
+    "FJ1733"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "중간뇌수도관",
+   "name_en": "cerebral aqueduct",
+   "fma": "FMA78467",
+   "group": "brain",
+   "nodes": [
+    "FJ1738"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 띠이랑",
+   "name_en": "left cingulate gyrus",
+   "fma": "FMA72718",
+   "group": "brain",
+   "nodes": [
+    "FJ1739"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 띠이랑",
+   "name_en": "right cingulate gyrus",
+   "fma": "FMA72717",
+   "group": "brain",
+   "nodes": [
+    "FJ1740"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "뇌활맞교차",
+   "name_en": "commissure of fornix of forebrain",
+   "fma": "FMA61970",
+   "group": "brain",
+   "nodes": [
+    "FJ1741"
+   ],
+   "aliases_ko": [
+    "뇌궁교련"
+   ]
+  },
+  {
+   "name_ko": "뇌들보",
+   "name_en": "corpus callosum",
+   "fma": "FMA86464",
+   "group": "brain",
+   "nodes": [
+    "FJ1742"
+   ],
+   "aliases_ko": [
+    "뇌량"
+   ]
+  },
+  {
+   "name_ko": "고삐",
+   "name_en": "habenula",
+   "fma": "FMA62032",
+   "group": "brain",
+   "nodes": [
+    "FJ1743"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 아래이마이랑",
+   "name_en": "left inferior frontal gyrus",
+   "fma": "FMA72658",
+   "group": "brain",
+   "nodes": [
+    "FJ1744"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아래이마이랑",
+   "name_en": "right inferior frontal gyrus",
+   "fma": "FMA72657",
+   "group": "brain",
+   "nodes": [
+    "FJ1745"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 아래관자이랑",
+   "name_en": "left inferior temporal gyrus",
+   "fma": "FMA72688",
+   "group": "brain",
+   "nodes": [
+    "FJ1746"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아래관자이랑",
+   "name_en": "right inferior temporal gyrus",
+   "fma": "FMA72687",
+   "group": "brain",
+   "nodes": [
+    "FJ1747"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 섬엽",
+   "name_en": "left insula",
+   "fma": "FMA72978",
+   "group": "brain",
+   "nodes": [
+    "FJ1748"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 섬엽",
+   "name_en": "right insula",
+   "fma": "FMA72977",
+   "group": "brain",
+   "nodes": [
+    "FJ1749"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 속섬유막",
+   "name_en": "left internal capsule",
+   "fma": "FMA72907",
+   "group": "brain",
+   "nodes": [
+    "FJ1750"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 속섬유막",
+   "name_en": "right internal capsule",
+   "fma": "FMA72906",
+   "group": "brain",
+   "nodes": [
+    "FJ1751"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 편도체",
+   "name_en": "left amygdala",
+   "fma": "FMA72833",
+   "group": "brain",
+   "nodes": [
+    "FJ1753"
+   ],
+   "aliases_ko": [
+    "왼쪽 편도"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 꼬리핵",
+   "name_en": "left caudate nucleus",
+   "fma": "FMA72827",
+   "group": "brain",
+   "nodes": [
+    "FJ1754"
+   ],
+   "aliases_ko": [
+    "왼쪽 미상핵"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뇌활",
+   "name_en": "left fornix of forebrain",
+   "fma": "FMA72925",
+   "group": "brain",
+   "nodes": [
+    "FJ1756"
+   ],
+   "aliases_ko": [
+    "왼쪽 뇌궁"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 창백핵",
+   "name_en": "left globus pallidus",
+   "fma": "FMA72831",
+   "group": "brain",
+   "nodes": [
+    "FJ1757"
+   ],
+   "aliases_ko": [
+    "왼쪽 담창구"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 대뇌반구 백색질",
+   "name_en": "white matter of left cerebral hemisphere",
+   "fma": "FMA260794",
+   "group": "brain",
+   "nodes": [
+    "FJ1758"
+   ],
+   "aliases_ko": [
+    "왼쪽 대뇌백질"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 해마",
+   "name_en": "left hippocampus",
+   "fma": "FMA72714",
+   "group": "brain",
+   "nodes": [
+    "FJ1759"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "시상하부",
+   "name_en": "hypothalamus",
+   "fma": "FMA62008",
+   "group": "brain",
+   "nodes": [
+    "FJ1760",
+    "FJ1808"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 아래둔덕",
+   "name_en": "left inferior colliculus",
+   "fma": "FMA73435",
+   "group": "brain",
+   "nodes": [
+    "FJ1762"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가쪽뇌실",
+   "name_en": "left lateral ventricle",
+   "fma": "FMA78450",
+   "group": "brain",
+   "nodes": [
+    "FJ1767"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "숨뇌",
+   "name_en": "medulla oblongata",
+   "fma": "FMA62004",
+   "group": "brain",
+   "nodes": [
+    "FJ1769",
+    "FJ1831"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "대뇌다리",
+   "name_en": "peduncle of midbrain",
+   "fma": "FMA62394",
+   "group": "brain",
+   "nodes": [
+    "FJ1774",
+    "FJ1821"
+   ],
+   "aliases_ko": [
+    "대뇌각"
+   ]
+  },
+  {
+   "name_ko": "다리뇌",
+   "name_en": "pons",
+   "fma": "FMA67943",
+   "group": "brain",
+   "nodes": [
+    "FJ1775",
+    "FJ1822"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 조가비핵",
+   "name_en": "left putamen",
+   "fma": "FMA72829",
+   "group": "brain",
+   "nodes": [
+    "FJ1776"
+   ],
+   "aliases_ko": [
+    "왼쪽 피각"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 시상속질줄",
+   "name_en": "left stria medullaris of thalamus",
+   "fma": "FMA73414",
+   "group": "brain",
+   "nodes": [
+    "FJ1777"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상수질선조"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위둔덕",
+   "name_en": "left superior colliculus",
+   "fma": "FMA73423",
+   "group": "brain",
+   "nodes": [
+    "FJ1779"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "회색융기",
+   "name_en": "tuber cinereum",
+   "fma": "FMA62327",
+   "group": "brain",
+   "nodes": [
+    "FJ1780",
+    "FJ1828"
+   ],
+   "aliases_ko": [
+    "회백융기"
+   ]
+  },
+  {
+   "name_ko": "소뇌",
+   "name_en": "cerebellum",
+   "fma": "FMA67944",
+   "group": "brain",
+   "nodes": [
+    "FJ1781",
+    "FJ1830"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 시상",
+   "name_en": "left thalamus",
+   "fma": "FMA258716",
+   "group": "brain",
+   "nodes": [
+    "FJ1782"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 방추이랑",
+   "name_en": "left fusiform gyrus",
+   "fma": "FMA72690",
+   "group": "brain",
+   "nodes": [
+    "FJ1783"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 방추이랑",
+   "name_en": "right fusiform gyrus",
+   "fma": "FMA72689",
+   "group": "brain",
+   "nodes": [
+    "FJ1784"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 해마곁이랑",
+   "name_en": "left parahippocampal gyrus",
+   "fma": "FMA72706",
+   "group": "brain",
+   "nodes": [
+    "FJ1785"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 해마곁이랑",
+   "name_en": "right parahippocampal gyrus",
+   "fma": "FMA72705",
+   "group": "brain",
+   "nodes": [
+    "FJ1786"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 중간이마이랑",
+   "name_en": "left middle frontal gyrus",
+   "fma": "FMA72656",
+   "group": "brain",
+   "nodes": [
+    "FJ1787"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 중간이마이랑",
+   "name_en": "right middle frontal gyrus",
+   "fma": "FMA72655",
+   "group": "brain",
+   "nodes": [
+    "FJ1788"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 중간관자이랑",
+   "name_en": "left middle temporal gyrus",
+   "fma": "FMA72686",
+   "group": "brain",
+   "nodes": [
+    "FJ1789"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 중간관자이랑",
+   "name_en": "right middle temporal gyrus",
+   "fma": "FMA72685",
+   "group": "brain",
+   "nodes": [
+    "FJ1790"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 뒤통수엽",
+   "name_en": "left occipital lobe",
+   "fma": "FMA72976",
+   "group": "brain",
+   "nodes": [
+    "FJ1791"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 뒤통수엽",
+   "name_en": "right occipital lobe",
+   "fma": "FMA72975",
+   "group": "brain",
+   "nodes": [
+    "FJ1792"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "눈확이랑",
+   "name_en": "orbital gyrus",
+   "fma": "FMA256194",
+   "group": "brain",
+   "nodes": [
+    "FJ1793",
+    "FJ1794"
+   ],
+   "aliases_ko": [
+    "안와회"
+   ]
+  },
+  {
+   "name_ko": "솔방울샘",
+   "name_en": "pineal body",
+   "fma": "FMA62033",
+   "group": "brain",
+   "nodes": [
+    "FJ1795"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "뇌하수체",
+   "name_en": "pituitary gland",
+   "fma": "FMA13889",
+   "group": "brain",
+   "nodes": [
+    "FJ1796"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 중심뒤이랑",
+   "name_en": "left postcentral gyrus",
+   "fma": "FMA72666",
+   "group": "brain",
+   "nodes": [
+    "FJ1797"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 중심뒤이랑",
+   "name_en": "right postcentral gyrus",
+   "fma": "FMA72665",
+   "group": "brain",
+   "nodes": [
+    "FJ1798"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 중심앞이랑",
+   "name_en": "left precentral gyrus",
+   "fma": "FMA72662",
+   "group": "brain",
+   "nodes": [
+    "FJ1800"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 중심앞이랑",
+   "name_en": "right precentral gyrus",
+   "fma": "FMA72661",
+   "group": "brain",
+   "nodes": [
+    "FJ1801"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 꼬리핵",
+   "name_en": "right caudate nucleus",
+   "fma": "FMA72826",
+   "group": "brain",
+   "nodes": [
+    "FJ1802"
+   ],
+   "aliases_ko": [
+    "오른쪽 미상핵"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뇌활",
+   "name_en": "right fornix of forebrain",
+   "fma": "FMA72924",
+   "group": "brain",
+   "nodes": [
+    "FJ1804"
+   ],
+   "aliases_ko": [
+    "오른쪽 뇌궁"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 창백핵",
+   "name_en": "right globus pallidus",
+   "fma": "FMA72830",
+   "group": "brain",
+   "nodes": [
+    "FJ1805"
+   ],
+   "aliases_ko": [
+    "오른쪽 담창구"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 대뇌반구 백색질",
+   "name_en": "white matter of right cerebral hemisphere",
+   "fma": "FMA260791",
+   "group": "brain",
+   "nodes": [
+    "FJ1806"
+   ],
+   "aliases_ko": [
+    "오른쪽 대뇌백질"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 해마",
+   "name_en": "right hippocampus",
+   "fma": "FMA72713",
+   "group": "brain",
+   "nodes": [
+    "FJ1807"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아래둔덕",
+   "name_en": "right inferior colliculus",
+   "fma": "FMA73434",
+   "group": "brain",
+   "nodes": [
+    "FJ1810"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 가쪽뇌실",
+   "name_en": "right lateral ventricle",
+   "fma": "FMA78449",
+   "group": "brain",
+   "nodes": [
+    "FJ1814"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 조가비핵",
+   "name_en": "right putamen",
+   "fma": "FMA72828",
+   "group": "brain",
+   "nodes": [
+    "FJ1823"
+   ],
+   "aliases_ko": [
+    "오른쪽 피각"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 시상속질줄",
+   "name_en": "right stria medullaris of thalamus",
+   "fma": "FMA73413",
+   "group": "brain",
+   "nodes": [
+    "FJ1824"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상수질선조"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위둔덕",
+   "name_en": "right superior colliculus",
+   "fma": "FMA73422",
+   "group": "brain",
+   "nodes": [
+    "FJ1826"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 시상",
+   "name_en": "right thalamus",
+   "fma": "FMA258714",
+   "group": "brain",
+   "nodes": [
+    "FJ1827"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 편도체",
+   "name_en": "right amygdala",
+   "fma": "FMA72832",
+   "group": "brain",
+   "nodes": [
+    "FJ1829"
+   ],
+   "aliases_ko": [
+    "오른쪽 편도"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위이마이랑",
+   "name_en": "left superior frontal gyrus",
+   "fma": "FMA72654",
+   "group": "brain",
+   "nodes": [
+    "FJ1833"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위이마이랑",
+   "name_en": "right superior frontal gyrus",
+   "fma": "FMA72653",
+   "group": "brain",
+   "nodes": [
+    "FJ1834"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위마루소엽",
+   "name_en": "left superior parietal lobule",
+   "fma": "FMA72672",
+   "group": "brain",
+   "nodes": [
+    "FJ1835"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위마루소엽",
+   "name_en": "right superior parietal lobule",
+   "fma": "FMA72671",
+   "group": "brain",
+   "nodes": [
+    "FJ1836"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위관자이랑 앞부분",
+   "name_en": "anterior part of left superior temporal gyrus",
+   "fma": "FMA72801",
+   "group": "brain",
+   "nodes": [
+    "FJ1837"
+   ],
+   "aliases_ko": [
+    "왼쪽 상측두회 전부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위관자이랑 앞부분",
+   "name_en": "anterior part of right superior temporal gyrus",
+   "fma": "FMA72800",
+   "group": "brain",
+   "nodes": [
+    "FJ1838"
+   ],
+   "aliases_ko": [
+    "오른쪽 상측두회 전부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위관자이랑 뒤부분",
+   "name_en": "posterior part of left superior temporal gyrus",
+   "fma": "FMA72805",
+   "group": "brain",
+   "nodes": [
+    "FJ1839"
+   ],
+   "aliases_ko": [
+    "왼쪽 상측두회 후부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위관자이랑 뒤부분",
+   "name_en": "posterior part of right superior temporal gyrus",
+   "fma": "FMA72804",
+   "group": "brain",
+   "nodes": [
+    "FJ1840"
+   ],
+   "aliases_ko": [
+    "오른쪽 상측두회 후부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 모서리위이랑",
+   "name_en": "left supramarginal gyrus",
+   "fma": "FMA72668",
+   "group": "brain",
+   "nodes": [
+    "FJ1841"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 모서리위이랑",
+   "name_en": "right supramarginal gyrus",
+   "fma": "FMA72667",
+   "group": "brain",
+   "nodes": [
+    "FJ1842"
+   ],
+   "aliases_ko": []
+  }
+ ]
+}

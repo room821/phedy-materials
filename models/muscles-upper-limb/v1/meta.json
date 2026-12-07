@@ -1,0 +1,1370 @@
+{
+ "id": "muscles-upper-limb-3d",
+ "version": 1,
+ "title_ko": "팔 근육(어깨 포함)",
+ "file": "muscles-upper-limb.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "BodyParts3D 4.0 에 없는 근육은 들어 있지 않다(쓰는 법 참고).",
+ "parts": [
+  {
+   "name_ko": "오른쪽 작은가슴근",
+   "name_en": "right pectoralis minor",
+   "fma": "FMA13375",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1456"
+   ],
+   "aliases_ko": [
+    "오른쪽 소흉근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 작은가슴근",
+   "name_en": "left pectoralis minor",
+   "fma": "FMA13376",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1456M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소흉근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞톱니근",
+   "name_en": "right serratus anterior",
+   "fma": "FMA13398",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1459"
+   ],
+   "aliases_ko": [
+    "오른쪽 전거근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞톱니근",
+   "name_en": "left serratus anterior",
+   "fma": "FMA13399",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1459M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전거근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 빗장밑근",
+   "name_en": "right subclavius",
+   "fma": "FMA13412",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1460"
+   ],
+   "aliases_ko": [
+    "오른쪽 쇄골하근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 빗장밑근",
+   "name_en": "left subclavius",
+   "fma": "FMA13411",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1460M"
+   ],
+   "aliases_ko": [
+    "왼쪽 쇄골하근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 새끼벌림근(손)",
+   "name_en": "abductor digiti minimi of right hand",
+   "fma": "FMA37396",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1466"
+   ],
+   "aliases_ko": [
+    "오른쪽 소지외전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 새끼벌림근(손)",
+   "name_en": "abductor digiti minimi of left hand",
+   "fma": "FMA37397",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1466M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소지외전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨세모근 봉우리부분",
+   "name_en": "acromial part of right deltoid",
+   "fma": "FMA34682",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1467"
+   ],
+   "aliases_ko": [
+    "오른쪽 삼각근 견봉부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨세모근 봉우리부분",
+   "name_en": "acromial part of left deltoid",
+   "fma": "FMA34683",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1467M"
+   ],
+   "aliases_ko": [
+    "왼쪽 삼각근 견봉부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨세모근 빗장부분",
+   "name_en": "clavicular part of right deltoid",
+   "fma": "FMA34680",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1468"
+   ],
+   "aliases_ko": [
+    "오른쪽 삼각근 쇄골부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨세모근 빗장부분",
+   "name_en": "clavicular part of left deltoid",
+   "fma": "FMA34681",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1468M"
+   ],
+   "aliases_ko": [
+    "왼쪽 삼각근 쇄골부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은엄지굽힘근",
+   "name_en": "left flexor pollicis brevis",
+   "fma": "FMA37389",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1469"
+   ],
+   "aliases_ko": [
+    "왼쪽 단무지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은엄지굽힘근",
+   "name_en": "right flexor pollicis brevis",
+   "fma": "FMA37388",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1469M"
+   ],
+   "aliases_ko": [
+    "오른쪽 단무지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은새끼굽힘근(손)",
+   "name_en": "flexor digiti minimi brevis of right hand",
+   "fma": "FMA37398",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1470"
+   ],
+   "aliases_ko": [
+    "오른쪽 단소지굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은새끼굽힘근(손)",
+   "name_en": "flexor digiti minimi brevis of left hand",
+   "fma": "FMA37399",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1470M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단소지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 자쪽손목폄근",
+   "name_en": "right extensor carpi ulnaris",
+   "fma": "FMA38507",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1472",
+    "FJ1517"
+   ],
+   "aliases_ko": [
+    "오른쪽 척측수근신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 자쪽손목폄근",
+   "name_en": "left extensor carpi ulnaris",
+   "fma": "FMA38508",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1472M",
+    "FJ1517M"
+   ],
+   "aliases_ko": [
+    "왼쪽 척측수근신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 자쪽손목굽힘근 위팔갈래",
+   "name_en": "humeral head of right flexor carpi ulnaris",
+   "fma": "FMA38617",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1473"
+   ],
+   "aliases_ko": [
+    "오른쪽 척측수근굴근 상완두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 자쪽손목굽힘근 위팔갈래",
+   "name_en": "humeral head of left flexor carpi ulnaris",
+   "fma": "FMA38618",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1473M"
+   ],
+   "aliases_ko": [
+    "왼쪽 척측수근굴근 상완두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 원엎침근 위팔갈래",
+   "name_en": "humeral head of right pronator teres",
+   "fma": "FMA38560",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1474"
+   ],
+   "aliases_ko": [
+    "오른쪽 원회내근 상완두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 원엎침근 위팔갈래",
+   "name_en": "humeral head of left pronator teres",
+   "fma": "FMA38561",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1474M"
+   ],
+   "aliases_ko": [
+    "왼쪽 원회내근 상완두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 얕은손가락굽힘근",
+   "name_en": "right flexor digitorum superficialis",
+   "fma": "FMA38470",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1475",
+    "FJ1499"
+   ],
+   "aliases_ko": [
+    "오른쪽 천지굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 얕은손가락굽힘근",
+   "name_en": "left flexor digitorum superficialis",
+   "fma": "FMA38471",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1475M",
+    "FJ1499M"
+   ],
+   "aliases_ko": [
+    "왼쪽 천지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위팔세갈래근 가쪽갈래",
+   "name_en": "lateral head of right triceps brachii",
+   "fma": "FMA37697",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1477"
+   ],
+   "aliases_ko": [
+    "오른쪽 상완삼두근 외측두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위팔세갈래근 가쪽갈래",
+   "name_en": "lateral head of left triceps brachii",
+   "fma": "FMA37698",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1477M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상완삼두근 외측두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위팔두갈래근 긴갈래",
+   "name_en": "long head of right biceps brachii",
+   "fma": "FMA37686",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1478"
+   ],
+   "aliases_ko": [
+    "오른쪽 상완이두근 장두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위팔두갈래근 긴갈래",
+   "name_en": "long head of left biceps brachii",
+   "fma": "FMA37687",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1478M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상완이두근 장두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위팔세갈래근 긴갈래",
+   "name_en": "long head of right triceps brachii",
+   "fma": "FMA37699",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1479"
+   ],
+   "aliases_ko": [
+    "오른쪽 상완삼두근 장두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위팔세갈래근 긴갈래",
+   "name_en": "long head of left triceps brachii",
+   "fma": "FMA37700",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1479M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상완삼두근 장두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위팔세갈래근 안쪽갈래",
+   "name_en": "medial head of right triceps brachii",
+   "fma": "FMA37695",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1480"
+   ],
+   "aliases_ko": [
+    "오른쪽 상완삼두근 내측두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위팔세갈래근 안쪽갈래",
+   "name_en": "medial head of left triceps brachii",
+   "fma": "FMA37696",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1480M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상완삼두근 내측두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엄지모음근 빗갈래",
+   "name_en": "oblique head of right adductor pollicis",
+   "fma": "FMA46121",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1481"
+   ],
+   "aliases_ko": [
+    "오른쪽 무지내전근 사두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엄지모음근 빗갈래",
+   "name_en": "oblique head of left adductor pollicis",
+   "fma": "FMA46122",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1481M"
+   ],
+   "aliases_ko": [
+    "왼쪽 무지내전근 사두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 새끼맞섬근(손)",
+   "name_en": "opponens digiti minimi of right hand",
+   "fma": "FMA37400",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1482"
+   ],
+   "aliases_ko": [
+    "오른쪽 소지대립근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 새끼맞섬근(손)",
+   "name_en": "opponens digiti minimi of left hand",
+   "fma": "FMA37401",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1482M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소지대립근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은엄지벌림근",
+   "name_en": "right abductor pollicis brevis",
+   "fma": "FMA37386",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1483"
+   ],
+   "aliases_ko": [
+    "오른쪽 단무지외전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은엄지벌림근",
+   "name_en": "left abductor pollicis brevis",
+   "fma": "FMA37387",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1483M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단무지외전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴엄지벌림근",
+   "name_en": "right abductor pollicis longus",
+   "fma": "FMA38516",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1484"
+   ],
+   "aliases_ko": [
+    "오른쪽 장무지외전근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴엄지벌림근",
+   "name_en": "left abductor pollicis longus",
+   "fma": "FMA38517",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1484M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장무지외전근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 팔꿈치근",
+   "name_en": "right anconeus",
+   "fma": "FMA37705",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1485"
+   ],
+   "aliases_ko": [
+    "오른쪽 주근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 팔꿈치근",
+   "name_en": "left anconeus",
+   "fma": "FMA37706",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1485M"
+   ],
+   "aliases_ko": [
+    "왼쪽 주근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위팔근",
+   "name_en": "right brachialis",
+   "fma": "FMA37668",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1486"
+   ],
+   "aliases_ko": [
+    "오른쪽 상완근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위팔근",
+   "name_en": "left brachialis",
+   "fma": "FMA37669",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1486M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상완근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위팔노근",
+   "name_en": "right brachioradialis",
+   "fma": "FMA38486",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1487"
+   ],
+   "aliases_ko": [
+    "오른쪽 완요골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위팔노근",
+   "name_en": "left brachioradialis",
+   "fma": "FMA38487",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1487M"
+   ],
+   "aliases_ko": [
+    "왼쪽 완요골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 부리위팔근",
+   "name_en": "right coracobrachialis",
+   "fma": "FMA37665",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1488"
+   ],
+   "aliases_ko": [
+    "오른쪽 오훼완근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 부리위팔근",
+   "name_en": "left coracobrachialis",
+   "fma": "FMA37666",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1488M"
+   ],
+   "aliases_ko": [
+    "왼쪽 오훼완근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은노쪽손목폄근",
+   "name_en": "right extensor carpi radialis brevis",
+   "fma": "FMA38498",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1489"
+   ],
+   "aliases_ko": [
+    "오른쪽 단요측수근신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은노쪽손목폄근",
+   "name_en": "left extensor carpi radialis brevis",
+   "fma": "FMA38499",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1489M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단요측수근신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴노쪽손목폄근",
+   "name_en": "right extensor carpi radialis longus",
+   "fma": "FMA38495",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1490"
+   ],
+   "aliases_ko": [
+    "오른쪽 장요측수근신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴노쪽손목폄근",
+   "name_en": "left extensor carpi radialis longus",
+   "fma": "FMA38496",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1490M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장요측수근신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 새끼폄근",
+   "name_en": "right extensor digiti minimi",
+   "fma": "FMA38504",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1491"
+   ],
+   "aliases_ko": [
+    "오른쪽 소지신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 새끼폄근",
+   "name_en": "left extensor digiti minimi",
+   "fma": "FMA38505",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1491M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소지신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 손가락폄근",
+   "name_en": "right extensor digitorum",
+   "fma": "FMA38501",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1492"
+   ],
+   "aliases_ko": [
+    "오른쪽 지신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 손가락폄근",
+   "name_en": "left extensor digitorum",
+   "fma": "FMA38502",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1492M"
+   ],
+   "aliases_ko": [
+    "왼쪽 지신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 집게폄근",
+   "name_en": "right extensor indicis",
+   "fma": "FMA38525",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1493"
+   ],
+   "aliases_ko": [
+    "오른쪽 시지신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 집게폄근",
+   "name_en": "left extensor indicis",
+   "fma": "FMA38526",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1493M"
+   ],
+   "aliases_ko": [
+    "왼쪽 시지신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은엄지폄근",
+   "name_en": "right extensor pollicis brevis",
+   "fma": "FMA38519",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1494"
+   ],
+   "aliases_ko": [
+    "오른쪽 단무지신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은엄지폄근",
+   "name_en": "left extensor pollicis brevis",
+   "fma": "FMA38520",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1494M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단무지신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴엄지폄근",
+   "name_en": "right extensor pollicis longus",
+   "fma": "FMA38522",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1495"
+   ],
+   "aliases_ko": [
+    "오른쪽 장무지신근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴엄지폄근",
+   "name_en": "left extensor pollicis longus",
+   "fma": "FMA38523",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1495M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장무지신근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 노쪽손목굽힘근",
+   "name_en": "right flexor carpi radialis",
+   "fma": "FMA38460",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1496"
+   ],
+   "aliases_ko": [
+    "오른쪽 요측수근굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 노쪽손목굽힘근",
+   "name_en": "left flexor carpi radialis",
+   "fma": "FMA38461",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1496M"
+   ],
+   "aliases_ko": [
+    "왼쪽 요측수근굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 깊은손가락굽힘근",
+   "name_en": "right flexor digitorum profundus",
+   "fma": "FMA38479",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1497"
+   ],
+   "aliases_ko": [
+    "오른쪽 심지굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 깊은손가락굽힘근",
+   "name_en": "left flexor digitorum profundus",
+   "fma": "FMA38480",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1497M"
+   ],
+   "aliases_ko": [
+    "왼쪽 심지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴엄지굽힘근",
+   "name_en": "right flexor pollicis longus",
+   "fma": "FMA38482",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1498"
+   ],
+   "aliases_ko": [
+    "오른쪽 장무지굴근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴엄지굽힘근",
+   "name_en": "left flexor pollicis longus",
+   "fma": "FMA38484",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1498M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장무지굴근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가시아래근",
+   "name_en": "right infraspinatus muscle",
+   "fma": "FMA32547",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1500"
+   ],
+   "aliases_ko": [
+    "오른쪽 극하근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가시아래근",
+   "name_en": "left infraspinatus muscle",
+   "fma": "FMA32548",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1500M"
+   ],
+   "aliases_ko": [
+    "왼쪽 극하근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엄지맞섬근",
+   "name_en": "right opponens pollicis",
+   "fma": "FMA37390",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1501"
+   ],
+   "aliases_ko": [
+    "오른쪽 무지대립근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엄지맞섬근",
+   "name_en": "left opponens pollicis",
+   "fma": "FMA37391",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1501M"
+   ],
+   "aliases_ko": [
+    "왼쪽 무지대립근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴손바닥근",
+   "name_en": "right palmaris longus",
+   "fma": "FMA38463",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1502"
+   ],
+   "aliases_ko": [
+    "오른쪽 장장근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴손바닥근",
+   "name_en": "left palmaris longus",
+   "fma": "FMA38464",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1502M"
+   ],
+   "aliases_ko": [
+    "왼쪽 장장근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 네모엎침근",
+   "name_en": "right pronator quadratus",
+   "fma": "FMA38454",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1503"
+   ],
+   "aliases_ko": [
+    "오른쪽 방형회내근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 네모엎침근",
+   "name_en": "left pronator quadratus",
+   "fma": "FMA38455",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1503M"
+   ],
+   "aliases_ko": [
+    "왼쪽 방형회내근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨밑근",
+   "name_en": "right subscapularis",
+   "fma": "FMA13414",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1504"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑하근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨밑근",
+   "name_en": "left subscapularis",
+   "fma": "FMA13415",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1504M"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑하근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 손뒤침근",
+   "name_en": "right supinator",
+   "fma": "FMA38513",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1505"
+   ],
+   "aliases_ko": [
+    "오른쪽 회외근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 손뒤침근",
+   "name_en": "left supinator",
+   "fma": "FMA38514",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1505M"
+   ],
+   "aliases_ko": [
+    "왼쪽 회외근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가시위근",
+   "name_en": "right supraspinatus",
+   "fma": "FMA32544",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1506"
+   ],
+   "aliases_ko": [
+    "오른쪽 극상근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가시위근",
+   "name_en": "left supraspinatus",
+   "fma": "FMA32545",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1506M"
+   ],
+   "aliases_ko": [
+    "왼쪽 극상근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰원근",
+   "name_en": "right teres major",
+   "fma": "FMA32551",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1507"
+   ],
+   "aliases_ko": [
+    "오른쪽 대원근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰원근",
+   "name_en": "left teres major",
+   "fma": "FMA32552",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1507M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대원근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 작은원근",
+   "name_en": "right teres minor",
+   "fma": "FMA32553",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1508"
+   ],
+   "aliases_ko": [
+    "오른쪽 소원근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 작은원근",
+   "name_en": "left teres minor",
+   "fma": "FMA32554",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1508M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소원근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위팔두갈래근 짧은갈래",
+   "name_en": "short head of right biceps brachii",
+   "fma": "FMA37684",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1512"
+   ],
+   "aliases_ko": [
+    "오른쪽 상완이두근 단두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위팔두갈래근 짧은갈래",
+   "name_en": "short head of left biceps brachii",
+   "fma": "FMA37685",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1512M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상완이두근 단두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨세모근 가시부분",
+   "name_en": "spinal part of right deltoid",
+   "fma": "FMA34684",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1513"
+   ],
+   "aliases_ko": [
+    "오른쪽 삼각근 견갑극부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨세모근 가시부분",
+   "name_en": "spinal part of left deltoid",
+   "fma": "FMA34685",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1513M"
+   ],
+   "aliases_ko": [
+    "왼쪽 삼각근 견갑극부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 짧은엄지굽힘근 얕은갈래",
+   "name_en": "superficial head of right flexor pollicis brevis",
+   "fma": "FMA65198",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1514"
+   ],
+   "aliases_ko": [
+    "오른쪽 단무지굴근 천두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 짧은엄지굽힘근 얕은갈래",
+   "name_en": "superficial head of left flexor pollicis brevis",
+   "fma": "FMA65199",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1514M"
+   ],
+   "aliases_ko": [
+    "왼쪽 단무지굴근 천두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엄지모음근 가로갈래",
+   "name_en": "transverse head of right adductor pollicis",
+   "fma": "FMA46123",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1515"
+   ],
+   "aliases_ko": [
+    "오른쪽 무지내전근 횡두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 엄지모음근 가로갈래",
+   "name_en": "transverse head of left adductor pollicis",
+   "fma": "FMA46124",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1515M"
+   ],
+   "aliases_ko": [
+    "왼쪽 무지내전근 횡두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 원엎침근 자갈래",
+   "name_en": "ulnar head of right pronator teres",
+   "fma": "FMA38562",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1516"
+   ],
+   "aliases_ko": [
+    "오른쪽 원회내근 척골두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 원엎침근 자갈래",
+   "name_en": "ulnar head of left pronator teres",
+   "fma": "FMA38563",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1516M"
+   ],
+   "aliases_ko": [
+    "왼쪽 원회내근 척골두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 자쪽손목굽힘근 자갈래",
+   "name_en": "ulnar head of right flexor carpi ulnaris",
+   "fma": "FMA38619",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1518"
+   ],
+   "aliases_ko": [
+    "오른쪽 척측수근굴근 척골두"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 자쪽손목굽힘근 자갈래",
+   "name_en": "ulnar head of left flexor carpi ulnaris",
+   "fma": "FMA38620",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1518M"
+   ],
+   "aliases_ko": [
+    "왼쪽 척측수근굴근 척골두"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨올림근",
+   "name_en": "right levator scapulae",
+   "fma": "FMA32540",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1532"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑거근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨올림근",
+   "name_en": "left levator scapulae",
+   "fma": "FMA32541",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1532M"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑거근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 큰마름근",
+   "name_en": "right rhomboid major",
+   "fma": "FMA13381",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1536"
+   ],
+   "aliases_ko": [
+    "오른쪽 대능형근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰마름근",
+   "name_en": "left rhomboid major",
+   "fma": "FMA13382",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1536M"
+   ],
+   "aliases_ko": [
+    "왼쪽 대능형근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 작은마름근",
+   "name_en": "right rhomboid minor",
+   "fma": "FMA13383",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1537"
+   ],
+   "aliases_ko": [
+    "오른쪽 소능형근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 작은마름근",
+   "name_en": "left rhomboid minor",
+   "fma": "FMA13384",
+   "group": "muscle",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ1537M"
+   ],
+   "aliases_ko": [
+    "왼쪽 소능형근"
+   ]
+  }
+ ]
+}

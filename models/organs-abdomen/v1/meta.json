@@ -1,0 +1,486 @@
+{
+ "id": "organs-abdomen-3d",
+ "version": 1,
+ "title_ko": "배·골반 장기(소화·비뇨·생식·내분비·지라)",
+ "file": "organs-abdomen.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "",
+ "parts": [
+  {
+   "name_ko": "이자",
+   "name_en": "pancreas",
+   "fma": "FMA7198",
+   "group": "organ",
+   "nodes": [
+    "FJ1895"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "이자관",
+   "name_en": "pancreatic duct",
+   "fma": "FMA10419",
+   "group": "organ",
+   "nodes": [
+    "FJ1896"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "지라",
+   "name_en": "spleen",
+   "fma": "FMA7196",
+   "group": "organ",
+   "nodes": [
+    "FJ2561"
+   ],
+   "aliases_ko": [
+    "비장"
+   ]
+  },
+  {
+   "name_ko": "위",
+   "name_en": "stomach",
+   "fma": "FMA7148",
+   "group": "organ",
+   "nodes": [
+    "FJ2564"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "막창자꼬리",
+   "name_en": "appendix",
+   "fma": "FMA14542",
+   "group": "organ",
+   "nodes": [
+    "FJ2565"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오름잘록창자",
+   "name_en": "ascending colon",
+   "fma": "FMA14545",
+   "group": "organ",
+   "nodes": [
+    "FJ2566"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "내림잘록창자",
+   "name_en": "descending colon",
+   "fma": "FMA14547",
+   "group": "organ",
+   "nodes": [
+    "FJ2567"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "곧창자",
+   "name_en": "rectum",
+   "fma": "FMA14544",
+   "group": "organ",
+   "nodes": [
+    "FJ2571"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가로잘록창자",
+   "name_en": "transverse colon",
+   "fma": "FMA14546",
+   "group": "organ",
+   "nodes": [
+    "FJ2572"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "샘창자",
+   "name_en": "duodenum",
+   "fma": "FMA7206",
+   "group": "organ",
+   "nodes": [
+    "FJ2573"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "돌창자 첫 부분",
+   "name_en": "proximal part of ileum",
+   "fma": "FMA14964",
+   "group": "organ",
+   "nodes": [
+    "FJ2574",
+    "FJ2575",
+    "FJ2585",
+    "FJ2596",
+    "FJ2600",
+    "FJ2601",
+    "FJ2602",
+    "FJ2603",
+    "FJ2604",
+    "FJ2605"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "돌창자 가운데 부분",
+   "name_en": "middle part of ileum",
+   "fma": "FMA14965",
+   "group": "organ",
+   "nodes": [
+    "FJ2576",
+    "FJ2577",
+    "FJ2578",
+    "FJ2579",
+    "FJ2580",
+    "FJ2581",
+    "FJ2582",
+    "FJ2583",
+    "FJ2584",
+    "FJ2586"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "돌창자 끝 부분",
+   "name_en": "distal part of ileum",
+   "fma": "FMA14966",
+   "group": "organ",
+   "nodes": [
+    "FJ2587",
+    "FJ2588",
+    "FJ2589",
+    "FJ2590",
+    "FJ2591",
+    "FJ2592",
+    "FJ2593",
+    "FJ2594",
+    "FJ2595",
+    "FJ2597",
+    "FJ2598"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "빈창자 첫 부분",
+   "name_en": "proximal part of jejunum",
+   "fma": "FMA16981",
+   "group": "organ",
+   "nodes": [
+    "FJ2606",
+    "FJ2617",
+    "FJ2622",
+    "FJ2623",
+    "FJ2624",
+    "FJ2625",
+    "FJ2626",
+    "FJ2627"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "빈창자 가운데 부분",
+   "name_en": "middle part of jejunum",
+   "fma": "FMA16982",
+   "group": "organ",
+   "nodes": [
+    "FJ2607",
+    "FJ2608",
+    "FJ2609",
+    "FJ2610",
+    "FJ2628"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "빈창자 끝 부분",
+   "name_en": "distal part of jejunum",
+   "fma": "FMA16983",
+   "group": "organ",
+   "nodes": [
+    "FJ2611",
+    "FJ2612",
+    "FJ2613",
+    "FJ2614",
+    "FJ2615",
+    "FJ2616",
+    "FJ2618",
+    "FJ2619",
+    "FJ2620",
+    "FJ2621"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "이자관 가지 전체",
+   "name_en": "pancreatic duct tree",
+   "fma": "FMA63103",
+   "group": "organ",
+   "nodes": [
+    "FJ2630"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간 꼬리엽",
+   "name_en": "caudate lobe of liver",
+   "fma": "FMA13365",
+   "group": "organ",
+   "nodes": [
+    "FJ2816"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "쓸개주머니",
+   "name_en": "gallbladder",
+   "fma": "FMA7202",
+   "group": "organ",
+   "nodes": [
+    "FJ2817"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "온간관",
+   "name_en": "common hepatic duct",
+   "fma": "FMA14668",
+   "group": "organ",
+   "nodes": [
+    "FJ3079"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 꼬리엽관",
+   "name_en": "left duct of caudate lobe of liver",
+   "fma": "FMA76903",
+   "group": "organ",
+   "nodes": [
+    "FJ3094"
+   ],
+   "aliases_ko": [
+    "왼쪽 미상엽관"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 간관",
+   "name_en": "left hepatic duct",
+   "fma": "FMA14670",
+   "group": "organ",
+   "nodes": [
+    "FJ3096"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간관",
+   "name_en": "right hepatic duct",
+   "fma": "FMA14669",
+   "group": "organ",
+   "nodes": [
+    "FJ3123"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 부신",
+   "name_en": "left adrenal gland",
+   "fma": "FMA15630",
+   "group": "organ",
+   "nodes": [
+    "FJ3129"
+   ],
+   "aliases_ko": [
+    "왼쪽 콩팥위샘"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 부신",
+   "name_en": "right adrenal gland",
+   "fma": "FMA15629",
+   "group": "organ",
+   "nodes": [
+    "FJ3130"
+   ],
+   "aliases_ko": [
+    "오른쪽 콩팥위샘"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 부고환",
+   "name_en": "left epididymis",
+   "fma": "FMA18257",
+   "group": "organ",
+   "nodes": [
+    "FJ3136"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 정낭",
+   "name_en": "left seminal vesicle",
+   "fma": "FMA19388",
+   "group": "organ",
+   "nodes": [
+    "FJ3137"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 고환",
+   "name_en": "left testis",
+   "fma": "FMA7212",
+   "group": "organ",
+   "nodes": [
+    "FJ3138"
+   ],
+   "aliases_ko": [
+    "왼쪽 정소"
+   ]
+  },
+  {
+   "name_ko": "전립샘",
+   "name_en": "prostate",
+   "fma": "FMA9600",
+   "group": "organ",
+   "nodes": [
+    "FJ3139"
+   ],
+   "aliases_ko": [
+    "전립선"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 부고환",
+   "name_en": "right epididymis",
+   "fma": "FMA18256",
+   "group": "organ",
+   "nodes": [
+    "FJ3141"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 고환",
+   "name_en": "right testis",
+   "fma": "FMA7211",
+   "group": "organ",
+   "nodes": [
+    "FJ3142"
+   ],
+   "aliases_ko": [
+    "오른쪽 정소"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 정낭",
+   "name_en": "right seminal vesicle",
+   "fma": "FMA19387",
+   "group": "organ",
+   "nodes": [
+    "FJ3143"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 요관",
+   "name_en": "left ureter",
+   "fma": "FMA15572",
+   "group": "organ",
+   "nodes": [
+    "FJ3144"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 콩팥",
+   "name_en": "left kidney",
+   "fma": "FMA7205",
+   "group": "organ",
+   "nodes": [
+    "FJ3145"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 요관",
+   "name_en": "right ureter",
+   "fma": "FMA15571",
+   "group": "organ",
+   "nodes": [
+    "FJ3146"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 콩팥",
+   "name_en": "right kidney",
+   "fma": "FMA7204",
+   "group": "organ",
+   "nodes": [
+    "FJ3147"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "요도",
+   "name_en": "urethra",
+   "fma": "FMA19667",
+   "group": "organ",
+   "nodes": [
+    "FJ3148"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "방광",
+   "name_en": "urinary bladder",
+   "fma": "FMA15900",
+   "group": "organ",
+   "nodes": [
+    "FJ3149"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "작은창자간막",
+   "name_en": "mesentery of small intestine",
+   "fma": "FMA14643",
+   "group": "organ",
+   "nodes": [
+    "FJ3396"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "막창자꼬리간막",
+   "name_en": "mesoappendix",
+   "fma": "FMA16549",
+   "group": "organ",
+   "nodes": [
+    "FJ3397"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가로잘록창자간막",
+   "name_en": "transverse mesocolon",
+   "fma": "FMA14647",
+   "group": "organ",
+   "nodes": [
+    "FJ3398"
+   ],
+   "aliases_ko": []
+  }
+ ]
+}

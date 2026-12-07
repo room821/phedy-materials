@@ -1,0 +1,2744 @@
+{
+ "id": "skeleton-body-3d",
+ "version": 1,
+ "title_ko": "뼈대 전신(계통 묶음과 같은 좌표)",
+ "file": "skeleton-body.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "",
+ "parts": [
+  {
+   "name_ko": "오른쪽 큰날개연골",
+   "name_en": "right major alar cartilage",
+   "fma": "FMA59505",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2554"
+   ],
+   "aliases_ko": [
+    "오른쪽 대비익연골"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 큰날개연골",
+   "name_en": "left major alar cartilage",
+   "fma": "FMA59506",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2555"
+   ],
+   "aliases_ko": [
+    "왼쪽 대비익연골"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽코연골",
+   "name_en": "left lateral nasal cartilage",
+   "fma": "FMA59513",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2556"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측비연골"
+   ]
+  },
+  {
+   "name_ko": "코사이막연골",
+   "name_en": "septal nasal cartilage",
+   "fma": "FMA59503",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2557"
+   ],
+   "aliases_ko": [
+    "비중격연골"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽코연골",
+   "name_en": "right lateral nasal cartilage",
+   "fma": "FMA59512",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2558"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측비연골"
+   ]
+  },
+  {
+   "name_ko": "목뿔뼈",
+   "name_en": "hyoid bone",
+   "fma": "FMA52749",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2772",
+    "FJ3201"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 볼기뼈",
+   "name_en": "right hip bone",
+   "fma": "FMA16586",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3152"
+   ],
+   "aliases_ko": [
+    "오른쪽 관골"
+   ]
+  },
+  {
+   "name_ko": "칼돌기",
+   "name_en": "xiphoid process",
+   "fma": "FMA7488",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3153"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "열째등뼈",
+   "name_en": "tenth thoracic vertebra",
+   "fma": "FMA10037",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3154"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "열한째등뼈",
+   "name_en": "eleventh thoracic vertebra",
+   "fma": "FMA10059",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3155"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "열두째등뼈",
+   "name_en": "twelfth thoracic vertebra",
+   "fma": "FMA10081",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3156"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "첫째허리뼈",
+   "name_en": "first lumbar vertebra",
+   "fma": "FMA13072",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3157"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "첫째등뼈",
+   "name_en": "first thoracic vertebra",
+   "fma": "FMA9165",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3158"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "둘째허리뼈",
+   "name_en": "second lumbar vertebra",
+   "fma": "FMA13073",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3159"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "둘째등뼈",
+   "name_en": "second thoracic vertebra",
+   "fma": "FMA9187",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3160"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "셋째목뼈",
+   "name_en": "third cervical vertebra",
+   "fma": "FMA12521",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3161"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "셋째허리뼈",
+   "name_en": "third lumbar vertebra",
+   "fma": "FMA13074",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3162"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "셋째등뼈",
+   "name_en": "third thoracic vertebra",
+   "fma": "FMA9209",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3163"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "넷째목뼈",
+   "name_en": "fourth cervical vertebra",
+   "fma": "FMA12522",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3164"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "넷째허리뼈",
+   "name_en": "fourth lumbar vertebra",
+   "fma": "FMA13075",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3165"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "넷째등뼈",
+   "name_en": "fourth thoracic vertebra",
+   "fma": "FMA9248",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3166"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "다섯째목뼈",
+   "name_en": "fifth cervical vertebra",
+   "fma": "FMA12523",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3167"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "다섯째허리뼈",
+   "name_en": "fifth lumbar vertebra",
+   "fma": "FMA13076",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3168"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "다섯째등뼈",
+   "name_en": "fifth thoracic vertebra",
+   "fma": "FMA9922",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3169"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "여섯째목뼈",
+   "name_en": "sixth cervical vertebra",
+   "fma": "FMA12524",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3170"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "여섯째등뼈",
+   "name_en": "sixth thoracic vertebra",
+   "fma": "FMA9945",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3171"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "일곱째목뼈",
+   "name_en": "seventh cervical vertebra",
+   "fma": "FMA12525",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3172"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "일곱째등뼈",
+   "name_en": "seventh thoracic vertebra",
+   "fma": "FMA9968",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3173"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "여덟째등뼈",
+   "name_en": "eighth thoracic vertebra",
+   "fma": "FMA9991",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3174"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "아홉째등뼈",
+   "name_en": "ninth thoracic vertebra",
+   "fma": "FMA10014",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3175"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "고리뼈",
+   "name_en": "atlas",
+   "fma": "FMA12519",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3176"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "중쇠뼈",
+   "name_en": "axis",
+   "fma": "FMA12520",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3177"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "복장뼈몸통",
+   "name_en": "body of sternum",
+   "fma": "FMA7487",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3178"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 둘째발가락 끝마디뼈",
+   "name_en": "distal phalanx of left second toe",
+   "fma": "FMA32653",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3179"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 셋째발가락 끝마디뼈",
+   "name_en": "distal phalanx of left third toe",
+   "fma": "FMA32655",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3180"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 넷째발가락 끝마디뼈",
+   "name_en": "distal phalanx of left fourth toe",
+   "fma": "FMA32657",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3181"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 엄지발가락 끝마디뼈",
+   "name_en": "distal phalanx of left big toe",
+   "fma": "FMA32651",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3182"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 집게손가락 끝마디뼈",
+   "name_en": "distal phalanx of left index finger",
+   "fma": "FMA23953",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3183"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 새끼손가락 끝마디뼈",
+   "name_en": "distal phalanx of left little finger",
+   "fma": "FMA23959",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3184"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 새끼발가락 끝마디뼈",
+   "name_en": "distal phalanx of left little toe",
+   "fma": "FMA32659",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3185"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가운데손가락 끝마디뼈",
+   "name_en": "distal phalanx of left middle finger",
+   "fma": "FMA23955",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3186"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 반지손가락 끝마디뼈",
+   "name_en": "distal phalanx of left ring finger",
+   "fma": "FMA23957",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3187"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 엄지손가락 끝마디뼈",
+   "name_en": "distal phalanx of left thumb",
+   "fma": "FMA23951",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3188"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 둘째발가락 끝마디뼈",
+   "name_en": "distal phalanx of right second toe",
+   "fma": "FMA32652",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3189"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 셋째발가락 끝마디뼈",
+   "name_en": "distal phalanx of right third toe",
+   "fma": "FMA32654",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3190"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넷째발가락 끝마디뼈",
+   "name_en": "distal phalanx of right fourth toe",
+   "fma": "FMA32656",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3191"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 엄지발가락 끝마디뼈",
+   "name_en": "distal phalanx of right big toe",
+   "fma": "FMA32650",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3192"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 집게손가락 끝마디뼈",
+   "name_en": "distal phalanx of right index finger",
+   "fma": "FMA24460",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3193"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 새끼손가락 끝마디뼈",
+   "name_en": "distal phalanx of right little finger",
+   "fma": "FMA24463",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3194"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 새끼발가락 끝마디뼈",
+   "name_en": "distal phalanx of right little toe",
+   "fma": "FMA32658",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3195"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 가운데손가락 끝마디뼈",
+   "name_en": "distal phalanx of right middle finger",
+   "fma": "FMA24461",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3196"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 반지손가락 끝마디뼈",
+   "name_en": "distal phalanx of right ring finger",
+   "fma": "FMA24462",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3197"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 엄지손가락 끝마디뼈",
+   "name_en": "distal phalanx of right thumb",
+   "fma": "FMA24459",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3198"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "벌집뼈",
+   "name_en": "ethmoid",
+   "fma": "FMA52740",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3199"
+   ],
+   "aliases_ko": [
+    "사골"
+   ]
+  },
+  {
+   "name_ko": "이마뼈",
+   "name_en": "frontal bone",
+   "fma": "FMA52734",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3200"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 C2-C3",
+   "name_en": "intervertebral disk of axis",
+   "fma": "FMA25058",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3202"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T4-T5",
+   "name_en": "intervertebral disk of fourth thoracic vertebra",
+   "fma": "FMA13501",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3203"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T5-T6",
+   "name_en": "intervertebral disk of fifth thoracic vertebra",
+   "fma": "FMA13502",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3204"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T6-T7",
+   "name_en": "intervertebral disk of sixth thoracic vertebra",
+   "fma": "FMA13503",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3205"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T7-T8",
+   "name_en": "intervertebral disk of seventh thoracic vertebra",
+   "fma": "FMA13504",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3206"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T8-T9",
+   "name_en": "intervertebral disk of eighth thoracic vertebra",
+   "fma": "FMA13505",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3207"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T9-T10",
+   "name_en": "intervertebral disk of ninth thoracic vertebra",
+   "fma": "FMA13506",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3208"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T10-T11",
+   "name_en": "intervertebral disk of tenth thoracic vertebra",
+   "fma": "FMA13507",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3209"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T11-T12",
+   "name_en": "intervertebral disk of eleventh thoracic vertebra",
+   "fma": "FMA13508",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3210"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T12-L1",
+   "name_en": "intervertebral disk",
+   "fma": "FMA10446",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3211"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 L1-L2",
+   "name_en": "intervertebral disk of first lumbar vertebra",
+   "fma": "FMA16033",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3212"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 C3-C4",
+   "name_en": "intervertebral disk of third cervical vertebra",
+   "fma": "FMA13896",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3213"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 L2-L3",
+   "name_en": "intervertebral disk of second lumbar vertebra",
+   "fma": "FMA16034",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3214"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 L3-L4",
+   "name_en": "intervertebral disk of third lumbar vertebra",
+   "fma": "FMA16035",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3215"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 L4-L5",
+   "name_en": "intervertebral disk of fourth lumbar vertebra",
+   "fma": "FMA16036",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3216"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 L5-S1",
+   "name_en": "intervertebral disk of fifth lumbar vertebra",
+   "fma": "FMA16037",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3217"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 C4-C5",
+   "name_en": "intervertebral disk of fourth cervical vertebra",
+   "fma": "FMA13897",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3218"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 C5-C6",
+   "name_en": "intervertebral disk of fifth cervical vertebra",
+   "fma": "FMA13898",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3219"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 C6-C7",
+   "name_en": "intervertebral disk of sixth cervical vertebra",
+   "fma": "FMA13899",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3220"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 C7-T1",
+   "name_en": "intervertebral disk of seventh cervical vertebra",
+   "fma": "FMA13900",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3221"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T1-T2",
+   "name_en": "intervertebral disk of first thoracic vertebra",
+   "fma": "FMA10458",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3222"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T2-T3",
+   "name_en": "intervertebral disk of second thoracic vertebra",
+   "fma": "FMA13495",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3223"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "척추사이원반 T3-T4",
+   "name_en": "intervertebral disk of third thoracic vertebra",
+   "fma": "FMA13500",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3224"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 열째갈비뼈",
+   "name_en": "left tenth rib",
+   "fma": "FMA8472",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3225"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 열한째갈비뼈",
+   "name_en": "left eleventh rib",
+   "fma": "FMA8532",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3226"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 열두째갈비뼈",
+   "name_en": "left twelfth rib",
+   "fma": "FMA8534",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3227"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 첫째갈비뼈",
+   "name_en": "left first rib",
+   "fma": "FMA7987",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3228"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 둘째갈비뼈",
+   "name_en": "left second rib",
+   "fma": "FMA8012",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3229"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 셋째갈비뼈",
+   "name_en": "left third rib",
+   "fma": "FMA8039",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3230"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 넷째갈비뼈",
+   "name_en": "left fourth rib",
+   "fma": "FMA8148",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3231"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 다섯째갈비뼈",
+   "name_en": "left fifth rib",
+   "fma": "FMA8093",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3232"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 여섯째갈비뼈",
+   "name_en": "left sixth rib",
+   "fma": "FMA8202",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3233"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 일곱째갈비뼈",
+   "name_en": "left seventh rib",
+   "fma": "FMA8256",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3234"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 여덟째갈비뼈",
+   "name_en": "left eighth rib",
+   "fma": "FMA8310",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3235"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 아홉째갈비뼈",
+   "name_en": "left ninth rib",
+   "fma": "FMA8391",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3236"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 빗장뼈",
+   "name_en": "left clavicle",
+   "fma": "FMA13323",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3237"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 첫째갈비연골",
+   "name_en": "left first costal cartilage",
+   "fma": "FMA8005",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3239"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 첫째손허리뼈",
+   "name_en": "left first metacarpal bone",
+   "fma": "FMA24465",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3240"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 첫째발허리뼈",
+   "name_en": "left first metatarsal bone",
+   "fma": "FMA24508",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3241"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 둘째갈비연골",
+   "name_en": "left second costal cartilage",
+   "fma": "FMA8031",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3242"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 둘째손허리뼈",
+   "name_en": "left second metacarpal bone",
+   "fma": "FMA24467",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3243"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 둘째발허리뼈",
+   "name_en": "left second metatarsal bone",
+   "fma": "FMA24510",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3244"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 셋째갈비연골",
+   "name_en": "left third costal cartilage",
+   "fma": "FMA8058",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3245"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 셋째손허리뼈",
+   "name_en": "left third metacarpal bone",
+   "fma": "FMA24469",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3246"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 셋째발허리뼈",
+   "name_en": "left third metatarsal bone",
+   "fma": "FMA24512",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3247"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 넷째갈비연골",
+   "name_en": "left fourth costal cartilage",
+   "fma": "FMA8167",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3248"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 넷째손허리뼈",
+   "name_en": "left fourth metacarpal bone",
+   "fma": "FMA24471",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3249"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 넷째발허리뼈",
+   "name_en": "left fourth metatarsal bone",
+   "fma": "FMA24514",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3250"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 다섯째갈비연골",
+   "name_en": "left fifth costal cartilage",
+   "fma": "FMA8112",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3251"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 다섯째손허리뼈",
+   "name_en": "left fifth metacarpal bone",
+   "fma": "FMA24473",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3252"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 다섯째발허리뼈",
+   "name_en": "left fifth metatarsal bone",
+   "fma": "FMA24516",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3253"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 여섯째갈비연골",
+   "name_en": "left sixth costal cartilage",
+   "fma": "FMA8221",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3254"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 일곱째갈비연골",
+   "name_en": "left seventh costal cartilage",
+   "fma": "FMA8275",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3255"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 발꿈치뼈",
+   "name_en": "left calcaneus",
+   "fma": "FMA24498",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3256"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 알머리뼈",
+   "name_en": "left capitate",
+   "fma": "FMA24447",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3257"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 입방뼈",
+   "name_en": "left cuboid bone",
+   "fma": "FMA24529",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3258"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 넙다리뼈",
+   "name_en": "left femur",
+   "fma": "FMA24475",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3259"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 종아리뼈",
+   "name_en": "left fibula",
+   "fma": "FMA24481",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3260"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 갈고리뼈",
+   "name_en": "left hamate",
+   "fma": "FMA24449",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3261"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위팔뼈",
+   "name_en": "left humerus",
+   "fma": "FMA23131",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3262"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 아래코선반",
+   "name_en": "left inferior nasal concha",
+   "fma": "FMA54738",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3263"
+   ],
+   "aliases_ko": [
+    "왼쪽 하비갑개"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간쐐기뼈",
+   "name_en": "left intermediate cuneiform bone",
+   "fma": "FMA24524",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3264"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 눈물뼈",
+   "name_en": "left lacrimal bone",
+   "fma": "FMA53646",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3265"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 발 종자뼈",
+   "name_en": "sesamoid bone of left foot",
+   "fma": "FMA45098",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3266",
+    "FJ3270"
+   ],
+   "aliases_ko": [
+    "왼쪽 족부 종자골"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽쐐기뼈",
+   "name_en": "left lateral cuneiform bone",
+   "fma": "FMA24526",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3267"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 반달뼈",
+   "name_en": "left lunate",
+   "fma": "FMA24438",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3268"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위턱뼈",
+   "name_en": "left maxilla",
+   "fma": "FMA53650",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3269"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 안쪽쐐기뼈",
+   "name_en": "left medial cuneiform bone",
+   "fma": "FMA24522",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3271"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 코뼈",
+   "name_en": "left nasal bone",
+   "fma": "FMA53648",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3272"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 입천장뼈",
+   "name_en": "left palatine bone",
+   "fma": "FMA53656",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3273"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 마루뼈",
+   "name_en": "left parietal bone",
+   "fma": "FMA52789",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3274"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 무릎뼈",
+   "name_en": "left patella",
+   "fma": "FMA24487",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3275"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 콩알뼈",
+   "name_en": "left pisiform",
+   "fma": "FMA24442",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3276"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 노뼈",
+   "name_en": "left radius",
+   "fma": "FMA23465",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3277"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 손배뼈",
+   "name_en": "left scaphoid",
+   "fma": "FMA24436",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3278"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 어깨뼈",
+   "name_en": "left scapula",
+   "fma": "FMA13396",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3279"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 목말뼈",
+   "name_en": "left talus",
+   "fma": "FMA24483",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3280"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 관자뼈",
+   "name_en": "left temporal bone",
+   "fma": "FMA52739",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3281"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 정강뼈",
+   "name_en": "left tibia",
+   "fma": "FMA24478",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3282"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 큰마름뼈",
+   "name_en": "left trapezium",
+   "fma": "FMA24444",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3283"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 작은마름뼈",
+   "name_en": "left trapezoid",
+   "fma": "FMA24445",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3284"
+   ],
+   "aliases_ko": [
+    "왼쪽 소능형골"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 세모뼈",
+   "name_en": "left triquetral",
+   "fma": "FMA24440",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3285"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 자뼈",
+   "name_en": "left ulna",
+   "fma": "FMA23468",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3286"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 광대뼈",
+   "name_en": "left zygomatic bone",
+   "fma": "FMA52893",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3287"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 볼기뼈",
+   "name_en": "left hip bone",
+   "fma": "FMA16587",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3288"
+   ],
+   "aliases_ko": [
+    "왼쪽 관골"
+   ]
+  },
+  {
+   "name_ko": "아래턱뼈",
+   "name_en": "mandible",
+   "fma": "FMA52748",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3289"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "복장뼈자루",
+   "name_en": "manubrium",
+   "fma": "FMA7486",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3290"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 반지손가락 중간마디뼈",
+   "name_en": "middle phalanx of left ring finger",
+   "fma": "FMA23942",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3291"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 반지손가락 중간마디뼈",
+   "name_en": "middle phalanx of right ring finger",
+   "fma": "FMA24457",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3292"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 둘째발가락 중간마디뼈",
+   "name_en": "middle phalanx of left second toe",
+   "fma": "FMA32643",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3293"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 셋째발가락 중간마디뼈",
+   "name_en": "middle phalanx of left third toe",
+   "fma": "FMA32645",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3294"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 넷째발가락 중간마디뼈",
+   "name_en": "middle phalanx of left fourth toe",
+   "fma": "FMA32647",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3295"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 집게손가락 중간마디뼈",
+   "name_en": "middle phalanx of left index finger",
+   "fma": "FMA23938",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3296"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 새끼손가락 중간마디뼈",
+   "name_en": "middle phalanx of left little finger",
+   "fma": "FMA23944",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3297"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 새끼발가락 중간마디뼈",
+   "name_en": "middle phalanx of left little toe",
+   "fma": "FMA230988",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3298"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가운데손가락 중간마디뼈",
+   "name_en": "middle phalanx of left middle finger",
+   "fma": "FMA23940",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3299"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 둘째발가락 중간마디뼈",
+   "name_en": "middle phalanx of right second toe",
+   "fma": "FMA32642",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3300"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 셋째발가락 중간마디뼈",
+   "name_en": "middle phalanx of right third toe",
+   "fma": "FMA32644",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3301"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넷째발가락 중간마디뼈",
+   "name_en": "middle phalanx of right fourth toe",
+   "fma": "FMA32646",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3302"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 집게손가락 중간마디뼈",
+   "name_en": "middle phalanx of right index finger",
+   "fma": "FMA24455",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3303"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 새끼손가락 중간마디뼈",
+   "name_en": "middle phalanx of right little finger",
+   "fma": "FMA24458",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3304"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 새끼발가락 중간마디뼈",
+   "name_en": "middle phalanx of right little toe",
+   "fma": "FMA230986",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3305"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 가운데손가락 중간마디뼈",
+   "name_en": "middle phalanx of right middle finger",
+   "fma": "FMA24456",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3306"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 발배뼈",
+   "name_en": "navicular bone of left foot",
+   "fma": "FMA24501",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3307"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 발배뼈",
+   "name_en": "navicular bone of right foot",
+   "fma": "FMA24500",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3308"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "뒤통수뼈",
+   "name_en": "occipital bone",
+   "fma": "FMA52735",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3309"
+   ],
+   "aliases_ko": [
+    "후두골"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 엄지발가락 첫마디뼈",
+   "name_en": "proximal phalanx of right big toe",
+   "fma": "FMA43253",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3310"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 셋째발가락 첫마디뼈",
+   "name_en": "proximal phalanx of left third toe",
+   "fma": "FMA32637",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3311"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 넷째발가락 첫마디뼈",
+   "name_en": "proximal phalanx of left fourth toe",
+   "fma": "FMA32639",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3312"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 집게손가락 첫마디뼈",
+   "name_en": "proximal phalanx of left index finger",
+   "fma": "FMA71915",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3313"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 새끼손가락 첫마디뼈",
+   "name_en": "proximal phalanx of left little finger",
+   "fma": "FMA66791",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3314"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 새끼발가락 첫마디뼈",
+   "name_en": "proximal phalanx of left little toe",
+   "fma": "FMA32641",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3315"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가운데손가락 첫마디뼈",
+   "name_en": "proximal phalanx of left middle finger",
+   "fma": "FMA71908",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3316"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 반지손가락 첫마디뼈",
+   "name_en": "proximal phalanx of left ring finger",
+   "fma": "FMA71916",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3317"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 엄지손가락 첫마디뼈",
+   "name_en": "proximal phalanx of left thumb",
+   "fma": "FMA65470",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3318"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 둘째발가락 첫마디뼈",
+   "name_en": "proximal phalanx of right second toe",
+   "fma": "FMA32634",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3319"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 셋째발가락 첫마디뼈",
+   "name_en": "proximal phalanx of right third toe",
+   "fma": "FMA32636",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3320"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넷째발가락 첫마디뼈",
+   "name_en": "proximal phalanx of right fourth toe",
+   "fma": "FMA32638",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3321"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 집게손가락 첫마디뼈",
+   "name_en": "proximal phalanx of right index finger",
+   "fma": "FMA24451",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3322"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 새끼손가락 첫마디뼈",
+   "name_en": "proximal phalanx of right little finger",
+   "fma": "FMA24454",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3323"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 새끼발가락 첫마디뼈",
+   "name_en": "proximal phalanx of right little toe",
+   "fma": "FMA32640",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3324"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 가운데손가락 첫마디뼈",
+   "name_en": "proximal phalanx of right middle finger",
+   "fma": "FMA24452",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3325"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 반지손가락 첫마디뼈",
+   "name_en": "proximal phalanx of right ring finger",
+   "fma": "FMA24453",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3326"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 엄지손가락 첫마디뼈",
+   "name_en": "proximal phalanx of right thumb",
+   "fma": "FMA24450",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3327"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 둘째발가락 첫마디뼈",
+   "name_en": "proximal phalanx of left second toe",
+   "fma": "FMA32635",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3328"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 엄지발가락 첫마디뼈",
+   "name_en": "proximal phalanx of left big toe",
+   "fma": "FMA43254",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3329"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 열째갈비뼈",
+   "name_en": "right tenth rib",
+   "fma": "FMA8445",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3330"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 열한째갈비뼈",
+   "name_en": "right eleventh rib",
+   "fma": "FMA8531",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3331"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 열두째갈비뼈",
+   "name_en": "right twelfth rib",
+   "fma": "FMA8533",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3332"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 첫째갈비연골",
+   "name_en": "right first costal cartilage",
+   "fma": "FMA7875",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3333"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 첫째갈비뼈",
+   "name_en": "right first rib",
+   "fma": "FMA7857",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3334"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 둘째갈비연골",
+   "name_en": "right second costal cartilage",
+   "fma": "FMA7886",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3335"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 둘째갈비뼈",
+   "name_en": "right second rib",
+   "fma": "FMA7882",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3336"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 셋째갈비연골",
+   "name_en": "right third costal cartilage",
+   "fma": "FMA7913",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3337"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 셋째갈비뼈",
+   "name_en": "right third rib",
+   "fma": "FMA7909",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3338"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넷째갈비연골",
+   "name_en": "right fourth costal cartilage",
+   "fma": "FMA7976",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3339"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넷째갈비뼈",
+   "name_en": "right fourth rib",
+   "fma": "FMA7957",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3340"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 다섯째갈비연골",
+   "name_en": "right fifth costal cartilage",
+   "fma": "FMA8070",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3341"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 다섯째갈비뼈",
+   "name_en": "right fifth rib",
+   "fma": "FMA8066",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3342"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 여섯째갈비연골",
+   "name_en": "right sixth costal cartilage",
+   "fma": "FMA8194",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3343"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 여섯째갈비뼈",
+   "name_en": "right sixth rib",
+   "fma": "FMA8175",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3344"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 일곱째갈비연골",
+   "name_en": "right seventh costal cartilage",
+   "fma": "FMA8248",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3345"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 일곱째갈비뼈",
+   "name_en": "right seventh rib",
+   "fma": "FMA8229",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3346"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 여덟째갈비뼈",
+   "name_en": "right eighth rib",
+   "fma": "FMA8283",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3347"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아홉째갈비뼈",
+   "name_en": "right ninth rib",
+   "fma": "FMA8364",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3348"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 노뼈",
+   "name_en": "right radius",
+   "fma": "FMA23464",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3349"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 첫째손허리뼈",
+   "name_en": "right first metacarpal bone",
+   "fma": "FMA24464",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3350"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 첫째발허리뼈",
+   "name_en": "right first metatarsal bone",
+   "fma": "FMA24507",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3351"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 둘째손허리뼈",
+   "name_en": "right second metacarpal bone",
+   "fma": "FMA24466",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3352"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 둘째발허리뼈",
+   "name_en": "right second metatarsal bone",
+   "fma": "FMA24509",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3353"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 셋째손허리뼈",
+   "name_en": "right third metacarpal bone",
+   "fma": "FMA24468",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3354"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 셋째발허리뼈",
+   "name_en": "right third metatarsal bone",
+   "fma": "FMA24511",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3355"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넷째손허리뼈",
+   "name_en": "right fourth metacarpal bone",
+   "fma": "FMA24470",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3356"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넷째발허리뼈",
+   "name_en": "right fourth metatarsal bone",
+   "fma": "FMA24513",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3357"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 다섯째손허리뼈",
+   "name_en": "right fifth metacarpal bone",
+   "fma": "FMA24472",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3358"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 다섯째발허리뼈",
+   "name_en": "right fifth metatarsal bone",
+   "fma": "FMA24515",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3359"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 발꿈치뼈",
+   "name_en": "right calcaneus",
+   "fma": "FMA24497",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3360"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 알머리뼈",
+   "name_en": "right capitate",
+   "fma": "FMA24446",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3361"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 빗장뼈",
+   "name_en": "right clavicle",
+   "fma": "FMA13322",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3362"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 입방뼈",
+   "name_en": "right cuboid bone",
+   "fma": "FMA24528",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3364"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 넙다리뼈",
+   "name_en": "right femur",
+   "fma": "FMA24474",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3365"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 종아리뼈",
+   "name_en": "right fibula",
+   "fma": "FMA24480",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3366"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 갈고리뼈",
+   "name_en": "right hamate",
+   "fma": "FMA24448",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3367"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위팔뼈",
+   "name_en": "right humerus",
+   "fma": "FMA23130",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3368"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아래코선반",
+   "name_en": "right inferior nasal concha",
+   "fma": "FMA54737",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3369"
+   ],
+   "aliases_ko": [
+    "오른쪽 하비갑개"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간쐐기뼈",
+   "name_en": "right intermediate cuneiform bone",
+   "fma": "FMA24523",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3370"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 눈물뼈",
+   "name_en": "right lacrimal bone",
+   "fma": "FMA53645",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3371"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 발 종자뼈",
+   "name_en": "sesamoid bone of right foot",
+   "fma": "FMA45097",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3372",
+    "FJ3376"
+   ],
+   "aliases_ko": [
+    "오른쪽 족부 종자골"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽쐐기뼈",
+   "name_en": "right lateral cuneiform bone",
+   "fma": "FMA24525",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3373"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 반달뼈",
+   "name_en": "right lunate",
+   "fma": "FMA24437",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3374"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위턱뼈",
+   "name_en": "right maxilla",
+   "fma": "FMA53649",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3375"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 안쪽쐐기뼈",
+   "name_en": "right medial cuneiform bone",
+   "fma": "FMA24521",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3377"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 코뼈",
+   "name_en": "right nasal bone",
+   "fma": "FMA53647",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3378"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 입천장뼈",
+   "name_en": "right palatine bone",
+   "fma": "FMA53655",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3379"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 마루뼈",
+   "name_en": "right parietal bone",
+   "fma": "FMA52788",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3380"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 무릎뼈",
+   "name_en": "right patella",
+   "fma": "FMA24486",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3381"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 콩알뼈",
+   "name_en": "right pisiform",
+   "fma": "FMA24441",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3382"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 손배뼈",
+   "name_en": "right scaphoid",
+   "fma": "FMA24435",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3383"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 어깨뼈",
+   "name_en": "right scapula",
+   "fma": "FMA13395",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3384"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 목말뼈",
+   "name_en": "right talus",
+   "fma": "FMA24482",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3385"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 관자뼈",
+   "name_en": "right temporal bone",
+   "fma": "FMA52738",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3386"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 정강뼈",
+   "name_en": "right tibia",
+   "fma": "FMA24477",
+   "group": "bone",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3387"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 큰마름뼈",
+   "name_en": "right trapezium",
+   "fma": "FMA24443",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3388"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 작은마름뼈",
+   "name_en": "right trapezoid",
+   "fma": "FMA23725",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3389"
+   ],
+   "aliases_ko": [
+    "오른쪽 소능형골"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 세모뼈",
+   "name_en": "right triquetral",
+   "fma": "FMA24439",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3390"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 자뼈",
+   "name_en": "right ulna",
+   "fma": "FMA23467",
+   "group": "bone",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ3391"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 광대뼈",
+   "name_en": "right zygomatic bone",
+   "fma": "FMA52892",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3392"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "엉치뼈",
+   "name_en": "sacrum",
+   "fma": "FMA16202",
+   "group": "bone",
+   "region": "trunk",
+   "nodes": [
+    "FJ3393"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "나비뼈",
+   "name_en": "sphenoid bone",
+   "fma": "FMA52736",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3394"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "보습뼈",
+   "name_en": "vomer",
+   "fma": "FMA9710",
+   "group": "bone",
+   "region": "head_neck",
+   "nodes": [
+    "FJ3395"
+   ],
+   "aliases_ko": [
+    "서골"
+   ]
+  }
+ ]
+}

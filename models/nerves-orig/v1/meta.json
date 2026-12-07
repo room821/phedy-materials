@@ -1,0 +1,432 @@
+{
+ "id": "nerves-3d",
+ "version": 1,
+ "title_ko": "신경(원본에 있는 것)",
+ "file": "nerves.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "",
+ "parts": [
+  {
+   "name_ko": "왼쪽 앞벌집신경",
+   "name_en": "left anterior ethmoidal nerve",
+   "fma": "FMA52677",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1283"
+   ],
+   "aliases_ko": [
+    "왼쪽 전사골신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 섬모체신경절",
+   "name_en": "left ciliary ganglion",
+   "fma": "FMA53550",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1288"
+   ],
+   "aliases_ko": [
+    "왼쪽 모양체신경절"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 이마신경",
+   "name_en": "left frontal nerve",
+   "fma": "FMA52640",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1290"
+   ],
+   "aliases_ko": [
+    "왼쪽 전두신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 눈돌림신경 아래가지",
+   "name_en": "inferior branch of left oculomotor nerve",
+   "fma": "FMA52577",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1293"
+   ],
+   "aliases_ko": [
+    "왼쪽 동안신경 하지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 도르래아래신경",
+   "name_en": "left infratrochlear nerve",
+   "fma": "FMA52699",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1296"
+   ],
+   "aliases_ko": [
+    "왼쪽 활차하신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 눈물신경",
+   "name_en": "left lacrimal nerve",
+   "fma": "FMA52630",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1300"
+   ],
+   "aliases_ko": [
+    "왼쪽 누선신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 코섬모체신경",
+   "name_en": "left nasociliary nerve",
+   "fma": "FMA52670",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1310"
+   ],
+   "aliases_ko": [
+    "왼쪽 비모양체신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 코섬모체신경 섬모체신경절교통가지",
+   "name_en": "communicating branch of left nasociliary nerve with left ciliary ganglion",
+   "fma": "FMA52674",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1311"
+   ],
+   "aliases_ko": [
+    "왼쪽 비모양체신경 모양체신경절교통지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 눈신경",
+   "name_en": "left ophthalmic nerve",
+   "fma": "FMA52623",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1312"
+   ],
+   "aliases_ko": [
+    "왼쪽 안신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 시각신경",
+   "name_en": "left optic nerve",
+   "fma": "FMA50878",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1313",
+    "FJ1772"
+   ],
+   "aliases_ko": [
+    "왼쪽 시신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤벌집신경",
+   "name_en": "left posterior ethmoidal nerve",
+   "fma": "FMA52716",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1315"
+   ],
+   "aliases_ko": [
+    "왼쪽 후사골신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 긴섬모체신경",
+   "name_en": "left long ciliary nerve",
+   "fma": "FMA82735",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1318"
+   ],
+   "aliases_ko": [
+    "왼쪽 장모양체신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 눈돌림신경 위가지",
+   "name_en": "superior branch of left oculomotor nerve",
+   "fma": "FMA52575",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1321"
+   ],
+   "aliases_ko": [
+    "왼쪽 동안신경 상지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 눈확위신경",
+   "name_en": "left supra-orbital nerve",
+   "fma": "FMA52657",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1325"
+   ],
+   "aliases_ko": [
+    "왼쪽 안와상신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 도르래위신경",
+   "name_en": "left supratrochlear nerve",
+   "fma": "FMA52644",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1326"
+   ],
+   "aliases_ko": [
+    "왼쪽 활차상신경"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 도르래신경",
+   "name_en": "left trochlear nerve",
+   "fma": "FMA50882",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1330"
+   ],
+   "aliases_ko": [
+    "왼쪽 활차신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞벌집신경",
+   "name_en": "right anterior ethmoidal nerve",
+   "fma": "FMA52676",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1333"
+   ],
+   "aliases_ko": [
+    "오른쪽 전사골신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 섬모체신경절",
+   "name_en": "right ciliary ganglion",
+   "fma": "FMA53549",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1339"
+   ],
+   "aliases_ko": [
+    "오른쪽 모양체신경절"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 이마신경",
+   "name_en": "right frontal nerve",
+   "fma": "FMA52639",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1341"
+   ],
+   "aliases_ko": [
+    "오른쪽 전두신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 눈돌림신경 아래가지",
+   "name_en": "inferior branch of right oculomotor nerve",
+   "fma": "FMA52576",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1344"
+   ],
+   "aliases_ko": [
+    "오른쪽 동안신경 하지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 도르래아래신경",
+   "name_en": "right infratrochlear nerve",
+   "fma": "FMA52698",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1347"
+   ],
+   "aliases_ko": [
+    "오른쪽 활차하신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 눈물신경",
+   "name_en": "right lacrimal nerve",
+   "fma": "FMA52629",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1351"
+   ],
+   "aliases_ko": [
+    "오른쪽 누선신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 코섬모체신경",
+   "name_en": "right nasociliary nerve",
+   "fma": "FMA52669",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1361"
+   ],
+   "aliases_ko": [
+    "오른쪽 비모양체신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 코섬모체신경 섬모체신경절교통가지",
+   "name_en": "communicating branch of right nasociliary nerve with right ciliary ganglion",
+   "fma": "FMA52673",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1362"
+   ],
+   "aliases_ko": [
+    "오른쪽 비모양체신경 모양체신경절교통지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 눈신경",
+   "name_en": "right ophthalmic nerve",
+   "fma": "FMA52622",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1363"
+   ],
+   "aliases_ko": [
+    "오른쪽 안신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 시각신경",
+   "name_en": "right optic nerve",
+   "fma": "FMA50875",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1364",
+    "FJ1819"
+   ],
+   "aliases_ko": [
+    "오른쪽 시신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤벌집신경",
+   "name_en": "right posterior ethmoidal nerve",
+   "fma": "FMA52715",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1366"
+   ],
+   "aliases_ko": [
+    "오른쪽 후사골신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 긴섬모체신경",
+   "name_en": "right long ciliary nerve",
+   "fma": "FMA82734",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1369"
+   ],
+   "aliases_ko": [
+    "오른쪽 장모양체신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 눈돌림신경 위가지",
+   "name_en": "superior branch of right oculomotor nerve",
+   "fma": "FMA52574",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1372"
+   ],
+   "aliases_ko": [
+    "오른쪽 동안신경 상지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 눈확위신경",
+   "name_en": "right supra-orbital nerve",
+   "fma": "FMA52656",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1376"
+   ],
+   "aliases_ko": [
+    "오른쪽 안와상신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 도르래위신경",
+   "name_en": "right supratrochlear nerve",
+   "fma": "FMA52643",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1377"
+   ],
+   "aliases_ko": [
+    "오른쪽 활차상신경"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 도르래신경",
+   "name_en": "right trochlear nerve",
+   "fma": "FMA50881",
+   "group": "nerve",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1381"
+   ],
+   "aliases_ko": [
+    "오른쪽 활차신경"
+   ]
+  }
+ ]
+}

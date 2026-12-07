@@ -1,0 +1,344 @@
+{
+ "id": "eye-ear-body-3d",
+ "version": 1,
+ "title_ko": "눈·귀(몸 좌표)",
+ "file": "eye-ear-body.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "",
+ "parts": [
+  {
+   "name_ko": "왼쪽 앞방",
+   "name_en": "anterior chamber of left eyeball",
+   "fma": "FMA58082",
+   "group": "organ",
+   "nodes": [
+    "FJ1282"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 맥락막",
+   "name_en": "left choroid",
+   "fma": "FMA58300",
+   "group": "organ",
+   "nodes": [
+    "FJ1285",
+    "FJ1286"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 각막",
+   "name_en": "left cornea",
+   "fma": "FMA58240",
+   "group": "organ",
+   "nodes": [
+    "FJ1289"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 홍채",
+   "name_en": "left iris",
+   "fma": "FMA58237",
+   "group": "organ",
+   "nodes": [
+    "FJ1297"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 눈물소관",
+   "name_en": "left lacrimal canaliculus",
+   "fma": "FMA59583",
+   "group": "organ",
+   "nodes": [
+    "FJ1298"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 눈물샘",
+   "name_en": "left lacrimal gland",
+   "fma": "FMA59103",
+   "group": "organ",
+   "nodes": [
+    "FJ1299"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 눈물호수",
+   "name_en": "left lacrimal lake",
+   "fma": "FMA59542",
+   "group": "organ",
+   "nodes": [
+    "FJ1301"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 코눈물관",
+   "name_en": "left nasolacrimal duct",
+   "fma": "FMA59556",
+   "group": "organ",
+   "nodes": [
+    "FJ1302"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 수정체",
+   "name_en": "left lens",
+   "fma": "FMA58243",
+   "group": "organ",
+   "nodes": [
+    "FJ1305"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 눈물주머니",
+   "name_en": "left lacrimal sac",
+   "fma": "FMA59546",
+   "group": "organ",
+   "nodes": [
+    "FJ1309"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 망막시각부분",
+   "name_en": "optic part of left retina",
+   "fma": "FMA58608",
+   "group": "organ",
+   "nodes": [
+    "FJ1316"
+   ],
+   "aliases_ko": [
+    "왼쪽 망막시부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 공막",
+   "name_en": "left sclera",
+   "fma": "FMA58272",
+   "group": "organ",
+   "nodes": [
+    "FJ1317"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 섬모체띠",
+   "name_en": "suspensory ligament of left lens",
+   "fma": "FMA58840",
+   "group": "organ",
+   "nodes": [
+    "FJ1320"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위눈꺼풀판",
+   "name_en": "tarsal plate of left upper eyelid",
+   "fma": "FMA59092",
+   "group": "organ",
+   "nodes": [
+    "FJ1324"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 아래눈꺼풀판",
+   "name_en": "tarsal plate of left lower eyelid",
+   "fma": "FMA59090",
+   "group": "organ",
+   "nodes": [
+    "FJ1328"
+   ],
+   "aliases_ko": [
+    "왼쪽 하안검판"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 유리체",
+   "name_en": "left vitreous body",
+   "fma": "FMA58829",
+   "group": "organ",
+   "nodes": [
+    "FJ1331"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 앞방",
+   "name_en": "anterior chamber of right eyeball",
+   "fma": "FMA58081",
+   "group": "organ",
+   "nodes": [
+    "FJ1332"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 맥락막",
+   "name_en": "right choroid",
+   "fma": "FMA58299",
+   "group": "organ",
+   "nodes": [
+    "FJ1336",
+    "FJ1337"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 각막",
+   "name_en": "right cornea",
+   "fma": "FMA58239",
+   "group": "organ",
+   "nodes": [
+    "FJ1340"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 홍채",
+   "name_en": "right iris",
+   "fma": "FMA58236",
+   "group": "organ",
+   "nodes": [
+    "FJ1348"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 눈물소관",
+   "name_en": "right lacrimal canaliculus",
+   "fma": "FMA59582",
+   "group": "organ",
+   "nodes": [
+    "FJ1349"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 눈물샘",
+   "name_en": "right lacrimal gland",
+   "fma": "FMA59102",
+   "group": "organ",
+   "nodes": [
+    "FJ1350"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 눈물호수",
+   "name_en": "right lacrimal lake",
+   "fma": "FMA59541",
+   "group": "organ",
+   "nodes": [
+    "FJ1352"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 코눈물관",
+   "name_en": "right nasolacrimal duct",
+   "fma": "FMA59555",
+   "group": "organ",
+   "nodes": [
+    "FJ1353"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 수정체",
+   "name_en": "right lens",
+   "fma": "FMA58242",
+   "group": "organ",
+   "nodes": [
+    "FJ1356"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 눈물주머니",
+   "name_en": "right lacrimal sac",
+   "fma": "FMA59545",
+   "group": "organ",
+   "nodes": [
+    "FJ1360"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 망막시각부분",
+   "name_en": "optic part of right retina",
+   "fma": "FMA58607",
+   "group": "organ",
+   "nodes": [
+    "FJ1367"
+   ],
+   "aliases_ko": [
+    "오른쪽 망막시부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 공막",
+   "name_en": "right sclera",
+   "fma": "FMA58271",
+   "group": "organ",
+   "nodes": [
+    "FJ1368"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 섬모체띠",
+   "name_en": "suspensory ligament of right lens",
+   "fma": "FMA58839",
+   "group": "organ",
+   "nodes": [
+    "FJ1371"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위눈꺼풀판",
+   "name_en": "tarsal plate of right upper eyelid",
+   "fma": "FMA59091",
+   "group": "organ",
+   "nodes": [
+    "FJ1375"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아래눈꺼풀판",
+   "name_en": "tarsal plate of right lower eyelid",
+   "fma": "FMA59089",
+   "group": "organ",
+   "nodes": [
+    "FJ1379"
+   ],
+   "aliases_ko": [
+    "오른쪽 하안검판"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 유리체",
+   "name_en": "right vitreous body",
+   "fma": "FMA58828",
+   "group": "organ",
+   "nodes": [
+    "FJ1382"
+   ],
+   "aliases_ko": []
+  }
+ ]
+}

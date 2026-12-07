@@ -1,0 +1,5379 @@
+{
+ "id": "arteries-3d",
+ "version": 1,
+ "title_ko": "동맥 전신",
+ "file": "arteries.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "",
+ "parts": [
+  {
+   "name_ko": "오른쪽 앞대뇌동맥",
+   "name_en": "right anterior cerebral artery",
+   "fma": "FMA50029",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1654"
+   ],
+   "aliases_ko": [
+    "오른쪽 전대뇌동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞대뇌동맥",
+   "name_en": "left anterior cerebral artery",
+   "fma": "FMA50030",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1654M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전대뇌동맥"
+   ]
+  },
+  {
+   "name_ko": "앞교통동맥",
+   "name_en": "anterior communicating artery",
+   "fma": "FMA50169",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1655"
+   ],
+   "aliases_ko": [
+    "전교통동맥"
+   ]
+  },
+  {
+   "name_ko": "앞아래소뇌동맥",
+   "name_en": "anterior inferior cerebellar artery",
+   "fma": "FMA50544",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1656",
+    "FJ1656M"
+   ],
+   "aliases_ko": [
+    "전하소뇌동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞척수동맥",
+   "name_en": "right anterior spinal artery",
+   "fma": "FMA50532",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1657"
+   ],
+   "aliases_ko": [
+    "오른쪽 전척수동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞척수동맥",
+   "name_en": "left anterior spinal artery",
+   "fma": "FMA50533",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1657M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전척수동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞맥락얼기동맥",
+   "name_en": "right anterior choroidal artery",
+   "fma": "FMA50088",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1658"
+   ],
+   "aliases_ko": [
+    "오른쪽 전맥락총동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞맥락얼기동맥",
+   "name_en": "left anterior choroidal artery",
+   "fma": "FMA50089",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1658M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전맥락총동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞관자동맥",
+   "name_en": "right anterior temporal artery",
+   "fma": "FMA50383",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1659"
+   ],
+   "aliases_ko": [
+    "오른쪽 전측두동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞관자동맥",
+   "name_en": "left anterior temporal artery",
+   "fma": "FMA50384",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1659M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전측두동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간대뇌동맥 섬부분",
+   "name_en": "insular part of right middle cerebral artery",
+   "fma": "FMA50369",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1660",
+    "FJ1694"
+   ],
+   "aliases_ko": [
+    "오른쪽 중대뇌동맥 도부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간대뇌동맥 섬부분",
+   "name_en": "insular part of left middle cerebral artery",
+   "fma": "FMA50370",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1660M",
+    "FJ1694M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중대뇌동맥 도부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽뒤통수동맥 앞관자가지",
+   "name_en": "anterior temporal branch of right lateral occipital artery",
+   "fma": "FMA50678",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1661"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측후두동맥 전측두지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽뒤통수동맥 앞관자가지",
+   "name_en": "anterior temporal branch of left lateral occipital artery",
+   "fma": "FMA50679",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1661M"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측후두동맥 전측두지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간대뇌동맥 앞가쪽중심가지",
+   "name_en": "anterolateral central branch of right middle cerebral artery",
+   "fma": "FMA50377",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1662",
+    "FJ1663"
+   ],
+   "aliases_ko": [
+    "오른쪽 렌즈핵선조체동맥",
+    "오른쪽 전외측중심동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간대뇌동맥 앞가쪽중심가지",
+   "name_en": "anterolateral central branch of left middle cerebral artery",
+   "fma": "FMA50378",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1662M",
+    "FJ1663M"
+   ],
+   "aliases_ko": [
+    "왼쪽 렌즈핵선조체동맥",
+    "왼쪽 전외측중심동맥"
+   ]
+  },
+  {
+   "name_ko": "중심고랑동맥",
+   "name_en": "artery of central sulcus",
+   "fma": "FMA77439",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1664",
+    "FJ1664M",
+    "FJ1665",
+    "FJ1665M"
+   ],
+   "aliases_ko": [
+    "중심구동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중심뒤고랑동맥",
+   "name_en": "artery of right postcentral sulcus",
+   "fma": "FMA50483",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1666"
+   ],
+   "aliases_ko": [
+    "오른쪽 중심후구동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중심뒤고랑동맥",
+   "name_en": "artery of left postcentral sulcus",
+   "fma": "FMA50484",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1666M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중심후구동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞마루동맥",
+   "name_en": "right anterior parietal artery",
+   "fma": "FMA50486",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1667"
+   ],
+   "aliases_ko": [
+    "오른쪽 전두정동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞마루동맥",
+   "name_en": "left anterior parietal artery",
+   "fma": "FMA50487",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1667M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전두정동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중심앞고랑동맥",
+   "name_en": "artery of right precentral sulcus",
+   "fma": "FMA50480",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1668",
+    "FJ1669",
+    "FJ1670"
+   ],
+   "aliases_ko": [
+    "오른쪽 중심전구동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중심앞고랑동맥",
+   "name_en": "artery of left precentral sulcus",
+   "fma": "FMA50481",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1668M",
+    "FJ1669M",
+    "FJ1670M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중심전구동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뇌들보주위동맥 쐐기앞소엽가지",
+   "name_en": "precuneal branch of right pericallosal artery",
+   "fma": "FMA50361",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1671"
+   ],
+   "aliases_ko": [
+    "오른쪽 설전지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뇌들보주위동맥 쐐기앞소엽가지",
+   "name_en": "precuneal branch of left pericallosal artery",
+   "fma": "FMA50362",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1671M"
+   ],
+   "aliases_ko": [
+    "왼쪽 설전지"
+   ]
+  },
+  {
+   "name_ko": "뇌바닥동맥",
+   "name_en": "basilar artery",
+   "fma": "FMA50542",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1672",
+    "FJ1844"
+   ],
+   "aliases_ko": [
+    "기저동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 모이랑동맥",
+   "name_en": "branch of right middle cerebral artery to right angular gyrus",
+   "fma": "FMA50476",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1673"
+   ],
+   "aliases_ko": [
+    "오른쪽 각회동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 모이랑동맥",
+   "name_en": "branch of left middle cerebral artery to left angular gyrus",
+   "fma": "FMA50477",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1673M"
+   ],
+   "aliases_ko": [
+    "왼쪽 각회동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞맥락얼기동맥 속섬유막뒤다리가지",
+   "name_en": "branch of right anterior choroidal artery to posterior limb of right internal capsule",
+   "fma": "FMA50146",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1674"
+   ],
+   "aliases_ko": [
+    "오른쪽 전맥락총동맥 내포후각지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞맥락얼기동맥 속섬유막뒤다리가지",
+   "name_en": "branch of left anterior choroidal artery to posterior limb of left internal capsule",
+   "fma": "FMA50147",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1674M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전맥락총동맥 내포후각지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 시상무릎동맥",
+   "name_en": "right thalamogeniculate artery",
+   "fma": "FMA50670",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1675"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상슬상체동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 시상무릎동맥",
+   "name_en": "left thalamogeniculate artery",
+   "fma": "FMA50671",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1675M"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상슬상체동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뇌들보모서리동맥",
+   "name_en": "right callosomarginal artery",
+   "fma": "FMA50347",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1676"
+   ],
+   "aliases_ko": [
+    "오른쪽 뇌량변연동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뇌들보모서리동맥",
+   "name_en": "left callosomarginal artery",
+   "fma": "FMA50348",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1676M"
+   ],
+   "aliases_ko": [
+    "왼쪽 뇌량변연동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뇌들보팽대동맥",
+   "name_en": "right splenial artery",
+   "fma": "FMA50684",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1677",
+    "FJ1678"
+   ],
+   "aliases_ko": [
+    "오른쪽 뇌량팽대동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뇌들보팽대동맥",
+   "name_en": "left splenial artery",
+   "fma": "FMA50685",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1677M",
+    "FJ1678M"
+   ],
+   "aliases_ko": [
+    "왼쪽 뇌량팽대동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤교통동맥 시상하부가지",
+   "name_en": "hypothalamic branch of right posterior communicating artery",
+   "fma": "FMA50428",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1679"
+   ],
+   "aliases_ko": [
+    "오른쪽 후교통동맥 시상하부지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤교통동맥 시상하부가지",
+   "name_en": "hypothalamic branch of left posterior communicating artery",
+   "fma": "FMA50429",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1679M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후교통동맥 시상하부지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽뒤통수동맥 중간관자가지",
+   "name_en": "middle temporal branch of right lateral occipital artery",
+   "fma": "FMA50680",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1680"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측후두동맥 중측두지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽뒤통수동맥 중간관자가지",
+   "name_en": "middle temporal branch of left lateral occipital artery",
+   "fma": "FMA50681",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1680M"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측후두동맥 중측두지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뇌들보모서리동맥 중간안쪽이마가지",
+   "name_en": "intermediomedial branch of right callosomarginal artery",
+   "fma": "FMA50351",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1681"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간내측전두지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뇌들보모서리동맥 중간안쪽이마가지",
+   "name_en": "intermediomedial branch of left callosomarginal artery",
+   "fma": "FMA50352",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1681M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간내측전두지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 속목동맥",
+   "name_en": "right internal carotid artery",
+   "fma": "FMA3949",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1682"
+   ],
+   "aliases_ko": [
+    "오른쪽 내경동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 속목동맥",
+   "name_en": "left internal carotid artery",
+   "fma": "FMA4062",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1682M"
+   ],
+   "aliases_ko": [
+    "왼쪽 내경동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위소뇌동맥 가쪽가지",
+   "name_en": "lateral branch of right superior cerebellar artery",
+   "fma": "FMA50578",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1683"
+   ],
+   "aliases_ko": [
+    "오른쪽 상소뇌동맥 외측지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위소뇌동맥 가쪽가지",
+   "name_en": "lateral branch of left superior cerebellar artery",
+   "fma": "FMA50579",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1683M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상소뇌동맥 외측지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 다리뇌동맥 가쪽가지",
+   "name_en": "lateral branch of right pontine artery",
+   "fma": "FMA50568",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1684"
+   ],
+   "aliases_ko": [
+    "오른쪽 교동맥 외측지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 다리뇌동맥 가쪽가지",
+   "name_en": "lateral branch of left pontine artery",
+   "fma": "FMA50569",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1684M"
+   ],
+   "aliases_ko": [
+    "왼쪽 교동맥 외측지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽이마바닥동맥",
+   "name_en": "right lateral frontobasal artery",
+   "fma": "FMA50443",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1685",
+    "FJ1686"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측전두저동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽이마바닥동맥",
+   "name_en": "left lateral frontobasal artery",
+   "fma": "FMA50444",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1685M",
+    "FJ1686M"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측전두저동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽뒤통수동맥",
+   "name_en": "right lateral occipital artery",
+   "fma": "FMA50643",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1687"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측후두동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽뒤통수동맥",
+   "name_en": "left lateral occipital artery",
+   "fma": "FMA50644",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1687M"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측후두동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위소뇌동맥 안쪽가지",
+   "name_en": "medial branch of right superior cerebellar artery",
+   "fma": "FMA50581",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1688"
+   ],
+   "aliases_ko": [
+    "오른쪽 상소뇌동맥 내측지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위소뇌동맥 안쪽가지",
+   "name_en": "medial branch of left superior cerebellar artery",
+   "fma": "FMA50582",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1688M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상소뇌동맥 내측지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 다리뇌동맥 안쪽가지",
+   "name_en": "medial branch of right pontine artery",
+   "fma": "FMA50566",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1689"
+   ],
+   "aliases_ko": [
+    "오른쪽 교동맥 내측지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 다리뇌동맥 안쪽가지",
+   "name_en": "medial branch of left pontine artery",
+   "fma": "FMA50567",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1689M"
+   ],
+   "aliases_ko": [
+    "왼쪽 교동맥 내측지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽이마바닥동맥",
+   "name_en": "right medial frontobasal artery",
+   "fma": "FMA50343",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1690"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측전두저동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽이마바닥동맥",
+   "name_en": "left medial frontobasal artery",
+   "fma": "FMA50344",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1690M"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측전두저동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽뒤통수동맥",
+   "name_en": "right medial occipital artery",
+   "fma": "FMA50645",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1691"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측후두동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽뒤통수동맥",
+   "name_en": "left medial occipital artery",
+   "fma": "FMA50646",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1691M"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측후두동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간대뇌동맥 나비뼈부분",
+   "name_en": "sphenoid part of right middle cerebral artery",
+   "fma": "FMA50366",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1692"
+   ],
+   "aliases_ko": [
+    "오른쪽 중대뇌동맥 접형골부",
+    "오른쪽 M1"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간대뇌동맥 나비뼈부분",
+   "name_en": "sphenoid part of left middle cerebral artery",
+   "fma": "FMA50367",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1692M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중대뇌동맥 접형골부",
+    "왼쪽 M1"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간대뇌동맥 중간관자가지",
+   "name_en": "middle temporal branch of right middle cerebral artery",
+   "fma": "FMA50467",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1693"
+   ],
+   "aliases_ko": [
+    "오른쪽 중간관자동맥",
+    "오른쪽 중측두동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간대뇌동맥 중간관자가지",
+   "name_en": "middle temporal branch of left middle cerebral artery",
+   "fma": "FMA50468",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1693M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중간관자동맥",
+    "왼쪽 중측두동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 눈동맥",
+   "name_en": "right ophthalmic artery",
+   "fma": "FMA49869",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1695"
+   ],
+   "aliases_ko": [
+    "오른쪽 안동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 눈동맥",
+   "name_en": "left ophthalmic artery",
+   "fma": "FMA49870",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1695M"
+   ],
+   "aliases_ko": [
+    "왼쪽 안동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뇌들보모서리동맥 중심옆가지",
+   "name_en": "paracentral branch of right callosomarginal artery",
+   "fma": "FMA50357",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1696",
+    "FJ1697",
+    "FJ1698"
+   ],
+   "aliases_ko": [
+    "오른쪽 중심옆동맥",
+    "오른쪽 중심주위동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뇌들보모서리동맥 중심옆가지",
+   "name_en": "paracentral branch of left callosomarginal artery",
+   "fma": "FMA50358",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1696M",
+    "FJ1697M",
+    "FJ1698M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중심옆동맥",
+    "왼쪽 중심주위동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뇌들보주위동맥",
+   "name_en": "right pericallosal artery",
+   "fma": "FMA50359",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1699"
+   ],
+   "aliases_ko": [
+    "오른쪽 뇌량주위동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뇌들보주위동맥",
+   "name_en": "left pericallosal artery",
+   "fma": "FMA50360",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1699M"
+   ],
+   "aliases_ko": [
+    "왼쪽 뇌량주위동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤아래소뇌동맥",
+   "name_en": "right posterior inferior cerebellar artery",
+   "fma": "FMA50519",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1700",
+    "FJ1701",
+    "FJ1702",
+    "FJ1703",
+    "FJ1704",
+    "FJ1705",
+    "FJ1706",
+    "FJ1707",
+    "FJ1708",
+    "FJ1709",
+    "FJ1710",
+    "FJ1711",
+    "FJ1715"
+   ],
+   "aliases_ko": [
+    "오른쪽 후하소뇌동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤아래소뇌동맥",
+   "name_en": "left posterior inferior cerebellar artery",
+   "fma": "FMA50520",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1700M",
+    "FJ1701M",
+    "FJ1702M",
+    "FJ1703M",
+    "FJ1704M",
+    "FJ1705M",
+    "FJ1706M",
+    "FJ1707M",
+    "FJ1708M",
+    "FJ1709M",
+    "FJ1710M",
+    "FJ1711M",
+    "FJ1715M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후하소뇌동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 관자극동맥",
+   "name_en": "right polar temporal artery",
+   "fma": "FMA50380",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1712"
+   ],
+   "aliases_ko": [
+    "오른쪽 측두극동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 관자극동맥",
+   "name_en": "left polar temporal artery",
+   "fma": "FMA50381",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1712M"
+   ],
+   "aliases_ko": [
+    "왼쪽 측두극동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤교통동맥",
+   "name_en": "right posterior communicating artery",
+   "fma": "FMA50085",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1713"
+   ],
+   "aliases_ko": [
+    "오른쪽 후교통동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤교통동맥",
+   "name_en": "left posterior communicating artery",
+   "fma": "FMA50086",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1713M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후교통동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤대뇌동맥 교통뒤부분",
+   "name_en": "postcommunicating part of right posterior cerebral artery",
+   "fma": "FMA50641",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1714"
+   ],
+   "aliases_ko": [
+    "오른쪽 후대뇌동맥 교통후부",
+    "오른쪽 P2"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤대뇌동맥 교통뒤부분",
+   "name_en": "postcommunicating part of left posterior cerebral artery",
+   "fma": "FMA50642",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1714M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후대뇌동맥 교통후부",
+    "왼쪽 P2"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤마루동맥",
+   "name_en": "right posterior parietal artery",
+   "fma": "FMA50489",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1716"
+   ],
+   "aliases_ko": [
+    "오른쪽 후두정동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤마루동맥",
+   "name_en": "left posterior parietal artery",
+   "fma": "FMA50490",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1716M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후두정동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간대뇌동맥 뒤관자가지",
+   "name_en": "posterior temporal branch of right middle cerebral artery",
+   "fma": "FMA50470",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1717"
+   ],
+   "aliases_ko": [
+    "오른쪽 뒤관자동맥",
+    "오른쪽 후측두동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간대뇌동맥 뒤관자가지",
+   "name_en": "posterior temporal branch of left middle cerebral artery",
+   "fma": "FMA50471",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1717M"
+   ],
+   "aliases_ko": [
+    "왼쪽 뒤관자동맥",
+    "왼쪽 후측두동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간대뇌동맥 아래종말가지 줄기",
+   "name_en": "trunk of inferior terminal branch of right middle cerebral artery",
+   "fma": "FMA76128",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1718"
+   ],
+   "aliases_ko": [
+    "오른쪽 중대뇌동맥 하종말지 간부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간대뇌동맥 아래종말가지 줄기",
+   "name_en": "trunk of inferior terminal branch of left middle cerebral artery",
+   "fma": "FMA76129",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1718M"
+   ],
+   "aliases_ko": [
+    "왼쪽 중대뇌동맥 하종말지 간부"
+   ]
+  },
+  {
+   "name_ko": "가쪽뒤통수동맥 뒤관자가지",
+   "name_en": "set of posterior temporal branches of lateral occipital artery",
+   "fma": "FMA71502",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1719",
+    "FJ1719M"
+   ],
+   "aliases_ko": [
+    "외측후두동맥 후측두지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 시상관통동맥",
+   "name_en": "right thalamoperforating artery",
+   "fma": "FMA50664",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1720"
+   ],
+   "aliases_ko": [
+    "오른쪽 시상천공동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 시상관통동맥",
+   "name_en": "left thalamoperforating artery",
+   "fma": "FMA50665",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1720M"
+   ],
+   "aliases_ko": [
+    "왼쪽 시상천공동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤대뇌동맥 뒤안쪽중심가지",
+   "name_en": "posteromedial central branch of right posterior cerebral artery",
+   "fma": "FMA50660",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1721"
+   ],
+   "aliases_ko": [
+    "오른쪽 후내측중심동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤대뇌동맥 뒤안쪽중심가지",
+   "name_en": "posteromedial central branch of left posterior cerebral artery",
+   "fma": "FMA50661",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1721M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후내측중심동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뇌들보모서리동맥 뒤안쪽이마가지",
+   "name_en": "posteromedial branch of right callosomarginal artery",
+   "fma": "FMA50353",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1722"
+   ],
+   "aliases_ko": [
+    "오른쪽 후내측전두지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뇌들보모서리동맥 뒤안쪽이마가지",
+   "name_en": "posteromedial branch of left callosomarginal artery",
+   "fma": "FMA50354",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1722M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후내측전두지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤대뇌동맥 교통앞부분",
+   "name_en": "precommunicating part of right posterior cerebral artery",
+   "fma": "FMA50639",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1723"
+   ],
+   "aliases_ko": [
+    "오른쪽 후대뇌동맥 교통전부",
+    "오른쪽 P1"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤대뇌동맥 교통앞부분",
+   "name_en": "precommunicating part of left posterior cerebral artery",
+   "fma": "FMA50640",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1723M"
+   ],
+   "aliases_ko": [
+    "왼쪽 후대뇌동맥 교통전부",
+    "왼쪽 P1"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 이마앞동맥",
+   "name_en": "right prefrontal artery",
+   "fma": "FMA50445",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1724"
+   ],
+   "aliases_ko": [
+    "오른쪽 전전두동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 이마앞동맥",
+   "name_en": "left prefrontal artery",
+   "fma": "FMA50478",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1724M"
+   ],
+   "aliases_ko": [
+    "왼쪽 전전두동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 척추동맥",
+   "name_en": "right vertebral artery",
+   "fma": "FMA3958",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1725"
+   ],
+   "aliases_ko": [
+    "오른쪽 추골동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 척추동맥",
+   "name_en": "left vertebral artery",
+   "fma": "FMA4066",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1725M"
+   ],
+   "aliases_ko": [
+    "왼쪽 추골동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위소뇌동맥",
+   "name_en": "right superior cerebellar artery",
+   "fma": "FMA50574",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1726"
+   ],
+   "aliases_ko": [
+    "오른쪽 상소뇌동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위소뇌동맥",
+   "name_en": "left superior cerebellar artery",
+   "fma": "FMA50575",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1726M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상소뇌동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽뒤맥락얼기동맥",
+   "name_en": "right posterior medial choroidal artery",
+   "fma": "FMA50672",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1727"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측후맥락총동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽뒤맥락얼기동맥",
+   "name_en": "left posterior medial choroidal artery",
+   "fma": "FMA50673",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1727M"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측후맥락총동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위소뇌동맥 안쪽가지 위벌레가지",
+   "name_en": "superior vermian branch of medial branch of right superior cerebellar artery",
+   "fma": "FMA50696",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1728"
+   ],
+   "aliases_ko": [
+    "오른쪽 상충부지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위소뇌동맥 안쪽가지 위벌레가지",
+   "name_en": "superior vermian branch of medial branch of left superior cerebellar artery",
+   "fma": "FMA50697",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1728M"
+   ],
+   "aliases_ko": [
+    "왼쪽 상충부지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간대뇌동맥 관자뒤통수가지",
+   "name_en": "temporo-occipital branch of right middle cerebral artery",
+   "fma": "FMA50473",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1729"
+   ],
+   "aliases_ko": [
+    "오른쪽 측두후두동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간대뇌동맥 관자뒤통수가지",
+   "name_en": "temporo-occipital branch of left middle cerebral artery",
+   "fma": "FMA50474",
+   "group": "artery",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1729M"
+   ],
+   "aliases_ko": [
+    "왼쪽 측두후두동맥"
+   ]
+  },
+  {
+   "name_ko": "복강동맥",
+   "name_en": "celiac artery",
+   "fma": "FMA50737",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1846",
+    "FJ2013"
+   ],
+   "aliases_ko": [
+    "복강동맥줄기",
+    "복강동맥간"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 간동맥 엽가지",
+   "name_en": "left lobe branch of left hepatic artery",
+   "fma": "FMA71710",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1874"
+   ],
+   "aliases_ko": [
+    "왼쪽 간동맥 엽지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 간동맥 꼬리엽 가지",
+   "name_en": "caudate lobe branch of right hepatic artery",
+   "fma": "FMA70447",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1916",
+    "FJ2386"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간동맥 엽가지",
+   "name_en": "right lobe branch of right hepatic artery",
+   "fma": "FMA71708",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1924",
+    "FJ2394"
+   ],
+   "aliases_ko": [
+    "오른쪽 간동맥 엽지"
+   ]
+  },
+  {
+   "name_ko": "위창자간막동맥",
+   "name_en": "superior mesenteric artery",
+   "fma": "FMA14749",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1928",
+    "FJ2011"
+   ],
+   "aliases_ko": [
+    "상장간막동맥"
+   ]
+  },
+  {
+   "name_ko": "가슴대동맥",
+   "name_en": "descending thoracic aorta",
+   "fma": "FMA87217",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1931"
+   ],
+   "aliases_ko": [
+    "흉대동맥"
+   ]
+  },
+  {
+   "name_ko": "배대동맥",
+   "name_en": "abdominal aorta",
+   "fma": "FMA3789",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1932"
+   ],
+   "aliases_ko": [
+    "복부대동맥"
+   ]
+  },
+  {
+   "name_ko": "기관지동맥",
+   "name_en": "bronchial artery",
+   "fma": "FMA68109",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1933"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "식도동맥",
+   "name_en": "esophageal artery",
+   "fma": "FMA4149",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1934"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 맨위갈비사이동맥",
+   "name_en": "right superior intercostal artery",
+   "fma": "FMA5042",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1935"
+   ],
+   "aliases_ko": [
+    "오른쪽 최상늑간동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위배벽동맥",
+   "name_en": "right superior epigastric artery",
+   "fma": "FMA3988",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1936"
+   ],
+   "aliases_ko": [
+    "오른쪽 상복벽동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 속가슴동맥",
+   "name_en": "right internal thoracic artery",
+   "fma": "FMA3969",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1937"
+   ],
+   "aliases_ko": [
+    "오른쪽 내흉동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽가슴동맥",
+   "name_en": "right lateral thoracic artery",
+   "fma": "FMA22675",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1938"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측흉동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 첫째뒤갈비사이동맥",
+   "name_en": "right first posterior intercostal artery",
+   "fma": "FMA66242",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1939"
+   ],
+   "aliases_ko": [
+    "오른쪽 제1후늑간동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 둘째뒤갈비사이동맥",
+   "name_en": "right second posterior intercostal artery",
+   "fma": "FMA5041",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1950"
+   ],
+   "aliases_ko": [
+    "오른쪽 제2후늑간동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 갈비밑동맥",
+   "name_en": "right subcostal artery",
+   "fma": "FMA4634",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1967"
+   ],
+   "aliases_ko": [
+    "오른쪽 늑하동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 근육가로막동맥",
+   "name_en": "right musculophrenic artery",
+   "fma": "FMA10692",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1969"
+   ],
+   "aliases_ko": [
+    "오른쪽 근횡격동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 맨위갈비사이동맥",
+   "name_en": "left superior intercostal artery",
+   "fma": "FMA4088",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1970"
+   ],
+   "aliases_ko": [
+    "왼쪽 최상늑간동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위배벽동맥",
+   "name_en": "left superior epigastric artery",
+   "fma": "FMA4083",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1971"
+   ],
+   "aliases_ko": [
+    "왼쪽 상복벽동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 속가슴동맥",
+   "name_en": "left internal thoracic artery",
+   "fma": "FMA4068",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1972"
+   ],
+   "aliases_ko": [
+    "왼쪽 내흉동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 첫째뒤갈비사이동맥",
+   "name_en": "left first posterior intercostal artery",
+   "fma": "FMA66243",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1973"
+   ],
+   "aliases_ko": [
+    "왼쪽 제1후늑간동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 둘째뒤갈비사이동맥",
+   "name_en": "left second posterior intercostal artery",
+   "fma": "FMA4112",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1974"
+   ],
+   "aliases_ko": [
+    "왼쪽 제2후늑간동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽가슴동맥",
+   "name_en": "left lateral thoracic artery",
+   "fma": "FMA22676",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1976"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측흉동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 갈비밑동맥",
+   "name_en": "left subcostal artery",
+   "fma": "FMA4654",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1977"
+   ],
+   "aliases_ko": [
+    "왼쪽 늑하동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 근육가로막동맥",
+   "name_en": "left musculophrenic artery",
+   "fma": "FMA4077",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ1979"
+   ],
+   "aliases_ko": [
+    "왼쪽 근횡격동맥"
+   ]
+  },
+  {
+   "name_ko": "잘록창자가장자리동맥",
+   "name_en": "marginal colic artery",
+   "fma": "FMA14824",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2025"
+   ],
+   "aliases_ko": [
+    "결장변연동맥"
+   ]
+  },
+  {
+   "name_ko": "돌잘록창자동맥 돌창자가지",
+   "name_en": "ileal branch of inferior branch of ileocolic artery",
+   "fma": "FMA14819",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2034"
+   ],
+   "aliases_ko": [
+    "회결장동맥 회장지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 콩팥동맥",
+   "name_en": "right renal artery",
+   "fma": "FMA14752",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2038"
+   ],
+   "aliases_ko": [
+    "오른쪽 신동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞구역동맥",
+   "name_en": "right anterior segmental artery",
+   "fma": "FMA8620",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2041",
+    "FJ2044"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 콩팥동맥 위구역동맥",
+   "name_en": "superior segmental branch of right renal artery",
+   "fma": "FMA86340",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2042"
+   ],
+   "aliases_ko": [
+    "오른쪽 신동맥 상구역동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 콩팥동맥 아래구역동맥",
+   "name_en": "inferior segmental branch of right renal artery",
+   "fma": "FMA86346",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2043"
+   ],
+   "aliases_ko": [
+    "오른쪽 신동맥 하구역동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 콩팥동맥 뒤구역동맥",
+   "name_en": "posterior segmental branch of right renal artery",
+   "fma": "FMA86348",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2045"
+   ],
+   "aliases_ko": [
+    "오른쪽 신동맥 후구역동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥동맥",
+   "name_en": "left renal artery",
+   "fma": "FMA14753",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2046"
+   ],
+   "aliases_ko": [
+    "왼쪽 신동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥동맥 아래구역동맥",
+   "name_en": "inferior segmental branch of left renal artery",
+   "fma": "FMA86347",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2049"
+   ],
+   "aliases_ko": [
+    "왼쪽 신동맥 하구역동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥동맥 위구역동맥",
+   "name_en": "superior segmental branch of left renal artery",
+   "fma": "FMA86341",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2052"
+   ],
+   "aliases_ko": [
+    "왼쪽 신동맥 상구역동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥동맥 뒤구역동맥",
+   "name_en": "posterior segmental branch of left renal artery",
+   "fma": "FMA86349",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2053",
+    "FJ2054"
+   ],
+   "aliases_ko": [
+    "왼쪽 신동맥 후구역동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 발등동맥",
+   "name_en": "right dorsalis pedis artery",
+   "fma": "FMA43916",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2055"
+   ],
+   "aliases_ko": [
+    "오른쪽 족배동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽넙다리휘돌이동맥 내림가지",
+   "name_en": "descending branch of right lateral circumflex femoral artery",
+   "fma": "FMA21422",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2057"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측대퇴회선동맥 하행지"
+   ]
+  },
+  {
+   "name_ko": "가쪽발바닥동맥 가지",
+   "name_en": "branch of lateral plantar artery",
+   "fma": "FMA43940",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2058",
+    "FJ2064"
+   ],
+   "aliases_ko": [
+    "외측족저동맥 분지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽넙다리휘돌이동맥 내림가지",
+   "name_en": "descending branch of left lateral circumflex femoral artery",
+   "fma": "FMA21423",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2063"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측대퇴회선동맥 하행지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞정강동맥",
+   "name_en": "left anterior tibial artery",
+   "fma": "FMA43897",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2065"
+   ],
+   "aliases_ko": [
+    "왼쪽 전경골동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞정강되돌이동맥",
+   "name_en": "left anterior tibial recurrent artery",
+   "fma": "FMA43908",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2066"
+   ],
+   "aliases_ko": [
+    "왼쪽 전경골반회동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 활꼴동맥",
+   "name_en": "left arcuate artery",
+   "fma": "FMA69495",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2067"
+   ],
+   "aliases_ko": [
+    "왼쪽 궁상동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 깊은발바닥동맥",
+   "name_en": "left deep plantar artery",
+   "fma": "FMA69515",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2068"
+   ],
+   "aliases_ko": [
+    "왼쪽 심족저동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 내림무릎동맥",
+   "name_en": "left descending genicular artery",
+   "fma": "FMA22508",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2069"
+   ],
+   "aliases_ko": [
+    "왼쪽 하행슬동맥"
+   ]
+  },
+  {
+   "name_ko": "등쪽발가락동맥",
+   "name_en": "dorsal digital artery of foot",
+   "fma": "FMA44660",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2072",
+    "FJ2141"
+   ],
+   "aliases_ko": [
+    "배측지동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 발등동맥",
+   "name_en": "left dorsalis pedis artery",
+   "fma": "FMA43917",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2073"
+   ],
+   "aliases_ko": [
+    "왼쪽 족배동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넙다리동맥",
+   "name_en": "left femoral artery",
+   "fma": "FMA70250",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2074"
+   ],
+   "aliases_ko": [
+    "왼쪽 대퇴동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽아래무릎동맥",
+   "name_en": "left inferior lateral genicular artery",
+   "fma": "FMA43893",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2076"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측하슬동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽아래무릎동맥",
+   "name_en": "left inferior medial genicular artery",
+   "fma": "FMA43891",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2077"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측하슬동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽넙다리휘돌이동맥",
+   "name_en": "left lateral circumflex femoral artery",
+   "fma": "FMA20802",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2078"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측대퇴회선동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽발바닥동맥",
+   "name_en": "left lateral plantar artery",
+   "fma": "FMA43932",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2079"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측족저동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽위무릎동맥",
+   "name_en": "left lateral superior genicular artery",
+   "fma": "FMA22589",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2080"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측상슬동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽발목뼈동맥",
+   "name_en": "left lateral tarsal artery",
+   "fma": "FMA69491",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2081"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측족근동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽발바닥동맥",
+   "name_en": "left medial plantar artery",
+   "fma": "FMA43930",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2082"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측족저동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽위무릎동맥",
+   "name_en": "left medial superior genicular artery",
+   "fma": "FMA22587",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2083"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측상슬동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간무릎동맥",
+   "name_en": "left middle genicular artery",
+   "fma": "FMA22563",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2084"
+   ],
+   "aliases_ko": [
+    "왼쪽 중슬동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 오금동맥",
+   "name_en": "left popliteal artery",
+   "fma": "FMA77381",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2086"
+   ],
+   "aliases_ko": [
+    "왼쪽 슬와동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤정강동맥",
+   "name_en": "left posterior tibial artery",
+   "fma": "FMA43899",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2087"
+   ],
+   "aliases_ko": [
+    "왼쪽 후경골동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 안쪽발바닥동맥 얕은가지",
+   "name_en": "left superficial medial plantar artery",
+   "fma": "FMA43938",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2089"
+   ],
+   "aliases_ko": [
+    "왼쪽 내측족저동맥 천지"
+   ]
+  },
+  {
+   "name_ko": "뒤정강동맥 발꿈치가지",
+   "name_en": "set of calcaneal branches of posterior tibial artery",
+   "fma": "FMA71562",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2091",
+    "FJ2195"
+   ],
+   "aliases_ko": [
+    "후경골동맥 종골지"
+   ]
+  },
+  {
+   "name_ko": "바닥쪽발허리동맥",
+   "name_en": "plantar metatarsal artery",
+   "fma": "FMA43956",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2096",
+    "FJ2206"
+   ],
+   "aliases_ko": [
+    "족저중족동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞정강동맥",
+   "name_en": "right anterior tibial artery",
+   "fma": "FMA43896",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2130"
+   ],
+   "aliases_ko": [
+    "오른쪽 전경골동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞정강되돌이동맥",
+   "name_en": "right anterior tibial recurrent artery",
+   "fma": "FMA43907",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2131"
+   ],
+   "aliases_ko": [
+    "오른쪽 전경골반회동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 활꼴동맥",
+   "name_en": "right arcuate artery",
+   "fma": "FMA69494",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2133"
+   ],
+   "aliases_ko": [
+    "오른쪽 궁상동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 깊은발바닥동맥",
+   "name_en": "right deep plantar artery",
+   "fma": "FMA69514",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2136"
+   ],
+   "aliases_ko": [
+    "오른쪽 심족저동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 내림무릎동맥",
+   "name_en": "right descending genicular artery",
+   "fma": "FMA22507",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2137"
+   ],
+   "aliases_ko": [
+    "오른쪽 하행슬동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넙다리동맥",
+   "name_en": "right femoral artery",
+   "fma": "FMA70249",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2143"
+   ],
+   "aliases_ko": [
+    "오른쪽 대퇴동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽아래무릎동맥",
+   "name_en": "right inferior lateral genicular artery",
+   "fma": "FMA43892",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2150"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측하슬동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽아래무릎동맥",
+   "name_en": "right inferior medial genicular artery",
+   "fma": "FMA43890",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2152"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측하슬동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽넙다리휘돌이동맥",
+   "name_en": "right lateral circumflex femoral artery",
+   "fma": "FMA20801",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2158"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측대퇴회선동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽발바닥동맥",
+   "name_en": "right lateral plantar artery",
+   "fma": "FMA43931",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2159"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측족저동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽위무릎동맥",
+   "name_en": "right lateral superior genicular artery",
+   "fma": "FMA22588",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2162"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측상슬동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽발목뼈동맥",
+   "name_en": "right lateral tarsal artery",
+   "fma": "FMA69490",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2163"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측족근동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽발바닥동맥",
+   "name_en": "right medial plantar artery",
+   "fma": "FMA43929",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2164"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측족저동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽위무릎동맥",
+   "name_en": "right medial superior genicular artery",
+   "fma": "FMA22586",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2166"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측상슬동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간무릎동맥",
+   "name_en": "right middle genicular artery",
+   "fma": "FMA22562",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2167"
+   ],
+   "aliases_ko": [
+    "오른쪽 중슬동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 오금동맥",
+   "name_en": "right popliteal artery",
+   "fma": "FMA77380",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2170"
+   ],
+   "aliases_ko": [
+    "오른쪽 슬와동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤정강동맥",
+   "name_en": "right posterior tibial artery",
+   "fma": "FMA43898",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2172"
+   ],
+   "aliases_ko": [
+    "오른쪽 후경골동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 안쪽발바닥동맥 얕은가지",
+   "name_en": "right superficial medial plantar artery",
+   "fma": "FMA43937",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ2179"
+   ],
+   "aliases_ko": [
+    "오른쪽 내측족저동맥 천지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래갑상동맥",
+   "name_en": "right inferior thyroid artery",
+   "fma": "FMA10697",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2209"
+   ],
+   "aliases_ko": [
+    "오른쪽 하갑상선동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래갑상동맥",
+   "name_en": "left inferior thyroid artery",
+   "fma": "FMA10680",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2210"
+   ],
+   "aliases_ko": [
+    "왼쪽 하갑상선동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가슴봉우리동맥 봉우리가지",
+   "name_en": "acromial branch of left thoraco-acromial artery",
+   "fma": "FMA23069",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2211"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉견봉동맥 견봉지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞위팔휘돌이동맥",
+   "name_en": "left anterior circumflex humeral artery",
+   "fma": "FMA22683",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2212"
+   ],
+   "aliases_ko": [
+    "왼쪽 전상완회선동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞뼈사이동맥",
+   "name_en": "left anterior interosseous artery",
+   "fma": "FMA22813",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2214"
+   ],
+   "aliases_ko": [
+    "왼쪽 전골간동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래자쪽곁동맥",
+   "name_en": "left inferior ulnar collateral artery",
+   "fma": "FMA22713",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2215"
+   ],
+   "aliases_ko": [
+    "왼쪽 하척측측부동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 겨드랑동맥",
+   "name_en": "left axillary artery",
+   "fma": "FMA22656",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2216"
+   ],
+   "aliases_ko": [
+    "왼쪽 액와동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위팔동맥",
+   "name_en": "left brachial artery",
+   "fma": "FMA22692",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2219"
+   ],
+   "aliases_ko": [
+    "왼쪽 상완동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨휘돌이동맥",
+   "name_en": "left circumflex scapular artery",
+   "fma": "FMA23181",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2221"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑회선동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 온뼈사이동맥",
+   "name_en": "left common interosseous artery",
+   "fma": "FMA22808",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2223"
+   ],
+   "aliases_ko": [
+    "왼쪽 총골간동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 깊은위팔동맥",
+   "name_en": "left deep brachial artery",
+   "fma": "FMA22697",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2225"
+   ],
+   "aliases_ko": [
+    "왼쪽 심상완동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 깊은목동맥",
+   "name_en": "left deep cervical artery",
+   "fma": "FMA4134",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2226"
+   ],
+   "aliases_ko": [
+    "왼쪽 심경동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가슴봉우리동맥 어깨세모근가지",
+   "name_en": "deltoid branch of left thoraco-acromial artery",
+   "fma": "FMA23073",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2230"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉견봉동맥 삼각근지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 노동맥 손등쪽손목가지",
+   "name_en": "dorsal carpal branch of left radial artery",
+   "fma": "FMA22773",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2231"
+   ],
+   "aliases_ko": [
+    "왼쪽 요골동맥 배측수근지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 등쪽어깨동맥",
+   "name_en": "left dorsal scapular artery",
+   "fma": "FMA10552",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2232"
+   ],
+   "aliases_ko": [
+    "왼쪽 배측견갑동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 자동맥 손등쪽손목가지",
+   "name_en": "left dorsal carpal branch of ulnar artery",
+   "fma": "FMA22822",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2236"
+   ],
+   "aliases_ko": [
+    "왼쪽 척골동맥 배측수근지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 바닥쪽손허리동맥",
+   "name_en": "left palmar metacarpal artery",
+   "fma": "FMA22865",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2237"
+   ],
+   "aliases_ko": [
+    "왼쪽 장측중수동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤위팔휘돌이동맥",
+   "name_en": "left posterior circumflex humeral artery",
+   "fma": "FMA22687",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2239",
+    "FJ2240"
+   ],
+   "aliases_ko": [
+    "왼쪽 후상완회선동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤자쪽되돌이동맥",
+   "name_en": "left posterior ulnar recurrent artery",
+   "fma": "FMA22805",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2241"
+   ],
+   "aliases_ko": [
+    "왼쪽 후척측반회동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 노동맥",
+   "name_en": "left radial artery",
+   "fma": "FMA22734",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2242"
+   ],
+   "aliases_ko": [
+    "왼쪽 요골동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 노쪽되돌이동맥",
+   "name_en": "left radial recurrent artery",
+   "fma": "FMA22766",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2243"
+   ],
+   "aliases_ko": [
+    "왼쪽 요측반회동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 되돌이뼈사이동맥",
+   "name_en": "left recurrent interosseous artery",
+   "fma": "FMA268669",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2245"
+   ],
+   "aliases_ko": [
+    "왼쪽 반회골간동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨밑동맥",
+   "name_en": "left subscapular artery",
+   "fma": "FMA22679",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2246"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑하동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 얕은손바닥동맥활",
+   "name_en": "left superficial palmar arterial arch",
+   "fma": "FMA22837",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2248"
+   ],
+   "aliases_ko": [
+    "왼쪽 천장동맥궁"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨위동맥",
+   "name_en": "left suprascapular artery",
+   "fma": "FMA10681",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2251"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑상동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가슴봉우리동맥 줄기",
+   "name_en": "trunk of left thoraco-acromial artery",
+   "fma": "FMA66564",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2252"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉견봉동맥 간부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가슴등동맥",
+   "name_en": "left thoracodorsal artery",
+   "fma": "FMA66322",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2253"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉배동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 얕은목동맥",
+   "name_en": "left superficial cervical artery",
+   "fma": "FMA10683",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2256"
+   ],
+   "aliases_ko": [
+    "왼쪽 천경동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 목가로동맥",
+   "name_en": "left transverse cervical artery",
+   "fma": "FMA10682",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2257"
+   ],
+   "aliases_ko": [
+    "왼쪽 경횡동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 자동맥",
+   "name_en": "left ulnar artery",
+   "fma": "FMA22798",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2258"
+   ],
+   "aliases_ko": [
+    "왼쪽 척골동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞자쪽되돌이동맥",
+   "name_en": "left anterior ulnar recurrent artery",
+   "fma": "FMA22802",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2259"
+   ],
+   "aliases_ko": [
+    "왼쪽 전척측반회동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 깊은위팔동맥 노쪽곁동맥",
+   "name_en": "radial collateral branch of left deep brachial artery",
+   "fma": "FMA23127",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2261"
+   ],
+   "aliases_ko": [
+    "왼쪽 요측측부동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 깊은위팔동맥 노쪽곁동맥",
+   "name_en": "radial collateral branch of right deep brachial artery",
+   "fma": "FMA23126",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2262"
+   ],
+   "aliases_ko": [
+    "오른쪽 요측측부동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가슴봉우리동맥 봉우리가지",
+   "name_en": "acromial branch of right thoraco-acromial artery",
+   "fma": "FMA23068",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2263"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉견봉동맥 견봉지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞위팔휘돌이동맥",
+   "name_en": "right anterior circumflex humeral artery",
+   "fma": "FMA22682",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2264"
+   ],
+   "aliases_ko": [
+    "오른쪽 전상완회선동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞뼈사이동맥",
+   "name_en": "right anterior interosseous artery",
+   "fma": "FMA22812",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2266"
+   ],
+   "aliases_ko": [
+    "오른쪽 전골간동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래자쪽곁동맥",
+   "name_en": "right inferior ulnar collateral artery",
+   "fma": "FMA22712",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2267"
+   ],
+   "aliases_ko": [
+    "오른쪽 하척측측부동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 겨드랑동맥",
+   "name_en": "right axillary artery",
+   "fma": "FMA22655",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2268"
+   ],
+   "aliases_ko": [
+    "오른쪽 액와동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위팔동맥",
+   "name_en": "right brachial artery",
+   "fma": "FMA22691",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2271"
+   ],
+   "aliases_ko": [
+    "오른쪽 상완동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨휘돌이동맥",
+   "name_en": "right circumflex scapular artery",
+   "fma": "FMA23180",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2273"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑회선동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 온뼈사이동맥",
+   "name_en": "right common interosseous artery",
+   "fma": "FMA22807",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2275"
+   ],
+   "aliases_ko": [
+    "오른쪽 총골간동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 깊은위팔동맥",
+   "name_en": "right deep brachial artery",
+   "fma": "FMA22696",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2277"
+   ],
+   "aliases_ko": [
+    "오른쪽 심상완동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 깊은목동맥",
+   "name_en": "right deep cervical artery",
+   "fma": "FMA10660",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2278"
+   ],
+   "aliases_ko": [
+    "오른쪽 심경동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가슴봉우리동맥 어깨세모근가지",
+   "name_en": "deltoid branch of right thoraco-acromial artery",
+   "fma": "FMA23072",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2282"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉견봉동맥 삼각근지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 노동맥 손등쪽손목가지",
+   "name_en": "dorsal carpal branch of right radial artery",
+   "fma": "FMA22772",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2283"
+   ],
+   "aliases_ko": [
+    "오른쪽 요골동맥 배측수근지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 등쪽어깨동맥",
+   "name_en": "right dorsal scapular artery",
+   "fma": "FMA4057",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2284"
+   ],
+   "aliases_ko": [
+    "오른쪽 배측견갑동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 자동맥 손등쪽손목가지",
+   "name_en": "right dorsal carpal branch of ulnar artery",
+   "fma": "FMA22821",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2288"
+   ],
+   "aliases_ko": [
+    "오른쪽 척골동맥 배측수근지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 바닥쪽손허리동맥",
+   "name_en": "right palmar metacarpal artery",
+   "fma": "FMA22864",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2289"
+   ],
+   "aliases_ko": [
+    "오른쪽 장측중수동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤위팔휘돌이동맥",
+   "name_en": "right posterior circumflex humeral artery",
+   "fma": "FMA22685",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2291",
+    "FJ2292"
+   ],
+   "aliases_ko": [
+    "오른쪽 후상완회선동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤자쪽되돌이동맥",
+   "name_en": "right posterior ulnar recurrent artery",
+   "fma": "FMA22804",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2293"
+   ],
+   "aliases_ko": [
+    "오른쪽 후척측반회동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 노동맥",
+   "name_en": "right radial artery",
+   "fma": "FMA22733",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2294"
+   ],
+   "aliases_ko": [
+    "오른쪽 요골동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 노쪽되돌이동맥",
+   "name_en": "right radial recurrent artery",
+   "fma": "FMA22764",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2295"
+   ],
+   "aliases_ko": [
+    "오른쪽 요측반회동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 되돌이뼈사이동맥",
+   "name_en": "right recurrent interosseous artery",
+   "fma": "FMA268667",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2297"
+   ],
+   "aliases_ko": [
+    "오른쪽 반회골간동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨밑동맥",
+   "name_en": "right subscapular artery",
+   "fma": "FMA22678",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2298"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑하동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 얕은손바닥동맥활",
+   "name_en": "right superficial palmar arterial arch",
+   "fma": "FMA22835",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2300"
+   ],
+   "aliases_ko": [
+    "오른쪽 천장동맥궁"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨위동맥",
+   "name_en": "right suprascapular artery",
+   "fma": "FMA10698",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2303"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑상동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가슴봉우리동맥 줄기",
+   "name_en": "trunk of right thoraco-acromial artery",
+   "fma": "FMA66563",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2304"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉견봉동맥 간부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가슴등동맥",
+   "name_en": "right thoracodorsal artery",
+   "fma": "FMA66321",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2305"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉배동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 얕은목동맥",
+   "name_en": "right superficial cervical artery",
+   "fma": "FMA10700",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2308"
+   ],
+   "aliases_ko": [
+    "오른쪽 천경동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 목가로동맥",
+   "name_en": "right transverse cervical artery",
+   "fma": "FMA10699",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2309"
+   ],
+   "aliases_ko": [
+    "오른쪽 경횡동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 자동맥",
+   "name_en": "right ulnar artery",
+   "fma": "FMA22797",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2310"
+   ],
+   "aliases_ko": [
+    "오른쪽 척골동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞자쪽되돌이동맥",
+   "name_en": "right anterior ulnar recurrent artery",
+   "fma": "FMA22801",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2311"
+   ],
+   "aliases_ko": [
+    "오른쪽 전척측반회동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 첫째온바닥쪽손가락동맥",
+   "name_en": "left first common palmar digital artery",
+   "fma": "FMA85118",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2315"
+   ],
+   "aliases_ko": [
+    "왼쪽 제1총장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 둘째온바닥쪽손가락동맥",
+   "name_en": "left second common palmar digital artery",
+   "fma": "FMA85120",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2316"
+   ],
+   "aliases_ko": [
+    "왼쪽 제2총장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 셋째온바닥쪽손가락동맥",
+   "name_en": "left third common palmar digital artery",
+   "fma": "FMA85122",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2317"
+   ],
+   "aliases_ko": [
+    "왼쪽 제3총장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가슴봉우리동맥 가슴근가지",
+   "name_en": "pectoral branch of left thoraco-acromial artery",
+   "fma": "FMA23064",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2330"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉견봉동맥 흉근지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 깊은위팔동맥 중간곁동맥",
+   "name_en": "middle collateral branch of left deep brachial artery",
+   "fma": "FMA23125",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2331"
+   ],
+   "aliases_ko": [
+    "왼쪽 중측부동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 집게손가락 안쪽고유바닥쪽손가락동맥",
+   "name_en": "medial proper palmar digital artery of left index finger",
+   "fma": "FMA23051",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2333"
+   ],
+   "aliases_ko": [
+    "왼쪽 시지 내측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가운데손가락 가쪽고유바닥쪽손가락동맥",
+   "name_en": "lateral proper palmar digital artery of left middle finger",
+   "fma": "FMA22860",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2334"
+   ],
+   "aliases_ko": [
+    "왼쪽 중지 외측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 반지손가락 가쪽고유바닥쪽손가락동맥",
+   "name_en": "lateral proper palmar digital artery of left ring finger",
+   "fma": "FMA85116",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2335"
+   ],
+   "aliases_ko": [
+    "왼쪽 환지 외측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 새끼손가락 가쪽고유바닥쪽손가락동맥",
+   "name_en": "lateral proper palmar digital artery of left little finger",
+   "fma": "FMA23055",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2336"
+   ],
+   "aliases_ko": [
+    "왼쪽 소지 외측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넷째온바닥쪽손가락동맥",
+   "name_en": "left fourth common palmar digital artery",
+   "fma": "FMA85124",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2337"
+   ],
+   "aliases_ko": [
+    "왼쪽 제4총장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 첫째온바닥쪽손가락동맥",
+   "name_en": "right first common palmar digital artery",
+   "fma": "FMA22856",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2343"
+   ],
+   "aliases_ko": [
+    "오른쪽 제1총장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 둘째온바닥쪽손가락동맥",
+   "name_en": "right second common palmar digital artery",
+   "fma": "FMA85119",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2344"
+   ],
+   "aliases_ko": [
+    "오른쪽 제2총장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 셋째온바닥쪽손가락동맥",
+   "name_en": "right third common palmar digital artery",
+   "fma": "FMA85121",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2345"
+   ],
+   "aliases_ko": [
+    "오른쪽 제3총장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가슴봉우리동맥 가슴근가지",
+   "name_en": "pectoral branch of right thoraco-acromial artery",
+   "fma": "FMA23063",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2361"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉견봉동맥 흉근지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 깊은위팔동맥 중간곁동맥",
+   "name_en": "middle collateral branch of right deep brachial artery",
+   "fma": "FMA23124",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2362"
+   ],
+   "aliases_ko": [
+    "오른쪽 중측부동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 집게손가락 안쪽고유바닥쪽손가락동맥",
+   "name_en": "medial proper palmar digital artery of right index finger",
+   "fma": "FMA23050",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2364"
+   ],
+   "aliases_ko": [
+    "오른쪽 시지 내측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가운데손가락 가쪽고유바닥쪽손가락동맥",
+   "name_en": "lateral proper palmar digital artery of right middle finger",
+   "fma": "FMA22858",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2365"
+   ],
+   "aliases_ko": [
+    "오른쪽 중지 외측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 반지손가락 가쪽고유바닥쪽손가락동맥",
+   "name_en": "lateral proper palmar digital artery of right ring finger",
+   "fma": "FMA85115",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2366"
+   ],
+   "aliases_ko": [
+    "오른쪽 환지 외측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "가운데손가락 안쪽고유바닥쪽손가락동맥",
+   "name_en": "medial proper palmar digital artery of middle finger",
+   "fma": "FMA85111",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2367"
+   ],
+   "aliases_ko": [
+    "중지 내측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 새끼손가락 가쪽고유바닥쪽손가락동맥",
+   "name_en": "lateral proper palmar digital artery of right little finger",
+   "fma": "FMA23054",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2368"
+   ],
+   "aliases_ko": [
+    "오른쪽 소지 외측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "반지손가락 안쪽고유바닥쪽손가락동맥",
+   "name_en": "medial proper palmar digital artery of ring finger",
+   "fma": "FMA23046",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2369"
+   ],
+   "aliases_ko": [
+    "환지 내측고유장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넷째온바닥쪽손가락동맥",
+   "name_en": "right fourth common palmar digital artery",
+   "fma": "FMA85123",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2370"
+   ],
+   "aliases_ko": [
+    "오른쪽 제4총장측지동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위자쪽곁동맥",
+   "name_en": "right superior ulnar collateral artery",
+   "fma": "FMA22707",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2373"
+   ],
+   "aliases_ko": [
+    "오른쪽 상척측측부동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위자쪽곁동맥",
+   "name_en": "left superior ulnar collateral artery",
+   "fma": "FMA22708",
+   "group": "artery",
+   "region": "upper_limb",
+   "nodes": [
+    "FJ2374"
+   ],
+   "aliases_ko": [
+    "왼쪽 상척측측부동맥"
+   ]
+  },
+  {
+   "name_ko": "지라동맥",
+   "name_en": "splenic artery",
+   "fma": "FMA14773",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2562",
+    "FJ3420",
+    "FJ3544",
+    "FJ3640"
+   ],
+   "aliases_ko": [
+    "비동맥"
+   ]
+  },
+  {
+   "name_ko": "관상동맥 가지 줄기",
+   "name_en": "trunk of branch of coronary artery",
+   "fma": "FMA4677",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2631"
+   ],
+   "aliases_ko": [
+    "관상동맥 분지 간부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞심실사이가지 첫째앞가지",
+   "name_en": "first right anterior branch of anterior interventricular branch of left coronary artery",
+   "fma": "FMA3872",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2632",
+    "FJ2645"
+   ],
+   "aliases_ko": [
+    "왼쪽 전심실간지 제1전지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞심실사이가지 대각가지",
+   "name_en": "diagonal branch of anterior descending branch of left coronary artery",
+   "fma": "FMA3860",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2633",
+    "FJ2634",
+    "FJ2635",
+    "FJ2636",
+    "FJ2637",
+    "FJ2638",
+    "FJ2639",
+    "FJ2640",
+    "FJ2642",
+    "FJ2648"
+   ],
+   "aliases_ko": [
+    "왼쪽 대각지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞심실사이가지 셋째앞가지",
+   "name_en": "third right anterior branch of anterior interventricular branch of left coronary artery",
+   "fma": "FMA3876",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2641",
+    "FJ2647"
+   ],
+   "aliases_ko": [
+    "왼쪽 전심실간지 제3전지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞심실사이가지 동맥원뿔가지",
+   "name_en": "conus branch of anterior interventricular branch of left coronary artery",
+   "fma": "FMA3868",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2643",
+    "FJ2644"
+   ],
+   "aliases_ko": [
+    "왼쪽 동맥원추지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞심실사이가지 둘째앞가지",
+   "name_en": "second right anterior branch of anterior interventricular branch of left coronary artery",
+   "fma": "FMA3874",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2646"
+   ],
+   "aliases_ko": [
+    "왼쪽 전심실간지 제2전지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 관상동맥 휘돌이가지",
+   "name_en": "circumflex branch of left coronary artery",
+   "fma": "FMA3895",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2649",
+    "FJ2650",
+    "FJ2651",
+    "FJ2652",
+    "FJ2653",
+    "FJ2654"
+   ],
+   "aliases_ko": [
+    "왼쪽 회선지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 관상동맥 모서리가지",
+   "name_en": "marginal branch of right coronary artery",
+   "fma": "FMA3818",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2667",
+    "FJ2668",
+    "FJ2672",
+    "FJ2674",
+    "FJ2675"
+   ],
+   "aliases_ko": [
+    "오른쪽 변연지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 원뿔동맥",
+   "name_en": "right conus artery",
+   "fma": "FMA3807",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2670",
+    "FJ2676"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 관상동맥 첫째앞심실가지",
+   "name_en": "first anterior ventricular branch of right coronary artery",
+   "fma": "FMA3815",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2671",
+    "FJ2673",
+    "FJ2677"
+   ],
+   "aliases_ko": [
+    "오른쪽 제1전심실지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 관상동맥 뒤심실사이가지",
+   "name_en": "posterior interventricular branch of right coronary artery",
+   "fma": "FMA3840",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2692",
+    "FJ2693",
+    "FJ2694",
+    "FJ2695",
+    "FJ2696",
+    "FJ2697",
+    "FJ2698",
+    "FJ2699",
+    "FJ2700"
+   ],
+   "aliases_ko": [
+    "오른쪽 후심실간지",
+    "오른쪽 후하행지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 관상동맥 뒤심실가지",
+   "name_en": "posterior ventricular branch of right coronary artery",
+   "fma": "FMA3835",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2714",
+    "FJ2715",
+    "FJ2716",
+    "FJ2717",
+    "FJ2718",
+    "FJ2719",
+    "FJ2720",
+    "FJ2721",
+    "FJ2722"
+   ],
+   "aliases_ko": [
+    "오른쪽 후심실지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 관상동맥 줄기",
+   "name_en": "trunk of right coronary artery",
+   "fma": "FMA3802",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2723"
+   ],
+   "aliases_ko": [
+    "오른쪽 관상동맥 간부"
+   ]
+  },
+  {
+   "name_ko": "앞심실사이가지 사이막가지",
+   "name_en": "septal branch of anterior interventricular artery",
+   "fma": "FMA3892",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2732",
+    "FJ2733",
+    "FJ2734"
+   ],
+   "aliases_ko": [
+    "중격지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤심실사이가지 첫째사이막가지",
+   "name_en": "first septal branch of right posterior interventricular artery",
+   "fma": "FMA3847",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2735"
+   ],
+   "aliases_ko": [
+    "오른쪽 후심실간지 제1중격지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤심실사이가지 둘째사이막가지",
+   "name_en": "second septal branch of right posterior interventricular artery",
+   "fma": "FMA3848",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2736"
+   ],
+   "aliases_ko": [
+    "오른쪽 후심실간지 제2중격지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 관상동맥 줄기",
+   "name_en": "trunk of left coronary artery",
+   "fma": "FMA3855",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2737"
+   ],
+   "aliases_ko": [
+    "왼쪽 관상동맥 간부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤바닥구역동맥",
+   "name_en": "left posterior basal segmental artery",
+   "fma": "FMA8647",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2881",
+    "FJ2892",
+    "FJ2903",
+    "FJ2914",
+    "FJ2919",
+    "FJ2920"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가쪽바닥구역동맥",
+   "name_en": "left lateral basal segmental artery",
+   "fma": "FMA8646",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2882",
+    "FJ2921",
+    "FJ2922",
+    "FJ2923"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 앞바닥구역동맥",
+   "name_en": "left anterior basal segmental artery",
+   "fma": "FMA8645",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2883",
+    "FJ2886",
+    "FJ2887"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 안쪽바닥구역동맥",
+   "name_en": "left medial basal segmental artery",
+   "fma": "FMA8644",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2884",
+    "FJ2885"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위구역동맥",
+   "name_en": "left superior segmental artery",
+   "fma": "FMA8642",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2888",
+    "FJ2889",
+    "FJ2890",
+    "FJ2891",
+    "FJ2893",
+    "FJ2894",
+    "FJ2895"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "아래혀구역동맥",
+   "name_en": "inferior lingular artery",
+   "fma": "FMA8640",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2896",
+    "FJ2897"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "위혀구역동맥",
+   "name_en": "superior lingular artery",
+   "fma": "FMA8639",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2898",
+    "FJ2899",
+    "FJ2900",
+    "FJ2901"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 앞구역동맥",
+   "name_en": "left anterior segmental artery",
+   "fma": "FMA13279",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2902",
+    "FJ2904",
+    "FJ2905",
+    "FJ2906",
+    "FJ2907",
+    "FJ2908",
+    "FJ2909",
+    "FJ2910"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "뒤구역동맥",
+   "name_en": "posterior segmental artery",
+   "fma": "FMA13280",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2911",
+    "FJ2912",
+    "FJ2913"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 꼭대기구역동맥",
+   "name_en": "left apical segmental artery",
+   "fma": "FMA8634",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2915",
+    "FJ2916",
+    "FJ2917",
+    "FJ2918"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 허파동맥",
+   "name_en": "left pulmonary artery",
+   "fma": "FMA50873",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2924"
+   ],
+   "aliases_ko": [
+    "왼쪽 폐동맥"
+   ]
+  },
+  {
+   "name_ko": "꼭대기구역동맥 꼭대기쪽 부분",
+   "name_en": "apical part of apical segmental artery",
+   "fma": "FMA68661",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2967",
+    "FJ3015",
+    "FJ3016",
+    "FJ3017"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "뒤구역동맥 꼭대기쪽 부분",
+   "name_en": "apical part of posterior segmental artery",
+   "fma": "FMA68669",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2968",
+    "FJ2969",
+    "FJ3018"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "뒤구역동맥 뒤쪽 부분",
+   "name_en": "posterior part of posterior segmental artery",
+   "fma": "FMA68672",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2970",
+    "FJ2971",
+    "FJ2972"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "엽동맥",
+   "name_en": "lobar artery",
+   "fma": "FMA68192",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2973"
+   ],
+   "aliases_ko": [
+    "폐엽동맥"
+   ]
+  },
+  {
+   "name_ko": "앞구역동맥 뒤부분",
+   "name_en": "posterior part of anterior segmental artery",
+   "fma": "FMA68676",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2974",
+    "FJ2980",
+    "FJ2981"
+   ],
+   "aliases_ko": [
+    "전구역동맥 후부"
+   ]
+  },
+  {
+   "name_ko": "앞구역동맥 앞가지",
+   "name_en": "anterior branch of anterior segmental artery",
+   "fma": "FMA68682",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2975",
+    "FJ2976",
+    "FJ2977",
+    "FJ2979"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "꼭대기구역동맥 앞쪽 부분",
+   "name_en": "anterior part of apical segmental artery",
+   "fma": "FMA68664",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2978",
+    "FJ2989",
+    "FJ3000",
+    "FJ3011"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가쪽구역동맥 앞가지",
+   "name_en": "anterior branch of lateral segmental artery",
+   "fma": "FMA68691",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2982",
+    "FJ2985"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가쪽구역동맥 뒤가지",
+   "name_en": "posterior branch of lateral segmental artery",
+   "fma": "FMA68690",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2983",
+    "FJ2984"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "안쪽구역동맥 위가지",
+   "name_en": "superior branch of medial segmental artery",
+   "fma": "FMA68693",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2986",
+    "FJ2990"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "안쪽구역동맥 아래가지",
+   "name_en": "inferior branch of medial segmental artery",
+   "fma": "FMA68694",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2987",
+    "FJ2988"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "위구역동맥 가쪽가지",
+   "name_en": "lateral branch of superior segmental artery",
+   "fma": "FMA68711",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2991",
+    "FJ2992",
+    "FJ2993"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "위구역동맥 안쪽가지",
+   "name_en": "medial branch of superior segmental artery",
+   "fma": "FMA68704",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2994",
+    "FJ2995",
+    "FJ2996"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "위구역동맥 위가지",
+   "name_en": "superior branch of superior segmental artery",
+   "fma": "FMA68708",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ2997",
+    "FJ2998",
+    "FJ2999"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "앞바닥구역동맥 가쪽가지",
+   "name_en": "lateral branch of anterior basal segmental artery",
+   "fma": "FMA68721",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3001"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "앞바닥구역동맥 바닥가지",
+   "name_en": "basal branch of anterior basal segmental artery",
+   "fma": "FMA68722",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3002",
+    "FJ3003"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가쪽바닥구역동맥 아구역부분",
+   "name_en": "subsegmental part of lateral basal segmental artery",
+   "fma": "FMA68727",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3004",
+    "FJ3005",
+    "FJ3006",
+    "FJ3007"
+   ],
+   "aliases_ko": [
+    "외측폐저구역동맥 아구역부"
+   ]
+  },
+  {
+   "name_ko": "뒤바닥구역동맥 안쪽바닥가지",
+   "name_en": "mediobasal branch of posterior basal segmental artery",
+   "fma": "FMA68740",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3008",
+    "FJ3012"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "뒤바닥구역동맥 덧가지",
+   "name_en": "accessory subsuperior branch of posterior basal segmental artery",
+   "fma": "FMA68734",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3009",
+    "FJ3010"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "뒤바닥구역동맥 가쪽바닥가지",
+   "name_en": "laterobasal branch of posterior basal segmental artery",
+   "fma": "FMA68737",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3013",
+    "FJ3014"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 허파동맥",
+   "name_en": "right pulmonary artery",
+   "fma": "FMA50872",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3019"
+   ],
+   "aliases_ko": [
+    "오른쪽 폐동맥"
+   ]
+  },
+  {
+   "name_ko": "간동맥 5구역 가지",
+   "name_en": "anterior inferior segmental hepatic artery",
+   "fma": "FMA70443",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3075"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간동맥 8구역 가지",
+   "name_en": "anterior superior segmental hepatic artery",
+   "fma": "FMA70442",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3076"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 간동맥 꼬리엽 가지",
+   "name_en": "caudate lobe branch of left hepatic artery",
+   "fma": "FMA70455",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3077"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "온간동맥",
+   "name_en": "common hepatic artery",
+   "fma": "FMA14771",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3078"
+   ],
+   "aliases_ko": [
+    "총간동맥"
+   ]
+  },
+  {
+   "name_ko": "고유간동맥",
+   "name_en": "hepatic artery proper",
+   "fma": "FMA14772",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3081"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간동맥 2구역 가지",
+   "name_en": "lateral superior segmental hepatic artery",
+   "fma": "FMA70452",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3091",
+    "FJ3093"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간동맥 3구역 가지",
+   "name_en": "lateral inferior segmental hepatic artery",
+   "fma": "FMA70453",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3092"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 간동맥 줄기",
+   "name_en": "trunk of left hepatic artery",
+   "fma": "FMA70457",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3095"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간동맥 4b구역 가지",
+   "name_en": "medial inferior segmental hepatic artery",
+   "fma": "FMA70450",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3106"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간동맥 4a구역 가지",
+   "name_en": "medial superior segmental hepatic artery",
+   "fma": "FMA70449",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3107"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간동맥 6구역 가지",
+   "name_en": "posterior inferior segmental hepatic artery",
+   "fma": "FMA70446",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3114"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "간동맥 7구역 가지",
+   "name_en": "posterior superior segmental hepatic artery",
+   "fma": "FMA70445",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3115",
+    "FJ3116"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 간동맥 줄기",
+   "name_en": "trunk of right hepatic artery",
+   "fma": "FMA70456",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3117"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 잘록창자동맥 오름가지",
+   "name_en": "ascending branch of left colic artery",
+   "fma": "FMA14828",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3399"
+   ],
+   "aliases_ko": [
+    "왼쪽 결장동맥 상행지"
+   ]
+  },
+  {
+   "name_ko": "앞아래이자샘창자동맥",
+   "name_en": "anterior inferior pancreaticoduodenal artery",
+   "fma": "FMA70479",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3401"
+   ],
+   "aliases_ko": [
+    "전하췌십이지장동맥"
+   ]
+  },
+  {
+   "name_ko": "앞막창자동맥",
+   "name_en": "anterior cecal artery",
+   "fma": "FMA14816",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3406"
+   ],
+   "aliases_ko": [
+    "전맹장동맥"
+   ]
+  },
+  {
+   "name_ko": "앞위이자샘창자동맥",
+   "name_en": "anterior superior pancreaticoduodenal artery",
+   "fma": "FMA14782",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3409"
+   ],
+   "aliases_ko": [
+    "전상췌십이지장동맥"
+   ]
+  },
+  {
+   "name_ko": "막창자꼬리동맥",
+   "name_en": "appendicular artery",
+   "fma": "FMA14818",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3410"
+   ],
+   "aliases_ko": [
+    "충수동맥"
+   ]
+  },
+  {
+   "name_ko": "대동맥활",
+   "name_en": "arch of aorta",
+   "fma": "FMA3768",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3411"
+   ],
+   "aliases_ko": [
+    "대동맥궁"
+   ]
+  },
+  {
+   "name_ko": "오름대동맥",
+   "name_en": "ascending aorta",
+   "fma": "FMA3736",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3413"
+   ],
+   "aliases_ko": [
+    "상행대동맥"
+   ]
+  },
+  {
+   "name_ko": "돌잘록창자동맥 아래가지 오름가지",
+   "name_en": "ascending branch of inferior branch of ileocolic artery",
+   "fma": "FMA14820",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3414"
+   ],
+   "aliases_ko": [
+    "회결장동맥 하지 상행지"
+   ]
+  },
+  {
+   "name_ko": "팔머리동맥",
+   "name_en": "brachiocephalic artery",
+   "fma": "FMA3932",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3417"
+   ],
+   "aliases_ko": [
+    "팔머리동맥몸통",
+    "완두동맥"
+   ]
+  },
+  {
+   "name_ko": "변이 기관지동맥",
+   "name_en": "variant bronchial artery",
+   "fma": "FMA10704",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3418"
+   ],
+   "aliases_ko": [
+    "변이기관지동맥"
+   ]
+  },
+  {
+   "name_ko": "이자꼬리동맥",
+   "name_en": "caudal pancreatic artery",
+   "fma": "FMA14793",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3419"
+   ],
+   "aliases_ko": [
+    "췌미동맥"
+   ]
+  },
+  {
+   "name_ko": "내림대동맥",
+   "name_en": "descending aorta",
+   "fma": "FMA3784",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3427"
+   ],
+   "aliases_ko": [
+    "하행대동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 잘록창자동맥 내림가지",
+   "name_en": "descending branch of left colic artery",
+   "fma": "FMA14829",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3428"
+   ],
+   "aliases_ko": [
+    "왼쪽 결장동맥 하행지"
+   ]
+  },
+  {
+   "name_ko": "등쪽이자동맥",
+   "name_en": "dorsal pancreatic artery",
+   "fma": "FMA14787",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3430"
+   ],
+   "aliases_ko": [
+    "배측췌동맥"
+   ]
+  },
+  {
+   "name_ko": "가슴대동맥 식도가지",
+   "name_en": "set of oesophageal branches of thoracic aorta",
+   "fma": "FMA71537",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3431"
+   ],
+   "aliases_ko": [
+    "흉대동맥 식도지"
+   ]
+  },
+  {
+   "name_ko": "위샘창자동맥 줄기",
+   "name_en": "trunk of gastroduodenal artery",
+   "fma": "FMA76574",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3432"
+   ],
+   "aliases_ko": [
+    "위십이지장동맥 간부"
+   ]
+  },
+  {
+   "name_ko": "큰이자동맥",
+   "name_en": "great pancreatic artery",
+   "fma": "FMA14792",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3433"
+   ],
+   "aliases_ko": [
+    "대췌동맥"
+   ]
+  },
+  {
+   "name_ko": "돌창자동맥",
+   "name_en": "ileal artery",
+   "fma": "FMA14809",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3437"
+   ],
+   "aliases_ko": [
+    "회장동맥"
+   ]
+  },
+  {
+   "name_ko": "돌잘록창자동맥",
+   "name_en": "ileocolic artery",
+   "fma": "FMA14815",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3439"
+   ],
+   "aliases_ko": [
+    "회결장동맥"
+   ]
+  },
+  {
+   "name_ko": "아래창자간막동맥",
+   "name_en": "inferior mesenteric artery",
+   "fma": "FMA14750",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3442"
+   ],
+   "aliases_ko": [
+    "하장간막동맥"
+   ]
+  },
+  {
+   "name_ko": "아래이자동맥",
+   "name_en": "inferior pancreatic artery",
+   "fma": "FMA14790",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3444"
+   ],
+   "aliases_ko": [
+    "하췌동맥"
+   ]
+  },
+  {
+   "name_ko": "아래이자샘창자동맥",
+   "name_en": "inferior pancreaticoduodenal artery",
+   "fma": "FMA14805",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3446"
+   ],
+   "aliases_ko": [
+    "하췌십이지장동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥동맥 앞가지",
+   "name_en": "anterior division of left renal artery",
+   "fma": "FMA70487",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3458",
+    "FJ3459",
+    "FJ3460",
+    "FJ3461",
+    "FJ3462",
+    "FJ3463"
+   ],
+   "aliases_ko": [
+    "왼쪽 신동맥 전지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 온엉덩동맥",
+   "name_en": "left common iliac artery",
+   "fma": "FMA14766",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3464"
+   ],
+   "aliases_ko": [
+    "왼쪽 총장골동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 바깥엉덩동맥",
+   "name_en": "left external iliac artery",
+   "fma": "FMA18807",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3466"
+   ],
+   "aliases_ko": [
+    "왼쪽 외장골동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래부신동맥",
+   "name_en": "left inferior suprarenal artery",
+   "fma": "FMA69266",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3467"
+   ],
+   "aliases_ko": [
+    "왼쪽 하부신동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 속엉덩동맥",
+   "name_en": "left internal iliac artery",
+   "fma": "FMA18810",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3468"
+   ],
+   "aliases_ko": [
+    "왼쪽 내장골동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간부신동맥",
+   "name_en": "left middle suprarenal artery",
+   "fma": "FMA14756",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3472"
+   ],
+   "aliases_ko": [
+    "왼쪽 중부신동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥동맥 뒤가지",
+   "name_en": "posterior division of left renal artery",
+   "fma": "FMA70490",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3473",
+    "FJ3474",
+    "FJ3475"
+   ],
+   "aliases_ko": [
+    "왼쪽 신동맥 후지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥동맥 줄기",
+   "name_en": "trunk of left renal artery",
+   "fma": "FMA66364",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3476"
+   ],
+   "aliases_ko": [
+    "왼쪽 신동맥 간부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 빗장밑동맥",
+   "name_en": "left subclavian artery",
+   "fma": "FMA4694",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3479"
+   ],
+   "aliases_ko": [
+    "왼쪽 쇄골하동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 콩팥동맥 요관가지",
+   "name_en": "ureteric segment of left renal artery",
+   "fma": "FMA70493",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3481"
+   ],
+   "aliases_ko": [
+    "왼쪽 신동맥 요관지"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 온목동맥",
+   "name_en": "left common carotid artery",
+   "fma": "FMA4058",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3483"
+   ],
+   "aliases_ko": [
+    "왼쪽 총경동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 잘록창자동맥",
+   "name_en": "left colic artery",
+   "fma": "FMA14826",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3494"
+   ],
+   "aliases_ko": [
+    "왼쪽 결장동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 음경등동맥",
+   "name_en": "left dorsal artery of penis",
+   "fma": "FMA20819",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3496",
+    "FJ3497"
+   ],
+   "aliases_ko": [
+    "왼쪽 음경배동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위동맥",
+   "name_en": "left gastric artery",
+   "fma": "FMA14768",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3499"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위그물막동맥",
+   "name_en": "left gastro-epiploic artery",
+   "fma": "FMA14796",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3501"
+   ],
+   "aliases_ko": [
+    "왼쪽 위대망동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래배벽동맥",
+   "name_en": "left inferior epigastric artery",
+   "fma": "FMA20689",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3511"
+   ],
+   "aliases_ko": [
+    "왼쪽 하복벽동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래가로막동맥",
+   "name_en": "left inferior phrenic artery",
+   "fma": "FMA14747",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3514",
+    "FJ3515",
+    "FJ3516",
+    "FJ3517",
+    "FJ3518",
+    "FJ3519",
+    "FJ3520"
+   ],
+   "aliases_ko": [
+    "왼쪽 하횡격동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 얕은배벽동맥",
+   "name_en": "left superficial epigastric artery",
+   "fma": "FMA20736",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3529"
+   ],
+   "aliases_ko": [
+    "왼쪽 천복벽동맥"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 고환동맥",
+   "name_en": "left testicular artery",
+   "fma": "FMA14760",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3532"
+   ],
+   "aliases_ko": [
+    "왼쪽 정소동맥"
+   ]
+  },
+  {
+   "name_ko": "잘록창자가장자리동맥",
+   "name_en": "marginal artery of colon",
+   "fma": "FMA14831",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3534"
+   ],
+   "aliases_ko": [
+    "결장변연동맥"
+   ]
+  },
+  {
+   "name_ko": "중간잘록창자동맥",
+   "name_en": "middle colic artery",
+   "fma": "FMA14810",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3542"
+   ],
+   "aliases_ko": [
+    "중결장동맥"
+   ]
+  },
+  {
+   "name_ko": "뒤아래이자샘창자동맥",
+   "name_en": "posterior inferior pancreaticoduodenal artery",
+   "fma": "FMA70480",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3546"
+   ],
+   "aliases_ko": [
+    "후하췌십이지장동맥"
+   ]
+  },
+  {
+   "name_ko": "뒤막창자동맥",
+   "name_en": "posterior cecal artery",
+   "fma": "FMA14817",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3553"
+   ],
+   "aliases_ko": [
+    "후맹장동맥"
+   ]
+  },
+  {
+   "name_ko": "뒤위이자샘창자동맥",
+   "name_en": "posterior superior pancreaticoduodenal artery",
+   "fma": "FMA14784",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3557"
+   ],
+   "aliases_ko": [
+    "후상췌십이지장동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 콩팥동맥 앞가지",
+   "name_en": "anterior division of right renal artery",
+   "fma": "FMA70486",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3558",
+    "FJ3559",
+    "FJ3560",
+    "FJ3561",
+    "FJ3562",
+    "FJ3563"
+   ],
+   "aliases_ko": [
+    "오른쪽 신동맥 전지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 온목동맥",
+   "name_en": "right common carotid artery",
+   "fma": "FMA3941",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3564"
+   ],
+   "aliases_ko": [
+    "오른쪽 총경동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 온엉덩동맥",
+   "name_en": "right common iliac artery",
+   "fma": "FMA14765",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3565"
+   ],
+   "aliases_ko": [
+    "오른쪽 총장골동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 바깥엉덩동맥",
+   "name_en": "right external iliac artery",
+   "fma": "FMA18806",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3567"
+   ],
+   "aliases_ko": [
+    "오른쪽 외장골동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 속엉덩동맥",
+   "name_en": "right internal iliac artery",
+   "fma": "FMA18809",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3569"
+   ],
+   "aliases_ko": [
+    "오른쪽 내장골동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 콩팥동맥 뒤가지",
+   "name_en": "posterior division of right renal artery",
+   "fma": "FMA70489",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3573",
+    "FJ3574",
+    "FJ3575"
+   ],
+   "aliases_ko": [
+    "오른쪽 신동맥 후지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 콩팥동맥 줄기",
+   "name_en": "trunk of right renal artery",
+   "fma": "FMA66363",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3576"
+   ],
+   "aliases_ko": [
+    "오른쪽 신동맥 간부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 빗장밑동맥",
+   "name_en": "right subclavian artery",
+   "fma": "FMA3953",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3579"
+   ],
+   "aliases_ko": [
+    "오른쪽 쇄골하동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 콩팥동맥 요관가지",
+   "name_en": "ureteric segment of right renal artery",
+   "fma": "FMA70492",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3581",
+    "FJ3582"
+   ],
+   "aliases_ko": [
+    "오른쪽 신동맥 요관지"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래부신동맥",
+   "name_en": "right inferior suprarenal artery",
+   "fma": "FMA69265",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3584"
+   ],
+   "aliases_ko": [
+    "오른쪽 하부신동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간부신동맥",
+   "name_en": "right middle suprarenal artery",
+   "fma": "FMA14755",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3586"
+   ],
+   "aliases_ko": [
+    "오른쪽 중부신동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 잘록창자동맥",
+   "name_en": "right colic artery",
+   "fma": "FMA14811",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3590"
+   ],
+   "aliases_ko": [
+    "오른쪽 결장동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 음경등동맥",
+   "name_en": "right dorsal artery of penis",
+   "fma": "FMA20818",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3592",
+    "FJ3593"
+   ],
+   "aliases_ko": [
+    "오른쪽 음경배동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위동맥",
+   "name_en": "right gastric artery",
+   "fma": "FMA14776",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3594"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위그물막동맥",
+   "name_en": "right gastro-epiploic artery",
+   "fma": "FMA14781",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3596"
+   ],
+   "aliases_ko": [
+    "오른쪽 위대망동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래배벽동맥",
+   "name_en": "right inferior epigastric artery",
+   "fma": "FMA20688",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3604"
+   ],
+   "aliases_ko": [
+    "오른쪽 하복벽동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 얕은배벽동맥",
+   "name_en": "right superficial epigastric artery",
+   "fma": "FMA20735",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3614"
+   ],
+   "aliases_ko": [
+    "오른쪽 천복벽동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 고환동맥",
+   "name_en": "right testicular artery",
+   "fma": "FMA14759",
+   "group": "artery",
+   "region": "lower_limb",
+   "nodes": [
+    "FJ3617"
+   ],
+   "aliases_ko": [
+    "오른쪽 정소동맥"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래가로막동맥",
+   "name_en": "right inferior phrenic artery",
+   "fma": "FMA14746",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3619",
+    "FJ3620",
+    "FJ3621",
+    "FJ3622",
+    "FJ3623",
+    "FJ3624",
+    "FJ3625",
+    "FJ3626"
+   ],
+   "aliases_ko": [
+    "오른쪽 하횡격동맥"
+   ]
+  },
+  {
+   "name_ko": "허리동맥",
+   "name_en": "lumbar artery",
+   "fma": "FMA14735",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3632",
+    "FJ3636"
+   ],
+   "aliases_ko": [
+    "요동맥"
+   ]
+  },
+  {
+   "name_ko": "구불잘록창자동맥",
+   "name_en": "sigmoid artery",
+   "fma": "FMA14830",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3638"
+   ],
+   "aliases_ko": [
+    "S상결장동맥"
+   ]
+  },
+  {
+   "name_ko": "위창자간막동맥 줄기",
+   "name_en": "trunk of superior mesenteric artery",
+   "fma": "FMA66358",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3644"
+   ],
+   "aliases_ko": [
+    "상장간막동맥 간부"
+   ]
+  },
+  {
+   "name_ko": "위곧창자동맥",
+   "name_en": "superior rectal artery",
+   "fma": "FMA14832",
+   "group": "artery",
+   "region": "trunk",
+   "nodes": [
+    "FJ3656"
+   ],
+   "aliases_ko": [
+    "상직장동맥"
+   ]
+  }
+ ]
+}

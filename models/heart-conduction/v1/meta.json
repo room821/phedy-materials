@@ -1,0 +1,353 @@
+{
+ "id": "heart-conduction-3d",
+ "version": 1,
+ "title_ko": "심장 전도계(heart-3d 와 같은 좌표, 교과서 경로로 만든 근사)",
+ "file": "heart-conduction.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "heart-3d(BodyParts3D) 방 속면·판막·대정맥 자리를 기준으로 room821 이 만든 근사 경로",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials (BodyParts3D 뼈·동맥을 기준으로 길을 잡음; BodyParts3D, (c) DBCLS, CC BY 4.0)",
+ "parts": [
+  {
+   "name_ko": "굴심방결절",
+   "name_en": "sinoatrial node",
+   "group": "conduction",
+   "nodes": [
+    "sinoatrial_node"
+   ],
+   "aliases_ko": [
+    "동방결절",
+    "SA 결절",
+    "동결절",
+    "심박조율기"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "방실결절",
+   "name_en": "atrioventricular node",
+   "group": "conduction",
+   "nodes": [
+    "atrioventricular_node"
+   ],
+   "aliases_ko": [
+    "AV 결절",
+    "방실 결절"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "앞결절사이길",
+   "name_en": "anterior internodal tract",
+   "group": "internodal",
+   "nodes": [
+    "anterior_internodal_tract"
+   ],
+   "aliases_ko": [
+    "결절사이길",
+    "결절간 경로"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "중간결절사이길",
+   "name_en": "middle internodal tract",
+   "group": "internodal",
+   "nodes": [
+    "middle_internodal_tract"
+   ],
+   "aliases_ko": [
+    "결절사이길",
+    "결절간 경로"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "뒤결절사이길",
+   "name_en": "posterior internodal tract",
+   "group": "internodal",
+   "nodes": [
+    "posterior_internodal_tract"
+   ],
+   "aliases_ko": [
+    "결절사이길",
+    "결절간 경로"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "바흐만다발",
+   "name_en": "Bachmann's bundle",
+   "group": "internodal",
+   "nodes": [
+    "Bachmann's_bundle"
+   ],
+   "aliases_ko": [
+    "심방사이 다발"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "히스다발",
+   "name_en": "bundle of His",
+   "group": "conduction",
+   "nodes": [
+    "bundle_of_His"
+   ],
+   "aliases_ko": [
+    "방실다발",
+    "His 다발",
+    "히스속"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼다발갈래",
+   "name_en": "left bundle branch",
+   "group": "conduction",
+   "nodes": [
+    "left_bundle_branch"
+   ],
+   "aliases_ko": [
+    "좌각",
+    "왼쪽 다발갈래",
+    "좌측 각"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼다발갈래 앞가지",
+   "name_en": "left anterior fascicle",
+   "group": "conduction",
+   "nodes": [
+    "left_anterior_fascicle"
+   ],
+   "aliases_ko": [
+    "좌전각"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "왼다발갈래 뒤가지",
+   "name_en": "left posterior fascicle",
+   "group": "conduction",
+   "nodes": [
+    "left_posterior_fascicle"
+   ],
+   "aliases_ko": [
+    "좌후각"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "오른다발갈래",
+   "name_en": "right bundle branch",
+   "group": "conduction",
+   "nodes": [
+    "right_bundle_branch"
+   ],
+   "aliases_ko": [
+    "우각",
+    "오른쪽 다발갈래",
+    "우측 각"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "조절띠",
+   "name_en": "moderator band",
+   "group": "conduction",
+   "nodes": [
+    "moderator_band"
+   ],
+   "aliases_ko": [
+    "중격연변육주",
+    "조절 띠"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "좌심실 푸르키녜 섬유 1",
+   "name_en": "left ventricular Purkinje fibers 1",
+   "group": "purkinje",
+   "nodes": [
+    "left_ventricular_Purkinje_fibers_1"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "좌심실 푸르키녜 섬유 2",
+   "name_en": "left ventricular Purkinje fibers 2",
+   "group": "purkinje",
+   "nodes": [
+    "left_ventricular_Purkinje_fibers_2"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "좌심실 푸르키녜 섬유 3",
+   "name_en": "left ventricular Purkinje fibers 3",
+   "group": "purkinje",
+   "nodes": [
+    "left_ventricular_Purkinje_fibers_3"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "좌심실 푸르키녜 섬유 4",
+   "name_en": "left ventricular Purkinje fibers 4",
+   "group": "purkinje",
+   "nodes": [
+    "left_ventricular_Purkinje_fibers_4"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "좌심실 푸르키녜 섬유 5",
+   "name_en": "left ventricular Purkinje fibers 5",
+   "group": "purkinje",
+   "nodes": [
+    "left_ventricular_Purkinje_fibers_5"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "좌심실 푸르키녜 섬유 6",
+   "name_en": "left ventricular Purkinje fibers 6",
+   "group": "purkinje",
+   "nodes": [
+    "left_ventricular_Purkinje_fibers_6"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "좌심실 푸르키녜 섬유 7",
+   "name_en": "left ventricular Purkinje fibers 7",
+   "group": "purkinje",
+   "nodes": [
+    "left_ventricular_Purkinje_fibers_7"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "좌심실 푸르키녜 섬유 8",
+   "name_en": "left ventricular Purkinje fibers 8",
+   "group": "purkinje",
+   "nodes": [
+    "left_ventricular_Purkinje_fibers_8"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "우심실 푸르키녜 섬유 1",
+   "name_en": "right ventricular Purkinje fibers 1",
+   "group": "purkinje",
+   "nodes": [
+    "right_ventricular_Purkinje_fibers_1"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "우심실 푸르키녜 섬유 2",
+   "name_en": "right ventricular Purkinje fibers 2",
+   "group": "purkinje",
+   "nodes": [
+    "right_ventricular_Purkinje_fibers_2"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "우심실 푸르키녜 섬유 3",
+   "name_en": "right ventricular Purkinje fibers 3",
+   "group": "purkinje",
+   "nodes": [
+    "right_ventricular_Purkinje_fibers_3"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "우심실 푸르키녜 섬유 4",
+   "name_en": "right ventricular Purkinje fibers 4",
+   "group": "purkinje",
+   "nodes": [
+    "right_ventricular_Purkinje_fibers_4"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "우심실 푸르키녜 섬유 5",
+   "name_en": "right ventricular Purkinje fibers 5",
+   "group": "purkinje",
+   "nodes": [
+    "right_ventricular_Purkinje_fibers_5"
+   ],
+   "aliases_ko": [
+    "푸르키녜 섬유",
+    "푸르킨예 섬유",
+    "Purkinje 섬유"
+   ],
+   "made": true
+  }
+ ]
+}

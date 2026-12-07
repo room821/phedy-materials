@@ -1,0 +1,473 @@
+{
+ "id": "organs-thorax-neck-3d",
+ "version": 1,
+ "title_ko": "가슴·목 장기(기도·식도·갑상샘·가슴샘·심장막)",
+ "file": "organs-thorax-neck.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "",
+ "parts": [
+  {
+   "name_ko": "반지연골",
+   "name_en": "cricoid cartilage",
+   "fma": "FMA9615",
+   "group": "cartilage",
+   "nodes": [
+    "FJ2440",
+    "FJ2769"
+   ],
+   "aliases_ko": [
+    "윤상연골"
+   ]
+  },
+  {
+   "name_ko": "아래혀구역기관지",
+   "name_en": "inferior lingular bronchial tree",
+   "fma": "FMA68227",
+   "group": "organ",
+   "nodes": [
+    "FJ2441",
+    "FJ2475"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 안쪽바닥구역기관지",
+   "name_en": "left medial basal segmental bronchial tree",
+   "fma": "FMA68230",
+   "group": "organ",
+   "nodes": [
+    "FJ2442",
+    "FJ2537"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 앞구역기관지",
+   "name_en": "left anterior segmental bronchial tree",
+   "fma": "FMA68222",
+   "group": "organ",
+   "nodes": [
+    "FJ2443",
+    "FJ2467",
+    "FJ2468",
+    "FJ2469",
+    "FJ2471",
+    "FJ2472",
+    "FJ2473",
+    "FJ2474"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 꼭대기구역기관지",
+   "name_en": "left apical segmental bronchial tree",
+   "fma": "FMA68223",
+   "group": "organ",
+   "nodes": [
+    "FJ2444",
+    "FJ2460",
+    "FJ2461",
+    "FJ2462",
+    "FJ2463",
+    "FJ2464"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가쪽바닥구역기관지",
+   "name_en": "left lateral basal segmental bronchial tree",
+   "fma": "FMA68232",
+   "group": "organ",
+   "nodes": [
+    "FJ2445",
+    "FJ2532",
+    "FJ2533",
+    "FJ2534"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 뒤바닥구역기관지",
+   "name_en": "left posterior basal segmental bronchial tree",
+   "fma": "FMA68233",
+   "group": "organ",
+   "nodes": [
+    "FJ2446",
+    "FJ2527",
+    "FJ2528",
+    "FJ2529",
+    "FJ2530",
+    "FJ2531"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 뒤구역기관지",
+   "name_en": "left posterior segmental bronchial tree",
+   "fma": "FMA68225",
+   "group": "organ",
+   "nodes": [
+    "FJ2447",
+    "FJ2465",
+    "FJ2466"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위구역기관지",
+   "name_en": "left superior segmental bronchial tree",
+   "fma": "FMA68228",
+   "group": "organ",
+   "nodes": [
+    "FJ2448",
+    "FJ2479",
+    "FJ2480",
+    "FJ2482",
+    "FJ2483",
+    "FJ2484",
+    "FJ2485"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가쪽구역기관지",
+   "name_en": "lateral segmental bronchial tree",
+   "fma": "FMA68215",
+   "group": "organ",
+   "nodes": [
+    "FJ2449",
+    "FJ2503",
+    "FJ2504",
+    "FJ2505"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 주기관지",
+   "name_en": "left main bronchus",
+   "fma": "FMA7396",
+   "group": "organ",
+   "nodes": [
+    "FJ2450"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "안쪽구역기관지",
+   "name_en": "medial segmental bronchial tree",
+   "fma": "FMA68214",
+   "group": "organ",
+   "nodes": [
+    "FJ2451",
+    "FJ2506",
+    "FJ2507",
+    "FJ2508"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 앞바닥구역기관지",
+   "name_en": "right anterior basal segmental bronchial tree",
+   "fma": "FMA68321",
+   "group": "organ",
+   "nodes": [
+    "FJ2452",
+    "FJ2493",
+    "FJ2494"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 앞구역기관지",
+   "name_en": "right anterior segmental bronchial tree",
+   "fma": "FMA68212",
+   "group": "organ",
+   "nodes": [
+    "FJ2453",
+    "FJ2509",
+    "FJ2510",
+    "FJ2511",
+    "FJ2512",
+    "FJ2513",
+    "FJ2514"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 꼭대기구역기관지",
+   "name_en": "right apical segmental bronchial tree",
+   "fma": "FMA68211",
+   "group": "organ",
+   "nodes": [
+    "FJ2454",
+    "FJ2520",
+    "FJ2521",
+    "FJ2522",
+    "FJ2523",
+    "FJ2524",
+    "FJ2525",
+    "FJ2526"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 가쪽바닥구역기관지",
+   "name_en": "right lateral basal segmental bronchial tree",
+   "fma": "FMA68220",
+   "group": "organ",
+   "nodes": [
+    "FJ2455",
+    "FJ2490",
+    "FJ2491",
+    "FJ2492"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 안쪽바닥구역기관지",
+   "name_en": "right medial basal segmental bronchial tree",
+   "fma": "FMA68218",
+   "group": "organ",
+   "nodes": [
+    "FJ2456",
+    "FJ2488"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 뒤바닥구역기관지",
+   "name_en": "right posterior basal segmental bronchial tree",
+   "fma": "FMA68221",
+   "group": "organ",
+   "nodes": [
+    "FJ2457",
+    "FJ2470",
+    "FJ2481",
+    "FJ2486",
+    "FJ2487",
+    "FJ2489"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 뒤구역기관지",
+   "name_en": "right posterior segmental bronchial tree",
+   "fma": "FMA68213",
+   "group": "organ",
+   "nodes": [
+    "FJ2458",
+    "FJ2515",
+    "FJ2516",
+    "FJ2517",
+    "FJ2518",
+    "FJ2519"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위구역기관지",
+   "name_en": "right superior segmental bronchial tree",
+   "fma": "FMA68216",
+   "group": "organ",
+   "nodes": [
+    "FJ2459",
+    "FJ2495",
+    "FJ2496",
+    "FJ2497",
+    "FJ2498",
+    "FJ2499",
+    "FJ2500",
+    "FJ2501",
+    "FJ2502"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "위혀구역기관지",
+   "name_en": "superior lingular bronchial tree",
+   "fma": "FMA68226",
+   "group": "organ",
+   "nodes": [
+    "FJ2476",
+    "FJ2477",
+    "FJ2478",
+    "FJ2540"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 앞바닥구역기관지",
+   "name_en": "left anterior basal segmental bronchial tree",
+   "fma": "FMA68231",
+   "group": "organ",
+   "nodes": [
+    "FJ2535",
+    "FJ2536",
+    "FJ2538"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 주기관지",
+   "name_en": "right main bronchus proper",
+   "fma": "FMA68418",
+   "group": "organ",
+   "nodes": [
+    "FJ2539"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "기관",
+   "name_en": "trachea",
+   "fma": "FMA7394",
+   "group": "organ",
+   "nodes": [
+    "FJ2541"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "식도",
+   "name_en": "esophagus",
+   "fma": "FMA7131",
+   "group": "organ",
+   "nodes": [
+    "FJ2563"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "인두 구역",
+   "name_en": "subdivision of pharynx",
+   "fma": "FMA54877",
+   "group": "organ",
+   "nodes": [
+    "FJ2770"
+   ],
+   "aliases_ko": [
+    "인두 부분"
+   ]
+  },
+  {
+   "name_ko": "후두바깥인대",
+   "name_en": "extrinsic ligament of larynx",
+   "fma": "FMA54921",
+   "group": "organ",
+   "nodes": [
+    "FJ2771"
+   ],
+   "aliases_ko": [
+    "후두외인대"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 모뿔연골",
+   "name_en": "left arytenoid cartilage",
+   "fma": "FMA55114",
+   "group": "cartilage",
+   "nodes": [
+    "FJ2775"
+   ],
+   "aliases_ko": [
+    "왼쪽 피열연골"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 성대인대",
+   "name_en": "left vocal ligament",
+   "fma": "FMA55246",
+   "group": "organ",
+   "nodes": [
+    "FJ2787"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "반지방패인대",
+   "name_en": "cricothyroid ligament",
+   "fma": "FMA55233",
+   "group": "organ",
+   "nodes": [
+    "FJ2789"
+   ],
+   "aliases_ko": [
+    "윤상갑상인대"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 모뿔연골",
+   "name_en": "right arytenoid cartilage",
+   "fma": "FMA55113",
+   "group": "cartilage",
+   "nodes": [
+    "FJ2792"
+   ],
+   "aliases_ko": [
+    "오른쪽 피열연골"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 성대인대",
+   "name_en": "right vocal ligament",
+   "fma": "FMA55245",
+   "group": "organ",
+   "nodes": [
+    "FJ2805"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "방패후두덮개인대",
+   "name_en": "thyro-epiglottic ligament",
+   "fma": "FMA55230",
+   "group": "cartilage",
+   "nodes": [
+    "FJ2807"
+   ],
+   "aliases_ko": [
+    "갑상후두개인대"
+   ]
+  },
+  {
+   "name_ko": "방패연골",
+   "name_en": "thyroid cartilage",
+   "fma": "FMA55099",
+   "group": "cartilage",
+   "nodes": [
+    "FJ2808"
+   ],
+   "aliases_ko": [
+    "갑상연골"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가슴샘엽",
+   "name_en": "left lobe of thymus",
+   "fma": "FMA71195",
+   "group": "organ",
+   "nodes": [
+    "FJ3150"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉선엽"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가슴샘엽",
+   "name_en": "right lobe of thymus",
+   "fma": "FMA71194",
+   "group": "organ",
+   "nodes": [
+    "FJ3151"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉선엽"
+   ]
+  }
+ ]
+}

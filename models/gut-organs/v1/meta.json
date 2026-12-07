@@ -1,0 +1,618 @@
+{
+ "id": "hub-gut-organs-3d",
+ "version": 1,
+ "title_ko": "이자·지라·작은창자·큰창자·방광(부위별, Visible Human 실측을 몸 좌표에 맞춤; 큰창자 주머니·잘록창자띠는 만든 근사)",
+ "file": "hub-gut-organs.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기(VH 남성 이자·지라·작은창자·방광, SBU 남성 큰창자)를 BodyParts3D 같은 장기 자리에 장기별 닮음 변환(골반뼈로 잡은 전체 변환에서 출발, 양방향 ICP)으로 맞춤. 모양은 실측 그대로(장기 안에서 늘이거나 휘지 않음). 단 큰창자(막창자~구불잘록창자) 겉은 room821 이 주머니(잘록창자팽대) 모양으로 휘었고 잘록창자띠 셋(made: true)을 더함. 곧창자는 원본 그대로",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male; SBU male large intestine), CC BY 4.0 / 몸 좌표 맞춤·큰창자 주머니·띠 근사 room821",
+ "parts": [
+  {
+   "name_ko": "갈고리돌기",
+   "name_en": "uncinate process of pancreas",
+   "group": "pancreas",
+   "nodes": [
+    "VH_M_uncinate_process_of_the_pancreas"
+   ],
+   "aliases_ko": [
+    "이자갈고리돌기",
+    "구상돌기",
+    "이자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "이자목",
+   "name_en": "neck of pancreas",
+   "group": "pancreas",
+   "nodes": [
+    "VH_M_neck_of_pancreas"
+   ],
+   "aliases_ko": [
+    "췌장목",
+    "췌경부",
+    "이자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "이자머리",
+   "name_en": "head of pancreas",
+   "group": "pancreas",
+   "nodes": [
+    "VH_M_head_of_pancreas"
+   ],
+   "aliases_ko": [
+    "췌장머리",
+    "췌두부",
+    "이자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "이자꼬리",
+   "name_en": "tail of pancreas",
+   "group": "pancreas",
+   "nodes": [
+    "VH_M_tail_of_pancreas"
+   ],
+   "aliases_ko": [
+    "췌장꼬리",
+    "췌미부",
+    "이자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "이자몸통",
+   "name_en": "body of pancreas",
+   "group": "pancreas",
+   "nodes": [
+    "VH_M_body_of_pancreas"
+   ],
+   "aliases_ko": [
+    "췌장몸통",
+    "췌체부",
+    "이자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "지라 콩팥면",
+   "name_en": "renal surface of spleen",
+   "group": "spleen",
+   "nodes": [
+    "VH_M_renal_surface_of_spleen"
+   ],
+   "aliases_ko": [
+    "콩팥면",
+    "지라",
+    "비장"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "지라문",
+   "name_en": "hilum of spleen",
+   "group": "spleen",
+   "nodes": [
+    "VH_M_hilum_of_spleen"
+   ],
+   "aliases_ko": [
+    "비문",
+    "지라",
+    "비장"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "지라 위면",
+   "name_en": "gastric surface of spleen",
+   "group": "spleen",
+   "nodes": [
+    "VH_M_gastric_surface_of_spleen"
+   ],
+   "aliases_ko": [
+    "위면",
+    "지라",
+    "비장"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "지라 가로막면",
+   "name_en": "diaphragmatic surface of spleen",
+   "group": "spleen",
+   "nodes": [
+    "VH_M_diaphragmatic_surface_of_spleen"
+   ],
+   "aliases_ko": [
+    "가로막면",
+    "지라",
+    "비장"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "지라 잘록창자면",
+   "name_en": "colic surface of spleen",
+   "group": "spleen",
+   "nodes": [
+    "VH_M_colic_surface_of_spleen"
+   ],
+   "aliases_ko": [
+    "잘록창자면",
+    "지라",
+    "비장"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "작은샘창자유두",
+   "name_en": "minor duodenal papilla",
+   "group": "papilla",
+   "nodes": [
+    "VH_M_papilla_of_santorini"
+   ],
+   "aliases_ko": [
+    "부유두",
+    "산토리니유두"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "간이자팽대조임근",
+   "name_en": "sphincter of hepatopancreatic ampulla (muscle)",
+   "group": "papilla",
+   "nodes": [
+    "VH_M_sphincter_of_hepatopancreatic_ampulla"
+   ],
+   "aliases_ko": [
+    "오디조임근",
+    "오디괄약근",
+    "큰샘창자유두",
+    "바터팽대부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "샘창자 위부분",
+   "name_en": "superior part of duodenum",
+   "group": "duodenum",
+   "nodes": [
+    "VH_M_duodenum_superior"
+   ],
+   "aliases_ko": [
+    "샘창자 첫째 부분",
+    "십이지장 제1부",
+    "샘창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "샘창자팽대",
+   "name_en": "duodenal ampulla (bulb)",
+   "group": "duodenum",
+   "nodes": [
+    "VH_M_duodenal_ampulla"
+   ],
+   "aliases_ko": [
+    "샘창자구",
+    "십이지장구",
+    "십이지장 팽대부",
+    "샘창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "샘창자 수평부분",
+   "name_en": "horizontal part of duodenum",
+   "group": "duodenum",
+   "nodes": [
+    "VH_M_duodenum_horizonal"
+   ],
+   "aliases_ko": [
+    "샘창자 셋째 부분",
+    "십이지장 제3부",
+    "샘창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "샘창자 내림부분",
+   "name_en": "descending part of duodenum",
+   "group": "duodenum",
+   "nodes": [
+    "VH_M_duodenum_descending"
+   ],
+   "aliases_ko": [
+    "샘창자 둘째 부분",
+    "십이지장 제2부",
+    "샘창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "샘창자 오름부분",
+   "name_en": "ascending part of duodenum",
+   "group": "duodenum",
+   "nodes": [
+    "VH_M_duodenum_ascending"
+   ],
+   "aliases_ko": [
+    "샘창자 넷째 부분",
+    "십이지장 제4부",
+    "샘창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "빈창자",
+   "name_en": "jejunum",
+   "group": "jejunum_ileum",
+   "nodes": [
+    "VH_M_jejunum"
+   ],
+   "aliases_ko": [
+    "공장",
+    "작은창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "돌창자",
+   "name_en": "ileum",
+   "group": "jejunum_ileum",
+   "nodes": [
+    "VH_M_ileum"
+   ],
+   "aliases_ko": [
+    "회장",
+    "작은창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "돌창자끝부분",
+   "name_en": "terminal ileum",
+   "group": "jejunum_ileum",
+   "nodes": [
+    "VH_M_ileum_terminal"
+   ],
+   "aliases_ko": [
+    "말단 돌창자",
+    "회장 말단",
+    "돌창자",
+    "작은창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "막창자꼬리",
+   "name_en": "vermiform appendix",
+   "group": "colon",
+   "nodes": [
+    "VH_M_vermiform_appendix"
+   ],
+   "aliases_ko": [
+    "충수",
+    "충수돌기",
+    "큰창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "막창자",
+   "name_en": "caecum",
+   "group": "colon",
+   "nodes": [
+    "VH_M_caecum"
+   ],
+   "aliases_ko": [
+    "맹장",
+    "큰창자"
+   ],
+   "made": false,
+   "note": "원본(SBU 실측) 겉을 room821 이 주머니(잘록창자팽대) 모양으로 휨: 조임 간격 약 2.4 cm, 반지름 -17~+11% (막창자는 약하게)"
+  },
+  {
+   "name_ko": "돌막창자판막",
+   "name_en": "ileocaecal valve",
+   "group": "colon",
+   "nodes": [
+    "VH_M_ileocecal_valve"
+   ],
+   "aliases_ko": [
+    "회맹판",
+    "돌막창자구멍",
+    "큰창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "가로잘록창자",
+   "name_en": "transverse colon",
+   "group": "colon",
+   "nodes": [
+    "VH_M_transverse_colon"
+   ],
+   "aliases_ko": [
+    "횡행결장",
+    "잘록창자",
+    "큰창자"
+   ],
+   "made": false,
+   "note": "원본(SBU 실측) 겉을 room821 이 주머니(잘록창자팽대) 모양으로 휨: 조임 간격 약 2.4 cm, 반지름 -17~+11%"
+  },
+  {
+   "name_ko": "왼잘록창자굽이",
+   "name_en": "left colic (splenic) flexure",
+   "group": "colon",
+   "nodes": [
+    "VH_M_splenic_flexure_of_colon"
+   ],
+   "aliases_ko": [
+    "지라굽이",
+    "비장만곡",
+    "잘록창자",
+    "큰창자"
+   ],
+   "made": false,
+   "note": "원본(SBU 실측) 겉을 room821 이 주머니(잘록창자팽대) 모양으로 휨: 조임 간격 약 2.4 cm, 반지름 -17~+11%"
+  },
+  {
+   "name_ko": "구불잘록창자",
+   "name_en": "sigmoid colon",
+   "group": "colon",
+   "nodes": [
+    "VH_M_sigmoid_colon"
+   ],
+   "aliases_ko": [
+    "에스결장",
+    "S상결장",
+    "잘록창자",
+    "큰창자"
+   ],
+   "made": false,
+   "note": "원본(SBU 실측) 겉을 room821 이 주머니(잘록창자팽대) 모양으로 휨: 조임 간격 약 2.4 cm, 반지름 -17~+11%"
+  },
+  {
+   "name_ko": "곧창자",
+   "name_en": "rectum",
+   "group": "rectum",
+   "nodes": [
+    "VH_M_rectum"
+   ],
+   "aliases_ko": [
+    "직장",
+    "큰창자"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른잘록창자굽이",
+   "name_en": "right colic (hepatic) flexure",
+   "group": "colon",
+   "nodes": [
+    "VH_M_hepatic_flexure_of_colon"
+   ],
+   "aliases_ko": [
+    "간굽이",
+    "간만곡",
+    "잘록창자",
+    "큰창자"
+   ],
+   "made": false,
+   "note": "원본(SBU 실측) 겉을 room821 이 주머니(잘록창자팽대) 모양으로 휨: 조임 간격 약 2.4 cm, 반지름 -17~+11%"
+  },
+  {
+   "name_ko": "내림잘록창자",
+   "name_en": "descending colon",
+   "group": "colon",
+   "nodes": [
+    "VH_M_descending_colon"
+   ],
+   "aliases_ko": [
+    "하행결장",
+    "잘록창자",
+    "큰창자"
+   ],
+   "made": false,
+   "note": "원본(SBU 실측) 겉을 room821 이 주머니(잘록창자팽대) 모양으로 휨: 조임 간격 약 2.4 cm, 반지름 -17~+11%"
+  },
+  {
+   "name_ko": "오름잘록창자",
+   "name_en": "ascending colon",
+   "group": "colon",
+   "nodes": [
+    "VH_M_ascending_colon"
+   ],
+   "aliases_ko": [
+    "상행결장",
+    "잘록창자",
+    "큰창자"
+   ],
+   "made": false,
+   "note": "원본(SBU 실측) 겉을 room821 이 주머니(잘록창자팽대) 모양으로 휨: 조임 간격 약 2.4 cm, 반지름 -17~+11%"
+  },
+  {
+   "name_ko": "방광바닥",
+   "name_en": "fundus (base) of urinary bladder",
+   "group": "bladder",
+   "nodes": [
+    "VH_M_fundus_of_urinary_bladder_base1"
+   ],
+   "aliases_ko": [
+    "방광 밑부분",
+    "방광저",
+    "방광"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "방광삼각",
+   "name_en": "trigone of urinary bladder",
+   "group": "bladder",
+   "nodes": [
+    "VH_M_trigone_of_urinary_bladder"
+   ],
+   "aliases_ko": [
+    "방광삼각부",
+    "방광"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼요관구멍",
+   "name_en": "left ureteric orifice",
+   "group": "bladder",
+   "nodes": [
+    "VH_M_ureteral_orifice_L"
+   ],
+   "aliases_ko": [
+    "요관구멍",
+    "방광"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른요관구멍",
+   "name_en": "right ureteric orifice",
+   "group": "bladder",
+   "nodes": [
+    "VH_M_ureteral_orifice_R"
+   ],
+   "aliases_ko": [
+    "요관구멍",
+    "방광"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "방광천장",
+   "name_en": "dome of urinary bladder",
+   "group": "bladder",
+   "nodes": [
+    "VH_M_fundus_of_urinary_bladder_dome"
+   ],
+   "aliases_ko": [
+    "방광 돔",
+    "방광 위면",
+    "방광"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "방광목",
+   "name_en": "neck of urinary bladder smooth muscle",
+   "group": "bladder",
+   "nodes": [
+    "VH_M_urinary_bladder_neck_smooth_muscle"
+   ],
+   "aliases_ko": [
+    "방광경부",
+    "속요도조임근",
+    "방광"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "잘록창자 자유띠",
+   "name_en": "taenia libera (taenia coli, longitudinal muscle band)",
+   "group": "taenia",
+   "nodes": [
+    "taenia_coli_0"
+   ],
+   "aliases_ko": [
+    "자유띠",
+    "잘록창자띠",
+    "결장띠",
+    "결장뉴"
+   ],
+   "made": true,
+   "note": "만든 근사: 막창자꼬리 뿌리에서 곧창자-구불잘록창자 이음까지, 휜 큰창자 겉을 따라 놓은 띠(폭 약 6 mm, 두께 1.5 mm)"
+  },
+  {
+   "name_ko": "잘록창자 그물막띠",
+   "name_en": "taenia omentalis (taenia coli, longitudinal muscle band)",
+   "group": "taenia",
+   "nodes": [
+    "taenia_coli_1"
+   ],
+   "aliases_ko": [
+    "그물막띠",
+    "잘록창자띠",
+    "결장띠",
+    "결장뉴"
+   ],
+   "made": true,
+   "note": "만든 근사: 막창자꼬리 뿌리에서 곧창자-구불잘록창자 이음까지, 휜 큰창자 겉을 따라 놓은 띠(폭 약 6 mm, 두께 1.5 mm)"
+  },
+  {
+   "name_ko": "잘록창자 간막띠",
+   "name_en": "taenia mesocolica (taenia coli, longitudinal muscle band)",
+   "group": "taenia",
+   "nodes": [
+    "taenia_coli_2"
+   ],
+   "aliases_ko": [
+    "간막띠",
+    "잘록창자간막띠",
+    "잘록창자띠",
+    "결장띠",
+    "결장뉴"
+   ],
+   "made": true,
+   "note": "만든 근사: 막창자꼬리 뿌리에서 곧창자-구불잘록창자 이음까지, 휜 큰창자 겉을 따라 놓은 띠(폭 약 6 mm, 두께 1.5 mm)"
+  }
+ ],
+ "fit": {
+  "pancreas": {
+   "scale_vs_global": 1.0,
+   "rot_vs_global_deg": 17.8,
+   "abs_scale": 0.931,
+   "mean_dist_mm(src->bp3d, bp3d->src)": [
+    4.1,
+    4.9
+   ]
+  },
+  "smallint": {
+   "scale_vs_global": 1.0,
+   "rot_vs_global_deg": 17.8,
+   "abs_scale": 0.931,
+   "mean_dist_mm(src->bp3d, bp3d->src)": [
+    12.6,
+    13.1
+   ]
+  },
+  "spleen": {
+   "scale_vs_global": 0.8,
+   "rot_vs_global_deg": 22.8,
+   "abs_scale": 0.745,
+   "mean_dist_mm(src->bp3d, bp3d->src)": [
+    3.8,
+    4.0
+   ]
+  },
+  "largeint": {
+   "scale_vs_global": 0.853,
+   "rot_vs_global_deg": 10.2,
+   "abs_scale": 0.795,
+   "mean_dist_mm(src->bp3d, bp3d->src)": [
+    11.8,
+    7.7
+   ]
+  },
+  "bladder": {
+   "scale_vs_global": 1.083,
+   "rot_vs_global_deg": 10.5,
+   "abs_scale": 1.008,
+   "mean_dist_mm(src->bp3d, bp3d->src)": [
+    2.4,
+    2.0
+   ]
+  }
+ }
+}

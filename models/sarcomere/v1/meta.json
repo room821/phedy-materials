@@ -1,0 +1,115 @@
+{
+ "id": "sarcomere-3d",
+ "version": 1,
+ "title_ko": "근절(근원섬유 3D)",
+ "file": "sarcomere-relaxed.glb",
+ "units": "m",
+ "axes": "X=근절 긴 축(왼쪽 Z원반 -> 오른쪽 Z원반), 원점 = M선 가운데. Y·Z = 근원섬유 가로단면",
+ "source": "조직학 교과서(Ross, Junqueira) 표준 치수로 만든 모형",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+ "parts": [
+  {
+   "name_ko": "Z원반",
+   "name_en": "Z disc",
+   "group": "zdisc",
+   "nodes": [
+    "z_disc_left",
+    "z_disc_right"
+   ],
+   "aliases_ko": [
+    "Z선",
+    "Z판"
+   ],
+   "made": true,
+   "desc_ko": "근절 양 끝 경계예요. 가는잔섬유의 한쪽 끝(가시끝)이 박혀 있어요."
+  },
+  {
+   "name_ko": "M선",
+   "name_en": "M line",
+   "group": "mline",
+   "nodes": [
+    "m_line"
+   ],
+   "aliases_ko": [
+    "M원반",
+    "M다리"
+   ],
+   "made": true,
+   "desc_ko": "A띠 한가운데에서 굵은잔섬유를 옆 굵은잔섬유와 붙잡아 줄을 맞춰요."
+  },
+  {
+   "name_ko": "굵은잔섬유",
+   "name_en": "Thick filament (myosin)",
+   "group": "thick",
+   "nodes": [
+    "thick_backbone"
+   ],
+   "aliases_ko": [
+    "마이오신잔섬유",
+    "미오신 필라멘트",
+    "굵은필라멘트"
+   ],
+   "made": true,
+   "desc_ko": "마이오신이 모인 굵은 실이에요. 길이 1.6 µm 로 A띠 폭을 정해요."
+  },
+  {
+   "name_ko": "마이오신 머리",
+   "name_en": "Myosin heads (cross-bridges)",
+   "group": "thick",
+   "nodes": [
+    "myosin_heads_left",
+    "myosin_heads_right"
+   ],
+   "aliases_ko": [
+    "가로다리",
+    "교차다리",
+    "미오신 머리"
+   ],
+   "made": true,
+   "desc_ko": "굵은잔섬유에서 튀어나와 가는잔섬유를 당기는 가로다리예요. 가운데 민무늬띠에는 없어요."
+  },
+  {
+   "name_ko": "가는잔섬유",
+   "name_en": "Thin filament (F-actin)",
+   "group": "thin",
+   "nodes": [
+    "thin_left",
+    "thin_right"
+   ],
+   "aliases_ko": [
+    "액틴잔섬유",
+    "액틴 필라멘트",
+    "가는필라멘트"
+   ],
+   "made": true,
+   "desc_ko": "액틴 두 가닥이 꼬인 실이에요. Z원반에서 M선 쪽으로 1.0 µm 뻗어요."
+  },
+  {
+   "name_ko": "티틴",
+   "name_en": "Titin",
+   "group": "titin",
+   "nodes": [
+    "titin_left",
+    "titin_right"
+   ],
+   "aliases_ko": [
+    "커넥틴"
+   ],
+   "made": true,
+   "desc_ko": "Z원반에서 M선까지 이어지는 거대 단백질이에요. I띠에서는 용수철처럼 늘었다 줄어요."
+  }
+ ],
+ "scale": "긴 축(X): 1 m = 10 µm(1 µm = 0.1 m). 가로(Y·Z) 굵기·간격은 약 6.7배 키움(굵은잔섬유 사이 45 nm -> 0.03 m)",
+ "notes": "이완 2.6 µm(sarcomere-relaxed.glb)·수축 2.0 µm(sarcomere-contracted.glb) 두 파일, 노드 이름 같음. 굵은잔섬유 1.6 µm·가는잔섬유 1.0 µm 길이는 두 파일에서 같고 Z원반 사이 거리만 다름. 가는잔섬유 구슬 하나는 G-액틴 여러 개를 묶어 그린 것(실제는 한 가닥 1 µm 에 약 360개). 굵은잔섬유 7개(가운데 1 + 둘레 6), 가는잔섬유 한쪽 12개(삼각 자리), 마이오신 머리는 43 nm 반복 한 칸에 한 고리(3개)로 줄여 그림.",
+ "states": {
+  "relaxed": {
+   "file": "sarcomere-relaxed.glb",
+   "sarcomere_um": 2.6
+  },
+  "contracted": {
+   "file": "sarcomere-contracted.glb",
+   "sarcomere_um": 2.0
+  }
+ }
+}

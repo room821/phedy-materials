@@ -1,0 +1,1739 @@
+{
+ "id": "teeth-3d",
+ "version": 1,
+ "title_ko": "치아와 턱(영구치 28개, 속 층 포함)",
+ "file": "teeth.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽",
+ "source": "BodyParts3D isa 4.0 (DBCLS)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "치아 겉모양은 BodyParts3D. 법랑질·상아질·치수는 겉면을 안쪽으로 줄여 만든 근사(실측 단층 아님). 잇몸은 원본에서 치아 목 둘레 띠만 남김. 사랑니 없음.",
+ "parts": [
+  {
+   "name_ko": "11 상악 우측 중절치 법랑질",
+   "group": "enamel",
+   "fdi": 11,
+   "tooth_ko": "11 상악 우측 중절치",
+   "nodes": [
+    "T11_enamel"
+   ],
+   "name_en": "right upper central secondary incisor tooth (enamel)",
+   "aliases_ko": [
+    "11번 치아",
+    "상악 우측 중절치",
+    "11번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "11 상악 우측 중절치 백악질",
+   "group": "cementum",
+   "fdi": 11,
+   "tooth_ko": "11 상악 우측 중절치",
+   "nodes": [
+    "T11_cementum"
+   ],
+   "name_en": "right upper central secondary incisor tooth (cementum)",
+   "aliases_ko": [
+    "11번 치아",
+    "상악 우측 중절치",
+    "11번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "11 상악 우측 중절치 상아질",
+   "group": "dentin",
+   "fdi": 11,
+   "tooth_ko": "11 상악 우측 중절치",
+   "nodes": [
+    "T11_dentin"
+   ],
+   "name_en": "right upper central secondary incisor tooth (dentin)",
+   "aliases_ko": [
+    "11번 치아",
+    "상악 우측 중절치",
+    "11번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "11 상악 우측 중절치 치수",
+   "group": "pulp",
+   "fdi": 11,
+   "tooth_ko": "11 상악 우측 중절치",
+   "nodes": [
+    "T11_pulp"
+   ],
+   "name_en": "right upper central secondary incisor tooth (pulp)",
+   "aliases_ko": [
+    "11번 치아",
+    "상악 우측 중절치",
+    "11번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "12 상악 우측 측절치 법랑질",
+   "group": "enamel",
+   "fdi": 12,
+   "tooth_ko": "12 상악 우측 측절치",
+   "nodes": [
+    "T12_enamel"
+   ],
+   "name_en": "right upper lateral secondary incisor tooth (enamel)",
+   "aliases_ko": [
+    "12번 치아",
+    "상악 우측 측절치",
+    "12번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "12 상악 우측 측절치 백악질",
+   "group": "cementum",
+   "fdi": 12,
+   "tooth_ko": "12 상악 우측 측절치",
+   "nodes": [
+    "T12_cementum"
+   ],
+   "name_en": "right upper lateral secondary incisor tooth (cementum)",
+   "aliases_ko": [
+    "12번 치아",
+    "상악 우측 측절치",
+    "12번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "12 상악 우측 측절치 상아질",
+   "group": "dentin",
+   "fdi": 12,
+   "tooth_ko": "12 상악 우측 측절치",
+   "nodes": [
+    "T12_dentin"
+   ],
+   "name_en": "right upper lateral secondary incisor tooth (dentin)",
+   "aliases_ko": [
+    "12번 치아",
+    "상악 우측 측절치",
+    "12번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "12 상악 우측 측절치 치수",
+   "group": "pulp",
+   "fdi": 12,
+   "tooth_ko": "12 상악 우측 측절치",
+   "nodes": [
+    "T12_pulp"
+   ],
+   "name_en": "right upper lateral secondary incisor tooth (pulp)",
+   "aliases_ko": [
+    "12번 치아",
+    "상악 우측 측절치",
+    "12번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "13 상악 우측 견치 법랑질",
+   "group": "enamel",
+   "fdi": 13,
+   "tooth_ko": "13 상악 우측 견치",
+   "nodes": [
+    "T13_enamel"
+   ],
+   "name_en": "right upper secondary canine tooth (enamel)",
+   "aliases_ko": [
+    "13번 치아",
+    "상악 우측 견치",
+    "13번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "13 상악 우측 견치 백악질",
+   "group": "cementum",
+   "fdi": 13,
+   "tooth_ko": "13 상악 우측 견치",
+   "nodes": [
+    "T13_cementum"
+   ],
+   "name_en": "right upper secondary canine tooth (cementum)",
+   "aliases_ko": [
+    "13번 치아",
+    "상악 우측 견치",
+    "13번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "13 상악 우측 견치 상아질",
+   "group": "dentin",
+   "fdi": 13,
+   "tooth_ko": "13 상악 우측 견치",
+   "nodes": [
+    "T13_dentin"
+   ],
+   "name_en": "right upper secondary canine tooth (dentin)",
+   "aliases_ko": [
+    "13번 치아",
+    "상악 우측 견치",
+    "13번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "13 상악 우측 견치 치수",
+   "group": "pulp",
+   "fdi": 13,
+   "tooth_ko": "13 상악 우측 견치",
+   "nodes": [
+    "T13_pulp"
+   ],
+   "name_en": "right upper secondary canine tooth (pulp)",
+   "aliases_ko": [
+    "13번 치아",
+    "상악 우측 견치",
+    "13번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "14 상악 우측 제1소구치 법랑질",
+   "group": "enamel",
+   "fdi": 14,
+   "tooth_ko": "14 상악 우측 제1소구치",
+   "nodes": [
+    "T14_enamel"
+   ],
+   "name_en": "right upper first secondary premolar tooth (enamel)",
+   "aliases_ko": [
+    "14번 치아",
+    "상악 우측 제1소구치",
+    "14번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "14 상악 우측 제1소구치 백악질",
+   "group": "cementum",
+   "fdi": 14,
+   "tooth_ko": "14 상악 우측 제1소구치",
+   "nodes": [
+    "T14_cementum"
+   ],
+   "name_en": "right upper first secondary premolar tooth (cementum)",
+   "aliases_ko": [
+    "14번 치아",
+    "상악 우측 제1소구치",
+    "14번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "14 상악 우측 제1소구치 상아질",
+   "group": "dentin",
+   "fdi": 14,
+   "tooth_ko": "14 상악 우측 제1소구치",
+   "nodes": [
+    "T14_dentin"
+   ],
+   "name_en": "right upper first secondary premolar tooth (dentin)",
+   "aliases_ko": [
+    "14번 치아",
+    "상악 우측 제1소구치",
+    "14번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "14 상악 우측 제1소구치 치수",
+   "group": "pulp",
+   "fdi": 14,
+   "tooth_ko": "14 상악 우측 제1소구치",
+   "nodes": [
+    "T14_pulp"
+   ],
+   "name_en": "right upper first secondary premolar tooth (pulp)",
+   "aliases_ko": [
+    "14번 치아",
+    "상악 우측 제1소구치",
+    "14번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "15 상악 우측 제2소구치 법랑질",
+   "group": "enamel",
+   "fdi": 15,
+   "tooth_ko": "15 상악 우측 제2소구치",
+   "nodes": [
+    "T15_enamel"
+   ],
+   "name_en": "right upper second secondary premolar tooth (enamel)",
+   "aliases_ko": [
+    "15번 치아",
+    "상악 우측 제2소구치",
+    "15번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "15 상악 우측 제2소구치 백악질",
+   "group": "cementum",
+   "fdi": 15,
+   "tooth_ko": "15 상악 우측 제2소구치",
+   "nodes": [
+    "T15_cementum"
+   ],
+   "name_en": "right upper second secondary premolar tooth (cementum)",
+   "aliases_ko": [
+    "15번 치아",
+    "상악 우측 제2소구치",
+    "15번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "15 상악 우측 제2소구치 상아질",
+   "group": "dentin",
+   "fdi": 15,
+   "tooth_ko": "15 상악 우측 제2소구치",
+   "nodes": [
+    "T15_dentin"
+   ],
+   "name_en": "right upper second secondary premolar tooth (dentin)",
+   "aliases_ko": [
+    "15번 치아",
+    "상악 우측 제2소구치",
+    "15번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "15 상악 우측 제2소구치 치수",
+   "group": "pulp",
+   "fdi": 15,
+   "tooth_ko": "15 상악 우측 제2소구치",
+   "nodes": [
+    "T15_pulp"
+   ],
+   "name_en": "right upper second secondary premolar tooth (pulp)",
+   "aliases_ko": [
+    "15번 치아",
+    "상악 우측 제2소구치",
+    "15번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "16 상악 우측 제1대구치 법랑질",
+   "group": "enamel",
+   "fdi": 16,
+   "tooth_ko": "16 상악 우측 제1대구치",
+   "nodes": [
+    "T16_enamel"
+   ],
+   "name_en": "right upper first secondary molar tooth (enamel)",
+   "aliases_ko": [
+    "16번 치아",
+    "상악 우측 제1대구치",
+    "16번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "16 상악 우측 제1대구치 백악질",
+   "group": "cementum",
+   "fdi": 16,
+   "tooth_ko": "16 상악 우측 제1대구치",
+   "nodes": [
+    "T16_cementum"
+   ],
+   "name_en": "right upper first secondary molar tooth (cementum)",
+   "aliases_ko": [
+    "16번 치아",
+    "상악 우측 제1대구치",
+    "16번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "16 상악 우측 제1대구치 상아질",
+   "group": "dentin",
+   "fdi": 16,
+   "tooth_ko": "16 상악 우측 제1대구치",
+   "nodes": [
+    "T16_dentin"
+   ],
+   "name_en": "right upper first secondary molar tooth (dentin)",
+   "aliases_ko": [
+    "16번 치아",
+    "상악 우측 제1대구치",
+    "16번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "16 상악 우측 제1대구치 치수",
+   "group": "pulp",
+   "fdi": 16,
+   "tooth_ko": "16 상악 우측 제1대구치",
+   "nodes": [
+    "T16_pulp"
+   ],
+   "name_en": "right upper first secondary molar tooth (pulp)",
+   "aliases_ko": [
+    "16번 치아",
+    "상악 우측 제1대구치",
+    "16번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "17 상악 우측 제2대구치 법랑질",
+   "group": "enamel",
+   "fdi": 17,
+   "tooth_ko": "17 상악 우측 제2대구치",
+   "nodes": [
+    "T17_enamel"
+   ],
+   "name_en": "right upper second secondary molar tooth (enamel)",
+   "aliases_ko": [
+    "17번 치아",
+    "상악 우측 제2대구치",
+    "17번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "17 상악 우측 제2대구치 백악질",
+   "group": "cementum",
+   "fdi": 17,
+   "tooth_ko": "17 상악 우측 제2대구치",
+   "nodes": [
+    "T17_cementum"
+   ],
+   "name_en": "right upper second secondary molar tooth (cementum)",
+   "aliases_ko": [
+    "17번 치아",
+    "상악 우측 제2대구치",
+    "17번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "17 상악 우측 제2대구치 상아질",
+   "group": "dentin",
+   "fdi": 17,
+   "tooth_ko": "17 상악 우측 제2대구치",
+   "nodes": [
+    "T17_dentin"
+   ],
+   "name_en": "right upper second secondary molar tooth (dentin)",
+   "aliases_ko": [
+    "17번 치아",
+    "상악 우측 제2대구치",
+    "17번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "17 상악 우측 제2대구치 치수",
+   "group": "pulp",
+   "fdi": 17,
+   "tooth_ko": "17 상악 우측 제2대구치",
+   "nodes": [
+    "T17_pulp"
+   ],
+   "name_en": "right upper second secondary molar tooth (pulp)",
+   "aliases_ko": [
+    "17번 치아",
+    "상악 우측 제2대구치",
+    "17번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "21 상악 좌측 중절치 법랑질",
+   "group": "enamel",
+   "fdi": 21,
+   "tooth_ko": "21 상악 좌측 중절치",
+   "nodes": [
+    "T21_enamel"
+   ],
+   "name_en": "left upper central secondary incisor tooth (enamel)",
+   "aliases_ko": [
+    "21번 치아",
+    "상악 좌측 중절치",
+    "21번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "21 상악 좌측 중절치 백악질",
+   "group": "cementum",
+   "fdi": 21,
+   "tooth_ko": "21 상악 좌측 중절치",
+   "nodes": [
+    "T21_cementum"
+   ],
+   "name_en": "left upper central secondary incisor tooth (cementum)",
+   "aliases_ko": [
+    "21번 치아",
+    "상악 좌측 중절치",
+    "21번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "21 상악 좌측 중절치 상아질",
+   "group": "dentin",
+   "fdi": 21,
+   "tooth_ko": "21 상악 좌측 중절치",
+   "nodes": [
+    "T21_dentin"
+   ],
+   "name_en": "left upper central secondary incisor tooth (dentin)",
+   "aliases_ko": [
+    "21번 치아",
+    "상악 좌측 중절치",
+    "21번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "21 상악 좌측 중절치 치수",
+   "group": "pulp",
+   "fdi": 21,
+   "tooth_ko": "21 상악 좌측 중절치",
+   "nodes": [
+    "T21_pulp"
+   ],
+   "name_en": "left upper central secondary incisor tooth (pulp)",
+   "aliases_ko": [
+    "21번 치아",
+    "상악 좌측 중절치",
+    "21번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "22 상악 좌측 측절치 법랑질",
+   "group": "enamel",
+   "fdi": 22,
+   "tooth_ko": "22 상악 좌측 측절치",
+   "nodes": [
+    "T22_enamel"
+   ],
+   "name_en": "left upper lateral secondary incisor tooth (enamel)",
+   "aliases_ko": [
+    "22번 치아",
+    "상악 좌측 측절치",
+    "22번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "22 상악 좌측 측절치 백악질",
+   "group": "cementum",
+   "fdi": 22,
+   "tooth_ko": "22 상악 좌측 측절치",
+   "nodes": [
+    "T22_cementum"
+   ],
+   "name_en": "left upper lateral secondary incisor tooth (cementum)",
+   "aliases_ko": [
+    "22번 치아",
+    "상악 좌측 측절치",
+    "22번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "22 상악 좌측 측절치 상아질",
+   "group": "dentin",
+   "fdi": 22,
+   "tooth_ko": "22 상악 좌측 측절치",
+   "nodes": [
+    "T22_dentin"
+   ],
+   "name_en": "left upper lateral secondary incisor tooth (dentin)",
+   "aliases_ko": [
+    "22번 치아",
+    "상악 좌측 측절치",
+    "22번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "22 상악 좌측 측절치 치수",
+   "group": "pulp",
+   "fdi": 22,
+   "tooth_ko": "22 상악 좌측 측절치",
+   "nodes": [
+    "T22_pulp"
+   ],
+   "name_en": "left upper lateral secondary incisor tooth (pulp)",
+   "aliases_ko": [
+    "22번 치아",
+    "상악 좌측 측절치",
+    "22번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "23 상악 좌측 견치 법랑질",
+   "group": "enamel",
+   "fdi": 23,
+   "tooth_ko": "23 상악 좌측 견치",
+   "nodes": [
+    "T23_enamel"
+   ],
+   "name_en": "left upper secondary canine tooth (enamel)",
+   "aliases_ko": [
+    "23번 치아",
+    "상악 좌측 견치",
+    "23번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "23 상악 좌측 견치 백악질",
+   "group": "cementum",
+   "fdi": 23,
+   "tooth_ko": "23 상악 좌측 견치",
+   "nodes": [
+    "T23_cementum"
+   ],
+   "name_en": "left upper secondary canine tooth (cementum)",
+   "aliases_ko": [
+    "23번 치아",
+    "상악 좌측 견치",
+    "23번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "23 상악 좌측 견치 상아질",
+   "group": "dentin",
+   "fdi": 23,
+   "tooth_ko": "23 상악 좌측 견치",
+   "nodes": [
+    "T23_dentin"
+   ],
+   "name_en": "left upper secondary canine tooth (dentin)",
+   "aliases_ko": [
+    "23번 치아",
+    "상악 좌측 견치",
+    "23번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "23 상악 좌측 견치 치수",
+   "group": "pulp",
+   "fdi": 23,
+   "tooth_ko": "23 상악 좌측 견치",
+   "nodes": [
+    "T23_pulp"
+   ],
+   "name_en": "left upper secondary canine tooth (pulp)",
+   "aliases_ko": [
+    "23번 치아",
+    "상악 좌측 견치",
+    "23번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "24 상악 좌측 제1소구치 법랑질",
+   "group": "enamel",
+   "fdi": 24,
+   "tooth_ko": "24 상악 좌측 제1소구치",
+   "nodes": [
+    "T24_enamel"
+   ],
+   "name_en": "left upper first secondary premolar tooth (enamel)",
+   "aliases_ko": [
+    "24번 치아",
+    "상악 좌측 제1소구치",
+    "24번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "24 상악 좌측 제1소구치 백악질",
+   "group": "cementum",
+   "fdi": 24,
+   "tooth_ko": "24 상악 좌측 제1소구치",
+   "nodes": [
+    "T24_cementum"
+   ],
+   "name_en": "left upper first secondary premolar tooth (cementum)",
+   "aliases_ko": [
+    "24번 치아",
+    "상악 좌측 제1소구치",
+    "24번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "24 상악 좌측 제1소구치 상아질",
+   "group": "dentin",
+   "fdi": 24,
+   "tooth_ko": "24 상악 좌측 제1소구치",
+   "nodes": [
+    "T24_dentin"
+   ],
+   "name_en": "left upper first secondary premolar tooth (dentin)",
+   "aliases_ko": [
+    "24번 치아",
+    "상악 좌측 제1소구치",
+    "24번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "24 상악 좌측 제1소구치 치수",
+   "group": "pulp",
+   "fdi": 24,
+   "tooth_ko": "24 상악 좌측 제1소구치",
+   "nodes": [
+    "T24_pulp"
+   ],
+   "name_en": "left upper first secondary premolar tooth (pulp)",
+   "aliases_ko": [
+    "24번 치아",
+    "상악 좌측 제1소구치",
+    "24번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "25 상악 좌측 제2소구치 법랑질",
+   "group": "enamel",
+   "fdi": 25,
+   "tooth_ko": "25 상악 좌측 제2소구치",
+   "nodes": [
+    "T25_enamel"
+   ],
+   "name_en": "left upper second secondary premolar tooth (enamel)",
+   "aliases_ko": [
+    "25번 치아",
+    "상악 좌측 제2소구치",
+    "25번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "25 상악 좌측 제2소구치 백악질",
+   "group": "cementum",
+   "fdi": 25,
+   "tooth_ko": "25 상악 좌측 제2소구치",
+   "nodes": [
+    "T25_cementum"
+   ],
+   "name_en": "left upper second secondary premolar tooth (cementum)",
+   "aliases_ko": [
+    "25번 치아",
+    "상악 좌측 제2소구치",
+    "25번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "25 상악 좌측 제2소구치 상아질",
+   "group": "dentin",
+   "fdi": 25,
+   "tooth_ko": "25 상악 좌측 제2소구치",
+   "nodes": [
+    "T25_dentin"
+   ],
+   "name_en": "left upper second secondary premolar tooth (dentin)",
+   "aliases_ko": [
+    "25번 치아",
+    "상악 좌측 제2소구치",
+    "25번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "25 상악 좌측 제2소구치 치수",
+   "group": "pulp",
+   "fdi": 25,
+   "tooth_ko": "25 상악 좌측 제2소구치",
+   "nodes": [
+    "T25_pulp"
+   ],
+   "name_en": "left upper second secondary premolar tooth (pulp)",
+   "aliases_ko": [
+    "25번 치아",
+    "상악 좌측 제2소구치",
+    "25번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "26 상악 좌측 제1대구치 법랑질",
+   "group": "enamel",
+   "fdi": 26,
+   "tooth_ko": "26 상악 좌측 제1대구치",
+   "nodes": [
+    "T26_enamel"
+   ],
+   "name_en": "left upper first secondary molar tooth (enamel)",
+   "aliases_ko": [
+    "26번 치아",
+    "상악 좌측 제1대구치",
+    "26번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "26 상악 좌측 제1대구치 백악질",
+   "group": "cementum",
+   "fdi": 26,
+   "tooth_ko": "26 상악 좌측 제1대구치",
+   "nodes": [
+    "T26_cementum"
+   ],
+   "name_en": "left upper first secondary molar tooth (cementum)",
+   "aliases_ko": [
+    "26번 치아",
+    "상악 좌측 제1대구치",
+    "26번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "26 상악 좌측 제1대구치 상아질",
+   "group": "dentin",
+   "fdi": 26,
+   "tooth_ko": "26 상악 좌측 제1대구치",
+   "nodes": [
+    "T26_dentin"
+   ],
+   "name_en": "left upper first secondary molar tooth (dentin)",
+   "aliases_ko": [
+    "26번 치아",
+    "상악 좌측 제1대구치",
+    "26번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "26 상악 좌측 제1대구치 치수",
+   "group": "pulp",
+   "fdi": 26,
+   "tooth_ko": "26 상악 좌측 제1대구치",
+   "nodes": [
+    "T26_pulp"
+   ],
+   "name_en": "left upper first secondary molar tooth (pulp)",
+   "aliases_ko": [
+    "26번 치아",
+    "상악 좌측 제1대구치",
+    "26번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "27 상악 좌측 제2대구치 법랑질",
+   "group": "enamel",
+   "fdi": 27,
+   "tooth_ko": "27 상악 좌측 제2대구치",
+   "nodes": [
+    "T27_enamel"
+   ],
+   "name_en": "left upper second secondary molar tooth (enamel)",
+   "aliases_ko": [
+    "27번 치아",
+    "상악 좌측 제2대구치",
+    "27번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "27 상악 좌측 제2대구치 백악질",
+   "group": "cementum",
+   "fdi": 27,
+   "tooth_ko": "27 상악 좌측 제2대구치",
+   "nodes": [
+    "T27_cementum"
+   ],
+   "name_en": "left upper second secondary molar tooth (cementum)",
+   "aliases_ko": [
+    "27번 치아",
+    "상악 좌측 제2대구치",
+    "27번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "27 상악 좌측 제2대구치 상아질",
+   "group": "dentin",
+   "fdi": 27,
+   "tooth_ko": "27 상악 좌측 제2대구치",
+   "nodes": [
+    "T27_dentin"
+   ],
+   "name_en": "left upper second secondary molar tooth (dentin)",
+   "aliases_ko": [
+    "27번 치아",
+    "상악 좌측 제2대구치",
+    "27번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "27 상악 좌측 제2대구치 치수",
+   "group": "pulp",
+   "fdi": 27,
+   "tooth_ko": "27 상악 좌측 제2대구치",
+   "nodes": [
+    "T27_pulp"
+   ],
+   "name_en": "left upper second secondary molar tooth (pulp)",
+   "aliases_ko": [
+    "27번 치아",
+    "상악 좌측 제2대구치",
+    "27번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "31 하악 좌측 중절치 법랑질",
+   "group": "enamel",
+   "fdi": 31,
+   "tooth_ko": "31 하악 좌측 중절치",
+   "nodes": [
+    "T31_enamel"
+   ],
+   "name_en": "left lower central secondary incisor tooth (enamel)",
+   "aliases_ko": [
+    "31번 치아",
+    "하악 좌측 중절치",
+    "31번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "31 하악 좌측 중절치 백악질",
+   "group": "cementum",
+   "fdi": 31,
+   "tooth_ko": "31 하악 좌측 중절치",
+   "nodes": [
+    "T31_cementum"
+   ],
+   "name_en": "left lower central secondary incisor tooth (cementum)",
+   "aliases_ko": [
+    "31번 치아",
+    "하악 좌측 중절치",
+    "31번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "31 하악 좌측 중절치 상아질",
+   "group": "dentin",
+   "fdi": 31,
+   "tooth_ko": "31 하악 좌측 중절치",
+   "nodes": [
+    "T31_dentin"
+   ],
+   "name_en": "left lower central secondary incisor tooth (dentin)",
+   "aliases_ko": [
+    "31번 치아",
+    "하악 좌측 중절치",
+    "31번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "31 하악 좌측 중절치 치수",
+   "group": "pulp",
+   "fdi": 31,
+   "tooth_ko": "31 하악 좌측 중절치",
+   "nodes": [
+    "T31_pulp"
+   ],
+   "name_en": "left lower central secondary incisor tooth (pulp)",
+   "aliases_ko": [
+    "31번 치아",
+    "하악 좌측 중절치",
+    "31번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "32 하악 좌측 측절치 법랑질",
+   "group": "enamel",
+   "fdi": 32,
+   "tooth_ko": "32 하악 좌측 측절치",
+   "nodes": [
+    "T32_enamel"
+   ],
+   "name_en": "left lower lateral secondary incisor tooth (enamel)",
+   "aliases_ko": [
+    "32번 치아",
+    "하악 좌측 측절치",
+    "32번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "32 하악 좌측 측절치 백악질",
+   "group": "cementum",
+   "fdi": 32,
+   "tooth_ko": "32 하악 좌측 측절치",
+   "nodes": [
+    "T32_cementum"
+   ],
+   "name_en": "left lower lateral secondary incisor tooth (cementum)",
+   "aliases_ko": [
+    "32번 치아",
+    "하악 좌측 측절치",
+    "32번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "32 하악 좌측 측절치 상아질",
+   "group": "dentin",
+   "fdi": 32,
+   "tooth_ko": "32 하악 좌측 측절치",
+   "nodes": [
+    "T32_dentin"
+   ],
+   "name_en": "left lower lateral secondary incisor tooth (dentin)",
+   "aliases_ko": [
+    "32번 치아",
+    "하악 좌측 측절치",
+    "32번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "32 하악 좌측 측절치 치수",
+   "group": "pulp",
+   "fdi": 32,
+   "tooth_ko": "32 하악 좌측 측절치",
+   "nodes": [
+    "T32_pulp"
+   ],
+   "name_en": "left lower lateral secondary incisor tooth (pulp)",
+   "aliases_ko": [
+    "32번 치아",
+    "하악 좌측 측절치",
+    "32번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "33 하악 좌측 견치 법랑질",
+   "group": "enamel",
+   "fdi": 33,
+   "tooth_ko": "33 하악 좌측 견치",
+   "nodes": [
+    "T33_enamel"
+   ],
+   "name_en": "left lower secondary canine tooth (enamel)",
+   "aliases_ko": [
+    "33번 치아",
+    "하악 좌측 견치",
+    "33번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "33 하악 좌측 견치 백악질",
+   "group": "cementum",
+   "fdi": 33,
+   "tooth_ko": "33 하악 좌측 견치",
+   "nodes": [
+    "T33_cementum"
+   ],
+   "name_en": "left lower secondary canine tooth (cementum)",
+   "aliases_ko": [
+    "33번 치아",
+    "하악 좌측 견치",
+    "33번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "33 하악 좌측 견치 상아질",
+   "group": "dentin",
+   "fdi": 33,
+   "tooth_ko": "33 하악 좌측 견치",
+   "nodes": [
+    "T33_dentin"
+   ],
+   "name_en": "left lower secondary canine tooth (dentin)",
+   "aliases_ko": [
+    "33번 치아",
+    "하악 좌측 견치",
+    "33번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "33 하악 좌측 견치 치수",
+   "group": "pulp",
+   "fdi": 33,
+   "tooth_ko": "33 하악 좌측 견치",
+   "nodes": [
+    "T33_pulp"
+   ],
+   "name_en": "left lower secondary canine tooth (pulp)",
+   "aliases_ko": [
+    "33번 치아",
+    "하악 좌측 견치",
+    "33번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "34 하악 좌측 제1소구치 법랑질",
+   "group": "enamel",
+   "fdi": 34,
+   "tooth_ko": "34 하악 좌측 제1소구치",
+   "nodes": [
+    "T34_enamel"
+   ],
+   "name_en": "left lower first secondary premolar tooth (enamel)",
+   "aliases_ko": [
+    "34번 치아",
+    "하악 좌측 제1소구치",
+    "34번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "34 하악 좌측 제1소구치 백악질",
+   "group": "cementum",
+   "fdi": 34,
+   "tooth_ko": "34 하악 좌측 제1소구치",
+   "nodes": [
+    "T34_cementum"
+   ],
+   "name_en": "left lower first secondary premolar tooth (cementum)",
+   "aliases_ko": [
+    "34번 치아",
+    "하악 좌측 제1소구치",
+    "34번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "34 하악 좌측 제1소구치 상아질",
+   "group": "dentin",
+   "fdi": 34,
+   "tooth_ko": "34 하악 좌측 제1소구치",
+   "nodes": [
+    "T34_dentin"
+   ],
+   "name_en": "left lower first secondary premolar tooth (dentin)",
+   "aliases_ko": [
+    "34번 치아",
+    "하악 좌측 제1소구치",
+    "34번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "34 하악 좌측 제1소구치 치수",
+   "group": "pulp",
+   "fdi": 34,
+   "tooth_ko": "34 하악 좌측 제1소구치",
+   "nodes": [
+    "T34_pulp"
+   ],
+   "name_en": "left lower first secondary premolar tooth (pulp)",
+   "aliases_ko": [
+    "34번 치아",
+    "하악 좌측 제1소구치",
+    "34번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "35 하악 좌측 제2소구치 법랑질",
+   "group": "enamel",
+   "fdi": 35,
+   "tooth_ko": "35 하악 좌측 제2소구치",
+   "nodes": [
+    "T35_enamel"
+   ],
+   "name_en": "left lower second secondary premolar tooth (enamel)",
+   "aliases_ko": [
+    "35번 치아",
+    "하악 좌측 제2소구치",
+    "35번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "35 하악 좌측 제2소구치 백악질",
+   "group": "cementum",
+   "fdi": 35,
+   "tooth_ko": "35 하악 좌측 제2소구치",
+   "nodes": [
+    "T35_cementum"
+   ],
+   "name_en": "left lower second secondary premolar tooth (cementum)",
+   "aliases_ko": [
+    "35번 치아",
+    "하악 좌측 제2소구치",
+    "35번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "35 하악 좌측 제2소구치 상아질",
+   "group": "dentin",
+   "fdi": 35,
+   "tooth_ko": "35 하악 좌측 제2소구치",
+   "nodes": [
+    "T35_dentin"
+   ],
+   "name_en": "left lower second secondary premolar tooth (dentin)",
+   "aliases_ko": [
+    "35번 치아",
+    "하악 좌측 제2소구치",
+    "35번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "35 하악 좌측 제2소구치 치수",
+   "group": "pulp",
+   "fdi": 35,
+   "tooth_ko": "35 하악 좌측 제2소구치",
+   "nodes": [
+    "T35_pulp"
+   ],
+   "name_en": "left lower second secondary premolar tooth (pulp)",
+   "aliases_ko": [
+    "35번 치아",
+    "하악 좌측 제2소구치",
+    "35번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "36 하악 좌측 제1대구치 법랑질",
+   "group": "enamel",
+   "fdi": 36,
+   "tooth_ko": "36 하악 좌측 제1대구치",
+   "nodes": [
+    "T36_enamel"
+   ],
+   "name_en": "left lower first secondary molar tooth (enamel)",
+   "aliases_ko": [
+    "36번 치아",
+    "하악 좌측 제1대구치",
+    "36번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "36 하악 좌측 제1대구치 백악질",
+   "group": "cementum",
+   "fdi": 36,
+   "tooth_ko": "36 하악 좌측 제1대구치",
+   "nodes": [
+    "T36_cementum"
+   ],
+   "name_en": "left lower first secondary molar tooth (cementum)",
+   "aliases_ko": [
+    "36번 치아",
+    "하악 좌측 제1대구치",
+    "36번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "36 하악 좌측 제1대구치 상아질",
+   "group": "dentin",
+   "fdi": 36,
+   "tooth_ko": "36 하악 좌측 제1대구치",
+   "nodes": [
+    "T36_dentin"
+   ],
+   "name_en": "left lower first secondary molar tooth (dentin)",
+   "aliases_ko": [
+    "36번 치아",
+    "하악 좌측 제1대구치",
+    "36번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "36 하악 좌측 제1대구치 치수",
+   "group": "pulp",
+   "fdi": 36,
+   "tooth_ko": "36 하악 좌측 제1대구치",
+   "nodes": [
+    "T36_pulp"
+   ],
+   "name_en": "left lower first secondary molar tooth (pulp)",
+   "aliases_ko": [
+    "36번 치아",
+    "하악 좌측 제1대구치",
+    "36번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "37 하악 좌측 제2대구치 법랑질",
+   "group": "enamel",
+   "fdi": 37,
+   "tooth_ko": "37 하악 좌측 제2대구치",
+   "nodes": [
+    "T37_enamel"
+   ],
+   "name_en": "left lower second secondary molar tooth (enamel)",
+   "aliases_ko": [
+    "37번 치아",
+    "하악 좌측 제2대구치",
+    "37번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "37 하악 좌측 제2대구치 백악질",
+   "group": "cementum",
+   "fdi": 37,
+   "tooth_ko": "37 하악 좌측 제2대구치",
+   "nodes": [
+    "T37_cementum"
+   ],
+   "name_en": "left lower second secondary molar tooth (cementum)",
+   "aliases_ko": [
+    "37번 치아",
+    "하악 좌측 제2대구치",
+    "37번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "37 하악 좌측 제2대구치 상아질",
+   "group": "dentin",
+   "fdi": 37,
+   "tooth_ko": "37 하악 좌측 제2대구치",
+   "nodes": [
+    "T37_dentin"
+   ],
+   "name_en": "left lower second secondary molar tooth (dentin)",
+   "aliases_ko": [
+    "37번 치아",
+    "하악 좌측 제2대구치",
+    "37번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "37 하악 좌측 제2대구치 치수",
+   "group": "pulp",
+   "fdi": 37,
+   "tooth_ko": "37 하악 좌측 제2대구치",
+   "nodes": [
+    "T37_pulp"
+   ],
+   "name_en": "left lower second secondary molar tooth (pulp)",
+   "aliases_ko": [
+    "37번 치아",
+    "하악 좌측 제2대구치",
+    "37번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "41 하악 우측 중절치 법랑질",
+   "group": "enamel",
+   "fdi": 41,
+   "tooth_ko": "41 하악 우측 중절치",
+   "nodes": [
+    "T41_enamel"
+   ],
+   "name_en": "right lower central secondary incisor tooth (enamel)",
+   "aliases_ko": [
+    "41번 치아",
+    "하악 우측 중절치",
+    "41번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "41 하악 우측 중절치 백악질",
+   "group": "cementum",
+   "fdi": 41,
+   "tooth_ko": "41 하악 우측 중절치",
+   "nodes": [
+    "T41_cementum"
+   ],
+   "name_en": "right lower central secondary incisor tooth (cementum)",
+   "aliases_ko": [
+    "41번 치아",
+    "하악 우측 중절치",
+    "41번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "41 하악 우측 중절치 상아질",
+   "group": "dentin",
+   "fdi": 41,
+   "tooth_ko": "41 하악 우측 중절치",
+   "nodes": [
+    "T41_dentin"
+   ],
+   "name_en": "right lower central secondary incisor tooth (dentin)",
+   "aliases_ko": [
+    "41번 치아",
+    "하악 우측 중절치",
+    "41번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "41 하악 우측 중절치 치수",
+   "group": "pulp",
+   "fdi": 41,
+   "tooth_ko": "41 하악 우측 중절치",
+   "nodes": [
+    "T41_pulp"
+   ],
+   "name_en": "right lower central secondary incisor tooth (pulp)",
+   "aliases_ko": [
+    "41번 치아",
+    "하악 우측 중절치",
+    "41번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "42 하악 우측 측절치 법랑질",
+   "group": "enamel",
+   "fdi": 42,
+   "tooth_ko": "42 하악 우측 측절치",
+   "nodes": [
+    "T42_enamel"
+   ],
+   "name_en": "right lower lateral secondary incisor tooth (enamel)",
+   "aliases_ko": [
+    "42번 치아",
+    "하악 우측 측절치",
+    "42번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "42 하악 우측 측절치 백악질",
+   "group": "cementum",
+   "fdi": 42,
+   "tooth_ko": "42 하악 우측 측절치",
+   "nodes": [
+    "T42_cementum"
+   ],
+   "name_en": "right lower lateral secondary incisor tooth (cementum)",
+   "aliases_ko": [
+    "42번 치아",
+    "하악 우측 측절치",
+    "42번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "42 하악 우측 측절치 상아질",
+   "group": "dentin",
+   "fdi": 42,
+   "tooth_ko": "42 하악 우측 측절치",
+   "nodes": [
+    "T42_dentin"
+   ],
+   "name_en": "right lower lateral secondary incisor tooth (dentin)",
+   "aliases_ko": [
+    "42번 치아",
+    "하악 우측 측절치",
+    "42번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "42 하악 우측 측절치 치수",
+   "group": "pulp",
+   "fdi": 42,
+   "tooth_ko": "42 하악 우측 측절치",
+   "nodes": [
+    "T42_pulp"
+   ],
+   "name_en": "right lower lateral secondary incisor tooth (pulp)",
+   "aliases_ko": [
+    "42번 치아",
+    "하악 우측 측절치",
+    "42번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "43 하악 우측 견치 법랑질",
+   "group": "enamel",
+   "fdi": 43,
+   "tooth_ko": "43 하악 우측 견치",
+   "nodes": [
+    "T43_enamel"
+   ],
+   "name_en": "right lower secondary canine tooth (enamel)",
+   "aliases_ko": [
+    "43번 치아",
+    "하악 우측 견치",
+    "43번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "43 하악 우측 견치 백악질",
+   "group": "cementum",
+   "fdi": 43,
+   "tooth_ko": "43 하악 우측 견치",
+   "nodes": [
+    "T43_cementum"
+   ],
+   "name_en": "right lower secondary canine tooth (cementum)",
+   "aliases_ko": [
+    "43번 치아",
+    "하악 우측 견치",
+    "43번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "43 하악 우측 견치 상아질",
+   "group": "dentin",
+   "fdi": 43,
+   "tooth_ko": "43 하악 우측 견치",
+   "nodes": [
+    "T43_dentin"
+   ],
+   "name_en": "right lower secondary canine tooth (dentin)",
+   "aliases_ko": [
+    "43번 치아",
+    "하악 우측 견치",
+    "43번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "43 하악 우측 견치 치수",
+   "group": "pulp",
+   "fdi": 43,
+   "tooth_ko": "43 하악 우측 견치",
+   "nodes": [
+    "T43_pulp"
+   ],
+   "name_en": "right lower secondary canine tooth (pulp)",
+   "aliases_ko": [
+    "43번 치아",
+    "하악 우측 견치",
+    "43번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "44 하악 우측 제1소구치 법랑질",
+   "group": "enamel",
+   "fdi": 44,
+   "tooth_ko": "44 하악 우측 제1소구치",
+   "nodes": [
+    "T44_enamel"
+   ],
+   "name_en": "right lower first secondary premolar tooth (enamel)",
+   "aliases_ko": [
+    "44번 치아",
+    "하악 우측 제1소구치",
+    "44번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "44 하악 우측 제1소구치 백악질",
+   "group": "cementum",
+   "fdi": 44,
+   "tooth_ko": "44 하악 우측 제1소구치",
+   "nodes": [
+    "T44_cementum"
+   ],
+   "name_en": "right lower first secondary premolar tooth (cementum)",
+   "aliases_ko": [
+    "44번 치아",
+    "하악 우측 제1소구치",
+    "44번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "44 하악 우측 제1소구치 상아질",
+   "group": "dentin",
+   "fdi": 44,
+   "tooth_ko": "44 하악 우측 제1소구치",
+   "nodes": [
+    "T44_dentin"
+   ],
+   "name_en": "right lower first secondary premolar tooth (dentin)",
+   "aliases_ko": [
+    "44번 치아",
+    "하악 우측 제1소구치",
+    "44번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "44 하악 우측 제1소구치 치수",
+   "group": "pulp",
+   "fdi": 44,
+   "tooth_ko": "44 하악 우측 제1소구치",
+   "nodes": [
+    "T44_pulp"
+   ],
+   "name_en": "right lower first secondary premolar tooth (pulp)",
+   "aliases_ko": [
+    "44번 치아",
+    "하악 우측 제1소구치",
+    "44번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "45 하악 우측 제2소구치 법랑질",
+   "group": "enamel",
+   "fdi": 45,
+   "tooth_ko": "45 하악 우측 제2소구치",
+   "nodes": [
+    "T45_enamel"
+   ],
+   "name_en": "right lower second secondary premolar tooth (enamel)",
+   "aliases_ko": [
+    "45번 치아",
+    "하악 우측 제2소구치",
+    "45번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "45 하악 우측 제2소구치 백악질",
+   "group": "cementum",
+   "fdi": 45,
+   "tooth_ko": "45 하악 우측 제2소구치",
+   "nodes": [
+    "T45_cementum"
+   ],
+   "name_en": "right lower second secondary premolar tooth (cementum)",
+   "aliases_ko": [
+    "45번 치아",
+    "하악 우측 제2소구치",
+    "45번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "45 하악 우측 제2소구치 상아질",
+   "group": "dentin",
+   "fdi": 45,
+   "tooth_ko": "45 하악 우측 제2소구치",
+   "nodes": [
+    "T45_dentin"
+   ],
+   "name_en": "right lower second secondary premolar tooth (dentin)",
+   "aliases_ko": [
+    "45번 치아",
+    "하악 우측 제2소구치",
+    "45번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "45 하악 우측 제2소구치 치수",
+   "group": "pulp",
+   "fdi": 45,
+   "tooth_ko": "45 하악 우측 제2소구치",
+   "nodes": [
+    "T45_pulp"
+   ],
+   "name_en": "right lower second secondary premolar tooth (pulp)",
+   "aliases_ko": [
+    "45번 치아",
+    "하악 우측 제2소구치",
+    "45번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "46 하악 우측 제1대구치 법랑질",
+   "group": "enamel",
+   "fdi": 46,
+   "tooth_ko": "46 하악 우측 제1대구치",
+   "nodes": [
+    "T46_enamel"
+   ],
+   "name_en": "right lower first secondary molar tooth (enamel)",
+   "aliases_ko": [
+    "46번 치아",
+    "하악 우측 제1대구치",
+    "46번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "46 하악 우측 제1대구치 백악질",
+   "group": "cementum",
+   "fdi": 46,
+   "tooth_ko": "46 하악 우측 제1대구치",
+   "nodes": [
+    "T46_cementum"
+   ],
+   "name_en": "right lower first secondary molar tooth (cementum)",
+   "aliases_ko": [
+    "46번 치아",
+    "하악 우측 제1대구치",
+    "46번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "46 하악 우측 제1대구치 상아질",
+   "group": "dentin",
+   "fdi": 46,
+   "tooth_ko": "46 하악 우측 제1대구치",
+   "nodes": [
+    "T46_dentin"
+   ],
+   "name_en": "right lower first secondary molar tooth (dentin)",
+   "aliases_ko": [
+    "46번 치아",
+    "하악 우측 제1대구치",
+    "46번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "46 하악 우측 제1대구치 치수",
+   "group": "pulp",
+   "fdi": 46,
+   "tooth_ko": "46 하악 우측 제1대구치",
+   "nodes": [
+    "T46_pulp"
+   ],
+   "name_en": "right lower first secondary molar tooth (pulp)",
+   "aliases_ko": [
+    "46번 치아",
+    "하악 우측 제1대구치",
+    "46번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "47 하악 우측 제2대구치 법랑질",
+   "group": "enamel",
+   "fdi": 47,
+   "tooth_ko": "47 하악 우측 제2대구치",
+   "nodes": [
+    "T47_enamel"
+   ],
+   "name_en": "right lower second secondary molar tooth (enamel)",
+   "aliases_ko": [
+    "47번 치아",
+    "하악 우측 제2대구치",
+    "47번 치아 법랑질"
+   ]
+  },
+  {
+   "name_ko": "47 하악 우측 제2대구치 백악질",
+   "group": "cementum",
+   "fdi": 47,
+   "tooth_ko": "47 하악 우측 제2대구치",
+   "nodes": [
+    "T47_cementum"
+   ],
+   "name_en": "right lower second secondary molar tooth (cementum)",
+   "aliases_ko": [
+    "47번 치아",
+    "하악 우측 제2대구치",
+    "47번 치아 백악질"
+   ]
+  },
+  {
+   "name_ko": "47 하악 우측 제2대구치 상아질",
+   "group": "dentin",
+   "fdi": 47,
+   "tooth_ko": "47 하악 우측 제2대구치",
+   "nodes": [
+    "T47_dentin"
+   ],
+   "name_en": "right lower second secondary molar tooth (dentin)",
+   "aliases_ko": [
+    "47번 치아",
+    "하악 우측 제2대구치",
+    "47번 치아 상아질"
+   ]
+  },
+  {
+   "name_ko": "47 하악 우측 제2대구치 치수",
+   "group": "pulp",
+   "fdi": 47,
+   "tooth_ko": "47 하악 우측 제2대구치",
+   "nodes": [
+    "T47_pulp"
+   ],
+   "name_en": "right lower second secondary molar tooth (pulp)",
+   "aliases_ko": [
+    "47번 치아",
+    "하악 우측 제2대구치",
+    "47번 치아 치수"
+   ]
+  },
+  {
+   "name_ko": "위 잇몸",
+   "group": "gingiva",
+   "nodes": [
+    "gum_upper"
+   ],
+   "name_en": "gingiva",
+   "aliases_ko": [
+    "치은"
+   ]
+  },
+  {
+   "name_ko": "아래 잇몸",
+   "group": "gingiva",
+   "nodes": [
+    "gum_lower"
+   ],
+   "name_en": "gingiva",
+   "aliases_ko": [
+    "치은"
+   ]
+  },
+  {
+   "name_ko": "아래턱뼈",
+   "group": "bone",
+   "nodes": [
+    "FJ3289"
+   ],
+   "name_en": "mandible",
+   "aliases_ko": [
+    "하악골"
+   ]
+  },
+  {
+   "name_ko": "위턱뼈",
+   "group": "bone",
+   "nodes": [
+    "FJ3269",
+    "FJ3375"
+   ],
+   "name_en": "left maxilla",
+   "aliases_ko": [
+    "상악골"
+   ]
+  }
+ ]
+}

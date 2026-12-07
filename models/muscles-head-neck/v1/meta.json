@@ -1,0 +1,1017 @@
+{
+ "id": "muscles-head-neck-3d",
+ "version": 1,
+ "title_ko": "머리·목 근육",
+ "file": "muscles-head-neck.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 4.0 isa",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0",
+ "notes": "BodyParts3D 4.0 에 없는 근육은 들어 있지 않다(쓰는 법 참고).",
+ "parts": [
+  {
+   "name_ko": "왼쪽 아래빗근",
+   "name_en": "left inferior oblique",
+   "fma": "FMA49051",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1294"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 아래곧은근",
+   "name_en": "left inferior rectus",
+   "fma": "FMA49047",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1295"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 가쪽곧은근",
+   "name_en": "left lateral rectus",
+   "fma": "FMA49055",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1304"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위눈꺼풀올림근",
+   "name_en": "left levator palpebrae superioris",
+   "fma": "FMA49049",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1306"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 안쪽곧은근",
+   "name_en": "left medial rectus",
+   "fma": "FMA49057",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1308"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위빗근",
+   "name_en": "left superior oblique",
+   "fma": "FMA49053",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1322"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 위곧은근",
+   "name_en": "left superior rectus",
+   "fma": "FMA49045",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1323"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아래빗근",
+   "name_en": "right inferior oblique",
+   "fma": "FMA49050",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1345"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 아래곧은근",
+   "name_en": "right inferior rectus",
+   "fma": "FMA49046",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1346"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 가쪽곧은근",
+   "name_en": "right lateral rectus",
+   "fma": "FMA49054",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1355"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위눈꺼풀올림근",
+   "name_en": "right levator palpebrae superioris",
+   "fma": "FMA49048",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1357"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 안쪽곧은근",
+   "name_en": "right medial rectus",
+   "fma": "FMA49056",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1359"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위빗근",
+   "name_en": "right superior oblique",
+   "fma": "FMA49052",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1373"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 위곧은근",
+   "name_en": "right superior rectus",
+   "fma": "FMA49044",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1374"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 두힘살근",
+   "name_en": "left digastric",
+   "fma": "FMA46293",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1555",
+    "FJ1560",
+    "FJ1578"
+   ],
+   "aliases_ko": [
+    "왼쪽 악이복근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 두힘살근",
+   "name_en": "right digastric",
+   "fma": "FMA46292",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1556",
+    "FJ1579"
+   ],
+   "aliases_ko": [
+    "오른쪽 악이복근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 넓은목근",
+   "name_en": "left platysma",
+   "fma": "FMA45740",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1558"
+   ],
+   "aliases_ko": [
+    "왼쪽 광경근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 턱끝목뿔근",
+   "name_en": "left geniohyoid",
+   "fma": "FMA46327",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1559"
+   ],
+   "aliases_ko": [
+    "왼쪽 이설골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 턱목뿔근",
+   "name_en": "left mylohyoid",
+   "fma": "FMA46322",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1562"
+   ],
+   "aliases_ko": [
+    "왼쪽 악설골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 어깨목뿔근",
+   "name_en": "left omohyoid",
+   "fma": "FMA13349",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1565"
+   ],
+   "aliases_ko": [
+    "왼쪽 견갑설골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 앞목갈비근",
+   "name_en": "left scalenus anterior",
+   "fma": "FMA13393",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1570"
+   ],
+   "aliases_ko": [
+    "왼쪽 전사각근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 중간목갈비근",
+   "name_en": "left scalenus medius",
+   "fma": "FMA13391",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1571"
+   ],
+   "aliases_ko": [
+    "왼쪽 중사각근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤목갈비근",
+   "name_en": "left scalenus posterior",
+   "fma": "FMA13389",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1572"
+   ],
+   "aliases_ko": [
+    "왼쪽 후사각근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 목빗근",
+   "name_en": "left sternocleidomastoid",
+   "fma": "FMA13409",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1573"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉쇄유돌근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 복장목뿔근",
+   "name_en": "left sternohyoid",
+   "fma": "FMA13347",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1574"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉골설골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 복장방패근",
+   "name_en": "left sternothyroid",
+   "fma": "FMA13351",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1575"
+   ],
+   "aliases_ko": [
+    "왼쪽 흉골갑상근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 붓목뿔근",
+   "name_en": "left stylohyoid",
+   "fma": "FMA45827",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1576"
+   ],
+   "aliases_ko": [
+    "왼쪽 경돌설골근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 방패목뿔근",
+   "name_en": "left thyrohyoid",
+   "fma": "FMA13353",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1577"
+   ],
+   "aliases_ko": [
+    "왼쪽 갑상설골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 턱끝목뿔근",
+   "name_en": "right geniohyoid",
+   "fma": "FMA46326",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1580"
+   ],
+   "aliases_ko": [
+    "오른쪽 이설골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 턱목뿔근",
+   "name_en": "right mylohyoid",
+   "fma": "FMA46321",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1583"
+   ],
+   "aliases_ko": [
+    "오른쪽 악설골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 어깨목뿔근",
+   "name_en": "right omohyoid",
+   "fma": "FMA13348",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1586"
+   ],
+   "aliases_ko": [
+    "오른쪽 견갑설골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 넓은목근",
+   "name_en": "right platysma",
+   "fma": "FMA45739",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1587"
+   ],
+   "aliases_ko": [
+    "오른쪽 광경근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 앞목갈비근",
+   "name_en": "right scalenus anterior",
+   "fma": "FMA13392",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1592"
+   ],
+   "aliases_ko": [
+    "오른쪽 전사각근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 중간목갈비근",
+   "name_en": "right scalenus medius",
+   "fma": "FMA13390",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1593"
+   ],
+   "aliases_ko": [
+    "오른쪽 중사각근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤목갈비근",
+   "name_en": "right scalenus posterior",
+   "fma": "FMA13388",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1594"
+   ],
+   "aliases_ko": [
+    "오른쪽 후사각근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 목빗근",
+   "name_en": "right sternocleidomastoid",
+   "fma": "FMA13408",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1595"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉쇄유돌근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 복장목뿔근",
+   "name_en": "right sternohyoid",
+   "fma": "FMA13346",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1596"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉골설골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 복장방패근",
+   "name_en": "right sternothyroid",
+   "fma": "FMA13350",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1597"
+   ],
+   "aliases_ko": [
+    "오른쪽 흉골갑상근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 붓목뿔근",
+   "name_en": "right stylohyoid",
+   "fma": "FMA45826",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1598"
+   ],
+   "aliases_ko": [
+    "오른쪽 경돌설골근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 방패목뿔근",
+   "name_en": "right thyrohyoid",
+   "fma": "FMA13352",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1599"
+   ],
+   "aliases_ko": [
+    "오른쪽 갑상설골근"
+   ]
+  },
+  {
+   "name_ko": "긴목근 위빗부분",
+   "name_en": "superior oblique part of longus colli",
+   "fma": "FMA46280",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1600"
+   ],
+   "aliases_ko": [
+    "경장근 상사부"
+   ]
+  },
+  {
+   "name_ko": "긴목근 수직중간부분",
+   "name_en": "vertical intermediate part of longus colli",
+   "fma": "FMA46282",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ1601"
+   ],
+   "aliases_ko": [
+    "경장근 수직부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 턱끝혀근",
+   "name_en": "left genioglossus",
+   "fma": "FMA46702",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2738"
+   ],
+   "aliases_ko": [
+    "왼쪽 이설근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 목뿔혀근",
+   "name_en": "left hyoglossus",
+   "fma": "FMA46704",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2739"
+   ],
+   "aliases_ko": [
+    "왼쪽 설골설근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 아래인두수축근",
+   "name_en": "left inferior pharyngeal constrictor",
+   "fma": "FMA46636",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2740"
+   ],
+   "aliases_ko": [
+    "왼쪽 하인두수축근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 입천장올림근",
+   "name_en": "left levator veli palatini",
+   "fma": "FMA46729",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2741"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 중간인두수축근",
+   "name_en": "right middle pharyngeal constrictor",
+   "fma": "FMA46633",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2742"
+   ],
+   "aliases_ko": [
+    "오른쪽 중인두수축근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 입천장인두근",
+   "name_en": "left palatopharyngeus",
+   "fma": "FMA46672",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2743"
+   ],
+   "aliases_ko": [
+    "왼쪽 구개인두근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 귀관인두근",
+   "name_en": "left salpingopharyngeus",
+   "fma": "FMA46670",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2745"
+   ],
+   "aliases_ko": [
+    "왼쪽 이관인두근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 붓인두근",
+   "name_en": "left stylopharyngeus",
+   "fma": "FMA46668",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2746"
+   ],
+   "aliases_ko": [
+    "왼쪽 경돌인두근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 위인두수축근",
+   "name_en": "left superior pharyngeal constrictor",
+   "fma": "FMA46632",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2747"
+   ],
+   "aliases_ko": [
+    "왼쪽 상인두수축근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 입천장긴장근",
+   "name_en": "left tensor veli palatini",
+   "fma": "FMA46732",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2748"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 턱끝혀근",
+   "name_en": "right genioglossus",
+   "fma": "FMA46698",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2750"
+   ],
+   "aliases_ko": [
+    "오른쪽 이설근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 목뿔혀근",
+   "name_en": "right hyoglossus",
+   "fma": "FMA46703",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2751"
+   ],
+   "aliases_ko": [
+    "오른쪽 설골설근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 아래인두수축근",
+   "name_en": "right inferior pharyngeal constrictor",
+   "fma": "FMA46635",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2752"
+   ],
+   "aliases_ko": [
+    "오른쪽 하인두수축근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 입천장올림근",
+   "name_en": "right levator veli palatini",
+   "fma": "FMA46728",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2753"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 중간인두수축근",
+   "name_en": "left middle pharyngeal constrictor",
+   "fma": "FMA46634",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2754"
+   ],
+   "aliases_ko": [
+    "왼쪽 중인두수축근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 입천장인두근",
+   "name_en": "right palatopharyngeus",
+   "fma": "FMA46671",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2755"
+   ],
+   "aliases_ko": [
+    "오른쪽 구개인두근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 귀관인두근",
+   "name_en": "right salpingopharyngeus",
+   "fma": "FMA46669",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2757"
+   ],
+   "aliases_ko": [
+    "오른쪽 이관인두근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 붓인두근",
+   "name_en": "right stylopharyngeus",
+   "fma": "FMA46667",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2758"
+   ],
+   "aliases_ko": [
+    "오른쪽 경돌인두근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 위인두수축근",
+   "name_en": "right superior pharyngeal constrictor",
+   "fma": "FMA46631",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2759"
+   ],
+   "aliases_ko": [
+    "오른쪽 상인두수축근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 입천장긴장근",
+   "name_en": "right tensor veli palatini",
+   "fma": "FMA46731",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2760"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "목젖근",
+   "name_en": "uvular muscle",
+   "fma": "FMA46733",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2762"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "왼쪽 모뿔후두덮개근",
+   "name_en": "left aryepiglotticus",
+   "fma": "FMA46605",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2774"
+   ],
+   "aliases_ko": [
+    "왼쪽 피열후두개근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 가쪽반지모뿔근",
+   "name_en": "left lateral crico-arytenoid",
+   "fma": "FMA46581",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2778"
+   ],
+   "aliases_ko": [
+    "왼쪽 외측윤상피열근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 빗모뿔근",
+   "name_en": "left oblique arytenoid",
+   "fma": "FMA46585",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2780"
+   ],
+   "aliases_ko": [
+    "왼쪽 사피열근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 반지방패근 빗부분",
+   "name_en": "oblique part of left cricothyroid",
+   "fma": "FMA46614",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2781"
+   ],
+   "aliases_ko": [
+    "왼쪽 윤상갑상근 사부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 뒤반지모뿔근",
+   "name_en": "left posterior crico-arytenoid",
+   "fma": "FMA46578",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2782"
+   ],
+   "aliases_ko": [
+    "왼쪽 후윤상피열근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 반지방패근 곧은부분",
+   "name_en": "straight part of left cricothyroid",
+   "fma": "FMA46612",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2783"
+   ],
+   "aliases_ko": [
+    "왼쪽 윤상갑상근 직부"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 방패모뿔근",
+   "name_en": "left thyro-arytenoid",
+   "fma": "FMA46590",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2784",
+    "FJ2785"
+   ],
+   "aliases_ko": [
+    "왼쪽 갑상피열근"
+   ]
+  },
+  {
+   "name_ko": "왼쪽 성대근",
+   "name_en": "left vocalis",
+   "fma": "FMA46593",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2788"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "오른쪽 모뿔후두덮개근",
+   "name_en": "right aryepiglotticus",
+   "fma": "FMA46604",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2791"
+   ],
+   "aliases_ko": [
+    "오른쪽 피열후두개근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 가쪽반지모뿔근",
+   "name_en": "right lateral crico-arytenoid",
+   "fma": "FMA46580",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2796"
+   ],
+   "aliases_ko": [
+    "오른쪽 외측윤상피열근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 빗모뿔근",
+   "name_en": "right oblique arytenoid",
+   "fma": "FMA46584",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2798"
+   ],
+   "aliases_ko": [
+    "오른쪽 사피열근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 반지방패근 빗부분",
+   "name_en": "oblique part of right cricothyroid",
+   "fma": "FMA46613",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2799"
+   ],
+   "aliases_ko": [
+    "오른쪽 윤상갑상근 사부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 뒤반지모뿔근",
+   "name_en": "right posterior crico-arytenoid",
+   "fma": "FMA46577",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2800"
+   ],
+   "aliases_ko": [
+    "오른쪽 후윤상피열근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 반지방패근 곧은부분",
+   "name_en": "straight part of right cricothyroid",
+   "fma": "FMA46611",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2801"
+   ],
+   "aliases_ko": [
+    "오른쪽 윤상갑상근 직부"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 방패모뿔근",
+   "name_en": "right thyro-arytenoid",
+   "fma": "FMA46589",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2802",
+    "FJ2803"
+   ],
+   "aliases_ko": [
+    "오른쪽 갑상피열근"
+   ]
+  },
+  {
+   "name_ko": "오른쪽 성대근",
+   "name_en": "right vocalis",
+   "fma": "FMA46592",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2806"
+   ],
+   "aliases_ko": []
+  },
+  {
+   "name_ko": "가로모뿔근",
+   "name_en": "transverse arytenoid",
+   "fma": "FMA46582",
+   "group": "muscle",
+   "region": "head_neck",
+   "nodes": [
+    "FJ2809"
+   ],
+   "aliases_ko": [
+    "횡피열근"
+   ]
+  }
+ ]
+}

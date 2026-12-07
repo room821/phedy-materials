@@ -1,0 +1,218 @@
+{
+ "id": "prostate-3d",
+ "version": 1,
+ "title_ko": "전립샘(맥닐 구역·관·정구·전립샘작은방·사정관·정낭·정관, Visible Human 실측을 몸 좌표에 맞춤)",
+ "file": "prostate.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기(VH 남성 전립샘)를 BodyParts3D 전립샘 자리에 같은 배율·ICP(강체)로 맞춤. 방광 바닥과 겹치지 않게 7 mm 내림. 정관은 원본 노드의 L/R 표기가 자리와 반대라 자리(+X=환자 왼쪽)대로 이름을 붙임",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤 room821",
+ "parts": [
+  {
+   "name_ko": "전립샘 앞섬유근육기질",
+   "name_en": "anterior fibromuscular stroma of prostate",
+   "group": "zone",
+   "nodes": [
+    "VH_M_anterior_fibromuscular_stroma_R",
+    "VH_M_anterior_fibromuscular_stroma_L"
+   ],
+   "aliases_ko": [
+    "앞섬유근육기질",
+    "앞섬유근육띠",
+    "전방섬유근간질"
+   ],
+   "made": false,
+   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
+  },
+  {
+   "name_ko": "전립샘 중심구역",
+   "name_en": "central zone of prostate CZ",
+   "group": "zone",
+   "nodes": [
+    "VH_M_central_zone_of_prostate_L",
+    "VH_M_central_zone_of_prostate_R"
+   ],
+   "aliases_ko": [
+    "중심구역",
+    "중심대",
+    "중앙대"
+   ],
+   "made": false,
+   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
+  },
+  {
+   "name_ko": "전립샘 이행구역",
+   "name_en": "transition zone of prostate TZ",
+   "group": "zone",
+   "nodes": [
+    "VH_M_transition_zone_of_prostate_R",
+    "VH_M_transition_zone__of_prostate_L"
+   ],
+   "aliases_ko": [
+    "이행구역",
+    "이행대",
+    "移行대"
+   ],
+   "made": false,
+   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
+  },
+  {
+   "name_ko": "전립샘 말초구역",
+   "name_en": "peripheral zone of prostate PZ",
+   "group": "zone",
+   "nodes": [
+    "VH_M_peripheral_zone_of_prostate_L",
+    "VH_M_peripheral_zone_of_prostate_R"
+   ],
+   "aliases_ko": [
+    "말초구역",
+    "말초대",
+    "주변구역",
+    "주변대"
+   ],
+   "made": false,
+   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
+  },
+  {
+   "name_ko": "전립샘바닥",
+   "name_en": "base of prostate",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_base_of_prostate"
+   ],
+   "aliases_ko": [
+    "전립샘 바닥",
+    "전립선 기저부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "전립샘꼭대기",
+   "name_en": "apex of prostate",
+   "group": "landmark",
+   "nodes": [
+    "VH_M_apex_of_prostate"
+   ],
+   "aliases_ko": [
+    "전립샘 꼭대기",
+    "전립선 첨부"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "전립샘관",
+   "name_en": "prostatic ducts",
+   "group": "duct",
+   "nodes": [
+    "VH_M_prostate_duct_L",
+    "VH_M_prostate_duct_R"
+   ],
+   "aliases_ko": [
+    "전립샘관",
+    "전립선관"
+   ],
+   "made": false,
+   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
+  },
+  {
+   "name_ko": "정구",
+   "name_en": "seminal colliculus verumontanum",
+   "group": "urethra",
+   "nodes": [
+    "VH_M_seminal_colliculus"
+   ],
+   "aliases_ko": [
+    "요도둔덕"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "전립샘작은방",
+   "name_en": "prostatic utricle",
+   "group": "urethra",
+   "nodes": [
+    "VH_M_prostatic_utricle"
+   ],
+   "aliases_ko": [
+    "전립샘소실",
+    "전립선소실"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "사정관",
+   "name_en": "ejaculatory ducts",
+   "group": "duct",
+   "nodes": [
+    "VH_M_ejaculatory_duct"
+   ],
+   "aliases_ko": [
+    "사정관"
+   ],
+   "made": false,
+   "note": "원본 노드 이름의 L/R 이 자리와 반대라 자리(+X=환자 왼쪽)대로 이름 붙임"
+  },
+  {
+   "name_ko": "정낭",
+   "name_en": "seminal vesicles",
+   "group": "seminal",
+   "nodes": [
+    "VH_M_seminal_vesicle"
+   ],
+   "aliases_ko": [
+    "정낭",
+    "정낭샘"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 정관",
+   "name_en": "left ductus deferens",
+   "group": "seminal",
+   "nodes": [
+    "VH_M_vas_deferens_R"
+   ],
+   "aliases_ko": [
+    "정관",
+    "정관팽대"
+   ],
+   "made": false,
+   "note": "원본 노드 이름의 L/R 이 자리와 반대라 자리(+X=환자 왼쪽)대로 이름 붙임"
+  },
+  {
+   "name_ko": "오른쪽 정관",
+   "name_en": "right ductus deferens",
+   "group": "seminal",
+   "nodes": [
+    "VH_M_vas_deferens_L"
+   ],
+   "aliases_ko": [
+    "정관",
+    "정관팽대"
+   ],
+   "made": false,
+   "note": "원본 노드 이름의 L/R 이 자리와 반대라 자리(+X=환자 왼쪽)대로 이름 붙임"
+  }
+ ],
+ "section": {
+  "axial": {
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "part": "전립샘 이행구역",
+   "note": "가운데 높이 가로 단면(위쪽을 걷어냄). 아래로 내리려면 offset 음수"
+  },
+  "sagittal": {
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "part": "정구",
+   "note": "정중 시상 단면(환자 왼쪽 반을 걷어냄)"
+  }
+ }
+}

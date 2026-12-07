@@ -1,0 +1,425 @@
+{
+ "id": "liver-3d",
+ "version": 1,
+ "title_ko": "간(쿠이노 구역 9·인대·자국·간문·맨부위, Visible Human 실측을 몸 좌표에 맞춤)",
+ "file": "liver.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기(VH 남성 간)를 BodyParts3D 간 자리(오른 가로막 밑)에 축별 배율·ICP 로 맞춘 뒤, BodyParts3D 간 겉모양에 맞게 부드럽게 휘어 맞춤(비강체, 꼭짓점 이동 중앙 5.7 mm·최대 19 mm: veins·arteries 의 간 속 혈관과 겹쳐 보이게). 구역 부피 9개와 간(겉면 전체)는 room821 이 만든 근사: HuBMAP 구역 겉면 패치(실측 경계)를 겉에 두고 속은 확산(랜덤워커)으로 나눔. 겉면 패치·인대·자국·간문은 HuBMAP 원본 모양(휘어 맞춤만 거침)",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤·구역 부피 room821",
+ "parts": [
+  {
+   "name_ko": "간(겉면 전체)",
+   "name_en": "liver whole outer surface",
+   "group": "surface",
+   "nodes": [
+    "liver_whole"
+   ],
+   "aliases_ko": [
+    "간",
+    "간 겉면",
+    "간 피막",
+    "섬유피막"
+   ],
+   "made": true,
+   "note": "근사(겉면 패치들을 이어 닫은 겉면)"
+  },
+  {
+   "name_ko": "간 1구역(꼬리엽)",
+   "name_en": "liver segment I S1 caudate lobe",
+   "group": "segment_caudate",
+   "nodes": [
+    "liver_segment_S1"
+   ],
+   "aliases_ko": [
+    "1구역",
+    "S1구역",
+    "꼬리엽",
+    "미상엽",
+    "꼬리엽 구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 2구역(왼가쪽뒤구역)",
+   "name_en": "liver segment II S2 left posterolateral",
+   "group": "segment_left_lateral",
+   "nodes": [
+    "liver_segment_S2"
+   ],
+   "aliases_ko": [
+    "2구역",
+    "S2구역",
+    "왼가쪽뒤구역",
+    "왼가쪽위구역",
+    "가쪽구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 3구역(왼가쪽앞구역)",
+   "name_en": "liver segment III S3 left anterolateral",
+   "group": "segment_left_lateral",
+   "nodes": [
+    "liver_segment_S3"
+   ],
+   "aliases_ko": [
+    "3구역",
+    "S3구역",
+    "왼가쪽앞구역",
+    "왼가쪽아래구역",
+    "가쪽구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 4a구역(왼안쪽위구역)",
+   "name_en": "liver segment IVa S4a left superomedial",
+   "group": "segment_left_medial",
+   "nodes": [
+    "liver_segment_S4a"
+   ],
+   "aliases_ko": [
+    "4a구역",
+    "S4a구역",
+    "4구역",
+    "왼안쪽위구역",
+    "안쪽구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 4b구역(왼안쪽아래구역)",
+   "name_en": "liver segment IVb S4b left inferomedial",
+   "group": "segment_left_medial",
+   "nodes": [
+    "liver_segment_S4b"
+   ],
+   "aliases_ko": [
+    "4b구역",
+    "S4b구역",
+    "4구역",
+    "왼안쪽아래구역",
+    "안쪽구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 5구역(오른앞아래구역)",
+   "name_en": "liver segment V S5 right anteroinferior",
+   "group": "segment_right_anterior",
+   "nodes": [
+    "liver_segment_S5"
+   ],
+   "aliases_ko": [
+    "5구역",
+    "S5구역",
+    "오른앞아래구역",
+    "앞구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 6구역(오른뒤아래구역)",
+   "name_en": "liver segment VI S6 right posteroinferior",
+   "group": "segment_right_posterior",
+   "nodes": [
+    "liver_segment_S6"
+   ],
+   "aliases_ko": [
+    "6구역",
+    "S6구역",
+    "오른뒤아래구역",
+    "뒤구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 7구역(오른뒤위구역)",
+   "name_en": "liver segment VII S7 right posterosuperior",
+   "group": "segment_right_posterior",
+   "nodes": [
+    "liver_segment_S7"
+   ],
+   "aliases_ko": [
+    "7구역",
+    "S7구역",
+    "오른뒤위구역",
+    "뒤구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 8구역(오른앞위구역)",
+   "name_en": "liver segment VIII S8 right anterosuperior",
+   "group": "segment_right_anterior",
+   "nodes": [
+    "liver_segment_S8"
+   ],
+   "aliases_ko": [
+    "8구역",
+    "S8구역",
+    "오른앞위구역",
+    "앞구역"
+   ],
+   "made": true,
+   "note": "근사(구역 겉면 패치는 실측, 속 경계는 확산으로 나눔)"
+  },
+  {
+   "name_ko": "간 내장면",
+   "name_en": "visceral surface of liver",
+   "group": "surface",
+   "nodes": [
+    "liver_diaphragmatic_surface"
+   ],
+   "aliases_ko": [
+    "내장면",
+    "아래면",
+    "장기면"
+   ],
+   "made": false,
+   "note": "원본 노드 이름은 diaphragmatic_surface 이지만 면의 72% 가 아래(내장 쪽)를 향해 자리대로 내장면이라 부름"
+  },
+  {
+   "name_ko": "간 맨부위",
+   "name_en": "bare area of liver",
+   "group": "surface",
+   "nodes": [
+    "liver_bare_area_of_liver"
+   ],
+   "aliases_ko": [
+    "맨부위",
+    "노출부",
+    "무장막부위"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "간문",
+   "name_en": "porta hepatis",
+   "group": "hilum",
+   "nodes": [
+    "liver_porta_hepatis"
+   ],
+   "aliases_ko": [
+    "간문",
+    "문맥문"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "샘창자자국",
+   "name_en": "duodenal impression of liver",
+   "group": "impression",
+   "nodes": [
+    "liver_duodenal_impression_of_liver"
+   ],
+   "aliases_ko": [
+    "십이지장압흔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "식도자국",
+   "name_en": "esophageal impression of liver",
+   "group": "impression",
+   "nodes": [
+    "liver_esophageal_impression_of_liver"
+   ],
+   "aliases_ko": [
+    "식도압흔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "잘록창자자국",
+   "name_en": "colic impression of liver",
+   "group": "impression",
+   "nodes": [
+    "liver_colic_impression_of_liver"
+   ],
+   "aliases_ko": [
+    "결장압흔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "위자국",
+   "name_en": "gastric impression of liver",
+   "group": "impression",
+   "nodes": [
+    "liver_gastric_impression_of_liver"
+   ],
+   "aliases_ko": [
+    "위압흔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "콩팥자국",
+   "name_en": "renal impression of liver",
+   "group": "impression",
+   "nodes": [
+    "liver_renal_impression_of_liver"
+   ],
+   "aliases_ko": [
+    "신장압흔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "부신자국",
+   "name_en": "suprarenal impression of liver",
+   "group": "impression",
+   "nodes": [
+    "liver_suprarenal_impression_of_liver"
+   ],
+   "aliases_ko": [
+    "부신압흔"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "간관상인대",
+   "name_en": "coronary ligament of liver",
+   "group": "ligament",
+   "nodes": [
+    "liver_coronary_ligament_of_liver"
+   ],
+   "aliases_ko": [
+    "관상인대"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "낫인대",
+   "name_en": "falciform ligament",
+   "group": "ligament",
+   "nodes": [
+    "liver_falciform_ligament"
+   ],
+   "aliases_ko": [
+    "간낫인대",
+    "겸상인대"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼세모인대",
+   "name_en": "left triangular ligament of liver",
+   "group": "ligament",
+   "nodes": [
+    "liver_triangular_ligament_of_liver"
+   ],
+   "aliases_ko": [
+    "세모인대",
+    "삼각인대"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "간원인대",
+   "name_en": "round ligament of liver",
+   "group": "ligament",
+   "nodes": [
+    "liver_round_ligament_of_liver"
+   ],
+   "aliases_ko": [
+    "원인대",
+    "제대정맥 흔적"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "정맥인대",
+   "name_en": "ligamentum venosum",
+   "group": "ligament",
+   "nodes": [
+    "liver_ligamentum_venosum"
+   ],
+   "aliases_ko": [
+    "정맥관 흔적",
+    "아란티우스관 흔적"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "간샘창자인대",
+   "name_en": "hepatoduodenal ligament",
+   "group": "ligament",
+   "nodes": [
+    "liver_hepataduodenal_ligament"
+   ],
+   "aliases_ko": [
+    "간십이지장인대"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "네모엽 겉면",
+   "name_en": "quadrate lobe of liver surface",
+   "group": "surface",
+   "nodes": [
+    "liver_quadrate_lobe_of_liver"
+   ],
+   "aliases_ko": [
+    "네모엽",
+    "방형엽"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "꼬리엽 겉면",
+   "name_en": "caudate lobe of liver surface",
+   "group": "surface",
+   "nodes": [
+    "liver_caudate_lobe_of_liver"
+   ],
+   "aliases_ko": [
+    "꼬리엽 표면"
+   ],
+   "made": false
+  }
+ ],
+ "volumes_cm3": {
+  "liver": 1433,
+  "S1": 134,
+  "S2": 108,
+  "S3": 82,
+  "S4a": 109,
+  "S4b": 136,
+  "S5": 299,
+  "S6": 166,
+  "S7": 225,
+  "S8": 163
+ },
+ "section": {
+  "portal_level": {
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "part": "간문",
+   "note": "v.clip({ part: '간문', normal: [0, 1, 0] }) 간문 높이 가로 단면(위쪽을 걷어냄)"
+  },
+  "hepatic_vein_level": {
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "part": "간 8구역(오른앞위구역)",
+   "note": "간정맥 세 줄기가 보이는 높이"
+  }
+ }
+}
