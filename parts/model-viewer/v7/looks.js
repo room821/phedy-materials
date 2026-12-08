@@ -29,6 +29,7 @@ export function tissueOf(o) {
   if (has(/colloid/)) return 'colloid';
   if (has(/islet/) && !has(/capillar|vessel|arter|vein/)) return 'islet';
   if (has(/parietal cell|oxyntic/)) return 'parietal';
+  if (has(/zymogen/)) return 'zymogen';
   if (has(/chief cell|zymogenic|acinar cell|pancreatic acin/)) return 'chief';
   // 내분비: 부신 겉질 세 층·속질(콩팥 규칙보다 먼저: suprarenal 에 renal 이 들어서), 갑상샘·부갑상샘, 뇌하수체 뒤엽(신경 조직)
   if (has(/zona glomerulosa/)) return 'zglom';
@@ -78,7 +79,7 @@ const ATLAS = { muscle: 0xb5463c, tendon: 0xece3cf, bone: 0xe8dfc8, cartilage: 0
   kcortex: 0xb8604c, medulla: 0x8e3434, papilla: 0xd9a48c, capsule: 0xe9e0d2, fat: 0xf0d58a, spongy: 0xcf9a78,
   white: 0xf3ece2, grey: 0xb39184, csf: 0x7fb6d9, clear: 0xdcecf2, sclera: 0xf4f1ea, uvea: 0x6b4a3a, retina: 0xe0956e, lymph: 0xc9dc8a, bile: 0x9cbf3a, nucleus: 0x5b4a8a, lymphoid: 0x9c82b4, follicle: 0x5f437f, lymphmed: 0xd8b6c8,
   zglom: 0xd9893c, zfasc: 0xefd27e, zret: 0xa4553d, amed: 0x8c6d8c, thyroid: 0xb35a4c, parathy: 0xd9a35e,
-  colloid: 0xe8a3bd, islet: 0xdcc6d6, parietal: 0xe4889a, chief: 0x8466b0 };
+  colloid: 0xe8a3bd, islet: 0xdcc6d6, parietal: 0xe4889a, chief: 0x8466b0, zymogen: 0xe0909e };
 // 투명 매질(각막·수정체·유리체·방수): 겉보기 모두에서 비치게
 const CLEAR_OPACITY = 0.28;
 const REAL = { muscle: 0x8e2a24, tendon: 0xeee6d2, bone: 0xe3d7bc, cartilage: 0xd5e2e4, artery: 0xa3221d, vein: 0x4b3f6e, nerve: 0xf2e2b0,
@@ -86,7 +87,7 @@ const REAL = { muscle: 0x8e2a24, tendon: 0xeee6d2, bone: 0xe3d7bc, cartilage: 0x
   kcortex: 0x9a4a38, medulla: 0x6e2226, papilla: 0xc98e78, capsule: 0xe6dccb, fat: 0xe8c66e, spongy: 0xb47a62,
   white: 0xeee3d3, grey: 0xa88676, csf: 0x9cc4dc, clear: 0xe6f0f4, sclera: 0xf0ebe0, uvea: 0x4e3226, retina: 0xc9744f, lymph: 0xe2e0b0, bile: 0x8aa83e, nucleus: 0x4f3f78, lymphoid: 0xc09aa6, follicle: 0x9c7088, lymphmed: 0xd9b4b4,
   zglom: 0xc67a34, zfasc: 0xe2c16a, zret: 0x8e4632, amed: 0x7a5c78, thyroid: 0x9c4438, parathy: 0xc98f4e,
-  colloid: 0xd98fa8, islet: 0xcdb2c4, parietal: 0xd27a8a, chief: 0x7a5c9e };
+  colloid: 0xd98fa8, islet: 0xcdb2c4, parietal: 0xd27a8a, chief: 0x7a5c9e, zymogen: 0xcf7f8e };
 
 // 부위 모양에서 결 방향: 긴 축, 그리고 한쪽 끝이 좁으면(부채꼴) 그 끝(닿는 곳)으로 모이는 방향
 function fiberInfo(geo, cone = false) {
@@ -145,7 +146,7 @@ function realMaterial(tissue, geo, ud) {
     nerve: [0.45, 0.4, 0.15], enamel: [0.18, 0.2, 0.6], dentin: [0.6, 0.0, 0.0], pulp: [0.5, 0.3, 0.2], mucosa: [0.45, 0.35, 0.25], organ: [0.5, 0.25, 0.2],
     brain: [0.55, 0.25, 0.15], lung: [0.6, 0.2, 0.1], valve: [0.4, 0.4, 0.2], kcortex: [0.6, 0.2, 0.15], medulla: [0.55, 0.2, 0.15], papilla: [0.5, 0.2, 0.2],
     capsule: [0.3, 0.5, 0.5], fat: [0.45, 0.3, 0.3], white: [0.5, 0.3, 0.2], grey: [0.55, 0.25, 0.15], csf: [0.15, 0.1, 0.8],
-    clear: [0.05, 0.0, 1.0], sclera: [0.4, 0.3, 0.5], uvea: [0.6, 0.3, 0.1], retina: [0.5, 0.3, 0.3], lymph: [0.35, 0.3, 0.45], bile: [0.4, 0.3, 0.4], nucleus: [0.5, 0.2, 0.2], lymphoid: [0.55, 0.25, 0.2], follicle: [0.55, 0.25, 0.2], lymphmed: [0.5, 0.25, 0.2], zglom: [0.5, 0.25, 0.2], zfasc: [0.5, 0.25, 0.2], zret: [0.5, 0.25, 0.2], amed: [0.5, 0.25, 0.2], thyroid: [0.5, 0.3, 0.2], parathy: [0.5, 0.25, 0.2], colloid: [0.3, 0.2, 0.6], islet: [0.55, 0.25, 0.2], parietal: [0.5, 0.25, 0.25], chief: [0.5, 0.25, 0.25] }[tissue] || [0.5, 0.2, 0.1];
+    clear: [0.05, 0.0, 1.0], sclera: [0.4, 0.3, 0.5], uvea: [0.6, 0.3, 0.1], retina: [0.5, 0.3, 0.3], lymph: [0.35, 0.3, 0.45], bile: [0.4, 0.3, 0.4], nucleus: [0.5, 0.2, 0.2], lymphoid: [0.55, 0.25, 0.2], follicle: [0.55, 0.25, 0.2], lymphmed: [0.5, 0.25, 0.2], zglom: [0.5, 0.25, 0.2], zfasc: [0.5, 0.25, 0.2], zret: [0.5, 0.25, 0.2], amed: [0.5, 0.25, 0.2], thyroid: [0.5, 0.3, 0.2], parathy: [0.5, 0.25, 0.2], colloid: [0.3, 0.2, 0.6], islet: [0.55, 0.25, 0.2], parietal: [0.5, 0.25, 0.25], chief: [0.5, 0.25, 0.25], zymogen: [0.5, 0.25, 0.25] }[tissue] || [0.5, 0.2, 0.1];
   const m = new THREE.MeshPhysicalMaterial({ color: col, roughness: P[0], sheen: P[1], sheenColor: new THREE.Color(tissue === 'muscle' ? 0xffb0a0 : 0xffffff), sheenRoughness: 0.5,
     clearcoat: P[2], clearcoatRoughness: 0.35, side: THREE.DoubleSide });
   const fib = ['muscle', 'tendon', 'nerve', 'medulla'].includes(tissue) ? (givenFiber(ud, geo) || fiberInfo(geo, tissue === 'medulla')) : null;   // 피라미드: 유두(좁은 끝)로 모이는 곧은세관 줄무늬
