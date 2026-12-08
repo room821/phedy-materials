@@ -1,0 +1,202 @@
+{
+ "id": "joint-hip-3d",
+ "version": 1,
+ "title_ko": "왼쪽 엉덩관절(볼기뼈·넙다리뼈 위끝은 BodyParts3D 실측; 관절연골·절구테두리·인대·관절주머니는 실측 뼈 위에 만든 근사)",
+ "file": "joint-hip.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 왼쪽 볼기뼈·넙다리뼈(몸 좌표 그대로, 넙다리뼈만 2 mm 옮김). BodyParts3D·HuBMAP 에 엉덩관절 연골·인대가 없어 연골·절구테두리·절구가로인대·넙다리뼈머리인대·관절주머니·엉덩넙다리인대·두덩넙다리인대·궁둥넙다리인대·바퀴띠는 room821 이 실측 뼈 겉에 맞춰 만든 근사(made: true, Gray 339~343 참고)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0 / 연골·인대·관절주머니 근사 room821",
+ "parts": [
+  {
+   "name_ko": "왼쪽 볼기뼈",
+   "name_en": "left hip bone",
+   "group": "bone",
+   "nodes": [
+    "hip_bone_L"
+   ],
+   "aliases_ko": [
+    "볼기뼈",
+    "관골",
+    "절구",
+    "비구"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 볼기뼈, skeleton 묶음과 같은 자리). 고르게 보이도록 면을 잘게 나눠 다듬음(루프 나눔 2번)"
+  },
+  {
+   "name_ko": "왼쪽 넙다리뼈",
+   "name_en": "left femur (proximal end)",
+   "group": "bone",
+   "nodes": [
+    "femur_prox_L"
+   ],
+   "aliases_ko": [
+    "넙다리뼈",
+    "대퇴골",
+    "넙다리뼈머리",
+    "넙다리뼈목"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 넙다리뼈 위쪽 약 10 cm, 작은돌기 아래에서 자름). 면을 잘게 나눠 다듬음. 절구와 틈이 고르게 앞 2.0·위 0.6·가쪽 0.7 mm 옮김(원본은 머리 뒤쪽이 절구 속으로 파고듦)"
+  },
+  {
+   "name_ko": "왼쪽 절구 반달면 관절연골",
+   "name_en": "articular cartilage of lunate surface of left acetabulum",
+   "group": "cartilage",
+   "nodes": [
+    "acet_lunate_cart_L"
+   ],
+   "aliases_ko": [
+    "반달면",
+    "절구 연골",
+    "관절연골",
+    "월상면"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 볼기뼈 절구 면 가운데 넙다리뼈머리와 틈이 좁은 말굽 모양 부분(오목·패임 뺌)을 골라 덧씌움. 두께는 틈의 절반 안쪽"
+  },
+  {
+   "name_ko": "왼쪽 넙다리뼈머리 관절연골",
+   "name_en": "articular cartilage of head of left femur",
+   "group": "cartilage",
+   "nodes": [
+    "femhead_cart_L"
+   ],
+   "aliases_ko": [
+    "넙다리뼈머리 연골",
+    "대퇴골두 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 넙다리뼈머리 공 모양 면(머리오목 뺌)에 덧씌움"
+  },
+  {
+   "name_ko": "왼쪽 절구테두리",
+   "name_en": "left acetabular labrum (fibrocartilage)",
+   "group": "cartilage",
+   "nodes": [
+    "acet_labrum_L"
+   ],
+   "aliases_ko": [
+    "절구테두리",
+    "관절테두리",
+    "관절순",
+    "비구순"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 절구 뼈 테두리를 따라 세모 단면 섬유연골 고리, 머리 쪽으로 약 6 mm 덧붙여 절구를 깊게 함. 절구패임 위에서는 끊기고 절구가로인대로 이어짐"
+  },
+  {
+   "name_ko": "왼쪽 절구가로인대",
+   "name_en": "left transverse acetabular ligament",
+   "group": "ligament",
+   "nodes": [
+    "tal_L"
+   ],
+   "aliases_ko": [
+    "절구가로인대",
+    "비구횡인대",
+    "가로인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 절구패임 위를 다리처럼 건너는 띠(밑으로 구멍이 남아 혈관이 지나는 자리)"
+  },
+  {
+   "name_ko": "왼쪽 넙다리뼈머리인대",
+   "name_en": "ligament of head of left femur (ligamentum teres)",
+   "group": "ligament",
+   "nodes": [
+    "lig_head_L"
+   ],
+   "aliases_ko": [
+    "넙다리뼈머리인대",
+    "대퇴골두인대",
+    "원인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 넙다리뼈머리오목에서 절구오목을 지나 절구패임·가로인대로 넓어지며 가는 납작한 띠"
+  },
+  {
+   "name_ko": "왼쪽 엉덩관절 관절주머니",
+   "name_en": "articular capsule of left hip joint (capsular ligament, fibrous membrane)",
+   "group": "ligament",
+   "nodes": [
+    "capsule_L"
+   ],
+   "aliases_ko": [
+    "관절주머니",
+    "엉덩관절 주머니",
+    "관절낭",
+    "고관절낭"
+   ],
+   "made": true,
+   "note": "만든 근사: 절구 테두리 바깥 뼈(앞위는 아래앞엉덩뼈가시 바로 아래)에서 앞은 돌기사이선, 뒤는 넙다리뼈목 가운데까지 끊김 없이 감싸는 소매 모양 막(두께 1.8 mm). 절구테두리·넙다리뼈머리·목 모양을 따라 붙음. atlas 에서 불투명(속은 v.ghost 로)"
+  },
+  {
+   "name_ko": "왼쪽 엉덩넙다리인대",
+   "name_en": "left iliofemoral ligament (Y ligament of Bigelow)",
+   "group": "ligament",
+   "nodes": [
+    "iliofem_L"
+   ],
+   "aliases_ko": [
+    "엉덩넙다리인대",
+    "Y인대",
+    "장골대퇴인대",
+    "와이인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 아래앞엉덩뼈가시 바로 아래·절구 위 가장자리에서 시작해 돌기사이선 전체로 부채처럼 퍼지는 한 장의 판. 가운데가 얇아 위가쪽·아래안쪽 두 두꺼운 가장자리가 Y 꼴로 보임. 관절주머니 겉면을 최대 1.6 mm 밀어낸 같은 곡면(가장자리는 주머니 속으로 얇아짐)"
+  },
+  {
+   "name_ko": "왼쪽 두덩넙다리인대",
+   "name_en": "left pubofemoral ligament",
+   "group": "ligament",
+   "nodes": [
+    "pubofem_L"
+   ],
+   "aliases_ko": [
+    "두덩넙다리인대",
+    "치골대퇴인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 절구 앞아래 가장자리(엉덩두덩융기·위두덩뼈가지 쪽)에서 주머니 아래 앞면을 지나 넙다리뼈목 아래(엉덩넙다리인대 아래안쪽 가장자리와 섞임). 주머니 겉면을 최대 1.2 mm 밀어낸 띠"
+  },
+  {
+   "name_ko": "왼쪽 궁둥넙다리인대",
+   "name_en": "left ischiofemoral ligament",
+   "group": "ligament",
+   "nodes": [
+    "ischiofem_L"
+   ],
+   "aliases_ko": [
+    "궁둥넙다리인대",
+    "좌골대퇴인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 절구 뒤아래 궁둥뼈 가장자리에서 넙다리뼈목 뒤를 감아 위가쪽으로, 큰돌기 밑동 쪽 주머니에 붙음(나선). 주머니 뒷면을 넓게 덮고 겉면을 최대 1.2 mm 밀어낸 띠"
+  },
+  {
+   "name_ko": "왼쪽 바퀴띠",
+   "name_en": "left zona orbicularis (annular ligament of hip capsule)",
+   "group": "ligament",
+   "nodes": [
+    "zona_orb_L"
+   ],
+   "aliases_ko": [
+    "바퀴띠",
+    "윤대",
+    "고리띠"
+   ],
+   "made": true,
+   "note": "만든 근사: 넙다리뼈목을 고리처럼 두르는 관절주머니 깊은 층 섬유. 주머니 안쪽 면에서 안으로 최대 1.6 mm 솟은 고리라 겉에서는 보이지 않음(자른 면·주머니를 걷어 냄)"
+  }
+ ],
+ "femur_shift_mm": [
+  0.7,
+  0.6,
+  2.0
+ ]
+}

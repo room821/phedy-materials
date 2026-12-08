@@ -1,0 +1,479 @@
+{
+ "id": "endocrine-3d",
+ "version": 1,
+ "title_ko": "내분비샘(갑상샘·부갑상샘·부신 속 층·뇌하수체·솔방울샘)",
+ "file": "endocrine.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "부신 겉모양·뇌하수체 겉모양·솔방울샘: BodyParts3D 실측(몸 좌표 그대로) / 갑상샘·부갑상샘·부신 속 층·뇌하수체 속 나눔: room821 이 교과서 크기·비율로 만든 근사(실측 아님)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0 / 갑상샘·부갑상샘·속 구조 room821",
+ "parts": [
+  {
+   "name_ko": "왼쪽 갑상샘엽",
+   "name_en": "left lobe of thyroid gland",
+   "group": "thyroid",
+   "nodes": [
+    "left_lobe_of_thyroid_gland"
+   ],
+   "aliases_ko": [
+    "갑상샘엽",
+    "갑상샘",
+    "갑상선",
+    "왼엽",
+    "갑상샘 왼엽"
+   ],
+   "made": true,
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "오른쪽 갑상샘엽",
+   "name_en": "right lobe of thyroid gland",
+   "group": "thyroid",
+   "nodes": [
+    "right_lobe_of_thyroid_gland"
+   ],
+   "aliases_ko": [
+    "갑상샘엽",
+    "갑상샘",
+    "갑상선",
+    "오른엽",
+    "갑상샘 오른엽"
+   ],
+   "made": true,
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "갑상샘잘록",
+   "name_en": "isthmus of thyroid gland",
+   "group": "thyroid",
+   "nodes": [
+    "isthmus_of_thyroid_gland"
+   ],
+   "aliases_ko": [
+    "잘록",
+    "협부",
+    "갑상선 협부",
+    "갑상샘"
+   ],
+   "made": true,
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "피라미드엽",
+   "name_en": "pyramidal lobe of thyroid gland",
+   "group": "thyroid",
+   "nodes": [
+    "pyramidal_lobe_of_thyroid_gland"
+   ],
+   "aliases_ko": [
+    "갑상샘 피라미드엽",
+    "추체엽",
+    "갑상샘"
+   ],
+   "made": true,
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "왼쪽 위부갑상샘",
+   "name_en": "left superior parathyroid gland",
+   "group": "parathyroid",
+   "nodes": [
+    "left_superior_parathyroid_gland"
+   ],
+   "aliases_ko": [
+    "부갑상샘",
+    "부갑상선",
+    "위부갑상샘"
+   ],
+   "made": true,
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "왼쪽 아래부갑상샘",
+   "name_en": "left inferior parathyroid gland",
+   "group": "parathyroid",
+   "nodes": [
+    "left_inferior_parathyroid_gland"
+   ],
+   "aliases_ko": [
+    "부갑상샘",
+    "부갑상선",
+    "아래부갑상샘"
+   ],
+   "made": true,
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "오른쪽 위부갑상샘",
+   "name_en": "right superior parathyroid gland",
+   "group": "parathyroid",
+   "nodes": [
+    "right_superior_parathyroid_gland"
+   ],
+   "aliases_ko": [
+    "부갑상샘",
+    "부갑상선",
+    "위부갑상샘"
+   ],
+   "made": true,
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "오른쪽 아래부갑상샘",
+   "name_en": "right inferior parathyroid gland",
+   "group": "parathyroid",
+   "nodes": [
+    "right_inferior_parathyroid_gland"
+   ],
+   "aliases_ko": [
+    "부갑상샘",
+    "부갑상선",
+    "아래부갑상샘"
+   ],
+   "made": true,
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "왼쪽 부신 토리층",
+   "name_en": "left zona glomerulosa of adrenal cortex",
+   "group": "adrenal",
+   "nodes": [
+    "left_adrenal_zg"
+   ],
+   "aliases_ko": [
+    "토리층",
+    "사구대",
+    "사구층",
+    "부신겉질",
+    "겉질"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "왼쪽 부신 다발층",
+   "name_en": "left zona fasciculata of adrenal cortex",
+   "group": "adrenal",
+   "nodes": [
+    "left_adrenal_zf"
+   ],
+   "aliases_ko": [
+    "다발층",
+    "속상대",
+    "속상층",
+    "부신겉질",
+    "겉질"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "왼쪽 부신 그물층",
+   "name_en": "left zona reticularis of adrenal cortex",
+   "group": "adrenal",
+   "nodes": [
+    "left_adrenal_zr"
+   ],
+   "aliases_ko": [
+    "그물층",
+    "망상대",
+    "망상층",
+    "부신겉질",
+    "겉질"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "왼쪽 부신 속질",
+   "name_en": "left adrenal medulla",
+   "group": "adrenal",
+   "nodes": [
+    "left_adrenal_med"
+   ],
+   "aliases_ko": [
+    "부신속질",
+    "속질",
+    "부신수질",
+    "수질"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "오른쪽 부신 토리층",
+   "name_en": "right zona glomerulosa of adrenal cortex",
+   "group": "adrenal",
+   "nodes": [
+    "right_adrenal_zg"
+   ],
+   "aliases_ko": [
+    "토리층",
+    "사구대",
+    "사구층",
+    "부신겉질",
+    "겉질"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "오른쪽 부신 다발층",
+   "name_en": "right zona fasciculata of adrenal cortex",
+   "group": "adrenal",
+   "nodes": [
+    "right_adrenal_zf"
+   ],
+   "aliases_ko": [
+    "다발층",
+    "속상대",
+    "속상층",
+    "부신겉질",
+    "겉질"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "오른쪽 부신 그물층",
+   "name_en": "right zona reticularis of adrenal cortex",
+   "group": "adrenal",
+   "nodes": [
+    "right_adrenal_zr"
+   ],
+   "aliases_ko": [
+    "그물층",
+    "망상대",
+    "망상층",
+    "부신겉질",
+    "겉질"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "오른쪽 부신 속질",
+   "name_en": "right adrenal medulla",
+   "group": "adrenal",
+   "nodes": [
+    "right_adrenal_med"
+   ],
+   "aliases_ko": [
+    "부신속질",
+    "속질",
+    "부신수질",
+    "수질"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "뇌하수체 앞엽",
+   "name_en": "anterior lobe (adenohypophysis) of pituitary gland, pars distalis",
+   "group": "pituitary",
+   "nodes": [
+    "pituitary_ant"
+   ],
+   "aliases_ko": [
+    "샘뇌하수체",
+    "뇌하수체 앞엽",
+    "먼쪽부",
+    "선하수체",
+    "전엽"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "뇌하수체 중간부",
+   "name_en": "pars intermedia of pituitary gland",
+   "group": "pituitary",
+   "nodes": [
+    "pituitary_inter"
+   ],
+   "aliases_ko": [
+    "뇌하수체 중간부",
+    "중간엽",
+    "중엽"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "뇌하수체 뒤엽",
+   "name_en": "posterior lobe (neurohypophysis) of pituitary gland, pars nervosa",
+   "group": "pituitary",
+   "nodes": [
+    "pituitary_post"
+   ],
+   "aliases_ko": [
+    "신경뇌하수체",
+    "뇌하수체 뒤엽",
+    "신경부",
+    "신경하수체",
+    "후엽"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "뇌하수체 깔때기줄기",
+   "name_en": "infundibulum (pituitary stalk)",
+   "group": "pituitary",
+   "nodes": [
+    "pituitary_stalk"
+   ],
+   "aliases_ko": [
+    "뇌하수체줄기",
+    "깔때기",
+    "누두",
+    "누두줄기",
+    "하수체줄기"
+   ],
+   "made": true,
+   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사)"
+  },
+  {
+   "name_ko": "솔방울샘",
+   "name_en": "pineal gland (pineal body)",
+   "group": "pineal",
+   "nodes": [
+    "pineal_gland"
+   ],
+   "aliases_ko": [
+    "솔방울체",
+    "송과체",
+    "송과선",
+    "솔방울샘"
+   ],
+   "made": false,
+   "credit": "BodyParts3D, (c) DBCLS",
+   "license": "CC BY 4.0",
+   "source_note": "BodyParts3D 실측"
+  }
+ ],
+ "sections": {
+  "왼쪽 부신": {
+   "part": "왼쪽 부신",
+   "normal": [
+    0.779,
+    0.575,
+    -0.252
+   ],
+   "note": "부신 긴 축에 수직인 면: 겉질(토리층·다발층·그물층)이 속질을 감싼 가로 단면"
+  },
+  "오른쪽 부신": {
+   "part": "오른쪽 부신",
+   "normal": [
+    -0.549,
+    0.709,
+    -0.444
+   ],
+   "note": "부신 긴 축에 수직인 면: 겉질(토리층·다발층·그물층)이 속질을 감싼 가로 단면"
+  },
+  "뇌하수체": {
+   "part": "뇌하수체",
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "note": "정중시상 단면: 앞엽·중간부·뒤엽·깔때기줄기(환자 왼쪽 반을 걷어냄, from [1,0,0] 으로 본다)"
+  }
+ },
+ "measures": {
+  "thyroid_volumes_cm3": {
+   "L": 4.44,
+   "R": 4.89,
+   "I": 0.49,
+   "P": 0.05
+  },
+  "adrenal": {
+   "왼쪽 부신": {
+    "volumes_cm3": {
+     "토리층": 1.784,
+     "다발층": 5.925,
+     "그물층": 1.012,
+     "속질": 1.179
+    },
+    "cortex_thickness_mm": 4.31,
+    "long_axis": [
+     0.779,
+     0.575,
+     -0.252
+    ],
+    "thin_axis": [
+     0.163,
+     0.202,
+     0.966
+    ]
+   },
+   "오른쪽 부신": {
+    "volumes_cm3": {
+     "토리층": 0.972,
+     "다발층": 3.409,
+     "그물층": 0.587,
+     "속질": 0.667
+    },
+    "cortex_thickness_mm": 3.28,
+    "long_axis": [
+     -0.549,
+     0.709,
+     -0.444
+    ],
+    "thin_axis": [
+     -0.581,
+     0.058,
+     0.812
+    ]
+   }
+  },
+  "pituitary_volumes_mm3": {
+   "앞엽": 425.9,
+   "중간부": 29.8,
+   "뒤엽": 136.6,
+   "깔때기줄기": 29.0
+  }
+ }
+}

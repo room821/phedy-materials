@@ -1,0 +1,177 @@
+{
+ "id": "hub-placenta-3d",
+ "version": 1,
+ "title_ko": "태반(융모막판·바닥판·표면 혈관·양막·탯줄과 배꼽혈관, Visible Human 여성 실측, 자기 좌표 실제 크기)",
+ "file": "hub-placenta.glb",
+ "units": "m",
+ "axes": "자기 좌표(몸 좌표 아님). 원점=태반 원반(융모막판+바닥판) 상자 가운데. +Z=태아쪽(융모막판·탯줄이 나오는 쪽), -Z=어머니쪽(바닥판, 자궁벽에 붙는 면). +Y=원본 어머니 몸의 위쪽을 원반 면에 비춘 방향, +X=그에 직각(원본 어머니 왼쪽에 가까움)",
+ "source": "HuBMAP 기준 장기 VH_F_Placenta(Visible Human 여성 임신 몸의 태반 분할, 실측 모양). 태반 원반 가운데를 원점에 두고, 원반 면이 X-Y 면·태아쪽(융모막판) 면이 +Z 를 보게 돌림(배율 1)",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human female), CC BY 4.0 / 돌리기·줄이기·이름 room821",
+ "coords": "own",
+ "scale": "실제 크기(m). 태반 원반 지름 약 198 x 219 mm, 상자 두께 51 mm(원반이 휘어서), 실제 원반 두께(바닥판 어머니쪽 면~융모막판 태아쪽 면)는 가운데·가장자리 모두 약 38~45 mm. 양막 조각이 원반보다 조금 넓다. 탯줄은 태반에 붙는 쪽 약 5~6 cm 만 있고, 붙는 자리는 원반 가운데에서 아래(-Y)로 약 3 cm 비낀 곳(x=+11 mm, y=-30 mm)",
+ "orig_orientation": {
+  "disc_normal_in_mother": [
+   -0.033,
+   -0.406,
+   0.913
+  ],
+  "tilt_from_front_deg": 24.1,
+  "note": "원본(어머니 몸 좌표, Y 위·+Z 앞)에서 원반은 자궁 뒤벽 쪽에 붙어 있고 태아쪽 면이 앞(조금 아래)을 본다. 원반 면은 이마면에서 약 24도 기울었다"
+ },
+ "views": {
+  "fetal_surface": [
+   0,
+   0,
+   1
+  ],
+  "maternal_surface": [
+   0,
+   0,
+   -1
+  ],
+  "section": {
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "note": "v.clip({ part: \"바닥판\", normal: [1, 0, 0] }) 후 v.focus(\"바닥판\", { from: [1, 0, 0] })"
+  }
+ },
+ "stats": {
+  "배꼽정맥": {
+   "faces_src": 10160,
+   "faces": 10160
+  },
+  "배꼽동맥": {
+   "faces_src": 23067,
+   "faces": 23067
+  },
+  "탯줄": {
+   "faces_src": 30426,
+   "faces": 30426
+  },
+  "양막": {
+   "faces_src": 14642,
+   "faces": 14642
+  },
+  "융모막판 혈관": {
+   "faces_src": 75578,
+   "faces": 60000
+  },
+  "융모막판": {
+   "faces_src": 17219,
+   "faces": 17219
+  },
+  "바닥판": {
+   "faces_src": 17273,
+   "faces": 17273
+  }
+ },
+ "parts": [
+  {
+   "name_ko": "배꼽정맥",
+   "name_en": "umbilical vein",
+   "group": "umbilical_vessel",
+   "nodes": [
+    "VH_F_umbilical_vein"
+   ],
+   "aliases_ko": [
+    "탯줄정맥",
+    "제대정맥",
+    "제정맥"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "배꼽동맥",
+   "name_en": "umbilical artery",
+   "group": "umbilical_vessel",
+   "nodes": [
+    "VH_F_umbilical_artery_2",
+    "VH_F_umbilical_artery_1"
+   ],
+   "aliases_ko": [
+    "탯줄동맥",
+    "제대동맥",
+    "제동맥"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "탯줄",
+   "name_en": "umbilical cord",
+   "group": "cord",
+   "nodes": [
+    "VH_F_umbilical_cord"
+   ],
+   "aliases_ko": [
+    "제대",
+    "배꼽줄"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "양막",
+   "name_en": "amnion",
+   "group": "membrane",
+   "nodes": [
+    "VH_F_amnion"
+   ],
+   "aliases_ko": [
+    "양막낭",
+    "태아막"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "융모막판 혈관",
+   "name_en": "chorionic vessels (branches of umbilical arteries and vein)",
+   "group": "chorionic_vessel",
+   "nodes": [
+    "VH_F_placenta_vessels"
+   ],
+   "aliases_ko": [
+    "융모막혈관",
+    "태반 표면 혈관",
+    "태반 혈관",
+    "태반"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "융모막판",
+   "name_en": "chorionic plate (fetal surface of placenta)",
+   "group": "placenta",
+   "nodes": [
+    "VH_F_chorionic_plate"
+   ],
+   "aliases_ko": [
+    "태아쪽 면",
+    "태반 태아면",
+    "융모막",
+    "태반"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "바닥판",
+   "name_en": "basal plate (maternal surface of placenta)",
+   "group": "placenta",
+   "nodes": [
+    "VH_F_basal_plate"
+   ],
+   "aliases_ko": [
+    "기저판",
+    "탈락막판",
+    "어머니쪽 면",
+    "태반 모체면",
+    "태반 실질",
+    "태반엽",
+    "태반"
+   ],
+   "made": false
+  }
+ ]
+}

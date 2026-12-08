@@ -1,0 +1,352 @@
+{
+ "id": "joint-shoulder-3d",
+ "version": 1,
+ "title_ko": "왼쪽 어깨관절(어깨뼈·위팔뼈 위끝·빗장뼈는 BodyParts3D 실측; 관절연골·관절테두리·인대(부리빗장인대·위팔가로인대 포함)·돌림근띠 힘줄·관절주머니·봉우리밑주머니는 실측 뼈 위에 만든 근사)",
+ "file": "joint-shoulder.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 왼쪽 어깨뼈·위팔뼈·빗장뼈(몸 좌표 그대로, 옮기지 않음). BodyParts3D·HuBMAP 에 어깨관절 연골·인대·힘줄 끝이 없어 관절연골·관절테두리·관절주머니·오목위팔인대(위·중간·아래)·부리위팔인대·부리봉우리인대·부리빗장인대(원뿔인대·마름인대)·위팔가로인대·봉우리빗장관절 주머니·돌림근띠 4 힘줄·위팔두갈래근 긴갈래힘줄·봉우리밑주머니는 room821 이 실측 뼈 겉에 맞춰 만든 근사(made: true, Gray 326~328 참고)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0 / 연골·인대·힘줄·관절주머니 근사 room821",
+ "parts": [
+  {
+   "name_ko": "왼쪽 어깨뼈",
+   "name_en": "left scapula",
+   "group": "bone",
+   "nodes": [
+    "scapula_L"
+   ],
+   "aliases_ko": [
+    "어깨뼈",
+    "견갑골",
+    "관절오목",
+    "봉우리",
+    "부리돌기"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 어깨뼈 전체, skeleton 묶음과 같은 자리). 면을 한 번 잘게 나눠 다듬음"
+  },
+  {
+   "name_ko": "왼쪽 위팔뼈",
+   "name_en": "left humerus (proximal end)",
+   "group": "bone",
+   "nodes": [
+    "humerus_prox_L"
+   ],
+   "aliases_ko": [
+    "위팔뼈",
+    "상완골",
+    "위팔뼈머리",
+    "큰결절",
+    "작은결절"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 위팔뼈 위쪽 약 13 cm, 수술목 아래에서 자름). 면을 잘게 나눠 다듬음(루프 나눔 2번)"
+  },
+  {
+   "name_ko": "왼쪽 빗장뼈",
+   "name_en": "left clavicle",
+   "group": "bone",
+   "nodes": [
+    "clavicle_L"
+   ],
+   "aliases_ko": [
+    "빗장뼈",
+    "쇄골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 빗장뼈 전체)"
+  },
+  {
+   "name_ko": "왼쪽 어깨뼈 관절오목 관절연골",
+   "name_en": "articular cartilage of left glenoid cavity",
+   "group": "cartilage",
+   "nodes": [
+    "glenoid_cart_L"
+   ],
+   "aliases_ko": [
+    "관절오목 연골",
+    "관절와 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 어깨뼈 관절오목 면(배 모양)에 덧씌움. 두께는 위팔뼈머리와 틈의 절반(가장자리 쪽이 두꺼움, 최대 3.5 mm)"
+  },
+  {
+   "name_ko": "왼쪽 위팔뼈머리 관절연골",
+   "name_en": "articular cartilage of head of left humerus",
+   "group": "cartilage",
+   "nodes": [
+    "humhead_cart_L"
+   ],
+   "aliases_ko": [
+    "위팔뼈머리 연골",
+    "상완골두 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 위팔뼈머리 공 모양 면(해부목 안쪽)에 덧씌움"
+  },
+  {
+   "name_ko": "왼쪽 관절테두리",
+   "name_en": "left glenoid labrum (fibrocartilage)",
+   "group": "cartilage",
+   "nodes": [
+    "glenoid_labrum_L"
+   ],
+   "aliases_ko": [
+    "관절테두리",
+    "오목테두리",
+    "관절순",
+    "관절와순"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 관절오목 뼈 테두리를 따라 세모 단면 섬유연골 고리(머리 쪽으로 약 4 mm). 위쪽에서 위팔두갈래근 긴갈래힘줄과 이어짐"
+  },
+  {
+   "name_ko": "왼쪽 위팔두갈래근 긴갈래힘줄",
+   "name_en": "left tendon of long head of biceps brachii",
+   "group": "tendon",
+   "nodes": [
+    "biceps_lh_tendon_L"
+   ],
+   "aliases_ko": [
+    "위팔두갈래근 긴갈래힘줄",
+    "이두근 장두건",
+    "긴갈래힘줄"
+   ],
+   "made": true,
+   "note": "만든 근사: 관절오목위결절·관절테두리 위에서 시작해 관절주머니 안에서 위팔뼈머리 위를 넘고, 주머니 아래 끝을 지나 결절사이고랑 바닥에 붙어 아래로(약 6 cm 까지). 납작한 끈 6x3 mm"
+  },
+  {
+   "name_ko": "왼쪽 위팔가로인대",
+   "name_en": "left transverse humeral ligament",
+   "group": "ligament",
+   "nodes": [
+    "thl_L"
+   ],
+   "aliases_ko": [
+    "위팔가로인대",
+    "상완횡인대",
+    "가로인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 결절사이고랑 위쪽을 작은결절에서 큰결절로 건너 덮어 긴갈래힘줄을 고랑 속에 붙잡는 얇은 띠(길이 약 2 cm, 두께 1 mm 남짓)"
+  },
+  {
+   "name_ko": "왼쪽 어깨관절 관절주머니",
+   "name_en": "articular capsule of left glenohumeral joint (capsular ligament, fibrous membrane)",
+   "group": "ligament",
+   "nodes": [
+    "capsule_L"
+   ],
+   "aliases_ko": [
+    "관절주머니",
+    "어깨관절 주머니",
+    "관절낭",
+    "견관절낭"
+   ],
+   "made": true,
+   "note": "만든 근사: 관절테두리 바깥 어깨뼈목에서 위팔뼈 해부목까지 끊김 없이 감싸는 소매 모양 막(두께 1.6 mm). 관절테두리·위팔뼈머리 모양을 따라 붙고, 아래(겨드랑오목)는 느슨하게 늘어져 위팔뼈 몸쪽으로 더 내려가 붙음. 긴갈래힘줄은 주머니 속을 지나 아래 끝에서 고랑으로 나감. atlas 에서 불투명(속은 v.ghost 로)"
+  },
+  {
+   "name_ko": "왼쪽 위오목위팔인대",
+   "name_en": "left superior glenohumeral ligament",
+   "group": "ligament",
+   "nodes": [
+    "sghl_L"
+   ],
+   "aliases_ko": [
+    "위오목위팔인대",
+    "상관절상완인대",
+    "오목위팔인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 관절오목 위앞 가장자리(긴갈래힘줄 붙는 곳 앞)에서 작은결절 위로. 주머니 안쪽 면을 최대 1.2 mm 안으로 밀어낸 띠"
+  },
+  {
+   "name_ko": "왼쪽 중간오목위팔인대",
+   "name_en": "left middle glenohumeral ligament",
+   "group": "ligament",
+   "nodes": [
+    "mghl_L"
+   ],
+   "aliases_ko": [
+    "중간오목위팔인대",
+    "중관절상완인대",
+    "오목위팔인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 관절오목 앞 가장자리 위쪽에서 작은결절 안쪽(해부목 앞)으로. 주머니 안쪽 면을 최대 1.3 mm 안으로 밀어낸 띠"
+  },
+  {
+   "name_ko": "왼쪽 아래오목위팔인대",
+   "name_en": "left inferior glenohumeral ligament complex",
+   "group": "ligament",
+   "nodes": [
+    "ighl_L"
+   ],
+   "aliases_ko": [
+    "아래오목위팔인대",
+    "하관절상완인대",
+    "오목위팔인대",
+    "겨드랑오목"
+   ],
+   "made": true,
+   "note": "만든 근사: 관절오목 아래 가장자리에서 해부목 아래로 가는 한 장의 해먹(앞띠·뒤띠가 두껍고 가운데 겨드랑 주머니는 얇음). 주머니 안쪽 면을 최대 1.4 mm 안으로 밀어낸 띠"
+  },
+  {
+   "name_ko": "왼쪽 가시위근힘줄",
+   "name_en": "left supraspinatus tendon",
+   "group": "tendon",
+   "nodes": [
+    "ss_tendon_L"
+   ],
+   "aliases_ko": [
+    "가시위근힘줄",
+    "극상근건",
+    "돌림근띠"
+   ],
+   "made": true,
+   "note": "만든 근사: 가시위근이 관절오목 위에서 힘줄이 되어 주머니 위에 녹아 붙어 지나 큰결절 위 면에 닿는 넓은 판(최대 두께 2.4 mm, 가장자리는 주머니 속으로 얇아짐). 힘살은 muscles-upper_limb 묶음"
+  },
+  {
+   "name_ko": "왼쪽 가시아래근힘줄",
+   "name_en": "left infraspinatus tendon",
+   "group": "tendon",
+   "nodes": [
+    "is_tendon_L"
+   ],
+   "aliases_ko": [
+    "가시아래근힘줄",
+    "극하근건",
+    "돌림근띠"
+   ],
+   "made": true,
+   "note": "만든 근사: 주머니 뒤위에 녹아 붙어 큰결절 가운데 면에 닿는 넓은 판(최대 2.4 mm)"
+  },
+  {
+   "name_ko": "왼쪽 작은원근힘줄",
+   "name_en": "left teres minor tendon",
+   "group": "tendon",
+   "nodes": [
+    "tm_tendon_L"
+   ],
+   "aliases_ko": [
+    "작은원근힘줄",
+    "소원근건",
+    "돌림근띠"
+   ],
+   "made": true,
+   "note": "만든 근사: 주머니 뒤아래에 녹아 붙어 큰결절 아래 면에 닿는 판(최대 2.2 mm)"
+  },
+  {
+   "name_ko": "왼쪽 어깨밑근힘줄",
+   "name_en": "left subscapularis tendon",
+   "group": "tendon",
+   "nodes": [
+    "sub_tendon_L"
+   ],
+   "aliases_ko": [
+    "어깨밑근힘줄",
+    "견갑하근건",
+    "돌림근띠"
+   ],
+   "made": true,
+   "note": "만든 근사: 주머니 앞을 덮고 작은결절에 닿는 넓은 판(최대 2.4 mm)"
+  },
+  {
+   "name_ko": "왼쪽 부리위팔인대",
+   "name_en": "left coracohumeral ligament",
+   "group": "ligament",
+   "nodes": [
+    "chl_L"
+   ],
+   "aliases_ko": [
+    "부리위팔인대",
+    "오훼상완인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 부리돌기 뿌리 쪽 주머니 위앞(가시위근힘줄과 어깨밑근힘줄 사이 틈)을 덮고 큰결절·작은결절 쪽으로 넓어지는 띠. 주머니 겉면을 최대 1.4 mm 밀어낸 같은 곡면"
+  },
+  {
+   "name_ko": "왼쪽 부리봉우리인대",
+   "name_en": "left coracoacromial ligament",
+   "group": "ligament",
+   "nodes": [
+    "cal_L"
+   ],
+   "aliases_ko": [
+    "부리봉우리인대",
+    "오훼견봉인대",
+    "부리봉우리활"
+   ],
+   "made": true,
+   "note": "만든 근사: 부리돌기 가쪽 가장자리(넓은 밑)에서 봉우리 끝(좁은 끝)으로 가는 세모 판, 가운데 2.2 mm 가장자리로 얇아짐. 가시위근힘줄 위를 지붕처럼 덮음(부리봉우리활)"
+  },
+  {
+   "name_ko": "왼쪽 원뿔인대",
+   "name_en": "left conoid ligament (coracoclavicular ligament)",
+   "group": "ligament",
+   "nodes": [
+    "conoid_L"
+   ],
+   "aliases_ko": [
+    "원뿔인대",
+    "부리빗장인대",
+    "원추인대",
+    "오훼쇄골인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 부리돌기 뿌리(무릎) 윗면의 좁은 자리에서 빗장뼈 아랫면 원뿔결절로 넓어지며 올라가는 거꾸로 선 세모 판(부리빗장인대의 안쪽·뒤 부분)"
+  },
+  {
+   "name_ko": "왼쪽 마름인대",
+   "name_en": "left trapezoid ligament (coracoclavicular ligament)",
+   "group": "ligament",
+   "nodes": [
+    "trapezoid_L"
+   ],
+   "aliases_ko": [
+    "마름인대",
+    "부리빗장인대",
+    "능형인대",
+    "오훼쇄골인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 부리돌기 윗면에서 빗장뼈 아랫면 마름선으로 가는 네모 판(부리빗장인대의 가쪽·앞 부분, 원뿔인대 가쪽)"
+  },
+  {
+   "name_ko": "왼쪽 봉우리밑주머니",
+   "name_en": "left subacromial bursa (synovial mucosa sac)",
+   "group": "bursa",
+   "nodes": [
+    "bursa_L"
+   ],
+   "aliases_ko": [
+    "봉우리밑주머니",
+    "견봉하 점액낭",
+    "어깨세모근밑주머니",
+    "윤활주머니"
+   ],
+   "made": true,
+   "note": "만든 근사: 가시위근힘줄 위와 봉우리·부리봉우리인대 아래 사이 납작한 윤활주머니(두께 1.3 mm 남짓, 가장자리 얇음)"
+  },
+  {
+   "name_ko": "왼쪽 봉우리빗장관절 주머니",
+   "name_en": "articular capsule of left acromioclavicular joint (acromioclavicular ligament)",
+   "group": "ligament",
+   "nodes": [
+    "acj_capsule_L"
+   ],
+   "aliases_ko": [
+    "봉우리빗장관절",
+    "봉우리빗장인대",
+    "견봉쇄골관절",
+    "견봉쇄골인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 빗장뼈 가쪽 끝과 봉우리 안쪽 면 사이(틈 약 2.5 mm)를 감싸는 짧은 주머니, 위쪽이 봉우리빗장인대"
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "id": "hub-mammary-3d",
+ "version": 1,
+ "title_ko": "젖가슴(젖샘엽·젖샘관·젖샘관팽대·젖꼭지·젖꽃판·걸이인대·지방, Visible Human 여성 실측 모양, 남성 몸 가슴벽에 교과서 자리로 놓음)",
+ "file": "hub-mammary.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기 3d-vh-f-mammary-gland-l/r (v1.3, VH 여성, 실측 모양). 이 몸 좌표는 남성(BodyParts3D)이라 여성 목표가 없어, 젖꼭지를 넷째 갈비사이공간·빗장중간선 근처(x=±0.11 m, y=1.205 m, z=0.29 m)에 두고, 젖가슴 뒷면이 큰가슴근에 붙게 앞뒤 거리와 위아래 기울기(가로축 둘레 -20도)만 골라 놓은 만든 자리다. 크기는 실측 그대로(배율 1)",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.3 (Visible Human female), CC BY 4.0 / 자리 놓기·줄이기 room821",
+ "fit": {
+  "scale": 1.0,
+  "sides": {
+   "l": {
+    "yaw_deg": 0,
+    "pitch_deg": -20,
+    "nipple_at": [
+     0.11,
+     1.205,
+     0.29
+    ],
+    "y_range": [
+     1.141,
+     1.299
+    ],
+    "penetration_fraction": {
+     "clavicular part of left pectoralis major": 0.0,
+     "sternocostal part of left pectoralis major": 0.0029,
+     "abdominal part of left pectoralis major": 0.0,
+     "left second rib": 0.0,
+     "left third rib": 0.0,
+     "left fourth rib": 0.0,
+     "left fifth rib": 0.0,
+     "left sixth rib": 0.0,
+     "left serratus anterior": 0.0
+    }
+   },
+   "r": {
+    "yaw_deg": 0,
+    "pitch_deg": -20,
+    "nipple_at": [
+     -0.11,
+     1.205,
+     0.29
+    ],
+    "y_range": [
+     1.142,
+     1.299
+    ],
+    "penetration_fraction": {
+     "clavicular part of right pectoralis major": 0.0,
+     "sternocostal part of right pectoralis major": 0.0064,
+     "abdominal part of right pectoralis major": 0.0,
+     "right second rib": 0.0,
+     "right third rib": 0.0,
+     "right fourth rib": 0.0,
+     "right fifth rib": 0.0,
+     "right sixth rib": 0.0,
+     "right serratus anterior": 0.0
+    }
+   }
+  },
+  "note": "원본 오른쪽 젖가슴의 젖샘엽·젖샘관·젖꼭지 등은 HuBMAP 원본에서 이미 왼쪽을 거울로 비춘 것(모양 차 0.03~0.4 mm), 지방만 따로 분할됨"
+ },
+ "stats": {
+  "왼쪽 젖샘걸이인대": {
+   "faces_src": 44278,
+   "faces": 22000
+  },
+  "왼쪽 젖샘관팽대": {
+   "faces_src": 11456,
+   "faces": 7999
+  },
+  "왼쪽 젖샘관": {
+   "faces_src": 34755,
+   "faces": 19999
+  },
+  "왼쪽 젖샘엽": {
+   "faces_src": 75788,
+   "faces": 36000
+  },
+  "왼쪽 젖꽃판": {
+   "faces_src": 23785,
+   "faces": 9000
+  },
+  "왼쪽 젖꼭지": {
+   "faces_src": 9696,
+   "faces": 4999
+  },
+  "왼쪽 젖꽃판결절": {
+   "faces_src": 4621,
+   "faces": 4621
+  },
+  "왼쪽 젖가슴 지방": {
+   "faces_src": 66420,
+   "faces": 30000
+  },
+  "오른쪽 젖샘걸이인대": {
+   "faces_src": 51682,
+   "faces": 22000
+  },
+  "오른쪽 젖샘엽": {
+   "faces_src": 75788,
+   "faces": 36000
+  },
+  "오른쪽 젖샘관": {
+   "faces_src": 34660,
+   "faces": 20000
+  },
+  "오른쪽 젖샘관팽대": {
+   "faces_src": 11449,
+   "faces": 8000
+  },
+  "오른쪽 젖꽃판": {
+   "faces_src": 23785,
+   "faces": 9000
+  },
+  "오른쪽 젖꼭지": {
+   "faces_src": 9696,
+   "faces": 4999
+  },
+  "오른쪽 젖꽃판결절": {
+   "faces_src": 4621,
+   "faces": 4621
+  },
+  "오른쪽 젖가슴 지방": {
+   "faces_src": 373649,
+   "faces": 30000
+  }
+ },
+ "parts": [
+  {
+   "name_ko": "왼쪽 젖샘걸이인대",
+   "name_en": "left suspensory ligaments of breast (Cooper)",
+   "group": "ligament",
+   "nodes": [
+    "VH_F_suspensory_ligaments_L"
+   ],
+   "aliases_ko": [
+    "유방걸이인대",
+    "쿠퍼인대",
+    "젖가슴걸이인대",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 젖샘관팽대",
+   "name_en": "left ampulla of lactiferous duct",
+   "group": "duct_ampulla",
+   "nodes": [
+    "VH_F_main_lactiferous_sinuses_L"
+   ],
+   "aliases_ko": [
+    "젖샘관동",
+    "유관동",
+    "젖관팽대",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 젖샘관",
+   "name_en": "left lactiferous ducts",
+   "group": "duct",
+   "nodes": [
+    "VH_F_main_lactiferous_ducts_L"
+   ],
+   "aliases_ko": [
+    "유관",
+    "젖관",
+    "젖샘관",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 젖샘엽",
+   "name_en": "left lobes of mammary gland",
+   "group": "gland",
+   "nodes": [
+    "VH_F_mammary_lobes_L"
+   ],
+   "aliases_ko": [
+    "유선엽",
+    "젖샘",
+    "유선",
+    "젖샘소엽",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 젖꽃판",
+   "name_en": "left areola",
+   "group": "areola",
+   "nodes": [
+    "VH_F_areola_L"
+   ],
+   "aliases_ko": [
+    "유륜",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 젖꼭지",
+   "name_en": "left nipple",
+   "group": "nipple",
+   "nodes": [
+    "VH_F_nipple_L"
+   ],
+   "aliases_ko": [
+    "유두",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 젖꽃판결절",
+   "name_en": "left areolar tubercles (Montgomery)",
+   "group": "areola",
+   "nodes": [
+    "VH_F_areolar_tubercles_L"
+   ],
+   "aliases_ko": [
+    "몽고메리결절",
+    "유륜결절",
+    "젖꽃판샘",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "왼쪽 젖가슴 지방",
+   "name_en": "left adipose body of breast",
+   "group": "fat",
+   "nodes": [
+    "VH_F_fat_L"
+   ],
+   "aliases_ko": [
+    "유방 지방",
+    "젖가슴 지방조직",
+    "지방",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 젖샘걸이인대",
+   "name_en": "right suspensory ligaments of breast (Cooper)",
+   "group": "ligament",
+   "nodes": [
+    "VH_F_suspensory_ligaments_R"
+   ],
+   "aliases_ko": [
+    "유방걸이인대",
+    "쿠퍼인대",
+    "젖가슴걸이인대",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 젖샘엽",
+   "name_en": "right lobes of mammary gland",
+   "group": "gland",
+   "nodes": [
+    "VH_F_mammary_lobes_R"
+   ],
+   "aliases_ko": [
+    "유선엽",
+    "젖샘",
+    "유선",
+    "젖샘소엽",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 젖샘관",
+   "name_en": "right lactiferous ducts",
+   "group": "duct",
+   "nodes": [
+    "VH_F_main_lactiferous_ducts_R"
+   ],
+   "aliases_ko": [
+    "유관",
+    "젖관",
+    "젖샘관",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 젖샘관팽대",
+   "name_en": "right ampulla of lactiferous duct",
+   "group": "duct_ampulla",
+   "nodes": [
+    "VH_F_main_lactiferous_sinuses_R"
+   ],
+   "aliases_ko": [
+    "젖샘관동",
+    "유관동",
+    "젖관팽대",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 젖꽃판",
+   "name_en": "right areola",
+   "group": "areola",
+   "nodes": [
+    "VH_F_areola_R"
+   ],
+   "aliases_ko": [
+    "유륜",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 젖꼭지",
+   "name_en": "right nipple",
+   "group": "nipple",
+   "nodes": [
+    "VH_F_nipple_R"
+   ],
+   "aliases_ko": [
+    "유두",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 젖꽃판결절",
+   "name_en": "right areolar tubercles (Montgomery)",
+   "group": "areola",
+   "nodes": [
+    "VH_F_areolar_tubercles_R"
+   ],
+   "aliases_ko": [
+    "몽고메리결절",
+    "유륜결절",
+    "젖꽃판샘",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 젖가슴 지방",
+   "name_en": "right adipose body of breast",
+   "group": "fat",
+   "nodes": [
+    "VH_F_fat_R"
+   ],
+   "aliases_ko": [
+    "유방 지방",
+    "젖가슴 지방조직",
+    "지방",
+    "젖가슴",
+    "유방"
+   ],
+   "made": false
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "hub-tonsil-3d",
+ "version": 1,
+ "title_ko": "입천장편도(좌우, Visible Human 남성 실측, 몸 좌표에 맞춤)",
+ "file": "hub-tonsil.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "HuBMAP 기준 장기 3d-vh-m-palatine-tonsil-l/r (v1.4, VH 남성). 같은 VH 남성 후두를 BodyParts3D 후두 연골에 맞춘 닮음 변환(배율 0.758)을 그대로 쓰고, BodyParts3D 목구멍(혀·입천장인두근·위인두수축근·목젖) 사이 편도오목 자리로 평행이동만 더함",
+ "license": "CC BY 4.0",
+ "credit": "HuBMAP CCF 3D Reference Object Library v1.4 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤 room821",
+ "fit": {
+  "larynx_similarity_scale": 0.758,
+  "note": "후두 맞춤 변환을 따른 뒤 평행이동(shift_after_larynx_mm)으로 편도오목에 놓음. 배율은 후두와 같아 실측 크기의 약 76%",
+  "parts": {
+   "왼쪽 입천장편도": {
+    "center": [
+     0.014,
+     1.4585,
+     0.1104
+    ],
+    "extent_mm": [
+     12.4,
+     18.4,
+     12.2
+    ],
+    "shift_after_larynx_mm": [
+     2.0,
+     -14.0,
+     -6.0
+    ],
+    "neighbors": {
+     "tongue": {
+      "min_mm": 6.5,
+      "inside": 0.0
+     },
+     "left palatopharyngeus": {
+      "min_mm": 2.0,
+      "inside": 0.0
+     },
+     "left superior pharyngeal constrictor": {
+      "min_mm": 0.4,
+      "inside": 0.0
+     },
+     "uvular muscle": {
+      "min_mm": 11.8,
+      "inside": 0.0
+     },
+     "left tensor veli palatini": {
+      "min_mm": 3.0,
+      "inside": 0.0
+     },
+     "left levator veli palatini": {
+      "min_mm": 6.2,
+      "inside": 0.0
+     },
+     "mandible": {
+      "min_mm": 13.5,
+      "inside": 0.0
+     },
+     "hyoid bone": {
+      "min_mm": 13.8,
+      "inside": 0.0
+     }
+    }
+   },
+   "오른쪽 입천장편도": {
+    "center": [
+     -0.0152,
+     1.46,
+     0.11
+    ],
+    "extent_mm": [
+     12.7,
+     18.1,
+     10.7
+    ],
+    "shift_after_larynx_mm": [
+     -2.0,
+     -12.0,
+     -6.0
+    ],
+    "neighbors": {
+     "tongue": {
+      "min_mm": 7.0,
+      "inside": 0.0
+     },
+     "right palatopharyngeus": {
+      "min_mm": 2.3,
+      "inside": 0.0
+     },
+     "right superior pharyngeal constrictor": {
+      "min_mm": 0.5,
+      "inside": 0.0
+     },
+     "uvular muscle": {
+      "min_mm": 11.0,
+      "inside": 0.0
+     },
+     "right tensor veli palatini": {
+      "min_mm": 2.0,
+      "inside": 0.0
+     },
+     "right levator veli palatini": {
+      "min_mm": 5.3,
+      "inside": 0.0
+     },
+     "mandible": {
+      "min_mm": 14.2,
+      "inside": 0.0
+     },
+     "hyoid bone": {
+      "min_mm": 14.5,
+      "inside": 0.0
+     }
+    }
+   }
+  }
+ },
+ "parts": [
+  {
+   "name_ko": "왼쪽 입천장편도",
+   "name_en": "left palatine tonsil",
+   "group": "tonsil",
+   "nodes": [
+    "VH_M_palatine_tonsil_L"
+   ],
+   "aliases_ko": [
+    "입천장편도",
+    "구개편도",
+    "편도",
+    "편도선"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "오른쪽 입천장편도",
+   "name_en": "right palatine tonsil",
+   "group": "tonsil",
+   "nodes": [
+    "VH_M_palatine_tonsil_R"
+   ],
+   "aliases_ko": [
+    "입천장편도",
+    "구개편도",
+    "편도",
+    "편도선"
+   ],
+   "made": false
+  }
+ ]
+}
