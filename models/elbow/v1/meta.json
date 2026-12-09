@@ -1,0 +1,269 @@
+{
+ "id": "joint-elbow-3d",
+ "version": 1,
+ "title_ko": "왼쪽 팔꿈치관절(위팔뼈 아래끝·자뼈와 노뼈 위끝은 BodyParts3D 실측; 관절연골·관절주머니·인대·힘줄 끝·윤활주머니는 실측 뼈 위에 만든 근사)",
+ "file": "joint-elbow.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 왼쪽 위팔뼈·자뼈·노뼈(몸 좌표 그대로, 노뼈만 3 mm 옮김). BodyParts3D·HuBMAP 에 팔꿈치관절 연골·인대가 없어 관절연골 셋·관절주머니·자쪽곁인대(앞띠·뒤띠·가로띠)·노쪽곁인대·노뼈고리인대·네모인대·위팔두갈래근 힘줄 끝·위팔세갈래근 힘줄 끝·팔꿈치머리 윤활주머니는 room821 이 실측 뼈 겉에 맞춰 만든 근사(made: true, Gray 329~333·OpenStax A&P 9.15 참고)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0 / 연골·인대·힘줄 끝·관절주머니 근사 room821",
+ "parts": [
+  {
+   "name_ko": "왼쪽 위팔뼈",
+   "name_en": "left humerus (distal end)",
+   "group": "bone",
+   "nodes": [
+    "humerus_dist_L"
+   ],
+   "aliases_ko": [
+    "위팔뼈",
+    "상완골",
+    "도르래",
+    "작은머리",
+    "안쪽위관절융기",
+    "가쪽위관절융기"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 위팔뼈 아래쪽 약 11 cm, 몸 좌표 그대로). 면을 잘게 나눠 다듬음(루프 나눔 2번)"
+  },
+  {
+   "name_ko": "왼쪽 자뼈",
+   "name_en": "left ulna (proximal end)",
+   "group": "bone",
+   "nodes": [
+    "ulna_prox_L"
+   ],
+   "aliases_ko": [
+    "자뼈",
+    "척골",
+    "팔꿈치머리",
+    "갈고리돌기"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 자뼈 위쪽 약 10 cm, 몸 좌표 그대로). 면을 잘게 나눠 다듬음"
+  },
+  {
+   "name_ko": "왼쪽 노뼈",
+   "name_en": "left radius (proximal end)",
+   "group": "bone",
+   "nodes": [
+    "radius_prox_L"
+   ],
+   "aliases_ko": [
+    "노뼈",
+    "요골",
+    "노뼈머리",
+    "노뼈거친면"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 노뼈 위쪽 약 8 cm). 원본은 노뼈머리와 위팔뼈 작은머리 틈이 4.6 mm 넘게 벌어져 있어 위로 3.0·안쪽으로 0.5 mm 옮김(모양은 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 위팔뼈 도르래·작은머리 관절연골",
+   "name_en": "articular cartilage of trochlea and capitulum of left humerus",
+   "group": "cartilage",
+   "nodes": [
+    "hum_cart_L"
+   ],
+   "aliases_ko": [
+    "도르래 연골",
+    "작은머리 연골",
+    "위팔뼈 관절연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 위팔뼈 아래끝의 도르래(안쪽)와 작은머리(가쪽) 관절면에 덧씌움. 굽힘축(두 면의 시상 단면 원 중심을 이은 선) 둘레에서 앞은 갈고리오목·노오목 아래, 뒤는 도르래만 팔꿈치오목 아래까지. 두께 1.4~2.6 mm"
+  },
+  {
+   "name_ko": "왼쪽 자뼈 도르래패임·노패임 관절연골",
+   "name_en": "articular cartilage of trochlear notch and radial notch of left ulna",
+   "group": "cartilage",
+   "nodes": [
+    "uln_cart_L"
+   ],
+   "aliases_ko": [
+    "도르래패임 연골",
+    "노패임 연골",
+    "자뼈 관절연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 자뼈의 도르래패임(갈고리돌기·팔꿈치머리 앞면)과 노패임에 덧씌움"
+  },
+  {
+   "name_ko": "왼쪽 노뼈머리 관절연골",
+   "name_en": "articular cartilage of head of left radius",
+   "group": "cartilage",
+   "nodes": [
+    "rad_cart_L"
+   ],
+   "aliases_ko": [
+    "노뼈머리 연골",
+    "요골두 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 노뼈머리의 오목(위팔뼈 작은머리와 닿음)과 둘레(자뼈 노패임·고리인대와 닿음)에 두께 0.9 mm 로 덧씌움"
+  },
+  {
+   "name_ko": "왼쪽 팔꿈치관절 관절주머니",
+   "name_en": "articular capsule of left elbow joint (fibrous membrane)",
+   "group": "ligament",
+   "nodes": [
+    "capsule_L"
+   ],
+   "aliases_ko": [
+    "관절주머니",
+    "팔꿈치관절 주머니",
+    "관절낭",
+    "주관절낭"
+   ],
+   "made": true,
+   "note": "만든 근사: 위팔뼈에서는 앞은 갈고리오목·노오목 위, 뒤는 팔꿈치오목 위, 양옆은 위관절융기 아래에서 시작해, 아래는 갈고리돌기 가장자리·팔꿈치머리 끝·고리인대에 붙는 끊김 없는 소매 모양 막(두께 1.5 mm). 연골·뼈 모양을 따라 1 mm 남짓 떨어져 붙음. 불투명"
+  },
+  {
+   "name_ko": "왼쪽 자쪽곁인대 앞띠",
+   "name_en": "anterior band of left ulnar collateral ligament of elbow",
+   "group": "ligament",
+   "nodes": [
+    "ucl_ant_L"
+   ],
+   "aliases_ko": [
+    "자쪽곁인대",
+    "척측측부인대",
+    "내측측부인대",
+    "앞띠"
+   ],
+   "made": true,
+   "note": "만든 근사: 자쪽곁인대 부채의 앞쪽 영역. 안쪽위관절융기 앞아래에서 갈고리돌기 안쪽 가장자리(승화결절)로 감. 부채에서 가장 두꺼운 곳(최대 2.2 mm). 뒤띠·가로띠와 경계를 맞댄 한 장의 판이고, 주머니 겉면이 두꺼워진 것(가장자리는 주머니 속으로 얇아짐)"
+  },
+  {
+   "name_ko": "왼쪽 자쪽곁인대 뒤띠",
+   "name_en": "posterior band of left ulnar collateral ligament of elbow",
+   "group": "ligament",
+   "nodes": [
+    "ucl_post_L"
+   ],
+   "aliases_ko": [
+    "자쪽곁인대",
+    "척측측부인대",
+    "내측측부인대",
+    "뒤띠"
+   ],
+   "made": true,
+   "note": "만든 근사: 자쪽곁인대 부채의 뒤쪽 영역. 안쪽위관절융기 뒤아래에서 팔꿈치머리 안쪽 가장자리로 퍼짐(최대 1.8 mm). 앞띠와의 사이는 얇음(1.1 mm 남짓)"
+  },
+  {
+   "name_ko": "왼쪽 자쪽곁인대 가로띠",
+   "name_en": "transverse band of left ulnar collateral ligament of elbow (Cooper ligament)",
+   "group": "ligament",
+   "nodes": [
+    "ucl_trans_L"
+   ],
+   "aliases_ko": [
+    "자쪽곁인대",
+    "가로띠",
+    "척측측부인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 자쪽곁인대 부채의 아래 가장자리 영역. 갈고리돌기와 팔꿈치머리 안쪽 가장자리를 가로로 이음(최대 1.6 mm). 앞띠·뒤띠와 함께 세모꼴을 이룸"
+  },
+  {
+   "name_ko": "왼쪽 노쪽곁인대",
+   "name_en": "left radial collateral ligament of elbow",
+   "group": "ligament",
+   "nodes": [
+    "rcl_L"
+   ],
+   "aliases_ko": [
+    "노쪽곁인대",
+    "요측측부인대",
+    "외측측부인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 가쪽위관절융기 아래에서 부채처럼 퍼져 고리인대에 섞임(노뼈에 직접 붙지 않음). 주머니 겉면을 최대 1.6 mm 밀어냄"
+  },
+  {
+   "name_ko": "왼쪽 노뼈고리인대",
+   "name_en": "left annular ligament of radius",
+   "group": "ligament",
+   "nodes": [
+    "annular_L"
+   ],
+   "aliases_ko": [
+    "고리인대",
+    "노뼈고리인대",
+    "윤상인대",
+    "요골윤상인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 노뼈머리 둘레의 약 4/5 를 감싸고 양 끝이 자뼈 노패임 앞·뒤 가장자리에 붙는 띠(폭 약 10 mm, 두께 1.6 mm). 아래쪽이 좁아 깔때기 모양"
+  },
+  {
+   "name_ko": "왼쪽 네모인대",
+   "name_en": "left quadrate ligament",
+   "group": "ligament",
+   "nodes": [
+    "quadrate_L"
+   ],
+   "aliases_ko": [
+    "네모인대",
+    "방형인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 자뼈 노패임 아래 가장자리에서 노뼈목 안쪽으로 가는 얇은 네모 판(두께 1 mm 남짓). 고리인대 바로 아래"
+  },
+  {
+   "name_ko": "왼쪽 위팔두갈래근 힘줄",
+   "name_en": "left biceps brachii tendon (distal)",
+   "group": "tendon",
+   "nodes": [
+    "biceps_tendon_L"
+   ],
+   "aliases_ko": [
+    "위팔두갈래근 힘줄",
+    "이두근건",
+    "두갈래근 힘줄"
+   ],
+   "made": true,
+   "note": "만든 근사: 위팔두갈래근 힘살 아래 끝(팔꿈치 위 약 2 cm)에서 관절주머니 앞을 지나 노뼈목 안쪽을 돌아 노뼈거친면 뒤쪽에 닿는 끈(폭 6~8 mm). 힘살은 muscles-upper_limb 묶음. 위팔두갈래근널힘줄막은 없음"
+  },
+  {
+   "name_ko": "왼쪽 위팔세갈래근 힘줄",
+   "name_en": "left triceps brachii tendon (distal)",
+   "group": "tendon",
+   "nodes": [
+    "triceps_tendon_L"
+   ],
+   "aliases_ko": [
+    "위팔세갈래근 힘줄",
+    "삼두근건",
+    "세갈래근 힘줄"
+   ],
+   "made": true,
+   "note": "만든 근사: 위팔세갈래근 세 갈래가 모인 넓고 납작한 힘줄 끝(폭 16~22 mm). 팔꿈치오목 위 관절주머니 뒤를 지나 팔꿈치머리 위뒤 면에 닿음. 힘살은 muscles-upper_limb 묶음"
+  },
+  {
+   "name_ko": "왼쪽 팔꿈치머리 윤활주머니",
+   "name_en": "left olecranon bursa (subcutaneous synovial sac)",
+   "group": "bursa",
+   "nodes": [
+    "ole_bursa_L"
+   ],
+   "aliases_ko": [
+    "팔꿈치머리주머니",
+    "팔꿈치머리 윤활주머니",
+    "주두 점액낭",
+    "윤활주머니"
+   ],
+   "made": true,
+   "note": "만든 근사: 팔꿈치머리 뒤 피부밑에 놓인 납작한 윤활주머니(약 22x17 mm 타원, 가운데 두께 2.8 mm, 가장자리로 얇아짐). 세갈래근 힘줄 닿는 곳 바로 아래"
+  }
+ ],
+ "radius_shift_mm": [
+  -0.5,
+  3.0,
+  0.0
+ ]
+}

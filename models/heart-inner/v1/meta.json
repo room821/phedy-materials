@@ -1,0 +1,726 @@
+{
+ "id": "heart-inner-3d",
+ "version": 1,
+ "title_ko": "심장 속 구조(판막엽·힘줄끈·사이막·살기둥·벽 층·심장막, 몸 좌표, 근사)",
+ "file": "heart-inner.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 심장 방 내강·판막 자리·꼭지근·큰 혈관(몸 좌표)을 기준으로 room821 이 만든 근사. 꼭지근 다섯은 BodyParts3D 메시 그대로",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials (BodyParts3D 심장 내강·꼭지근을 기준으로 만듦; BodyParts3D, (c) DBCLS, CC BY 4.0)",
+ "notes": "판막은 모두 닫힌 모양(심실 수축기 방실판막, 확장기 반달판막을 한 모형에 같이 닫아 둠). 얇은 층은 보이게 실제보다 두껍게 했다: 심장속막 0.6 mm, 심장바깥막 0.8 mm, 장막심장막 벽쪽판 1.0 mm, 섬유심장막 1.6 mm, 심장막안 약 2 mm. 살기둥·빗살근은 무늬를 줄여 만든 근사 경로다. heart-3d·heart-conduction 묶음(models/heart/v1, work/out/heart-conduction)은 meta 에 몸 좌표라고 적혀 있지만 실제로는 심장 가운데를 원점으로 옮긴 좌표다: heart-3d 좌표 = 이 묶음(몸 좌표) + offset_heart3d. 둘을 겹칠 때는 이 묶음 노드에 offset_heart3d 만큼 옮기거나 heart-3d 를 반대로 옮긴다.",
+ "offset_heart3d": [
+  -0.0214,
+  -1.24172,
+  -0.11278
+ ],
+ "parts": [
+  {
+   "name_ko": "승모판 앞첨판",
+   "name_en": "anterior cusp of mitral valve",
+   "group": "av_cusp",
+   "nodes": [
+    "mitral_ant_cusp"
+   ],
+   "aliases_ko": [
+    "승모판 앞엽",
+    "앞첨판",
+    "대동맥첨판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "승모판 뒤첨판",
+   "name_en": "posterior cusp of mitral valve",
+   "group": "av_cusp",
+   "nodes": [
+    "mitral_post_cusp"
+   ],
+   "aliases_ko": [
+    "승모판 뒤엽",
+    "뒤첨판",
+    "벽첨판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "삼첨판 앞첨판",
+   "name_en": "anterior cusp of tricuspid valve",
+   "group": "av_cusp",
+   "nodes": [
+    "tricuspid_ant_cusp"
+   ],
+   "aliases_ko": [
+    "삼첨판 앞엽"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "삼첨판 뒤첨판",
+   "name_en": "posterior cusp of tricuspid valve",
+   "group": "av_cusp",
+   "nodes": [
+    "tricuspid_post_cusp"
+   ],
+   "aliases_ko": [
+    "삼첨판 뒤엽"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "삼첨판 중격첨판",
+   "name_en": "septal cusp of tricuspid valve",
+   "group": "av_cusp",
+   "nodes": [
+    "tricuspid_sept_cusp"
+   ],
+   "aliases_ko": [
+    "삼첨판 사이막첨판",
+    "중격엽"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "대동맥판 오른반달판",
+   "name_en": "right semilunar cusp of aortic valve",
+   "group": "semilunar_cusp",
+   "nodes": [
+    "aortic_R_cusp"
+   ],
+   "aliases_ko": [
+    "오른관상반달판",
+    "오른반달첨판",
+    "대동맥판 오른첨판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "대동맥판 왼반달판",
+   "name_en": "left semilunar cusp of aortic valve",
+   "group": "semilunar_cusp",
+   "nodes": [
+    "aortic_L_cusp"
+   ],
+   "aliases_ko": [
+    "왼관상반달판",
+    "왼반달첨판",
+    "대동맥판 왼첨판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "대동맥판 뒤반달판",
+   "name_en": "posterior semilunar cusp of aortic valve",
+   "group": "semilunar_cusp",
+   "nodes": [
+    "aortic_N_cusp"
+   ],
+   "aliases_ko": [
+    "비관상반달판",
+    "뒤반달첨판",
+    "대동맥판 뒤첨판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "폐동맥판 앞반달판",
+   "name_en": "anterior semilunar cusp of pulmonary valve",
+   "group": "semilunar_cusp",
+   "nodes": [
+    "pulmonary_A_cusp"
+   ],
+   "aliases_ko": [
+    "앞반달첨판",
+    "폐동맥판 앞첨판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "폐동맥판 오른반달판",
+   "name_en": "right semilunar cusp of pulmonary valve",
+   "group": "semilunar_cusp",
+   "nodes": [
+    "pulmonary_R_cusp"
+   ],
+   "aliases_ko": [
+    "오른반달첨판",
+    "폐동맥판 오른첨판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "폐동맥판 왼반달판",
+   "name_en": "left semilunar cusp of pulmonary valve",
+   "group": "semilunar_cusp",
+   "nodes": [
+    "pulmonary_L_cusp"
+   ],
+   "aliases_ko": [
+    "왼반달첨판",
+    "폐동맥판 왼첨판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "승모판 힘줄끈",
+   "name_en": "chordae tendineae of mitral valve",
+   "group": "chordae",
+   "nodes": [
+    "mitral_chordae_tendineae"
+   ],
+   "aliases_ko": [
+    "힘줄끈",
+    "건삭",
+    "건색"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "삼첨판 힘줄끈",
+   "name_en": "chordae tendineae of tricuspid valve",
+   "group": "chordae",
+   "nodes": [
+    "tricuspid_chordae_tendineae"
+   ],
+   "aliases_ko": [
+    "힘줄끈",
+    "건삭",
+    "건색"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "왼심실 앞꼭지근",
+   "name_en": "anterior papillary muscle of left ventricle",
+   "group": "papillary",
+   "nodes": [
+    "papillary_LV_A"
+   ],
+   "aliases_ko": [
+    "좌심실 앞유두근",
+    "앞가쪽유두근",
+    "전외측 유두근",
+    "유두근",
+    "꼭지근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
+   "license": "CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
+  },
+  {
+   "name_ko": "왼심실 뒤꼭지근",
+   "name_en": "posterior papillary muscle of left ventricle",
+   "group": "papillary",
+   "nodes": [
+    "papillary_LV_P"
+   ],
+   "aliases_ko": [
+    "좌심실 뒤유두근",
+    "뒤안쪽유두근",
+    "후내측 유두근",
+    "유두근",
+    "꼭지근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
+   "license": "CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
+  },
+  {
+   "name_ko": "오른심실 앞꼭지근",
+   "name_en": "anterior papillary muscle of right ventricle",
+   "group": "papillary",
+   "nodes": [
+    "papillary_RV_A"
+   ],
+   "aliases_ko": [
+    "우심실 앞유두근",
+    "유두근",
+    "꼭지근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
+   "license": "CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
+  },
+  {
+   "name_ko": "오른심실 뒤꼭지근",
+   "name_en": "posterior papillary muscle of right ventricle",
+   "group": "papillary",
+   "nodes": [
+    "papillary_RV_P"
+   ],
+   "aliases_ko": [
+    "우심실 뒤유두근",
+    "유두근",
+    "꼭지근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
+   "license": "CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
+  },
+  {
+   "name_ko": "오른심실 중격꼭지근",
+   "name_en": "septal papillary muscle of right ventricle",
+   "group": "papillary",
+   "nodes": [
+    "papillary_RV_S"
+   ],
+   "aliases_ko": [
+    "우심실 중격유두근",
+    "사이막꼭지근",
+    "유두근",
+    "꼭지근"
+   ],
+   "made": false,
+   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
+   "license": "CC BY 4.0",
+   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
+  },
+  {
+   "name_ko": "심장속막",
+   "name_en": "endocardium",
+   "group": "wall_layer",
+   "nodes": [
+    "heart_endocardium"
+   ],
+   "aliases_ko": [
+    "심내막",
+    "심장 속막"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "심장근육층",
+   "name_en": "myocardium",
+   "group": "wall_layer",
+   "nodes": [
+    "heart_myocardium"
+   ],
+   "aliases_ko": [
+    "심근층",
+    "심근",
+    "심장근육"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "심장바깥막",
+   "name_en": "epicardium (visceral layer of serous pericardium)",
+   "group": "wall_layer",
+   "nodes": [
+    "heart_epicardium"
+   ],
+   "aliases_ko": [
+    "심외막",
+    "장막심장막 내장쪽판",
+    "내장쪽판",
+    "장측 심장막",
+    "심장막 내장쪽판"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "심실사이막 근육부분",
+   "name_en": "muscular part of interventricular septum",
+   "group": "septum",
+   "nodes": [
+    "ivs_muscular"
+   ],
+   "aliases_ko": [
+    "심실사이막",
+    "심실중격",
+    "근육부분",
+    "심실중격 근성부"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "심실사이막 막부분",
+   "name_en": "membranous part of interventricular septum",
+   "group": "septum",
+   "nodes": [
+    "ivs_membranous"
+   ],
+   "aliases_ko": [
+    "심실사이막",
+    "심실중격 막성부",
+    "막부분",
+    "막성 중격"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "심방사이막",
+   "name_en": "interatrial septum",
+   "group": "septum",
+   "nodes": [
+    "interatrial_septum"
+   ],
+   "aliases_ko": [
+    "심방중격"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "타원오목",
+   "name_en": "fossa ovalis (floor)",
+   "group": "septum",
+   "nodes": [
+    "fossa_ovalis"
+   ],
+   "aliases_ko": [
+    "난원와",
+    "타원와",
+    "난원오목"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "중격모서리살기둥",
+   "name_en": "moderator band (septomarginal band)",
+   "group": "ridge",
+   "nodes": [
+    "moderator_band"
+   ],
+   "aliases_ko": [
+    "조절띠",
+    "조절 띠",
+    "중격연변육주",
+    "사이막모서리살기둥"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "분계능선",
+   "name_en": "crista terminalis",
+   "group": "ridge",
+   "nodes": [
+    "crista_terminalis"
+   ],
+   "aliases_ko": [
+    "분계릉",
+    "분계 능선"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "오른심방 빗살근",
+   "name_en": "pectinate muscles of right atrium",
+   "group": "ridge",
+   "nodes": [
+    "pectinate_RA"
+   ],
+   "aliases_ko": [
+    "빗살근",
+    "즐상근",
+    "빗근"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "왼심방귀 빗살근",
+   "name_en": "pectinate muscles of left auricle",
+   "group": "ridge",
+   "nodes": [
+    "pectinate_LA"
+   ],
+   "aliases_ko": [
+    "빗살근",
+    "즐상근"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "왼심실 살기둥",
+   "name_en": "fleshy ridges of left ventricular wall (carneae)",
+   "group": "ridge",
+   "nodes": [
+    "carneae_LV"
+   ],
+   "aliases_ko": [
+    "살기둥",
+    "육주",
+    "근육기둥"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "오른심실 살기둥",
+   "name_en": "fleshy ridges of right ventricular wall (carneae)",
+   "group": "ridge",
+   "nodes": [
+    "carneae_RV"
+   ],
+   "aliases_ko": [
+    "살기둥",
+    "육주",
+    "근육기둥"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "섬유심장막",
+   "name_en": "fibrous pericardium",
+   "group": "pericardium",
+   "nodes": [
+    "fibrous_pericardium"
+   ],
+   "aliases_ko": [
+    "섬유성 심낭",
+    "심장막",
+    "심낭"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "장막심장막 벽쪽판",
+   "name_en": "parietal layer of serous pericardium",
+   "group": "pericardium",
+   "nodes": [
+    "parietal_serous_pericardium"
+   ],
+   "aliases_ko": [
+    "벽쪽판",
+    "벽측 심장막",
+    "장막심장막",
+    "심장막",
+    "심낭"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "심장막안",
+   "name_en": "pericardial cavity (serous fluid layer)",
+   "group": "pericardium",
+   "nodes": [
+    "pericardial_cavity"
+   ],
+   "aliases_ko": [
+    "심낭강",
+    "심장막강",
+    "심막강"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "뒤대동맥굴",
+   "name_en": "posterior aortic sinus",
+   "group": "root_sinus",
+   "nodes": [
+    "aortic_sinus_N"
+   ],
+   "aliases_ko": [
+    "대동맥굴",
+    "비관상동맥굴",
+    "발살바굴"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "오른대동맥굴",
+   "name_en": "right aortic sinus",
+   "group": "root_sinus",
+   "nodes": [
+    "aortic_sinus_R"
+   ],
+   "aliases_ko": [
+    "대동맥굴",
+    "오른관상동맥굴",
+    "발살바굴"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "왼대동맥굴",
+   "name_en": "left aortic sinus",
+   "group": "root_sinus",
+   "nodes": [
+    "aortic_sinus_L"
+   ],
+   "aliases_ko": [
+    "대동맥굴",
+    "왼관상동맥굴",
+    "발살바굴"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "왼관상동맥구멍",
+   "name_en": "ostium of left coronary artery",
+   "group": "coronary_ostium",
+   "nodes": [
+    "coronary_ostium_L"
+   ],
+   "aliases_ko": [
+    "관상동맥구멍",
+    "왼관상동맥 입구",
+    "좌관상동맥 개구부"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "오른관상동맥구멍",
+   "name_en": "ostium of right coronary artery",
+   "group": "coronary_ostium",
+   "nodes": [
+    "coronary_ostium_R"
+   ],
+   "aliases_ko": [
+    "관상동맥구멍",
+    "오른관상동맥 입구",
+    "우관상동맥 개구부"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "앞폐동맥굴",
+   "name_en": "anterior pulmonary sinus",
+   "group": "root_sinus",
+   "nodes": [
+    "pulmonary_sinus_A"
+   ],
+   "aliases_ko": [
+    "폐동맥굴"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "오른폐동맥굴",
+   "name_en": "right pulmonary sinus",
+   "group": "root_sinus",
+   "nodes": [
+    "pulmonary_sinus_R"
+   ],
+   "aliases_ko": [
+    "폐동맥굴"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  },
+  {
+   "name_ko": "왼폐동맥굴",
+   "name_en": "left pulmonary sinus",
+   "group": "root_sinus",
+   "nodes": [
+    "pulmonary_sinus_L"
+   ],
+   "aliases_ko": [
+    "폐동맥굴"
+   ],
+   "made": true,
+   "credit": "room821 phedy-materials",
+   "license": "CC BY 4.0",
+   "source_note": ""
+  }
+ ]
+}

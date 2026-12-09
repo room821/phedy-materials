@@ -1,0 +1,2992 @@
+{
+ "id": "cranial-nerves-3d",
+ "version": 1,
+ "title_ko": "뇌신경 12쌍(몸 좌표, 교과서 근사)",
+ "file": "cranial-nerves.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "뇌줄기 붙는 곳·머리뼈 구멍·표적 근육은 BodyParts3D 몸 좌표에서 잰 점을 따라 그린 매끈한 관(교과서 굵기). 시각신경·시각교차·시각로·도르래신경·눈돌림신경 가지·눈신경 가지·섬모체신경절은 BodyParts3D 실측, 얼굴신경관·달팽이신경·고실끈신경 길은 ear 묶음(교과서 치수 모형)을 거울로 옮겨 씀",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials (BodyParts3D 몸 좌표를 기준으로 만든 근사; BodyParts3D, (c) DBCLS, CC BY 4.0)",
+ "parts": [
+  {
+   "name_ko": "왼쪽 후각망울",
+   "name_en": "left olfactory bulb",
+   "group": "CN I",
+   "nodes": [
+    "left_olf_bulb"
+   ],
+   "aliases_ko": [
+    "후각구"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 후각로",
+   "name_en": "left olfactory tract",
+   "group": "CN I",
+   "nodes": [
+    "left_olf_tract"
+   ],
+   "aliases_ko": [
+    "후각길"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 후각신경(후각실)",
+   "name_en": "left olfactory nerve fila",
+   "group": "CN I",
+   "nodes": [
+    "left_olf_fila"
+   ],
+   "aliases_ko": [
+    "후각신경",
+    "제1뇌신경",
+    "후각실"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 시각신경",
+   "name_en": "left optic nerve",
+   "group": "CN II",
+   "nodes": [
+    "left_optic"
+   ],
+   "aliases_ko": [
+    "제2뇌신경"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left optic nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 시각로",
+   "name_en": "left optic tract",
+   "group": "CN II",
+   "nodes": [
+    "left_optic_tract"
+   ],
+   "aliases_ko": [
+    "시각신경로"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left optic tract",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 눈돌림신경",
+   "name_en": "left oculomotor nerve",
+   "group": "CN III",
+   "nodes": [
+    "left_CN3"
+   ],
+   "aliases_ko": [
+    "제3뇌신경",
+    "동안신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 눈돌림신경 위가지",
+   "name_en": "superior branch of left oculomotor nerve",
+   "group": "CN III",
+   "nodes": [
+    "left_CN3_sup"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D superior branch of left oculomotor nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 눈돌림신경 아래가지",
+   "name_en": "inferior branch of left oculomotor nerve",
+   "group": "CN III",
+   "nodes": [
+    "left_CN3_inf"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D inferior branch of left oculomotor nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 섬모체신경절",
+   "name_en": "left ciliary ganglion",
+   "group": "CN III",
+   "nodes": [
+    "left_ciliary_g"
+   ],
+   "aliases_ko": [
+    "부교감신경절"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left ciliary ganglion",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 도르래신경",
+   "name_en": "left trochlear nerve",
+   "group": "CN IV",
+   "nodes": [
+    "left_CN4"
+   ],
+   "aliases_ko": [
+    "제4뇌신경",
+    "활차신경"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left trochlear nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 삼차신경 뿌리",
+   "name_en": "left trigeminal nerve root",
+   "group": "CN V",
+   "nodes": [
+    "left_CN5_root"
+   ],
+   "aliases_ko": [
+    "제5뇌신경",
+    "삼차신경",
+    "감각뿌리",
+    "운동뿌리"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 삼차신경절",
+   "name_en": "left trigeminal ganglion",
+   "group": "CN V",
+   "nodes": [
+    "left_CN5_g"
+   ],
+   "aliases_ko": [
+    "반달신경절",
+    "가서신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 눈신경",
+   "name_en": "left ophthalmic nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_ophthalmic"
+   ],
+   "aliases_ko": [
+    "삼차신경 첫째가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left ophthalmic nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 이마신경",
+   "name_en": "left frontal nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_frontal"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left frontal nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 눈확위신경",
+   "name_en": "left supra-orbital nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_supra-orbital"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left supra-orbital nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 도르래위신경",
+   "name_en": "left supratrochlear nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_supratrochlear"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left supratrochlear nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 눈물신경",
+   "name_en": "left lacrimal nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_lacrimal"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left lacrimal nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 코섬모체신경",
+   "name_en": "left nasociliary nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_nasociliary"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left nasociliary nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 앞벌집신경",
+   "name_en": "left anterior ethmoidal nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_anterior"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left anterior ethmoidal nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 뒤벌집신경",
+   "name_en": "left posterior ethmoidal nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_posterior"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left posterior ethmoidal nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 도르래아래신경",
+   "name_en": "left infratrochlear nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_infratrochlear"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left infratrochlear nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 긴섬모체신경",
+   "name_en": "left long ciliary nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V1_long"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D left long ciliary nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 위턱신경·눈확아래신경",
+   "name_en": "left maxillary nerve and infra-orbital nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V2"
+   ],
+   "aliases_ko": [
+    "위턱신경",
+    "눈확아래신경",
+    "삼차신경 둘째가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 날개입천장신경절",
+   "name_en": "left pterygopalatine ganglion",
+   "group": "CN V",
+   "nodes": [
+    "left_ppg"
+   ],
+   "aliases_ko": [
+    "날개입천장신경절",
+    "부교감신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 눈확아래신경 얼굴가지",
+   "name_en": "left infra-orbital nerve facial branches",
+   "group": "CN V",
+   "nodes": [
+    "left_V2_io_face"
+   ],
+   "aliases_ko": [
+    "V2 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 광대신경",
+   "name_en": "left zygomatic nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V2_zyg"
+   ],
+   "aliases_ko": [
+    "V2 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 뒤위이틀신경",
+   "name_en": "left posterior superior alveolar nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V2_psa"
+   ],
+   "aliases_ko": [
+    "V2 가지",
+    "위이틀신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 큰입천장신경",
+   "name_en": "left greater palatine nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V2_gp"
+   ],
+   "aliases_ko": [
+    "V2 가지",
+    "입천장신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 아래턱신경",
+   "name_en": "left mandibular nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V3"
+   ],
+   "aliases_ko": [
+    "삼차신경 셋째가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 혀신경",
+   "name_en": "left lingual nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V3_ling"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "혀 앞 2/3 일반감각"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 아래이틀신경",
+   "name_en": "left inferior alveolar nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V3_ia"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "아래치조신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 턱끝신경",
+   "name_en": "left mental nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V3_ment"
+   ],
+   "aliases_ko": [
+    "V3 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 귓바퀴관자신경",
+   "name_en": "left auriculotemporal nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V3_at"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "이개측두신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 볼신경",
+   "name_en": "left buccal nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V3_bucc"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "협신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 깨물근신경",
+   "name_en": "left masseteric nerve",
+   "group": "CN V",
+   "nodes": [
+    "left_V3_mass"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "교근신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 갓돌림신경",
+   "name_en": "left abducent nerve",
+   "group": "CN VI",
+   "nodes": [
+    "left_CN6"
+   ],
+   "aliases_ko": [
+    "제6뇌신경",
+    "외전신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경(머리안·얼굴신경관)",
+   "name_en": "left facial nerve (intracranial and facial canal part)",
+   "group": "CN VII",
+   "nodes": [
+    "left_CN7"
+   ],
+   "aliases_ko": [
+    "제7뇌신경",
+    "안면신경",
+    "중간신경"
+   ],
+   "made": true,
+   "source_note": "얼굴신경관 길은 ear 묶음(교과서 치수 모형) 길을 거울로 옮겨 씀",
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)"
+  },
+  {
+   "name_ko": "왼쪽 무릎신경절",
+   "name_en": "left geniculate ganglion",
+   "group": "CN VII",
+   "nodes": [
+    "left_genic"
+   ],
+   "aliases_ko": [
+    "슬신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 고실끈신경",
+   "name_en": "left chorda tympani",
+   "group": "CN VII",
+   "nodes": [
+    "left_chorda"
+   ],
+   "aliases_ko": [
+    "고삭신경",
+    "혀 앞 2/3 맛"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 줄기(머리뼈 밖)",
+   "name_en": "left facial nerve trunk (extracranial)",
+   "group": "CN VII",
+   "nodes": [
+    "left_CN7_ext"
+   ],
+   "aliases_ko": [
+    "귀밑샘신경얼기",
+    "거위발"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 관자가지",
+   "name_en": "temporal branch of left facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "left_CN7_temp"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 광대가지",
+   "name_en": "zygomatic branch of left facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "left_CN7_zygo"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 볼가지",
+   "name_en": "buccal branch of left facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "left_CN7_bucc"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 턱모서리가지",
+   "name_en": "marginal mandibular branch of left facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "left_CN7_marg"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 얼굴신경 목가지",
+   "name_en": "cervical branch of left facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "left_CN7_cerv"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 속귀신경",
+   "name_en": "left vestibulocochlear nerve",
+   "group": "CN VIII",
+   "nodes": [
+    "left_CN8"
+   ],
+   "aliases_ko": [
+    "제8뇌신경",
+    "청신경",
+    "평형청각신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 달팽이신경",
+   "name_en": "left cochlear nerve",
+   "group": "CN VIII",
+   "nodes": [
+    "left_CN8_coch"
+   ],
+   "aliases_ko": [
+    "와우신경"
+   ],
+   "made": true,
+   "source_note": "끝부분은 ear 묶음 달팽이신경 길을 거울로",
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)"
+  },
+  {
+   "name_ko": "왼쪽 안뜰신경",
+   "name_en": "left vestibular nerve",
+   "group": "CN VIII",
+   "nodes": [
+    "left_CN8_vest"
+   ],
+   "aliases_ko": [
+    "전정신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 혀인두신경",
+   "name_en": "left glossopharyngeal nerve",
+   "group": "CN IX",
+   "nodes": [
+    "left_CN9"
+   ],
+   "aliases_ko": [
+    "제9뇌신경",
+    "설인신경",
+    "혀 뒤 1/3 맛"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 미주신경",
+   "name_en": "left vagus nerve",
+   "group": "CN X",
+   "nodes": [
+    "left_CN10"
+   ],
+   "aliases_ko": [
+    "제10뇌신경",
+    "미주신경 줄기"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 미주신경 위신경절",
+   "name_en": "left superior ganglion of vagus nerve",
+   "group": "CN X",
+   "nodes": [
+    "left_CN10_sg"
+   ],
+   "aliases_ko": [
+    "목정맥신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 미주신경 아래신경절",
+   "name_en": "left inferior ganglion of vagus nerve",
+   "group": "CN X",
+   "nodes": [
+    "left_CN10_ig"
+   ],
+   "aliases_ko": [
+    "결절신경절",
+    "마디신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 위후두신경",
+   "name_en": "left superior laryngeal nerve",
+   "group": "CN X",
+   "nodes": [
+    "left_SLN"
+   ],
+   "aliases_ko": [
+    "속가지",
+    "바깥가지",
+    "미주신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 되돌이후두신경",
+   "name_en": "left recurrent laryngeal nerve",
+   "group": "CN X",
+   "nodes": [
+    "left_RLN"
+   ],
+   "aliases_ko": [
+    "되돌이신경",
+    "아래후두신경",
+    "미주신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 더부신경",
+   "name_en": "left accessory nerve",
+   "group": "CN XI",
+   "nodes": [
+    "left_CN11"
+   ],
+   "aliases_ko": [
+    "제11뇌신경",
+    "부신경",
+    "척수뿌리"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 혀밑신경",
+   "name_en": "left hypoglossal nerve",
+   "group": "CN XII",
+   "nodes": [
+    "left_CN12"
+   ],
+   "aliases_ko": [
+    "제12뇌신경",
+    "설하신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 체판(후각신경 구멍들)",
+   "name_en": "left cribriform plate openings",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_crib"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 시각신경관",
+   "name_en": "left optic canal",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_optic"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 위눈확틈새",
+   "name_en": "left superior orbital fissure",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_sof"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 원형구멍",
+   "name_en": "left foramen rotundum",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_rot"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 타원구멍",
+   "name_en": "left foramen ovale",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_ovale"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 속귀길",
+   "name_en": "left internal acoustic meatus",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_iam"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 목정맥구멍",
+   "name_en": "left jugular foramen",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_jf"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 혀밑신경관",
+   "name_en": "left hypoglossal canal",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_hc"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 붓꼭지구멍",
+   "name_en": "left stylomastoid foramen",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_smf"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 아래턱뼈구멍",
+   "name_en": "left mandibular foramen",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_mf"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 턱끝구멍",
+   "name_en": "left mental foramen",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_ment"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 눈확아래구멍",
+   "name_en": "left infra-orbital foramen",
+   "group": "foramen",
+   "nodes": [
+    "left_ring_iof"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 후각망울",
+   "name_en": "right olfactory bulb",
+   "group": "CN I",
+   "nodes": [
+    "right_olf_bulb"
+   ],
+   "aliases_ko": [
+    "후각구"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 후각로",
+   "name_en": "right olfactory tract",
+   "group": "CN I",
+   "nodes": [
+    "right_olf_tract"
+   ],
+   "aliases_ko": [
+    "후각길"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 후각신경(후각실)",
+   "name_en": "right olfactory nerve fila",
+   "group": "CN I",
+   "nodes": [
+    "right_olf_fila"
+   ],
+   "aliases_ko": [
+    "후각신경",
+    "제1뇌신경",
+    "후각실"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 시각신경",
+   "name_en": "right optic nerve",
+   "group": "CN II",
+   "nodes": [
+    "right_optic"
+   ],
+   "aliases_ko": [
+    "제2뇌신경"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right optic nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 시각로",
+   "name_en": "right optic tract",
+   "group": "CN II",
+   "nodes": [
+    "right_optic_tract"
+   ],
+   "aliases_ko": [
+    "시각신경로"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right optic tract",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 눈돌림신경",
+   "name_en": "right oculomotor nerve",
+   "group": "CN III",
+   "nodes": [
+    "right_CN3"
+   ],
+   "aliases_ko": [
+    "제3뇌신경",
+    "동안신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 눈돌림신경 위가지",
+   "name_en": "superior branch of right oculomotor nerve",
+   "group": "CN III",
+   "nodes": [
+    "right_CN3_sup"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D superior branch of right oculomotor nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 눈돌림신경 아래가지",
+   "name_en": "inferior branch of right oculomotor nerve",
+   "group": "CN III",
+   "nodes": [
+    "right_CN3_inf"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D inferior branch of right oculomotor nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 섬모체신경절",
+   "name_en": "right ciliary ganglion",
+   "group": "CN III",
+   "nodes": [
+    "right_ciliary_g"
+   ],
+   "aliases_ko": [
+    "부교감신경절"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right ciliary ganglion",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 도르래신경",
+   "name_en": "right trochlear nerve",
+   "group": "CN IV",
+   "nodes": [
+    "right_CN4"
+   ],
+   "aliases_ko": [
+    "제4뇌신경",
+    "활차신경"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right trochlear nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 삼차신경 뿌리",
+   "name_en": "right trigeminal nerve root",
+   "group": "CN V",
+   "nodes": [
+    "right_CN5_root"
+   ],
+   "aliases_ko": [
+    "제5뇌신경",
+    "삼차신경",
+    "감각뿌리",
+    "운동뿌리"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 삼차신경절",
+   "name_en": "right trigeminal ganglion",
+   "group": "CN V",
+   "nodes": [
+    "right_CN5_g"
+   ],
+   "aliases_ko": [
+    "반달신경절",
+    "가서신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 눈신경",
+   "name_en": "right ophthalmic nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_ophthalmic"
+   ],
+   "aliases_ko": [
+    "삼차신경 첫째가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right ophthalmic nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 이마신경",
+   "name_en": "right frontal nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_frontal"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right frontal nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 눈확위신경",
+   "name_en": "right supra-orbital nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_supra-orbital"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right supra-orbital nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 도르래위신경",
+   "name_en": "right supratrochlear nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_supratrochlear"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right supratrochlear nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 눈물신경",
+   "name_en": "right lacrimal nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_lacrimal"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right lacrimal nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 코섬모체신경",
+   "name_en": "right nasociliary nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_nasociliary"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right nasociliary nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 앞벌집신경",
+   "name_en": "right anterior ethmoidal nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_anterior"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right anterior ethmoidal nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 뒤벌집신경",
+   "name_en": "right posterior ethmoidal nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_posterior"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right posterior ethmoidal nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 도르래아래신경",
+   "name_en": "right infratrochlear nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_infratrochlear"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right infratrochlear nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 긴섬모체신경",
+   "name_en": "right long ciliary nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V1_long"
+   ],
+   "aliases_ko": [
+    "V1 가지"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D right long ciliary nerve",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 위턱신경·눈확아래신경",
+   "name_en": "right maxillary nerve and infra-orbital nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V2"
+   ],
+   "aliases_ko": [
+    "위턱신경",
+    "눈확아래신경",
+    "삼차신경 둘째가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 날개입천장신경절",
+   "name_en": "right pterygopalatine ganglion",
+   "group": "CN V",
+   "nodes": [
+    "right_ppg"
+   ],
+   "aliases_ko": [
+    "날개입천장신경절",
+    "부교감신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 눈확아래신경 얼굴가지",
+   "name_en": "right infra-orbital nerve facial branches",
+   "group": "CN V",
+   "nodes": [
+    "right_V2_io_face"
+   ],
+   "aliases_ko": [
+    "V2 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 광대신경",
+   "name_en": "right zygomatic nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V2_zyg"
+   ],
+   "aliases_ko": [
+    "V2 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 뒤위이틀신경",
+   "name_en": "right posterior superior alveolar nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V2_psa"
+   ],
+   "aliases_ko": [
+    "V2 가지",
+    "위이틀신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 큰입천장신경",
+   "name_en": "right greater palatine nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V2_gp"
+   ],
+   "aliases_ko": [
+    "V2 가지",
+    "입천장신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 아래턱신경",
+   "name_en": "right mandibular nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V3"
+   ],
+   "aliases_ko": [
+    "삼차신경 셋째가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 혀신경",
+   "name_en": "right lingual nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V3_ling"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "혀 앞 2/3 일반감각"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 아래이틀신경",
+   "name_en": "right inferior alveolar nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V3_ia"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "아래치조신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 턱끝신경",
+   "name_en": "right mental nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V3_ment"
+   ],
+   "aliases_ko": [
+    "V3 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 귓바퀴관자신경",
+   "name_en": "right auriculotemporal nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V3_at"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "이개측두신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 볼신경",
+   "name_en": "right buccal nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V3_bucc"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "협신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 깨물근신경",
+   "name_en": "right masseteric nerve",
+   "group": "CN V",
+   "nodes": [
+    "right_V3_mass"
+   ],
+   "aliases_ko": [
+    "V3 가지",
+    "교근신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 갓돌림신경",
+   "name_en": "right abducent nerve",
+   "group": "CN VI",
+   "nodes": [
+    "right_CN6"
+   ],
+   "aliases_ko": [
+    "제6뇌신경",
+    "외전신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경(머리안·얼굴신경관)",
+   "name_en": "right facial nerve (intracranial and facial canal part)",
+   "group": "CN VII",
+   "nodes": [
+    "right_CN7"
+   ],
+   "aliases_ko": [
+    "제7뇌신경",
+    "안면신경",
+    "중간신경"
+   ],
+   "made": true,
+   "source_note": "얼굴신경관 길은 ear 묶음(교과서 치수 모형) 길을 거울로 옮겨 씀",
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)"
+  },
+  {
+   "name_ko": "오른쪽 무릎신경절",
+   "name_en": "right geniculate ganglion",
+   "group": "CN VII",
+   "nodes": [
+    "right_genic"
+   ],
+   "aliases_ko": [
+    "슬신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 고실끈신경",
+   "name_en": "right chorda tympani",
+   "group": "CN VII",
+   "nodes": [
+    "right_chorda"
+   ],
+   "aliases_ko": [
+    "고삭신경",
+    "혀 앞 2/3 맛"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 줄기(머리뼈 밖)",
+   "name_en": "right facial nerve trunk (extracranial)",
+   "group": "CN VII",
+   "nodes": [
+    "right_CN7_ext"
+   ],
+   "aliases_ko": [
+    "귀밑샘신경얼기",
+    "거위발"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 관자가지",
+   "name_en": "temporal branch of right facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "right_CN7_temp"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 광대가지",
+   "name_en": "zygomatic branch of right facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "right_CN7_zygo"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 볼가지",
+   "name_en": "buccal branch of right facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "right_CN7_bucc"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 턱모서리가지",
+   "name_en": "marginal mandibular branch of right facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "right_CN7_marg"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 얼굴신경 목가지",
+   "name_en": "cervical branch of right facial nerve",
+   "group": "CN VII",
+   "nodes": [
+    "right_CN7_cerv"
+   ],
+   "aliases_ko": [
+    "얼굴신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 속귀신경",
+   "name_en": "right vestibulocochlear nerve",
+   "group": "CN VIII",
+   "nodes": [
+    "right_CN8"
+   ],
+   "aliases_ko": [
+    "제8뇌신경",
+    "청신경",
+    "평형청각신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 달팽이신경",
+   "name_en": "right cochlear nerve",
+   "group": "CN VIII",
+   "nodes": [
+    "right_CN8_coch"
+   ],
+   "aliases_ko": [
+    "와우신경"
+   ],
+   "made": true,
+   "source_note": "끝부분은 ear 묶음 달팽이신경 길을 거울로",
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)"
+  },
+  {
+   "name_ko": "오른쪽 안뜰신경",
+   "name_en": "right vestibular nerve",
+   "group": "CN VIII",
+   "nodes": [
+    "right_CN8_vest"
+   ],
+   "aliases_ko": [
+    "전정신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 혀인두신경",
+   "name_en": "right glossopharyngeal nerve",
+   "group": "CN IX",
+   "nodes": [
+    "right_CN9"
+   ],
+   "aliases_ko": [
+    "제9뇌신경",
+    "설인신경",
+    "혀 뒤 1/3 맛"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 미주신경",
+   "name_en": "right vagus nerve",
+   "group": "CN X",
+   "nodes": [
+    "right_CN10"
+   ],
+   "aliases_ko": [
+    "제10뇌신경",
+    "미주신경 줄기"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 미주신경 위신경절",
+   "name_en": "right superior ganglion of vagus nerve",
+   "group": "CN X",
+   "nodes": [
+    "right_CN10_sg"
+   ],
+   "aliases_ko": [
+    "목정맥신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 미주신경 아래신경절",
+   "name_en": "right inferior ganglion of vagus nerve",
+   "group": "CN X",
+   "nodes": [
+    "right_CN10_ig"
+   ],
+   "aliases_ko": [
+    "결절신경절",
+    "마디신경절"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 위후두신경",
+   "name_en": "right superior laryngeal nerve",
+   "group": "CN X",
+   "nodes": [
+    "right_SLN"
+   ],
+   "aliases_ko": [
+    "속가지",
+    "바깥가지",
+    "미주신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 되돌이후두신경",
+   "name_en": "right recurrent laryngeal nerve",
+   "group": "CN X",
+   "nodes": [
+    "right_RLN"
+   ],
+   "aliases_ko": [
+    "되돌이신경",
+    "아래후두신경",
+    "미주신경 가지"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 더부신경",
+   "name_en": "right accessory nerve",
+   "group": "CN XI",
+   "nodes": [
+    "right_CN11"
+   ],
+   "aliases_ko": [
+    "제11뇌신경",
+    "부신경",
+    "척수뿌리"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 혀밑신경",
+   "name_en": "right hypoglossal nerve",
+   "group": "CN XII",
+   "nodes": [
+    "right_CN12"
+   ],
+   "aliases_ko": [
+    "제12뇌신경",
+    "설하신경"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 체판(후각신경 구멍들)",
+   "name_en": "right cribriform plate openings",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_crib"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 시각신경관",
+   "name_en": "right optic canal",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_optic"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 위눈확틈새",
+   "name_en": "right superior orbital fissure",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_sof"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 원형구멍",
+   "name_en": "right foramen rotundum",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_rot"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 타원구멍",
+   "name_en": "right foramen ovale",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_ovale"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 속귀길",
+   "name_en": "right internal acoustic meatus",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_iam"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 목정맥구멍",
+   "name_en": "right jugular foramen",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_jf"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 혀밑신경관",
+   "name_en": "right hypoglossal canal",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_hc"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 붓꼭지구멍",
+   "name_en": "right stylomastoid foramen",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_smf"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 아래턱뼈구멍",
+   "name_en": "right mandibular foramen",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_mf"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 턱끝구멍",
+   "name_en": "right mental foramen",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_ment"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 눈확아래구멍",
+   "name_en": "right infra-orbital foramen",
+   "group": "foramen",
+   "nodes": [
+    "right_ring_iof"
+   ],
+   "aliases_ko": [
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "시각교차",
+   "name_en": "optic chiasm",
+   "group": "CN II",
+   "nodes": [
+    "optic_chiasm"
+   ],
+   "aliases_ko": [
+    "시신경교차"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0",
+   "source_note": "BodyParts3D optic chiasm",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "큰구멍",
+   "name_en": "foramen magnum",
+   "group": "foramen",
+   "nodes": [
+    "ring_fm"
+   ],
+   "aliases_ko": [
+    "대후두공",
+    "머리뼈 구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  }
+ ],
+ "cranial_nerves": [
+  {
+   "number": "I",
+   "name_ko": "후각신경",
+   "name_en": "olfactory nerve",
+   "type_ko": "감각",
+   "foramen_ko": "벌집뼈 체판",
+   "function_ko": "냄새",
+   "group": "CN I",
+   "parts": [
+    "왼쪽 후각망울",
+    "왼쪽 후각로",
+    "왼쪽 후각신경(후각실)",
+    "오른쪽 후각망울",
+    "오른쪽 후각로",
+    "오른쪽 후각신경(후각실)"
+   ]
+  },
+  {
+   "number": "II",
+   "name_ko": "시각신경",
+   "name_en": "optic nerve",
+   "type_ko": "감각",
+   "foramen_ko": "시각신경관",
+   "function_ko": "시각",
+   "group": "CN II",
+   "parts": [
+    "왼쪽 시각신경",
+    "왼쪽 시각로",
+    "오른쪽 시각신경",
+    "오른쪽 시각로",
+    "시각교차"
+   ]
+  },
+  {
+   "number": "III",
+   "name_ko": "눈돌림신경",
+   "name_en": "oculomotor nerve",
+   "type_ko": "운동(+부교감)",
+   "foramen_ko": "위눈확틈새",
+   "function_ko": "위·아래·안쪽곧은근, 아래빗근, 눈꺼풀올림근; 동공 수축·수정체 조절(섬모체신경절)",
+   "group": "CN III",
+   "parts": [
+    "왼쪽 눈돌림신경",
+    "왼쪽 눈돌림신경 위가지",
+    "왼쪽 눈돌림신경 아래가지",
+    "왼쪽 섬모체신경절",
+    "오른쪽 눈돌림신경",
+    "오른쪽 눈돌림신경 위가지",
+    "오른쪽 눈돌림신경 아래가지",
+    "오른쪽 섬모체신경절"
+   ]
+  },
+  {
+   "number": "IV",
+   "name_ko": "도르래신경",
+   "name_en": "trochlear nerve",
+   "type_ko": "운동",
+   "foramen_ko": "위눈확틈새",
+   "function_ko": "위빗근(눈을 아래 바깥으로)",
+   "group": "CN IV",
+   "parts": [
+    "왼쪽 도르래신경",
+    "오른쪽 도르래신경"
+   ]
+  },
+  {
+   "number": "V",
+   "name_ko": "삼차신경",
+   "name_en": "trigeminal nerve",
+   "type_ko": "혼합",
+   "foramen_ko": "V1 위눈확틈새, V2 원형구멍, V3 타원구멍",
+   "function_ko": "얼굴·각막·코·입안·혀 앞 2/3 일반감각; 씹기근육(V3)",
+   "group": "CN V",
+   "parts": [
+    "왼쪽 삼차신경 뿌리",
+    "왼쪽 삼차신경절",
+    "왼쪽 눈신경",
+    "왼쪽 이마신경",
+    "왼쪽 눈확위신경",
+    "왼쪽 도르래위신경",
+    "왼쪽 눈물신경",
+    "왼쪽 코섬모체신경",
+    "왼쪽 앞벌집신경",
+    "왼쪽 뒤벌집신경",
+    "왼쪽 도르래아래신경",
+    "왼쪽 긴섬모체신경",
+    "왼쪽 위턱신경·눈확아래신경",
+    "왼쪽 날개입천장신경절",
+    "왼쪽 눈확아래신경 얼굴가지",
+    "왼쪽 광대신경",
+    "왼쪽 뒤위이틀신경",
+    "왼쪽 큰입천장신경",
+    "왼쪽 아래턱신경",
+    "왼쪽 혀신경",
+    "왼쪽 아래이틀신경",
+    "왼쪽 턱끝신경",
+    "왼쪽 귓바퀴관자신경",
+    "왼쪽 볼신경",
+    "왼쪽 깨물근신경",
+    "오른쪽 삼차신경 뿌리",
+    "오른쪽 삼차신경절",
+    "오른쪽 눈신경",
+    "오른쪽 이마신경",
+    "오른쪽 눈확위신경",
+    "오른쪽 도르래위신경",
+    "오른쪽 눈물신경",
+    "오른쪽 코섬모체신경",
+    "오른쪽 앞벌집신경",
+    "오른쪽 뒤벌집신경",
+    "오른쪽 도르래아래신경",
+    "오른쪽 긴섬모체신경",
+    "오른쪽 위턱신경·눈확아래신경",
+    "오른쪽 날개입천장신경절",
+    "오른쪽 눈확아래신경 얼굴가지",
+    "오른쪽 광대신경",
+    "오른쪽 뒤위이틀신경",
+    "오른쪽 큰입천장신경",
+    "오른쪽 아래턱신경",
+    "오른쪽 혀신경",
+    "오른쪽 아래이틀신경",
+    "오른쪽 턱끝신경",
+    "오른쪽 귓바퀴관자신경",
+    "오른쪽 볼신경",
+    "오른쪽 깨물근신경"
+   ]
+  },
+  {
+   "number": "VI",
+   "name_ko": "갓돌림신경",
+   "name_en": "abducent nerve",
+   "type_ko": "운동",
+   "foramen_ko": "위눈확틈새",
+   "function_ko": "가쪽곧은근(눈을 바깥으로)",
+   "group": "CN VI",
+   "parts": [
+    "왼쪽 갓돌림신경",
+    "오른쪽 갓돌림신경"
+   ]
+  },
+  {
+   "number": "VII",
+   "name_ko": "얼굴신경",
+   "name_en": "facial nerve",
+   "type_ko": "혼합",
+   "foramen_ko": "속귀길 -> 얼굴신경관 -> 붓꼭지구멍",
+   "function_ko": "얼굴표정근; 혀 앞 2/3 맛(고실끈신경); 눈물샘·턱밑샘·혀밑샘 분비",
+   "group": "CN VII",
+   "parts": [
+    "왼쪽 얼굴신경(머리안·얼굴신경관)",
+    "왼쪽 무릎신경절",
+    "왼쪽 고실끈신경",
+    "왼쪽 얼굴신경 줄기(머리뼈 밖)",
+    "왼쪽 얼굴신경 관자가지",
+    "왼쪽 얼굴신경 광대가지",
+    "왼쪽 얼굴신경 볼가지",
+    "왼쪽 얼굴신경 턱모서리가지",
+    "왼쪽 얼굴신경 목가지",
+    "오른쪽 얼굴신경(머리안·얼굴신경관)",
+    "오른쪽 무릎신경절",
+    "오른쪽 고실끈신경",
+    "오른쪽 얼굴신경 줄기(머리뼈 밖)",
+    "오른쪽 얼굴신경 관자가지",
+    "오른쪽 얼굴신경 광대가지",
+    "오른쪽 얼굴신경 볼가지",
+    "오른쪽 얼굴신경 턱모서리가지",
+    "오른쪽 얼굴신경 목가지"
+   ]
+  },
+  {
+   "number": "VIII",
+   "name_ko": "속귀신경",
+   "name_en": "vestibulocochlear nerve",
+   "type_ko": "감각",
+   "foramen_ko": "속귀길",
+   "function_ko": "청각(달팽이신경), 평형(안뜰신경)",
+   "group": "CN VIII",
+   "parts": [
+    "왼쪽 속귀신경",
+    "왼쪽 달팽이신경",
+    "왼쪽 안뜰신경",
+    "오른쪽 속귀신경",
+    "오른쪽 달팽이신경",
+    "오른쪽 안뜰신경"
+   ]
+  },
+  {
+   "number": "IX",
+   "name_ko": "혀인두신경",
+   "name_en": "glossopharyngeal nerve",
+   "type_ko": "혼합",
+   "foramen_ko": "목정맥구멍",
+   "function_ko": "혀 뒤 1/3 맛·일반감각, 인두 감각, 붓인두근, 귀밑샘 분비, 목동맥팽대·목동맥토리",
+   "group": "CN IX",
+   "parts": [
+    "왼쪽 혀인두신경",
+    "오른쪽 혀인두신경"
+   ]
+  },
+  {
+   "number": "X",
+   "name_ko": "미주신경",
+   "name_en": "vagus nerve",
+   "type_ko": "혼합",
+   "foramen_ko": "목정맥구멍",
+   "function_ko": "인두·후두 근육(되돌이후두신경), 가슴·배 내장 부교감, 후두 감각",
+   "group": "CN X",
+   "parts": [
+    "왼쪽 미주신경",
+    "왼쪽 미주신경 위신경절",
+    "왼쪽 미주신경 아래신경절",
+    "왼쪽 위후두신경",
+    "왼쪽 되돌이후두신경",
+    "오른쪽 미주신경",
+    "오른쪽 미주신경 위신경절",
+    "오른쪽 미주신경 아래신경절",
+    "오른쪽 위후두신경",
+    "오른쪽 되돌이후두신경"
+   ]
+  },
+  {
+   "number": "XI",
+   "name_ko": "더부신경",
+   "name_en": "accessory nerve",
+   "type_ko": "운동",
+   "foramen_ko": "큰구멍으로 들어와 목정맥구멍으로 나감",
+   "function_ko": "목빗근, 등세모근",
+   "group": "CN XI",
+   "parts": [
+    "왼쪽 더부신경",
+    "오른쪽 더부신경"
+   ]
+  },
+  {
+   "number": "XII",
+   "name_ko": "혀밑신경",
+   "name_en": "hypoglossal nerve",
+   "type_ko": "운동",
+   "foramen_ko": "혀밑신경관",
+   "function_ko": "혀 내재근과 외재근(입천장혀근 제외)",
+   "group": "CN XII",
+   "parts": [
+    "왼쪽 혀밑신경",
+    "오른쪽 혀밑신경"
+   ]
+  }
+ ],
+ "paths": {
+  "왼쪽 미주신경": [
+   [
+    0.01114,
+    1.494,
+    0.07026
+   ],
+   [
+    0.02282,
+    1.49715,
+    0.07413
+   ],
+   [
+    0.0345,
+    1.4995,
+    0.076
+   ],
+   [
+    0.0345,
+    1.498,
+    0.076
+   ],
+   [
+    0.0335,
+    1.487,
+    0.083
+   ],
+   [
+    0.032,
+    1.477,
+    0.087
+   ],
+   [
+    0.02971,
+    1.45997,
+    0.0929
+   ],
+   [
+    0.027,
+    1.44,
+    0.098
+   ],
+   [
+    0.0235,
+    1.42,
+    0.101
+   ],
+   [
+    0.021,
+    1.4,
+    0.103
+   ],
+   [
+    0.0215,
+    1.38,
+    0.102
+   ],
+   [
+    0.0225,
+    1.36,
+    0.101
+   ],
+   [
+    0.02349,
+    1.33997,
+    0.1001
+   ],
+   [
+    0.0265,
+    1.32,
+    0.1015
+   ],
+   [
+    0.03072,
+    1.3018,
+    0.09822
+   ],
+   [
+    0.029,
+    1.285,
+    0.0915
+   ],
+   [
+    0.024,
+    1.27,
+    0.084
+   ],
+   [
+    0.017,
+    1.255,
+    0.079
+   ],
+   [
+    0.008,
+    1.232,
+    0.083
+   ],
+   [
+    0.0035,
+    1.2,
+    0.087
+   ],
+   [
+    0.01,
+    1.15,
+    0.111
+   ],
+   [
+    0.01629,
+    1.12747,
+    0.12399
+   ]
+  ],
+  "왼쪽 되돌이후두신경": [
+   [
+    0.029,
+    1.285,
+    0.0915
+   ],
+   [
+    0.025,
+    1.279,
+    0.087
+   ],
+   [
+    0.018,
+    1.2795,
+    0.081
+   ],
+   [
+    0.0125,
+    1.29,
+    0.081
+   ],
+   [
+    0.00998,
+    1.31102,
+    0.08316
+   ],
+   [
+    0.01001,
+    1.33039,
+    0.08656
+   ],
+   [
+    0.00926,
+    1.34913,
+    0.09006
+   ],
+   [
+    0.0095,
+    1.37109,
+    0.09341
+   ],
+   [
+    0.00677,
+    1.385,
+    0.09675
+   ],
+   [
+    0.0085,
+    1.396,
+    0.0985
+   ]
+  ],
+  "왼쪽 더부신경": [
+   [
+    0.0068,
+    1.425,
+    0.065
+   ],
+   [
+    0.0072,
+    1.445,
+    0.063
+   ],
+   [
+    0.0075,
+    1.465,
+    0.062
+   ],
+   [
+    0.0105,
+    1.485,
+    0.0625
+   ],
+   [
+    0.017,
+    1.4935,
+    0.066
+   ],
+   [
+    0.028,
+    1.4985,
+    0.072
+   ],
+   [
+    0.0355,
+    1.499,
+    0.074
+   ],
+   [
+    0.0314,
+    1.49304,
+    0.07955
+   ],
+   [
+    0.0445,
+    1.485,
+    0.08
+   ],
+   [
+    0.045,
+    1.472,
+    0.079
+   ],
+   [
+    0.046,
+    1.465,
+    0.078
+   ],
+   [
+    0.0445,
+    1.445,
+    0.076
+   ],
+   [
+    0.046,
+    1.42,
+    0.065
+   ],
+   [
+    0.047,
+    1.395,
+    0.042
+   ],
+   [
+    0.044,
+    1.372,
+    0.02
+   ],
+   [
+    0.05,
+    1.365,
+    0.012
+   ]
+  ],
+  "왼쪽 혀밑신경": [
+   [
+    0.00418,
+    1.488,
+    0.07345
+   ],
+   [
+    0.011,
+    1.487,
+    0.0715
+   ],
+   [
+    0.018,
+    1.4825,
+    0.077
+   ],
+   [
+    0.0265,
+    1.476,
+    0.084
+   ],
+   [
+    0.03,
+    1.462,
+    0.098
+   ],
+   [
+    0.03797,
+    1.44664,
+    0.1052
+   ],
+   [
+    0.03551,
+    1.44243,
+    0.11561
+   ],
+   [
+    0.026,
+    1.439,
+    0.124
+   ],
+   [
+    0.0145,
+    1.437,
+    0.13
+   ],
+   [
+    0.011,
+    1.44,
+    0.142
+   ],
+   [
+    0.0065,
+    1.444,
+    0.152
+   ]
+  ],
+  "오른쪽 미주신경": [
+   [
+    -0.01238,
+    1.494,
+    0.06999
+   ],
+   [
+    -0.02344,
+    1.49715,
+    0.074
+   ],
+   [
+    -0.0345,
+    1.4995,
+    0.076
+   ],
+   [
+    -0.0345,
+    1.498,
+    0.076
+   ],
+   [
+    -0.0335,
+    1.487,
+    0.083
+   ],
+   [
+    -0.032,
+    1.477,
+    0.087
+   ],
+   [
+    -0.02957,
+    1.45998,
+    0.09284
+   ],
+   [
+    -0.027,
+    1.44,
+    0.098
+   ],
+   [
+    -0.0235,
+    1.42,
+    0.101
+   ],
+   [
+    -0.021,
+    1.4,
+    0.103
+   ],
+   [
+    -0.0215,
+    1.38,
+    0.102
+   ],
+   [
+    -0.022,
+    1.362,
+    0.104
+   ],
+   [
+    -0.02156,
+    1.34574,
+    0.11582
+   ],
+   [
+    -0.017,
+    1.33,
+    0.111
+   ],
+   [
+    -0.019,
+    1.3,
+    0.092
+   ],
+   [
+    -0.016,
+    1.272,
+    0.076
+   ],
+   [
+    -0.006,
+    1.24,
+    0.064
+   ],
+   [
+    -0.002,
+    1.2,
+    0.068
+   ],
+   [
+    0.0061,
+    1.14935,
+    0.09184
+   ],
+   [
+    0.01301,
+    1.1249,
+    0.10684
+   ]
+  ],
+  "오른쪽 되돌이후두신경": [
+   [
+    -0.02156,
+    1.34574,
+    0.11582
+   ],
+   [
+    -0.02,
+    1.329,
+    0.109
+   ],
+   [
+    -0.0195,
+    1.326,
+    0.096
+   ],
+   [
+    -0.016,
+    1.334,
+    0.089
+   ],
+   [
+    -0.01036,
+    1.34923,
+    0.0896
+   ],
+   [
+    -0.01049,
+    1.37132,
+    0.09323
+   ],
+   [
+    -0.00823,
+    1.385,
+    0.09675
+   ],
+   [
+    -0.0085,
+    1.396,
+    0.0985
+   ]
+  ],
+  "오른쪽 더부신경": [
+   [
+    -0.0068,
+    1.425,
+    0.065
+   ],
+   [
+    -0.0072,
+    1.445,
+    0.063
+   ],
+   [
+    -0.0075,
+    1.465,
+    0.062
+   ],
+   [
+    -0.0105,
+    1.485,
+    0.0625
+   ],
+   [
+    -0.017,
+    1.4935,
+    0.066
+   ],
+   [
+    -0.028,
+    1.4985,
+    0.072
+   ],
+   [
+    -0.0355,
+    1.499,
+    0.074
+   ],
+   [
+    -0.03154,
+    1.49245,
+    0.0797
+   ],
+   [
+    -0.0445,
+    1.485,
+    0.08
+   ],
+   [
+    -0.045,
+    1.472,
+    0.079
+   ],
+   [
+    -0.046,
+    1.465,
+    0.078
+   ],
+   [
+    -0.0445,
+    1.445,
+    0.076
+   ],
+   [
+    -0.046,
+    1.42,
+    0.065
+   ],
+   [
+    -0.047,
+    1.395,
+    0.042
+   ],
+   [
+    -0.044,
+    1.372,
+    0.02
+   ],
+   [
+    -0.05,
+    1.365,
+    0.012
+   ]
+  ],
+  "오른쪽 혀밑신경": [
+   [
+    -0.00575,
+    1.488,
+    0.07283
+   ],
+   [
+    -0.011,
+    1.487,
+    0.0715
+   ],
+   [
+    -0.018,
+    1.4825,
+    0.077
+   ],
+   [
+    -0.0265,
+    1.476,
+    0.084
+   ],
+   [
+    -0.03,
+    1.462,
+    0.098
+   ],
+   [
+    -0.03789,
+    1.44738,
+    0.10571
+   ],
+   [
+    -0.036,
+    1.443,
+    0.116
+   ],
+   [
+    -0.026,
+    1.439,
+    0.124
+   ],
+   [
+    -0.0145,
+    1.437,
+    0.13
+   ],
+   [
+    -0.011,
+    1.44,
+    0.142
+   ],
+   [
+    -0.0065,
+    1.444,
+    0.152
+   ]
+  ]
+ },
+ "section": {
+  "normal": [
+   1,
+   0,
+   0
+  ],
+  "part": "시각교차",
+  "note": "정중 시상면. v.clip({ part: '시각교차', normal: [1,0,0] }) 로 왼쪽 반을 걷으면 오른쪽 신경들이 머리뼈 구멍을 지나는 길이 안쪽에서 보인다"
+ }
+}

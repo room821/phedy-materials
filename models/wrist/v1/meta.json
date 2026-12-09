@@ -1,0 +1,556 @@
+{
+ "id": "joint-wrist-hand-3d",
+ "version": 1,
+ "title_ko": "왼쪽 손목(노뼈·자뼈 아래끝, 손목뼈 8개, 손허리뼈 바닥은 BodyParts3D 실측; 연골·관절원반·관절주머니·인대·지지띠·손목굴 힘줄과 정중신경 토막은 실측 뼈 위에 만든 근사)",
+ "file": "joint-wrist-hand.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 왼쪽 노뼈·자뼈·손목뼈 8개·손허리뼈 5개(몸 좌표 그대로, 옮기지 않음). BodyParts3D·HuBMAP 에 손목 연골·인대가 없어 관절연골·관절원반·노손목관절 주머니·손바닥쪽/손등쪽 노손목인대·손목 곁인대 둘·굽힘근지지띠·폄근지지띠·손목굴을 지나는 굽힘근 힘줄 9개와 정중신경 토막은 room821 이 실측 뼈 겉에 맞춰 만든 근사(made: true, Gray 334~337·422 참고)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0 / 연골·인대·지지띠·힘줄·신경 토막 근사 room821",
+ "parts": [
+  {
+   "name_ko": "왼쪽 노뼈",
+   "name_en": "left radius (distal end)",
+   "group": "bone",
+   "nodes": [
+    "radius_dist_L"
+   ],
+   "aliases_ko": [
+    "노뼈",
+    "요골",
+    "노뼈 붓돌기"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 노뼈 아래쪽 약 6 cm, 몸 좌표 그대로). 면을 잘게 나눠 다듬음"
+  },
+  {
+   "name_ko": "왼쪽 자뼈",
+   "name_en": "left ulna (distal end)",
+   "group": "bone",
+   "nodes": [
+    "ulna_dist_L"
+   ],
+   "aliases_ko": [
+    "자뼈",
+    "척골",
+    "자뼈머리",
+    "자뼈 붓돌기"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 자뼈 아래쪽 약 6 cm, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 손배뼈",
+   "name_en": "left scaphoid",
+   "group": "bone",
+   "nodes": [
+    "scaphoid_L"
+   ],
+   "aliases_ko": [
+    "손배뼈",
+    "손목뼈",
+    "주상골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 반달뼈",
+   "name_en": "left lunate",
+   "group": "bone",
+   "nodes": [
+    "lunate_L"
+   ],
+   "aliases_ko": [
+    "반달뼈",
+    "손목뼈",
+    "월상골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 세모뼈",
+   "name_en": "left triquetrum",
+   "group": "bone",
+   "nodes": [
+    "triquetral_L"
+   ],
+   "aliases_ko": [
+    "세모뼈",
+    "손목뼈",
+    "삼각골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 콩알뼈",
+   "name_en": "left pisiform",
+   "group": "bone",
+   "nodes": [
+    "pisiform_L"
+   ],
+   "aliases_ko": [
+    "콩알뼈",
+    "손목뼈",
+    "두상골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 큰마름뼈",
+   "name_en": "left trapezium",
+   "group": "bone",
+   "nodes": [
+    "trapezium_L"
+   ],
+   "aliases_ko": [
+    "큰마름뼈",
+    "손목뼈",
+    "대능형골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 작은마름뼈",
+   "name_en": "left trapezoid",
+   "group": "bone",
+   "nodes": [
+    "trapezoid_L"
+   ],
+   "aliases_ko": [
+    "작은마름뼈",
+    "손목뼈",
+    "소능형골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 알머리뼈",
+   "name_en": "left capitate",
+   "group": "bone",
+   "nodes": [
+    "capitate_L"
+   ],
+   "aliases_ko": [
+    "알머리뼈",
+    "손목뼈",
+    "유두골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 갈고리뼈",
+   "name_en": "left hamate",
+   "group": "bone",
+   "nodes": [
+    "hamate_L"
+   ],
+   "aliases_ko": [
+    "갈고리뼈",
+    "손목뼈",
+    "유구골",
+    "갈고리뼈갈고리"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 첫째손허리뼈",
+   "name_en": "left first metacarpal (base)",
+   "group": "bone",
+   "nodes": [
+    "mcfirst_base_L"
+   ],
+   "aliases_ko": [
+    "첫째손허리뼈",
+    "첫째 손허리뼈",
+    "손허리뼈",
+    "중수골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 16 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 둘째손허리뼈",
+   "name_en": "left second metacarpal (base)",
+   "group": "bone",
+   "nodes": [
+    "mcsecond_base_L"
+   ],
+   "aliases_ko": [
+    "둘째손허리뼈",
+    "둘째 손허리뼈",
+    "손허리뼈",
+    "중수골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 16 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 셋째손허리뼈",
+   "name_en": "left third metacarpal (base)",
+   "group": "bone",
+   "nodes": [
+    "mcthird_base_L"
+   ],
+   "aliases_ko": [
+    "셋째손허리뼈",
+    "셋째 손허리뼈",
+    "손허리뼈",
+    "중수골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 16 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 넷째손허리뼈",
+   "name_en": "left fourth metacarpal (base)",
+   "group": "bone",
+   "nodes": [
+    "mcfourth_base_L"
+   ],
+   "aliases_ko": [
+    "넷째손허리뼈",
+    "넷째 손허리뼈",
+    "손허리뼈",
+    "중수골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 16 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 다섯째손허리뼈",
+   "name_en": "left fifth metacarpal (base)",
+   "group": "bone",
+   "nodes": [
+    "mcfifth_base_L"
+   ],
+   "aliases_ko": [
+    "다섯째손허리뼈",
+    "다섯째 손허리뼈",
+    "손허리뼈",
+    "중수골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 16 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 노뼈 손목관절면 관절연골",
+   "name_en": "articular cartilage of carpal articular surface of left radius",
+   "group": "cartilage",
+   "nodes": [
+    "rad_cart_L"
+   ],
+   "aliases_ko": [
+    "노뼈 관절연골",
+    "손목관절면 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 노뼈 먼쪽 끝의 손배뼈·반달뼈 닿는 오목면에 덧씌움. 두께는 맞은쪽 뼈와 틈의 절반 안쪽(최대 2.2 mm)"
+  },
+  {
+   "name_ko": "왼쪽 몸쪽줄 손목뼈 관절연골",
+   "name_en": "articular cartilage of proximal surfaces of left scaphoid, lunate and triquetrum",
+   "group": "cartilage",
+   "nodes": [
+    "row1_cart_L"
+   ],
+   "aliases_ko": [
+    "손배뼈 연골",
+    "반달뼈 연골",
+    "세모뼈 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 손배뼈·반달뼈·세모뼈에서 노뼈와 관절원반을 마주 보는 면에 덧씌움. 손목뼈중간관절·손목손허리관절 연골은 넣지 않음"
+  },
+  {
+   "name_ko": "왼쪽 손목 관절원반",
+   "name_en": "left articular disc of wrist (triangular fibrocartilage)",
+   "group": "cartilage",
+   "nodes": [
+    "disc_L"
+   ],
+   "aliases_ko": [
+    "관절원반",
+    "세모섬유연골",
+    "삼각섬유연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 꼭짓점은 자뼈 붓돌기 뿌리, 밑변은 노뼈 자쪽패임 먼쪽 가장자리에 붙는 세모 섬유연골 판. 자뼈머리 아래면과 반달뼈·세모뼈 사이 틈을 채움(가운데 약 2 mm, 앞뒤 가장자리 4 mm 남짓). 세모섬유연골복합체의 나머지(자뼈손목인대 등)는 넣지 않음"
+  },
+  {
+   "name_ko": "왼쪽 노손목관절 관절주머니",
+   "name_en": "articular capsule of left radiocarpal joint (fibrous membrane)",
+   "group": "ligament",
+   "nodes": [
+    "capsule_L"
+   ],
+   "aliases_ko": [
+    "관절주머니",
+    "손목관절 주머니",
+    "노손목관절 주머니",
+    "관절낭"
+   ],
+   "made": true,
+   "note": "만든 근사: 노뼈·자뼈 먼쪽 관절면 가장자리 바로 위에서 몸쪽줄 손목뼈(손배뼈·반달뼈·세모뼈) 먼쪽 가장자리까지 끊김 없이 감싸는 납작한 소매(두께 1.2 mm). 콩알뼈는 밖. 손목뼈중간관절 주머니는 이 막의 아래 끝까지만"
+  },
+  {
+   "name_ko": "왼쪽 손바닥쪽 노손목인대",
+   "name_en": "left palmar radiocarpal ligament",
+   "group": "ligament",
+   "nodes": [
+    "palmar_rc_L"
+   ],
+   "aliases_ko": [
+    "손바닥쪽 노손목인대",
+    "장측 요수근인대",
+    "노손목인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 노뼈 붓돌기와 손바닥쪽 가장자리에서 자쪽 아래로 비스듬히 반달뼈·알머리뼈 쪽으로 가는 넓은 띠(실제로는 노손배알머리인대·노반달인대 등 여러 다발). 주머니 겉면을 최대 1.5 mm 밀어냄"
+  },
+  {
+   "name_ko": "왼쪽 손등쪽 노손목인대",
+   "name_en": "left dorsal radiocarpal ligament",
+   "group": "ligament",
+   "nodes": [
+    "dorsal_rc_L"
+   ],
+   "aliases_ko": [
+    "손등쪽 노손목인대",
+    "배측 요수근인대",
+    "노손목인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 노뼈 손등쪽 가장자리에서 자쪽 아래로 비스듬히 반달뼈·세모뼈로 가는 띠. 주머니 겉면을 최대 1.8 mm 밀어냄"
+  },
+  {
+   "name_ko": "왼쪽 손목 자쪽곁인대",
+   "name_en": "left ulnar collateral ligament of wrist",
+   "group": "ligament",
+   "nodes": [
+    "ucl_wrist_L"
+   ],
+   "aliases_ko": [
+    "손목 자쪽곁인대",
+    "척측 수근측부인대",
+    "자쪽곁인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 자뼈 붓돌기에서 세모뼈(와 콩알뼈 쪽)로 가는 둥근 끈 모양 띠. 주머니 겉면을 최대 1.8 mm 밀어냄"
+  },
+  {
+   "name_ko": "왼쪽 손목 노쪽곁인대",
+   "name_en": "left radial collateral ligament of wrist",
+   "group": "ligament",
+   "nodes": [
+    "rcl_wrist_L"
+   ],
+   "aliases_ko": [
+    "손목 노쪽곁인대",
+    "요측 수근측부인대",
+    "노쪽곁인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 노뼈 붓돌기 끝에서 손배뼈 결절 쪽으로 가는 띠. 주머니 겉면을 최대 1.6 mm 밀어냄"
+  },
+  {
+   "name_ko": "왼쪽 굽힘근지지띠",
+   "name_en": "left flexor retinaculum (transverse carpal ligament)",
+   "group": "ligament",
+   "nodes": [
+    "flexor_ret_L"
+   ],
+   "aliases_ko": [
+    "굽힘근지지띠",
+    "가로손목인대",
+    "횡수근인대",
+    "굴근지대"
+   ],
+   "made": true,
+   "note": "만든 근사: 자쪽은 콩알뼈와 갈고리뼈갈고리, 노쪽은 손배뼈결절과 큰마름뼈결절에 붙어 손바닥 쪽으로 활처럼 건너는 판(두께 최대 2.2 mm). 손목뼈 고랑과 함께 손목굴을 만듦"
+  },
+  {
+   "name_ko": "왼쪽 얕은손가락굽힘근 힘줄(가운데손가락)",
+   "name_en": "left flexor digitorum superficialis tendon (middle finger)",
+   "group": "tendon",
+   "nodes": [
+    "fds3_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "얕은손가락굽힘근 힘줄",
+    "천지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 얕은손가락굽힘근 힘줄(반지손가락)",
+   "name_en": "left flexor digitorum superficialis tendon (ring finger)",
+   "group": "tendon",
+   "nodes": [
+    "fds4_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "얕은손가락굽힘근 힘줄",
+    "천지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 얕은손가락굽힘근 힘줄(집게손가락)",
+   "name_en": "left flexor digitorum superficialis tendon (index finger)",
+   "group": "tendon",
+   "nodes": [
+    "fds2_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "얕은손가락굽힘근 힘줄",
+    "천지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 얕은손가락굽힘근 힘줄(새끼손가락)",
+   "name_en": "left flexor digitorum superficialis tendon (little finger)",
+   "group": "tendon",
+   "nodes": [
+    "fds5_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "얕은손가락굽힘근 힘줄",
+    "천지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 깊은손가락굽힘근 힘줄(집게손가락)",
+   "name_en": "left flexor digitorum profundus tendon (index finger)",
+   "group": "tendon",
+   "nodes": [
+    "fdp2_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "깊은손가락굽힘근 힘줄",
+    "심지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 깊은손가락굽힘근 힘줄(가운데손가락)",
+   "name_en": "left flexor digitorum profundus tendon (middle finger)",
+   "group": "tendon",
+   "nodes": [
+    "fdp3_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "깊은손가락굽힘근 힘줄",
+    "심지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 깊은손가락굽힘근 힘줄(반지손가락)",
+   "name_en": "left flexor digitorum profundus tendon (ring finger)",
+   "group": "tendon",
+   "nodes": [
+    "fdp4_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "깊은손가락굽힘근 힘줄",
+    "심지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 깊은손가락굽힘근 힘줄(새끼손가락)",
+   "name_en": "left flexor digitorum profundus tendon (little finger)",
+   "group": "tendon",
+   "nodes": [
+    "fdp5_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "깊은손가락굽힘근 힘줄",
+    "심지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 긴엄지굽힘근 힘줄",
+   "name_en": "left flexor pollicis longus tendon",
+   "group": "tendon",
+   "nodes": [
+    "fpl_tendon_L"
+   ],
+   "aliases_ko": [
+    "손가락굽힘근 힘줄",
+    "굽힘근힘줄",
+    "긴엄지굽힘근 힘줄",
+    "장무지굴근건"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴을 지나는 힘줄 한 토막(지지띠 위 약 4 cm에서 손허리뼈 바닥 높이까지, 지름 약 2.8 mm). 힘살·손가락 쪽 끝·윤활집은 없음. 굴 안 자리는 Gray 422 단면을 따름"
+  },
+  {
+   "name_ko": "왼쪽 정중신경",
+   "name_en": "left median nerve (segment in carpal tunnel)",
+   "group": "nerve",
+   "nodes": [
+    "median_nerve_L"
+   ],
+   "aliases_ko": [
+    "정중신경",
+    "정중 신경"
+   ],
+   "made": true,
+   "note": "만든 근사: 손목굴 안 굽힘근지지띠 바로 밑, 힘줄들보다 얕은 곳을 지나는 납작한 끈(4.4x2.0 mm) 한 토막. 손바닥 쪽 가지(엄지두덩 운동가지 등)는 없음. 이 토막은 nerves-added 의 정중신경 길과 따로 만든 것"
+  },
+  {
+   "name_ko": "왼쪽 폄근지지띠",
+   "name_en": "left extensor retinaculum",
+   "group": "ligament",
+   "nodes": [
+    "extensor_ret_L"
+   ],
+   "aliases_ko": [
+    "폄근지지띠",
+    "신근지대",
+    "손등쪽 손목인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 노뼈 앞가쪽 가장자리에서 손등을 비스듬히 건너 자쪽의 세모뼈·콩알뼈 쪽에 붙는 띠(폭 약 18 mm, 두께 1.4 mm 남짓). 밑을 지나는 폄근 힘줄 6칸과 칸막이는 없음(뼈에서 1.2 mm 남짓 띄움)"
+  }
+ ]
+}

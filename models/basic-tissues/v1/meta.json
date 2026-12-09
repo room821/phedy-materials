@@ -1,0 +1,1083 @@
+{
+ "id": "basic-tissues-3d",
+ "version": 1,
+ "title_ko": "기본 조직 네 가지(상피·결합조직·연골·근육)",
+ "file": "micro-basic-tissues.glb",
+ "units": "m",
+ "axes": "자기 좌표(몸 좌표 아님, 현미경 묶음). Y=위, +Z=앞, 앞면 z=0 이 자른 면(조직 슬라이드 면), 덩이는 z<=0. 네 줄(위에서부터): 상피(밑면 y=0.120 m, 덩이 6), 결합조직(y=0.080, 덩이 4), 연골(y=0.040, 덩이 3), 근육(y=0, 덩이 3). 덩이 가운데 x 간격 0.042 m, 줄마다 x=0 을 가운데로. 상피 덩이는 아래 결합조직, 위가 상피 겉면. 근육 섬유와 치밀규칙결합조직·섬유연골 다발은 x 방향으로 달림(앞면에서 세로로 길게 잘림).",
+ "source": "조직학 교과서(Ross & Pawlina, Junqueira) 표준 치수로 만든 모형. 비교 그림: OpenStax Anatomy & Physiology 4장 그림(상피 표 4.2·그림 4.3, 지방 4.9, 연골 4.12, 근육 4.14), Wikimedia Commons 조직 사진(이행상피, 거짓중층섬모원주상피)",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+ "parts": [
+  {
+   "name_ko": "단층편평상피",
+   "name_en": "Simple squamous epithelium (flat cells, polygonal borders)",
+   "group": "simple_squamous",
+   "nodes": [
+    "simple_squamous_epithelium"
+   ],
+   "aliases_ko": [
+    "홑층편평상피",
+    "단순편평상피",
+    "편평상피"
+   ],
+   "made": true,
+   "desc_ko": "아주 얇고 납작한 세포 한 줄이에요. 위에서 보면 세포 경계가 다각형 모자이크로 보이고, 자른 면에서는 핵 자리만 볼록한 가는 선이에요. 허파꽈리·혈관 속막(내피)·장막(중피)에 있어요."
+  },
+  {
+   "name_ko": "단층편평상피 세포핵",
+   "name_en": "Simple squamous epithelial cell nuclei (flattened)",
+   "group": "simple_squamous",
+   "nodes": [
+    "simple_squamous_nuclei"
+   ],
+   "aliases_ko": [
+    "편평상피 핵"
+   ],
+   "made": true,
+   "desc_ko": "세포처럼 납작한 타원 핵이에요. 세포가 얇아 핵 자리만 위로 볼록 솟아요."
+  },
+  {
+   "name_ko": "단층입방상피",
+   "name_en": "Simple cuboidal epithelium",
+   "group": "simple_cuboidal",
+   "nodes": [
+    "simple_cuboidal_epithelium"
+   ],
+   "aliases_ko": [
+    "홑층입방상피",
+    "단순입방상피",
+    "입방상피"
+   ],
+   "made": true,
+   "desc_ko": "높이와 너비가 비슷한 세포 한 줄이에요. 콩팥세관·샘의 작은 관·갑상샘 소포에 있어요."
+  },
+  {
+   "name_ko": "단층입방상피 세포핵",
+   "name_en": "Simple cuboidal epithelial cell nuclei (round, central)",
+   "group": "simple_cuboidal",
+   "nodes": [
+    "simple_cuboidal_nuclei"
+   ],
+   "aliases_ko": [
+    "입방상피 핵"
+   ],
+   "made": true,
+   "desc_ko": "세포 가운데에 있는 둥근 핵이에요. 자른 면에서 한 줄로 고르게 늘어서요."
+  },
+  {
+   "name_ko": "단층원주상피",
+   "name_en": "Simple columnar epithelium (absorptive cells)",
+   "group": "simple_columnar",
+   "nodes": [
+    "simple_columnar_epithelium"
+   ],
+   "aliases_ko": [
+    "홑층원주상피",
+    "단순원주상피",
+    "원주상피",
+    "흡수세포"
+   ],
+   "made": true,
+   "desc_ko": "키가 너비보다 큰 세포 한 줄이에요. 작은창자·큰창자·위·쓸개에 있어요. 창자에서는 꼭대기에 솔가장자리가 있고 사이사이에 술잔세포가 끼어요."
+  },
+  {
+   "name_ko": "단층원주상피 세포핵",
+   "name_en": "Simple columnar epithelial cell nuclei (oval, basal)",
+   "group": "simple_columnar",
+   "nodes": [
+    "simple_columnar_nuclei"
+   ],
+   "aliases_ko": [
+    "원주상피 핵"
+   ],
+   "made": true,
+   "desc_ko": "세로로 긴 타원 핵이 세포 바닥 쪽에 한 높이로 늘어서요."
+  },
+  {
+   "name_ko": "술잔세포(단층원주상피)",
+   "name_en": "Goblet cells, mucus-filled theca (simple columnar)",
+   "group": "simple_columnar",
+   "nodes": [
+    "simple_columnar_goblet"
+   ],
+   "aliases_ko": [
+    "술잔세포",
+    "배상세포",
+    "잔세포"
+   ],
+   "made": true,
+   "desc_ko": "꼭대기에 점액 과립이 찬 잔(theca)이 있는 점액세포예요. HE 염색에서 희게 비어 보이고, 핵은 잔 밑에 납작하게 눌려요."
+  },
+  {
+   "name_ko": "솔가장자리",
+   "name_en": "Brush border (microvilli)",
+   "group": "simple_columnar",
+   "nodes": [
+    "simple_columnar_brush_border"
+   ],
+   "aliases_ko": [
+    "미세융모",
+    "솔가장자리(미세융모)",
+    "줄무늬가장자리"
+   ],
+   "made": true,
+   "desc_ko": "흡수세포 꼭대기에 촘촘히 선 미세융모 층이에요. 광학현미경에서는 하나하나 보이지 않고 진한 띠로 보여요. 모형은 띠(두께 약 1.6 µm)로만 나타냈어요."
+  },
+  {
+   "name_ko": "거짓중층섬모원주상피",
+   "name_en": "Pseudostratified ciliated columnar epithelium",
+   "group": "pseudostratified",
+   "nodes": [
+    "pseudostratified_epithelium"
+   ],
+   "aliases_ko": [
+    "거짓중층상피",
+    "위중층상피",
+    "거짓중층원주상피",
+    "호흡상피"
+   ],
+   "made": true,
+   "desc_ko": "모든 세포가 바닥막에 닿지만 키가 달라 핵이 여러 높이에 놓여 여러 층처럼 보이는 상피예요. 기관·기관지(호흡상피)에 있어요."
+  },
+  {
+   "name_ko": "거짓중층상피 세포핵",
+   "name_en": "Pseudostratified epithelial cell nuclei (basal and columnar, several levels)",
+   "group": "pseudostratified",
+   "nodes": [
+    "pseudostratified_nuclei"
+   ],
+   "aliases_ko": [
+    "호흡상피 핵"
+   ],
+   "made": true,
+   "desc_ko": "바닥세포의 둥근 핵(바닥막 가까이)과 원주세포의 긴 핵(가운데 높이)이 섞여 여러 높이에 흩어져요. 이것이 거짓중층을 알아보는 열쇠예요."
+  },
+  {
+   "name_ko": "술잔세포(거짓중층상피)",
+   "name_en": "Goblet cells (pseudostratified airway epithelium)",
+   "group": "pseudostratified",
+   "nodes": [
+    "pseudostratified_goblet"
+   ],
+   "aliases_ko": [
+    "기도 술잔세포"
+   ],
+   "made": true,
+   "desc_ko": "섬모세포 사이에 끼인 점액세포예요. 점액이 섬모 위에 깔려 먼지를 붙잡아요."
+  },
+  {
+   "name_ko": "섬모",
+   "name_en": "Cilia (motile, apical)",
+   "group": "pseudostratified",
+   "nodes": [
+    "pseudostratified_cilia"
+   ],
+   "aliases_ko": [
+    "운동섬모",
+    "섬모(호흡상피)"
+   ],
+   "made": true,
+   "desc_ko": "원주세포 꼭대기에 선 움직이는 털(길이 약 7 µm)이에요. 점액을 목 쪽으로 쓸어 올려요. 모형은 실제보다 굵고 성기게 그렸어요."
+  },
+  {
+   "name_ko": "바닥층(중층편평상피)",
+   "name_en": "Basal layer (stratum basale) of stratified squamous epithelium",
+   "group": "stratified_squamous",
+   "nodes": [
+    "stratified_squamous_basal"
+   ],
+   "aliases_ko": [
+    "바닥층",
+    "기저층",
+    "중층편평상피 바닥층"
+   ],
+   "made": true,
+   "desc_ko": "바닥막 위 한 줄의 입방~원주세포예요. 세포분열로 위층 세포를 새로 내보내요. 핵이 빽빽해 진하게 보여요."
+  },
+  {
+   "name_ko": "중간층(가시세포층)",
+   "name_en": "Intermediate (spinous) layer of non-keratinised stratified squamous epithelium",
+   "group": "stratified_squamous",
+   "nodes": [
+    "stratified_squamous_intermediate"
+   ],
+   "aliases_ko": [
+    "가시층",
+    "가시세포층",
+    "중간층",
+    "극세포층"
+   ],
+   "made": true,
+   "desc_ko": "여러 줄의 다각형 세포예요. 위로 갈수록 조금씩 납작해져요."
+  },
+  {
+   "name_ko": "표면층(편평세포)",
+   "name_en": "Superficial flattened cells of non-keratinised stratified squamous epithelium",
+   "group": "stratified_squamous",
+   "nodes": [
+    "stratified_squamous_superficial"
+   ],
+   "aliases_ko": [
+    "표면층",
+    "편평세포층",
+    "중층편평상피 표면층"
+   ],
+   "made": true,
+   "desc_ko": "맨 위 납작한 세포 여러 줄이에요. 각질화하지 않아 핵이 끝까지 남아요(식도·입안·질). 피부처럼 각질층이 생기는 것은 각질 중층편평상피예요."
+  },
+  {
+   "name_ko": "중층편평상피 세포핵",
+   "name_en": "Stratified squamous epithelial cell nuclei",
+   "group": "stratified_squamous",
+   "nodes": [
+    "stratified_squamous_nuclei"
+   ],
+   "aliases_ko": [
+    "중층편평상피 핵"
+   ],
+   "made": true,
+   "desc_ko": "바닥층은 세로로 긴 핵, 가운데는 둥근 핵, 위층은 점점 납작하고 작은 핵이에요. 높이에 따른 핵 모양 변화가 층을 알려 줘요."
+  },
+  {
+   "name_ko": "이행상피 바닥세포·중간세포",
+   "name_en": "Basal and intermediate cells of transitional epithelium (urothelium)",
+   "group": "transitional",
+   "nodes": [
+    "transitional_basal_intermediate"
+   ],
+   "aliases_ko": [
+    "이행상피",
+    "요로상피",
+    "이행상피 중간세포",
+    "이행상피 바닥세포"
+   ],
+   "made": true,
+   "desc_ko": "이행상피의 아래쪽 여러 줄 세포예요. 바닥은 작은 입방세포, 그 위는 다각형·서양배꼴 세포예요. 방광·요관·콩팥깔때기에 있어요."
+  },
+  {
+   "name_ko": "우산세포",
+   "name_en": "Umbrella cells (superficial dome cells) of transitional epithelium",
+   "group": "transitional",
+   "nodes": [
+    "transitional_umbrella"
+   ],
+   "aliases_ko": [
+    "덮개세포",
+    "표면세포(이행상피)",
+    "돔세포"
+   ],
+   "made": true,
+   "desc_ko": "맨 위의 크고 둥근 세포예요. 위가 둥글게 솟아(돔) 표면이 물결처럼 보이고, 아래 세포 여러 개를 덮어요. 핵이 둘인 세포가 흔해요. 방광이 늘어나면 납작해져요."
+  },
+  {
+   "name_ko": "이행상피 세포핵",
+   "name_en": "Transitional epithelial cell nuclei (umbrella cells partly binucleate)",
+   "group": "transitional",
+   "nodes": [
+    "transitional_nuclei"
+   ],
+   "aliases_ko": [
+    "이행상피 핵",
+    "우산세포 핵"
+   ],
+   "made": true,
+   "desc_ko": "아래 세포는 둥근 핵, 우산세포는 크고 둥근 핵이에요. 우산세포 일부는 핵이 둘이에요."
+  },
+  {
+   "name_ko": "바닥막",
+   "name_en": "Basement membrane",
+   "group": "epithelium_base",
+   "nodes": [
+    "basement_membrane_squamous",
+    "basement_membrane_cuboidal",
+    "basement_membrane_columnar",
+    "basement_membrane_pseudo",
+    "basement_membrane_stratified",
+    "basement_membrane_transitional"
+   ],
+   "aliases_ko": [
+    "기저막"
+   ],
+   "made": true,
+   "desc_ko": "상피와 결합조직 사이의 얇은 막이에요. 실제로는 광학현미경에서 거의 안 보일 만큼 얇지만(약 0.1 µm, 기관은 두꺼움) 모형은 1.5 µm(거짓중층은 3 µm)로 보이게 그렸어요."
+  },
+  {
+   "name_ko": "상피밑 결합조직",
+   "name_en": "Lamina propria (connective tissue under epithelium)",
+   "group": "epithelium_base",
+   "nodes": [
+    "lamina_propria_epithelium_squamous",
+    "lamina_propria_epithelium_cuboidal",
+    "lamina_propria_epithelium_columnar",
+    "lamina_propria_epithelium_pseudo",
+    "lamina_propria_epithelium_stratified",
+    "lamina_propria_epithelium_transitional"
+   ],
+   "aliases_ko": [
+    "고유판",
+    "상피 밑 결합조직",
+    "점막고유층"
+   ],
+   "made": true,
+   "desc_ko": "상피를 받치는 성긴결합조직이에요. 상피에는 혈관이 없어서 영양은 이 층에서 바닥막을 지나 올라가요. 중층편평상피 밑에서는 손가락처럼 솟은 결합조직유두가 상피 속으로 들어가요."
+  },
+  {
+   "name_ko": "아교섬유(성긴결합조직)",
+   "name_en": "Collagen fibres of loose (areolar) connective tissue",
+   "group": "areolar",
+   "nodes": [
+    "areolar_collagen_fibres"
+   ],
+   "aliases_ko": [
+    "아교섬유",
+    "교원섬유",
+    "콜라겐섬유"
+   ],
+   "made": true,
+   "desc_ko": "굵고 물결치는 분홍 섬유예요. 당기는 힘에 버텨요. 성긴결합조직에서는 여러 방향으로 느슨하게 얽혀요."
+  },
+  {
+   "name_ko": "탄력섬유(성긴결합조직)",
+   "name_en": "Elastic fibres of loose connective tissue",
+   "group": "areolar",
+   "nodes": [
+    "areolar_elastic_fibres"
+   ],
+   "aliases_ko": [
+    "탄력섬유",
+    "탄성섬유",
+    "엘라스틴섬유"
+   ],
+   "made": true,
+   "desc_ko": "가늘고 곧으며 갈라지는 섬유예요. 늘어났다 되돌아오게 해요. 탄력섬유 염색에서 검게 보여요(모형 색도 그 관례)."
+  },
+  {
+   "name_ko": "섬유모세포",
+   "name_en": "Fibroblasts (spindle cells)",
+   "group": "areolar",
+   "nodes": [
+    "areolar_fibroblasts"
+   ],
+   "aliases_ko": [
+    "섬유아세포",
+    "섬유모세포(성긴결합조직)"
+   ],
+   "made": true,
+   "desc_ko": "섬유와 바탕질을 만드는 방추꼴 세포예요. 길쭉한 핵이 보여요."
+  },
+  {
+   "name_ko": "비만세포",
+   "name_en": "Mast cells (granule-filled)",
+   "group": "areolar",
+   "nodes": [
+    "areolar_mast_cells"
+   ],
+   "aliases_ko": [
+    "마스트세포",
+    "비만세포(성긴결합조직)"
+   ],
+   "made": true,
+   "desc_ko": "과립(히스타민·헤파린)이 가득 찬 둥근 세포예요. 혈관 가까이 있고 알레르기 반응을 일으켜요. 톨루이딘청 염색에서 보랏빛(이염성)이에요."
+  },
+  {
+   "name_ko": "대식세포",
+   "name_en": "Macrophage (tissue histiocyte)",
+   "group": "areolar",
+   "nodes": [
+    "areolar_macrophages"
+   ],
+   "aliases_ko": [
+    "큰포식세포",
+    "조직구",
+    "탐식세포"
+   ],
+   "made": true,
+   "desc_ko": "모양이 일정하지 않은 큰 세포예요. 이물질·죽은 세포를 먹어 치워요. 핵이 콩팥꼴이에요."
+  },
+  {
+   "name_ko": "성긴결합조직 세포핵",
+   "name_en": "Connective tissue cell nuclei (fibroblast, mast cell, macrophage)",
+   "group": "areolar",
+   "nodes": [
+    "areolar_nuclei"
+   ],
+   "aliases_ko": [
+    "섬유모세포 핵"
+   ],
+   "made": true,
+   "desc_ko": "섬유모세포의 길쭉한 핵, 비만세포의 둥근 핵, 대식세포의 콩팥꼴 핵이에요."
+  },
+  {
+   "name_ko": "모세혈관(성긴결합조직)",
+   "name_en": "Capillary in loose connective tissue",
+   "group": "areolar",
+   "nodes": [
+    "areolar_capillary"
+   ],
+   "aliases_ko": [
+    "모세혈관"
+   ],
+   "made": true,
+   "desc_ko": "성긴결합조직 속을 지나는 가는 혈관이에요. 상피는 이 혈관에서 영양을 받아요."
+  },
+  {
+   "name_ko": "바탕질(성긴결합조직)",
+   "name_en": "Ground substance of loose connective tissue",
+   "group": "areolar",
+   "nodes": [
+    "areolar_ground_substance"
+   ],
+   "aliases_ko": [
+    "바탕질",
+    "기질",
+    "무형기질"
+   ],
+   "made": true,
+   "desc_ko": "섬유와 세포 사이를 채우는 젤 같은 물질이에요. HE 염색에서는 거의 물들지 않아 빈 곳처럼 보여요. 반투명하게 하면 섬유 그물이 입체로 보여요."
+  },
+  {
+   "name_ko": "아교섬유다발(치밀규칙결합조직)",
+   "name_en": "Parallel collagen bundles of dense regular connective tissue",
+   "group": "dense_regular",
+   "nodes": [
+    "dense_regular_collagen"
+   ],
+   "aliases_ko": [
+    "치밀규칙결합조직",
+    "힘줄 아교섬유다발",
+    "평행 아교섬유다발"
+   ],
+   "made": true,
+   "desc_ko": "한 방향으로 나란히 달리는 굵은 아교섬유 다발이에요. 살짝 물결(주름)이 져요. 힘줄·인대에 있어요."
+  },
+  {
+   "name_ko": "섬유모세포 핵(치밀규칙결합조직)",
+   "name_en": "Fibroblast nuclei in rows (dense regular, tendon type)",
+   "group": "dense_regular",
+   "nodes": [
+    "dense_regular_nuclei"
+   ],
+   "aliases_ko": [
+    "힘줄세포 핵",
+    "건세포 핵"
+   ],
+   "made": true,
+   "desc_ko": "다발 사이에 줄지어 눌린 가늘고 긴 핵이에요(힘줄세포)."
+  },
+  {
+   "name_ko": "다발 사이 바탕질(치밀규칙결합조직)",
+   "name_en": "Ground substance and fibroblast cytoplasm between collagen bundles (dense regular)",
+   "group": "dense_regular",
+   "nodes": [
+    "dense_regular_ground"
+   ],
+   "aliases_ko": [
+    "힘줄 다발 사이"
+   ],
+   "made": true,
+   "desc_ko": "다발 사이의 얇은 틈이에요. 섬유모세포 세포질과 바탕질이 있어요."
+  },
+  {
+   "name_ko": "아교섬유다발(치밀불규칙결합조직)",
+   "name_en": "Interwoven collagen bundles of dense irregular connective tissue",
+   "group": "dense_irregular",
+   "nodes": [
+    "dense_irregular_collagen"
+   ],
+   "aliases_ko": [
+    "치밀불규칙결합조직",
+    "진피 아교섬유다발"
+   ],
+   "made": true,
+   "desc_ko": "굵은 아교섬유 다발이 여러 방향으로 빽빽하게 엮여요. 자른 면에 세로·비스듬·가로로 잘린 다발이 섞여 보여요. 진피 그물층·장기 피막에 있어요."
+  },
+  {
+   "name_ko": "섬유모세포 핵(치밀불규칙결합조직)",
+   "name_en": "Fibroblast nuclei (dense irregular)",
+   "group": "dense_irregular",
+   "nodes": [
+    "dense_irregular_nuclei"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "다발 사이에 드문드문 있는 납작한 핵이에요."
+  },
+  {
+   "name_ko": "다발 사이 바탕질(치밀불규칙결합조직)",
+   "name_en": "Ground substance between collagen bundles (dense irregular)",
+   "group": "dense_irregular",
+   "nodes": [
+    "dense_irregular_ground"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "다발 사이의 좁은 틈이에요."
+  },
+  {
+   "name_ko": "지방방울",
+   "name_en": "Lipid droplet of adipocytes (unilocular fat)",
+   "group": "adipo",
+   "nodes": [
+    "adipocyte_lipid"
+   ],
+   "aliases_ko": [
+    "지방소적",
+    "지방 방울"
+   ],
+   "made": true,
+   "desc_ko": "지방세포 하나를 거의 다 채우는 큰 지방 방울 하나예요(홑방지방). 표본을 만들 때 녹아 빠져 HE 에서는 빈 칸으로 보여요."
+  },
+  {
+   "name_ko": "지방세포 세포질",
+   "name_en": "Adipocyte cytoplasm rim (adipose tissue)",
+   "group": "adipo",
+   "nodes": [
+    "adipocyte_rim"
+   ],
+   "aliases_ko": [
+    "지방세포",
+    "백색지방세포"
+   ],
+   "made": true,
+   "desc_ko": "지방 방울을 둘러싼 아주 얇은 세포질 테두리예요. 그래서 지방조직은 얇은 그물처럼 보여요."
+  },
+  {
+   "name_ko": "지방세포 핵",
+   "name_en": "Adipocyte nuclei (flattened, peripheral)",
+   "group": "adipo",
+   "nodes": [
+    "adipocyte_nuclei"
+   ],
+   "aliases_ko": [
+    "반지세포 핵"
+   ],
+   "made": true,
+   "desc_ko": "지방 방울에 눌려 가장자리로 밀린 납작한 핵이에요. 반지에 박힌 보석 같다고 반지세포라고 해요."
+  },
+  {
+   "name_ko": "지방세포 사이 결합조직",
+   "name_en": "Thin septa and reticular fibres between adipocytes",
+   "group": "adipo",
+   "nodes": [
+    "adipocyte_septa"
+   ],
+   "aliases_ko": [
+    "지방조직 사이질",
+    "지방소엽 사이막"
+   ],
+   "made": true,
+   "desc_ko": "지방세포 사이의 얇은 결합조직이에요. 모세혈관이 지나요."
+  },
+  {
+   "name_ko": "모세혈관(지방조직)",
+   "name_en": "Capillaries between adipocytes",
+   "group": "adipo",
+   "nodes": [
+    "adipocyte_capillaries"
+   ],
+   "aliases_ko": [
+    "지방조직 모세혈관"
+   ],
+   "made": true,
+   "desc_ko": "세 지방세포가 만나는 모서리를 지나는 모세혈관이에요."
+  },
+  {
+   "name_ko": "유리연골 바탕질",
+   "name_en": "Hyaline cartilage matrix (interterritorial)",
+   "group": "hyaline",
+   "nodes": [
+    "hyaline_matrix"
+   ],
+   "aliases_ko": [
+    "유리연골",
+    "초자연골",
+    "연골바탕질",
+    "영역사이바탕질"
+   ],
+   "made": true,
+   "desc_ko": "고르고 유리처럼 매끈한 바탕질이에요. 아교섬유(II형)가 가늘어 보이지 않아요. 관절면·갈비연골·기관 연골에 있어요."
+  },
+  {
+   "name_ko": "유리연골 영역바탕질",
+   "name_en": "Territorial matrix around isogenous groups (hyaline cartilage)",
+   "group": "hyaline",
+   "nodes": [
+    "hyaline_territorial"
+   ],
+   "aliases_ko": [
+    "영역바탕질",
+    "연골세포 둘레 바탕질",
+    "연골피막"
+   ],
+   "made": true,
+   "desc_ko": "연골세포 무리 바로 둘레의 바탕질이에요. 프로테오글리칸이 많아 HE 에서 더 진한 보라로 물들어요."
+  },
+  {
+   "name_ko": "연골세포(유리연골)",
+   "name_en": "Chondrocytes in lacunae, isogenous groups (hyaline)",
+   "group": "hyaline",
+   "nodes": [
+    "hyaline_chondrocytes"
+   ],
+   "aliases_ko": [
+    "연골세포",
+    "동종세포무리",
+    "연골소강 세포"
+   ],
+   "made": true,
+   "desc_ko": "연골방(lacuna) 속의 세포예요. 한 세포가 나뉘어 생긴 2~4개 무리(동종세포무리)로 모여요. 표본에서는 세포가 줄어 방 안에 틈이 보여요. 연골막 가까이는 납작한 세포가 하나씩 있어요."
+  },
+  {
+   "name_ko": "연골세포 핵(유리연골)",
+   "name_en": "Chondrocyte nuclei (hyaline)",
+   "group": "hyaline",
+   "nodes": [
+    "hyaline_nuclei"
+   ],
+   "aliases_ko": [
+    "연골세포 핵"
+   ],
+   "made": true,
+   "desc_ko": "연골세포 가운데의 둥근 핵이에요."
+  },
+  {
+   "name_ko": "연골막(유리연골)",
+   "name_en": "Perichondrium (fibrous and chondrogenic layers)",
+   "group": "hyaline",
+   "nodes": [
+    "hyaline_perichondrium"
+   ],
+   "aliases_ko": [
+    "연골막"
+   ],
+   "made": true,
+   "desc_ko": "연골을 싼 치밀결합조직 막이에요. 바깥 섬유층과 안쪽 연골모세포층(납작한 세포)으로 나뉘어요. 관절면 유리연골에는 없어요."
+  },
+  {
+   "name_ko": "탄력연골 바탕질",
+   "name_en": "Elastic cartilage matrix",
+   "group": "elastic_cart",
+   "nodes": [
+    "elastic_matrix"
+   ],
+   "aliases_ko": [
+    "탄력연골",
+    "탄성연골"
+   ],
+   "made": true,
+   "desc_ko": "탄력섬유가 그물처럼 많은 연골 바탕질이에요. 귓바퀴·후두덮개에 있어요."
+  },
+  {
+   "name_ko": "탄력연골 영역바탕질",
+   "name_en": "Territorial matrix (elastic cartilage)",
+   "group": "elastic_cart",
+   "nodes": [
+    "elastic_territorial"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "연골세포 둘레의 진한 바탕질이에요."
+  },
+  {
+   "name_ko": "탄력섬유(탄력연골)",
+   "name_en": "Elastic fibre network (auricle type)",
+   "group": "elastic_cart",
+   "nodes": [
+    "elastic_fibre_network"
+   ],
+   "aliases_ko": [
+    "탄력연골 탄력섬유"
+   ],
+   "made": true,
+   "desc_ko": "바탕질 속을 가지 치며 달리는 탄력섬유예요. 탄력섬유 염색에서 검게 보여요. 휘어도 제 모양으로 돌아오게 해요. 모형은 실제보다 굵게 그렸어요."
+  },
+  {
+   "name_ko": "연골세포(탄력연골)",
+   "name_en": "Chondrocytes in lacunae (elastic)",
+   "group": "elastic_cart",
+   "nodes": [
+    "elastic_chondrocytes"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "유리연골보다 크고 하나나 둘씩 있는 연골세포예요."
+  },
+  {
+   "name_ko": "연골세포 핵(탄력연골)",
+   "name_en": "Chondrocyte nuclei (elastic type)",
+   "group": "elastic_cart",
+   "nodes": [
+    "elastic_nuclei"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "연골세포 가운데의 둥근 핵이에요."
+  },
+  {
+   "name_ko": "연골막(탄력연골)",
+   "name_en": "Perichondrium of the auricle type",
+   "group": "elastic_cart",
+   "nodes": [
+    "elastic_perichondrium"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "탄력연골을 싼 치밀결합조직 막이에요."
+  },
+  {
+   "name_ko": "아교섬유다발(섬유연골)",
+   "name_en": "Collagen bundles of fibrocartilage",
+   "group": "fibrocart",
+   "nodes": [
+    "fibrocartilage_collagen"
+   ],
+   "aliases_ko": [
+    "섬유연골",
+    "섬유연골 아교섬유"
+   ],
+   "made": true,
+   "desc_ko": "굵은 I형 아교섬유 다발이 나란히 달려요. 바탕질보다 섬유가 훨씬 많아요. 척추사이원반 섬유테·두덩결합·반달에 있어요. 연골막이 없어요."
+  },
+  {
+   "name_ko": "섬유연골 바탕질",
+   "name_en": "Fibrocartilage matrix around chondrocyte rows (territorial)",
+   "group": "fibrocart",
+   "nodes": [
+    "fibrocartilage_matrix"
+   ],
+   "aliases_ko": [
+    "섬유연골 영역바탕질"
+   ],
+   "made": true,
+   "desc_ko": "줄지은 연골세포 둘레에만 조금 있는 연골 바탕질이에요."
+  },
+  {
+   "name_ko": "연골세포(섬유연골)",
+   "name_en": "Chondrocytes in rows between collagen bundles (fibrous type)",
+   "group": "fibrocart",
+   "nodes": [
+    "fibrocartilage_chondrocytes"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "아교섬유다발 사이에 한 줄로 늘어선 작은 연골세포예요."
+  },
+  {
+   "name_ko": "연골세포 핵(섬유연골)",
+   "name_en": "Chondrocyte nuclei (fibrous type)",
+   "group": "fibrocart",
+   "nodes": [
+    "fibrocartilage_nuclei"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "연골세포 가운데의 둥근 핵이에요."
+  },
+  {
+   "name_ko": "뼈대근육섬유",
+   "name_en": "Skeletal muscle fibres (I-band colour)",
+   "group": "skeletal_muscle",
+   "nodes": [
+    "skeletal_fibres"
+   ],
+   "aliases_ko": [
+    "골격근",
+    "뼈대근육",
+    "골격근섬유",
+    "가로무늬근",
+    "I띠",
+    "밝은띠"
+   ],
+   "made": true,
+   "desc_ko": "길고 굵은 원통 세포(근육섬유) 하나에 핵이 여럿이에요. 밝은 띠(I띠)와 어두운 띠(A띠)가 번갈아 가로무늬를 만들어요. 섬유 겉 색이 I띠예요."
+  },
+  {
+   "name_ko": "A띠",
+   "name_en": "A bands, dark striation bands of skeletal fibres",
+   "group": "skeletal_muscle",
+   "nodes": [
+    "skeletal_A_bands"
+   ],
+   "aliases_ko": [
+    "어두운띠",
+    "암대",
+    "A대",
+    "가로무늬"
+   ],
+   "made": true,
+   "desc_ko": "근육원섬유마디마다 있는 어두운 띠(굵은 근육잔섬유 자리)예요. 모형은 섬유 겉에 얇은 고리로 씌웠어요(마디 2.5 µm 중 A띠 1.5 µm)."
+  },
+  {
+   "name_ko": "뼈대근육섬유 핵",
+   "name_en": "Skeletal muscle fibre nuclei (peripheral, multinucleated)",
+   "group": "skeletal_muscle",
+   "nodes": [
+    "skeletal_nuclei"
+   ],
+   "aliases_ko": [
+    "골격근 핵"
+   ],
+   "made": true,
+   "desc_ko": "섬유 가장자리(세포막 바로 밑)에 납작하게 붙은 여러 핵이에요. 가운데 핵인 심장근육과 가르는 열쇠예요."
+  },
+  {
+   "name_ko": "근육속막(뼈대근육)",
+   "name_en": "Endomysium between skeletal muscle fibres",
+   "group": "skeletal_muscle",
+   "nodes": [
+    "skeletal_endomysium"
+   ],
+   "aliases_ko": [
+    "근육속막",
+    "근내막"
+   ],
+   "made": true,
+   "desc_ko": "근육섬유 하나하나를 싸는 얇은 결합조직이에요."
+  },
+  {
+   "name_ko": "심장근육세포",
+   "name_en": "Cardiac muscle cells (cardiomyocytes, branching)",
+   "group": "cardiac_muscle",
+   "nodes": [
+    "cardiac_cells"
+   ],
+   "aliases_ko": [
+    "심근세포",
+    "심장근육",
+    "심근"
+   ],
+   "made": true,
+   "desc_ko": "갈라지며 이웃과 이어진 짧은 원통 세포예요. 가운데 핵이 한두 개 있고, 세포끼리는 사이원반으로 붙어요. 가로무늬가 있지만 모형에는 넣지 않았어요."
+  },
+  {
+   "name_ko": "사이원반",
+   "name_en": "Intercalated junction lines, end-to-end cell junctions of heart cells",
+   "group": "cardiac_muscle",
+   "nodes": [
+    "cardiac_intercalated"
+   ],
+   "aliases_ko": [
+    "개재판",
+    "사이판",
+    "간판"
+   ],
+   "made": true,
+   "desc_ko": "심장근육세포 끝끼리 맞붙은 곳이에요. 계단처럼 꺾인 진한 가로선으로 보여요. 이음매(틈새이음)로 흥분이 옆 세포로 바로 넘어가요. 모형은 보이게 두껍게(약 1.2 µm) 그렸어요."
+  },
+  {
+   "name_ko": "심장근육세포 핵",
+   "name_en": "Cardiomyocyte nuclei (central, oval)",
+   "group": "cardiac_muscle",
+   "nodes": [
+    "cardiac_nuclei"
+   ],
+   "aliases_ko": [
+    "심근 핵"
+   ],
+   "made": true,
+   "desc_ko": "세포 가운데 축 위의 타원 핵이에요. 한 세포에 하나(때로 둘)예요."
+  },
+  {
+   "name_ko": "모세혈관(심장근육)",
+   "name_en": "Capillaries between cardiac muscle cells",
+   "group": "cardiac_muscle",
+   "nodes": [
+    "cardiac_capillaries"
+   ],
+   "aliases_ko": [
+    "심근 모세혈관"
+   ],
+   "made": true,
+   "desc_ko": "심장근육세포 사이를 촘촘히 나란히 달리는 모세혈관이에요."
+  },
+  {
+   "name_ko": "근육속막(심장근육)",
+   "name_en": "Endomysium between cardiac muscle cells",
+   "group": "cardiac_muscle",
+   "nodes": [
+    "cardiac_endomysium"
+   ],
+   "aliases_ko": [],
+   "made": true,
+   "desc_ko": "심장근육세포 사이의 얇은 결합조직이에요."
+  },
+  {
+   "name_ko": "민무늬근육세포",
+   "name_en": "Smooth muscle cells (spindle-shaped, interlocking)",
+   "group": "smooth_muscle",
+   "nodes": [
+    "smooth_cells"
+   ],
+   "aliases_ko": [
+    "평활근",
+    "민무늬근",
+    "민무늬근육",
+    "평활근세포"
+   ],
+   "made": true,
+   "desc_ko": "가운데가 굵고 양 끝이 가는 방추꼴 세포예요. 가로무늬가 없고 서로 엇갈려 빽빽하게 끼어요. 창자벽·혈관벽·방광에 있어요."
+  },
+  {
+   "name_ko": "민무늬근육세포 핵",
+   "name_en": "Smooth muscle cell nuclei (central, cigar-shaped)",
+   "group": "smooth_muscle",
+   "nodes": [
+    "smooth_nuclei"
+   ],
+   "aliases_ko": [
+    "평활근 핵"
+   ],
+   "made": true,
+   "desc_ko": "세포 가운데의 길쭉한(여송연꼴) 핵 하나예요. 가로로 자르면 일부 세포에만 핵이 보여요."
+  }
+ ],
+ "scale": "1 m = 5 mm, 1 µm = 0.0002 m(샘 조직·간소엽·콩팥단위 묶음과 같은 배율). 열여섯 덩이 모두 같은 배율. 덩이 가로 150 µm, 깊이 60 µm(지방 70, 심장근육 52, 민무늬근육 40). 상피 덩이: 상피밑 결합조직 30 µm + 바닥막 1.5 µm(거짓중층 3 µm) 위에 상피. 상피 높이: 편평 약 1.5 µm(핵 자리 약 3.5 µm), 입방 12 µm, 원주 30 µm(+솔가장자리 1.6 µm), 거짓중층 50 µm(+섬모 7 µm), 중층편평 약 95 µm(결합조직유두 높이 16~24 µm), 이행 약 44 µm(우산세포 돔 높이 약 5 µm). 세포 너비: 편평 약 30 µm, 입방 11 µm, 원주 6.6 µm, 거짓중층 7 µm. 결합조직·연골 덩이 높이 110 µm: 아교섬유 지름 약 3~5 µm(성긴), 다발 지름 약 17~19 µm(치밀규칙, 물결 주기 46 µm), 8~13 µm(치밀불규칙), 탄력섬유 지름 약 1.5 µm(성긴)·1.9 µm(탄력연골, 실제보다 굵게), 지방세포 지름 약 50~66 µm, 연골방 약 7~10 µm(유리), 9~11 µm(탄력), 6~7 µm(섬유연골), 연골막 14 µm. 근육: 뼈대근육섬유 지름 약 37~40 µm, 근육원섬유마디 2.5 µm(A띠 1.5 µm), 심장근육세포 지름 14 µm·길이 40~75 µm, 민무늬근육세포 지름 약 5 µm·길이 약 95 µm. 세포 경계는 겉의 얕은 홈(깊이 0.5~1 µm)으로만 나타냄.",
+ "notes": "기본 조직 네 무리 16가지를 같은 배율의 작은 덩이로 나란히 놓음. 상피는 매끈한 연속 껍질 + 세포 경계 얕은 홈, 앞면 z=0 이 앞 한 줄 세포·섬유·연골방 가운데를 자름. 세포핵은 조직을 알아보는 데 필요한 곳(상피 층, 근육 세 가지, 결합조직 세포, 연골세포)에만, 앞면에 잘리는 핵만 넣음. 각질 중층편평상피는 넣지 않음(피부 묶음 micro-skin 참고). 심장근육 가로무늬, 비만세포 과립 하나하나, 그물섬유, 갈색지방, 연골 속 혈관 없음은 모형에 없음.",
+ "coords": "own",
+ "regions": {
+  "simple_squamous": "단층편평상피: 가운데 x=-0.105 m, 밑면 y=0.120 m",
+  "simple_cuboidal": "단층입방상피: 가운데 x=-0.063 m, 밑면 y=0.120 m",
+  "simple_columnar": "단층원주상피(술잔세포·솔가장자리): 가운데 x=-0.021 m, 밑면 y=0.120 m",
+  "pseudostratified": "거짓중층섬모원주상피: 가운데 x=+0.021 m, 밑면 y=0.120 m",
+  "stratified_squamous": "비각질 중층편평상피: 가운데 x=+0.063 m, 밑면 y=0.120 m",
+  "transitional": "이행상피: 가운데 x=+0.105 m, 밑면 y=0.120 m",
+  "areolar": "성긴결합조직: 가운데 x=-0.063 m, 밑면 y=0.080 m",
+  "dense_regular": "치밀규칙결합조직: 가운데 x=-0.021 m, 밑면 y=0.080 m",
+  "dense_irregular": "치밀불규칙결합조직: 가운데 x=+0.021 m, 밑면 y=0.080 m",
+  "adipo": "지방조직(백색): 가운데 x=+0.063 m, 밑면 y=0.080 m",
+  "hyaline": "유리연골: 가운데 x=-0.042 m, 밑면 y=0.040 m",
+  "elastic_cart": "탄력연골: 가운데 x=+0.000 m, 밑면 y=0.040 m",
+  "fibrocart": "섬유연골: 가운데 x=+0.042 m, 밑면 y=0.040 m",
+  "skeletal_muscle": "뼈대근육: 가운데 x=-0.042 m, 밑면 y=0.000 m",
+  "cardiac_muscle": "심장근육: 가운데 x=+0.000 m, 밑면 y=0.000 m",
+  "smooth_muscle": "민무늬근육: 가운데 x=+0.042 m, 밑면 y=0.000 m",
+  "epithelium_base": "상피 여섯 덩이 밑 바닥막·상피밑 결합조직(부위 둘에 노드 여섯씩)"
+ },
+ "families": {
+  "상피": [
+   "simple_squamous",
+   "simple_cuboidal",
+   "simple_columnar",
+   "pseudostratified",
+   "stratified_squamous",
+   "transitional"
+  ],
+  "결합조직": [
+   "areolar",
+   "dense_regular",
+   "dense_irregular",
+   "adipo"
+  ],
+  "연골": [
+   "hyaline",
+   "elastic_cart",
+   "fibrocart"
+  ],
+  "근육": [
+   "skeletal_muscle",
+   "cardiac_muscle",
+   "smooth_muscle"
+  ]
+ },
+ "stats": {
+  "simple_squamous": {
+   "nuclei": 5,
+   "cells": 25,
+   "front_cells": 5,
+   "goblets": 0
+  },
+  "simple_cuboidal": {
+   "nuclei": 14,
+   "cells": 98,
+   "front_cells": 14,
+   "goblets": 0
+  },
+  "simple_columnar": {
+   "nuclei": 23,
+   "goblet_nuclei": 4,
+   "cells": 226,
+   "front_cells": 23,
+   "goblets": 41
+  },
+  "pseudostratified": {
+   "nuclei": 22,
+   "basal_cell_nuclei": 13,
+   "goblet_nuclei": 3,
+   "cells": 208,
+   "front_cells": 22,
+   "goblets": 26
+  },
+  "stratified_squamous": {
+   "cells": 938,
+   "nuclei": 141,
+   "rows": 12,
+   "papillae": 8
+  },
+  "transitional": {
+   "cells": 456,
+   "nuclei": 70,
+   "rows": 5
+  },
+  "areolar": {
+   "collagen_fibres": 22,
+   "elastic_fibres": 36,
+   "fibroblasts": 10,
+   "mast_cells": 3,
+   "macrophages": 2
+  },
+  "dense_regular": {
+   "bundles": 38,
+   "fibroblast_nuclei": 38
+  },
+  "dense_irregular": {
+   "bundles": 46,
+   "fibroblast_nuclei": 14
+  },
+  "adipo": {
+   "adipocytes": 20,
+   "front_adipocytes": 8,
+   "nuclei": 6,
+   "capillaries": 6
+  },
+  "hyaline": {
+   "perichondrium_cells": 23,
+   "perichondrium_fibroblast_nuclei": 7,
+   "chondrocytes": 149,
+   "isogenous_groups": 62,
+   "front_cells": 45
+  },
+  "elastic_cart": {
+   "elastic_fibres": 170,
+   "perichondrium_cells": 23,
+   "perichondrium_fibroblast_nuclei": 7,
+   "chondrocytes": 142,
+   "isogenous_groups": 87,
+   "front_cells": 38
+  },
+  "fibrocart": {
+   "chondrocytes": 124,
+   "isogenous_groups": 11,
+   "front_cells": 45
+  },
+  "skeletal_muscle": {
+   "fibres": 7,
+   "A_bands": 423,
+   "nuclei": 83,
+   "sarcomere_um": 2.5,
+   "A_band_um": 1.5
+  },
+  "cardiac_muscle": {
+   "fibres": 26,
+   "branches": 18,
+   "discs": 79,
+   "nuclei": 12,
+   "capillaries": 10
+  },
+  "smooth_muscle": {
+   "cells": 613,
+   "nuclei_shown": 87,
+   "cell_length_um": 95.0
+  }
+ }
+}

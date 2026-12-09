@@ -89,7 +89,8 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
   if (background != null) scene.background = new THREE.Color(background);
   const cam = new THREE.PerspectiveCamera(35, 1, 0.001, 100);
   scene.add(new THREE.HemisphereLight(0xffffff, 0x334455, 1.2));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(0.4, 0.6, 0.8); scene.add(sun);
+  const sun = new THREE.DirectionalLight(0xffffff, 1.4); sun.position.set(0.4, 0.6, 0.8); scene.add(sun);
+  const head = new THREE.PointLight(0xffffff, 0.7, 0, 0); cam.add(head); scene.add(cam);   // 머리등: 뇌 바닥처럼 아래·뒤에서 볼 때도 보는 쪽 면이 어둡지 않게
   const ctl = new OrbitControls(cam, canvas); ctl.enableDamping = true; ctl.autoRotate = autoRotate;
   scene.add(gltf.scene);
 
@@ -221,6 +222,7 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
       if (m.userData._tissue === 'clear' && capMat.color) { capMat.transparent = true; capMat.opacity = 0.35; capMat.depthWrite = false; }   // 유리체·수정체 자른 면도 비치게
       const shaded = String(m.material.customProgramCacheKey()).startsWith('phedy-real');
       if (capMat.color && !shaded) capMat.color.multiplyScalar(0.92);   // 셰이더 없는 보기는 살짝 어둡게 해 겉면과 가른다
+      if (capMat.emissive && capMat.color) capMat.emissive.copy(capMat.color).multiplyScalar(0.4);   // 아래를 향한 자른 면은 해·하늘빛을 못 받아 까맣게 나온다: 제 색으로 조금 밝혀 어느 쪽에서 봐도 읽히게
       const cap = new THREE.Mesh(capGeo, capMat);
       cap.scale.setScalar(sizeAll * 4); cap.quaternion.copy(q); cap.position.copy(at);
       cap.onBeforeRender = () => { capMat.userData._capM.copy(m.matrixWorld).invert().multiply(cap.matrixWorld); };

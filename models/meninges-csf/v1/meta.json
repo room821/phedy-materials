@@ -1,0 +1,1267 @@
+{
+ "id": "meninges-csf-3d",
+ "version": 1,
+ "title_ko": "뇌척수막·정맥굴·뇌척수액 길(몸 좌표, 교과서 근사)",
+ "file": "meninges-csf.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "머리뼈 속공간(BodyParts3D 머리뼈)과 뇌(BodyParts3D) 사이를 거리장으로 나눠 층을 만든 근사. 소뇌천막·가쪽뇌실 맥락얼기·뇌실사이구멍·시각교차는 BodyParts3D 실측",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials (BodyParts3D 머리뼈·뇌를 기준으로 만든 근사; BodyParts3D, (c) DBCLS, CC BY 4.0)",
+ "parts": [
+  {
+   "name_ko": "뇌경질막 골막층",
+   "name_en": "periosteal layer of cranial dura mater",
+   "group": "dura",
+   "nodes": [
+    "dura_periosteal"
+   ],
+   "aliases_ko": [
+    "경질막",
+    "바깥층",
+    "골막층"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "뇌경질막 수막층",
+   "name_en": "meningeal layer of cranial dura mater",
+   "group": "dura",
+   "nodes": [
+    "dura_meningeal"
+   ],
+   "aliases_ko": [
+    "경질막",
+    "속층",
+    "수막층"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "대뇌낫",
+   "name_en": "falx cerebri",
+   "group": "dura",
+   "nodes": [
+    "falx_cerebri"
+   ],
+   "aliases_ko": [
+    "경질막주름"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "소뇌천막",
+   "name_en": "tentorium cerebelli",
+   "group": "dura",
+   "nodes": [
+    "tentorium_cerebelli"
+   ],
+   "aliases_ko": [
+    "경질막주름"
+   ],
+   "made": true,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0 오른쪽 반을 거울로 왼쪽까지, 안쪽 가장자리를 가운데로 3 mm 당김 / room821",
+   "source_note": "BodyParts3D FJ1843",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "소뇌낫",
+   "name_en": "falx cerebelli",
+   "group": "dura",
+   "nodes": [
+    "falx_cerebelli"
+   ],
+   "aliases_ko": [
+    "경질막주름"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "안장가로막",
+   "name_en": "diaphragma sellae",
+   "group": "dura",
+   "nodes": [
+    "diaphragma_sellae"
+   ],
+   "aliases_ko": [
+    "경질막주름"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "위시상정맥굴",
+   "name_en": "superior sagittal sinus",
+   "group": "sinus",
+   "nodes": [
+    "sinus_SSS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "아래시상정맥굴",
+   "name_en": "inferior sagittal sinus",
+   "group": "sinus",
+   "nodes": [
+    "sinus_ISS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "곧은정맥굴",
+   "name_en": "straight sinus",
+   "group": "sinus",
+   "nodes": [
+    "sinus_SS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "정맥굴합류",
+   "name_en": "confluence of sinuses",
+   "group": "sinus",
+   "nodes": [
+    "sinus_CONF"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "해면사이정맥굴",
+   "name_en": "intercavernous sinus",
+   "group": "sinus",
+   "nodes": [
+    "sinus_ICS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 가로정맥굴",
+   "name_en": "left transverse sinus",
+   "group": "sinus",
+   "nodes": [
+    "left_TS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 구불정맥굴",
+   "name_en": "left sigmoid sinus",
+   "group": "sinus",
+   "nodes": [
+    "left_SIG"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 해면정맥굴",
+   "name_en": "left cavernous sinus",
+   "group": "sinus",
+   "nodes": [
+    "left_CS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 위바위정맥굴",
+   "name_en": "left superior petrosal sinus",
+   "group": "sinus",
+   "nodes": [
+    "left_SPS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 아래바위정맥굴",
+   "name_en": "left inferior petrosal sinus",
+   "group": "sinus",
+   "nodes": [
+    "left_IPS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 속목정맥 위팽대·위부분",
+   "name_en": "left superior bulb and upper part of internal jugular vein",
+   "group": "sinus",
+   "nodes": [
+    "left_IJVB"
+   ],
+   "aliases_ko": [
+    "속목정맥",
+    "목정맥구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 가로정맥굴",
+   "name_en": "right transverse sinus",
+   "group": "sinus",
+   "nodes": [
+    "right_TS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 구불정맥굴",
+   "name_en": "right sigmoid sinus",
+   "group": "sinus",
+   "nodes": [
+    "right_SIG"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 해면정맥굴",
+   "name_en": "right cavernous sinus",
+   "group": "sinus",
+   "nodes": [
+    "right_CS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 위바위정맥굴",
+   "name_en": "right superior petrosal sinus",
+   "group": "sinus",
+   "nodes": [
+    "right_SPS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 아래바위정맥굴",
+   "name_en": "right inferior petrosal sinus",
+   "group": "sinus",
+   "nodes": [
+    "right_IPS"
+   ],
+   "aliases_ko": [
+    "정맥굴",
+    "경질막정맥굴"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 속목정맥 위팽대·위부분",
+   "name_en": "right superior bulb and upper part of internal jugular vein",
+   "group": "sinus",
+   "nodes": [
+    "right_IJVB"
+   ],
+   "aliases_ko": [
+    "속목정맥",
+    "목정맥구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "뇌거미막",
+   "name_en": "cranial arachnoid mater",
+   "group": "arachnoid",
+   "nodes": [
+    "arachnoid"
+   ],
+   "aliases_ko": [
+    "거미막"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "거미막밑공간(머리)",
+   "name_en": "cranial subarachnoid space",
+   "group": "csf",
+   "nodes": [
+    "sas"
+   ],
+   "aliases_ko": [
+    "뇌척수액",
+    "거미막밑공간"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "소뇌숨뇌수조",
+   "name_en": "cerebellomedullary cistern (cisterna magna)",
+   "group": "csf",
+   "nodes": [
+    "cistern_cm"
+   ],
+   "aliases_ko": [
+    "수조",
+    "뇌척수액",
+    "거미막밑수조",
+    "큰수조"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "다리뇌수조",
+   "name_en": "pontine cistern",
+   "group": "csf",
+   "nodes": [
+    "cistern_pont"
+   ],
+   "aliases_ko": [
+    "수조",
+    "뇌척수액",
+    "거미막밑수조"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "다리사이수조",
+   "name_en": "interpeduncular cistern",
+   "group": "csf",
+   "nodes": [
+    "cistern_ip"
+   ],
+   "aliases_ko": [
+    "수조",
+    "뇌척수액",
+    "거미막밑수조"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 거미막과립",
+   "name_en": "left arachnoid granulations",
+   "group": "arachnoid",
+   "nodes": [
+    "left_arachnoid_granulations"
+   ],
+   "aliases_ko": [
+    "거미막융모",
+    "파키오니소체",
+    "뇌척수액 흡수"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 거미막과립",
+   "name_en": "right arachnoid granulations",
+   "group": "arachnoid",
+   "nodes": [
+    "right_arachnoid_granulations"
+   ],
+   "aliases_ko": [
+    "거미막융모",
+    "파키오니소체",
+    "뇌척수액 흡수"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "연질막(관상 띠)",
+   "name_en": "pia mater (coronal band over gyri)",
+   "group": "pia",
+   "nodes": [
+    "pia_band"
+   ],
+   "aliases_ko": [
+    "연막",
+    "연질막",
+    "뇌연질막"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 가쪽뇌실 맥락얼기",
+   "name_en": "left lateral choroid plexus",
+   "group": "choroid plexus",
+   "nodes": [
+    "left_lat_cp"
+   ],
+   "aliases_ko": [
+    "맥락얼기",
+    "뇌척수액 생성"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0 / room821",
+   "source_note": "BodyParts3D FJ1755/FJ1803 (choroid plexus of cerebral hemisphere), 좌우로 나눔",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 가쪽뇌실 맥락얼기",
+   "name_en": "right lateral choroid plexus",
+   "group": "choroid plexus",
+   "nodes": [
+    "right_lat_cp"
+   ],
+   "aliases_ko": [
+    "맥락얼기",
+    "뇌척수액 생성"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0 / room821",
+   "source_note": "BodyParts3D FJ1755/FJ1803 (choroid plexus of cerebral hemisphere), 좌우로 나눔",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "왼쪽 뇌실사이구멍",
+   "name_en": "left interventricular foramen (Monro)",
+   "group": "csf",
+   "nodes": [
+    "left_ivf"
+   ],
+   "aliases_ko": [
+    "몬로구멍",
+    "뇌척수액"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0 / room821",
+   "source_note": "BodyParts3D interventricular foramen, 좌우로 나눔",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "오른쪽 뇌실사이구멍",
+   "name_en": "right interventricular foramen (Monro)",
+   "group": "csf",
+   "nodes": [
+    "right_ivf"
+   ],
+   "aliases_ko": [
+    "몬로구멍",
+    "뇌척수액"
+   ],
+   "made": false,
+   "credit": "BodyParts3D (DBCLS) CC BY 4.0 / room821",
+   "source_note": "BodyParts3D interventricular foramen, 좌우로 나눔",
+   "license": "CC BY 4.0"
+  },
+  {
+   "name_ko": "셋째뇌실 맥락얼기",
+   "name_en": "third ventricular choroid plexus",
+   "group": "choroid plexus",
+   "nodes": [
+    "cp_3v"
+   ],
+   "aliases_ko": [
+    "맥락얼기",
+    "맥락조직"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "넷째뇌실 맥락얼기",
+   "name_en": "fourth ventricular choroid plexus",
+   "group": "choroid plexus",
+   "nodes": [
+    "cp_4v"
+   ],
+   "aliases_ko": [
+    "맥락얼기",
+    "보흐달렉꽃바구니"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "넷째뇌실 정중구멍",
+   "name_en": "median aperture of fourth ventricle (Magendie)",
+   "group": "csf",
+   "nodes": [
+    "median_aperture"
+   ],
+   "aliases_ko": [
+    "마장디구멍",
+    "정중구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "왼쪽 넷째뇌실 가쪽구멍",
+   "name_en": "left lateral aperture of fourth ventricle (Luschka)",
+   "group": "csf",
+   "nodes": [
+    "left_lat_aperture"
+   ],
+   "aliases_ko": [
+    "루슈카구멍",
+    "가쪽구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "오른쪽 넷째뇌실 가쪽구멍",
+   "name_en": "right lateral aperture of fourth ventricle (Luschka)",
+   "group": "csf",
+   "nodes": [
+    "right_lat_aperture"
+   ],
+   "aliases_ko": [
+    "루슈카구멍",
+    "가쪽구멍"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "척수경질막",
+   "name_en": "spinal dura mater",
+   "group": "dura",
+   "nodes": [
+    "spinal_dura"
+   ],
+   "aliases_ko": [
+    "경질막주머니",
+    "경막주머니",
+    "척수막"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "척수거미막",
+   "name_en": "spinal arachnoid mater",
+   "group": "arachnoid",
+   "nodes": [
+    "spinal_arachnoid"
+   ],
+   "aliases_ko": [
+    "거미막",
+    "척수막"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "거미막밑공간(척수)",
+   "name_en": "spinal subarachnoid space",
+   "group": "csf",
+   "nodes": [
+    "spinal_sas"
+   ],
+   "aliases_ko": [
+    "뇌척수액",
+    "거미막밑공간"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "허리수조",
+   "name_en": "lumbar cistern",
+   "group": "csf",
+   "nodes": [
+    "lumbar_cistern"
+   ],
+   "aliases_ko": [
+    "요추천자 자리",
+    "허리천자",
+    "뇌척수액"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "속종말끈",
+   "name_en": "filum terminale internum",
+   "group": "pia",
+   "nodes": [
+    "filum_internum"
+   ],
+   "aliases_ko": [
+    "종말끈",
+    "연질막 종말끈"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  },
+  {
+   "name_ko": "바깥종말끈(꼬리인대)",
+   "name_en": "filum terminale externum (coccygeal ligament)",
+   "group": "dura",
+   "nodes": [
+    "filum_externum"
+   ],
+   "aliases_ko": [
+    "꼬리인대",
+    "경질막 종말끈"
+   ],
+   "made": true,
+   "license": "CC BY 4.0",
+   "credit": "room821 phedy-materials (BodyParts3D 몸 좌표 기준 근사, BodyParts3D (c) DBCLS CC BY 4.0)",
+   "source_note": "교과서(Gray, OpenStax A&P) 근사, BodyParts3D 몸 좌표의 뼈·뇌·근육 점에 맞춤"
+  }
+ ],
+ "paths": {
+  "뇌척수액 길": [
+   [
+    0.0161,
+    1.5577,
+    0.0804
+   ],
+   [
+    0.01,
+    1.56,
+    0.09
+   ],
+   [
+    0.0035,
+    1.5615,
+    0.0956
+   ],
+   [
+    0.0,
+    1.5575,
+    0.092
+   ],
+   [
+    0.0,
+    1.554,
+    0.083
+   ],
+   [
+    -0.0006,
+    1.5464,
+    0.0781
+   ],
+   [
+    -0.0008,
+    1.5375,
+    0.0752
+   ],
+   [
+    -0.001,
+    1.5287,
+    0.0725
+   ],
+   [
+    0.0,
+    1.51,
+    0.064
+   ],
+   [
+    0.0,
+    1.499,
+    0.057
+   ],
+   [
+    -0.0002,
+    1.4911,
+    0.0521
+   ],
+   [
+    -0.0002,
+    1.4876,
+    0.0461
+   ],
+   [
+    0.0,
+    1.478,
+    0.04
+   ],
+   [
+    0.0,
+    1.5,
+    0.025
+   ],
+   [
+    0.004,
+    1.54,
+    0.018
+   ],
+   [
+    0.008,
+    1.59,
+    0.035
+   ],
+   [
+    0.006,
+    1.625,
+    0.07
+   ],
+   [
+    0.006,
+    1.62267,
+    0.07859
+   ],
+   [
+    0.0,
+    1.62667,
+    0.07859
+   ]
+  ],
+  "뇌척수액 길(뇌실 안)": [
+   [
+    0.0161,
+    1.5577,
+    0.0804
+   ],
+   [
+    0.01,
+    1.56,
+    0.09
+   ],
+   [
+    0.0035,
+    1.5615,
+    0.0956
+   ],
+   [
+    0.0,
+    1.5575,
+    0.092
+   ],
+   [
+    0.0,
+    1.554,
+    0.083
+   ],
+   [
+    -0.0006,
+    1.5464,
+    0.0781
+   ],
+   [
+    -0.0008,
+    1.5375,
+    0.0752
+   ],
+   [
+    -0.001,
+    1.5287,
+    0.0725
+   ],
+   [
+    0.0,
+    1.51,
+    0.064
+   ],
+   [
+    0.0,
+    1.499,
+    0.057
+   ],
+   [
+    -0.0002,
+    1.4911,
+    0.0521
+   ],
+   [
+    -0.0002,
+    1.4876,
+    0.0461
+   ]
+  ],
+  "뇌척수액 길(척수 아래로)": [
+   [
+    -0.0002,
+    1.4911,
+    0.0521
+   ],
+   [
+    0.0,
+    1.482,
+    0.05
+   ],
+   [
+    -0.00069,
+    1.4879,
+    0.05966
+   ],
+   [
+    -0.0008,
+    1.43821,
+    0.06502
+   ],
+   [
+    -0.00073,
+    1.38848,
+    0.06896
+   ],
+   [
+    -0.00061,
+    1.34075,
+    0.05322
+   ],
+   [
+    -0.0006,
+    1.29359,
+    0.03601
+   ],
+   [
+    -0.0006,
+    1.24377,
+    0.02855
+   ],
+   [
+    -0.0006,
+    1.19362,
+    0.03032
+   ],
+   [
+    -0.0006,
+    1.14408,
+    0.03899
+   ],
+   [
+    -0.0006,
+    1.09546,
+    0.05192
+   ],
+   [
+    -0.0006,
+    1.04771,
+    0.06791
+   ],
+   [
+    -0.0006,
+    0.99753,
+    0.07234
+   ],
+   [
+    -0.0006,
+    0.94923,
+    0.05983
+   ],
+   [
+    -0.0006,
+    0.9029,
+    0.04044
+   ],
+   [
+    -0.0006,
+    0.886,
+    0.0295
+   ]
+  ],
+  "정맥굴 길(왼쪽)": [
+   [
+    0.0,
+    1.627,
+    0.0743
+   ],
+   [
+    0.0,
+    1.62726,
+    0.06757
+   ],
+   [
+    0.0,
+    1.62658,
+    0.06085
+   ],
+   [
+    0.0,
+    1.62535,
+    0.0542
+   ],
+   [
+    0.0,
+    1.62377,
+    0.04759
+   ],
+   [
+    0.0,
+    1.62164,
+    0.0411
+   ],
+   [
+    0.0,
+    1.61862,
+    0.03497
+   ],
+   [
+    0.0,
+    1.61528,
+    0.02899
+   ],
+   [
+    0.0,
+    1.61114,
+    0.02354
+   ],
+   [
+    0.0,
+    1.60628,
+    0.01873
+   ],
+   [
+    0.0,
+    1.6019,
+    0.01348
+   ],
+   [
+    0.0,
+    1.59719,
+    0.00842
+   ],
+   [
+    0.0,
+    1.59159,
+    0.00439
+   ],
+   [
+    0.0,
+    1.5854,
+    0.00135
+   ],
+   [
+    0.0,
+    1.57877,
+    -0.0006
+   ],
+   [
+    0.0,
+    1.5721,
+    -0.00197
+   ],
+   [
+    0.0,
+    1.56558,
+    -0.00334
+   ],
+   [
+    0.0,
+    1.55913,
+    -0.00476
+   ],
+   [
+    0.0,
+    1.55255,
+    -0.00525
+   ],
+   [
+    0.0,
+    1.54598,
+    -0.00559
+   ],
+   [
+    0.0,
+    1.53944,
+    -0.00501
+   ],
+   [
+    0.0,
+    1.53303,
+    -0.00369
+   ],
+   [
+    0.0,
+    1.52707,
+    -0.00071
+   ],
+   [
+    0.0,
+    1.5217,
+    0.00329
+   ],
+   [
+    0.0,
+    1.51505,
+    0.01005
+   ],
+   [
+    0.0,
+    1.51505,
+    0.01005
+   ],
+   [
+    0.0,
+    1.51505,
+    0.01005
+   ],
+   [
+    0.0069,
+    1.51133,
+    0.01189
+   ],
+   [
+    0.0098,
+    1.5129,
+    0.0087
+   ],
+   [
+    0.01532,
+    1.51316,
+    0.00657
+   ],
+   [
+    0.01974,
+    1.51305,
+    0.00685
+   ],
+   [
+    0.02466,
+    1.5138,
+    0.00818
+   ],
+   [
+    0.02834,
+    1.51505,
+    0.01023
+   ],
+   [
+    0.03145,
+    1.51546,
+    0.01316
+   ],
+   [
+    0.03525,
+    1.51698,
+    0.01694
+   ],
+   [
+    0.03969,
+    1.51722,
+    0.02125
+   ],
+   [
+    0.04369,
+    1.51816,
+    0.02474
+   ],
+   [
+    0.04777,
+    1.52068,
+    0.02835
+   ],
+   [
+    0.05246,
+    1.52443,
+    0.03278
+   ],
+   [
+    0.05525,
+    1.52372,
+    0.03789
+   ],
+   [
+    0.05602,
+    1.52298,
+    0.04238
+   ],
+   [
+    0.05431,
+    1.51772,
+    0.04847
+   ],
+   [
+    0.04731,
+    1.50245,
+    0.0586
+   ],
+   [
+    0.04143,
+    1.49621,
+    0.06404
+   ],
+   [
+    0.037,
+    1.4955,
+    0.0755
+   ],
+   [
+    0.037,
+    1.4895,
+    0.0775
+   ],
+   [
+    0.037,
+    1.4695,
+    0.0895
+   ],
+   [
+    0.0265,
+    1.4104,
+    0.1151
+   ],
+   [
+    0.0265,
+    1.3764,
+    0.1151
+   ]
+  ]
+ },
+ "section": {
+  "normal": [
+   0,
+   0,
+   1
+  ],
+  "part": "연질막(관상 띠)",
+  "note": "이마면(관상 단면) z≈0.075. v.clip({ part: '연질막(관상 띠)', normal: [0,0,1] }) 로 앞쪽을 걷으면 위시상정맥굴·거미막과립·대뇌낫·층이 한 면에 보인다(Gray 769 자리)"
+ },
+ "volumes_cm3": {
+  "거미막밑공간(머리)": 69.76,
+  "소뇌숨뇌수조": 6.37,
+  "다리뇌수조": 1.0,
+  "다리사이수조": 3.06,
+  "왼쪽 뇌실사이구멍": 0.06,
+  "오른쪽 뇌실사이구멍": 0.06,
+  "넷째뇌실 정중구멍": 0.04,
+  "왼쪽 넷째뇌실 가쪽구멍": 0.02,
+  "오른쪽 넷째뇌실 가쪽구멍": 0.02,
+  "거미막밑공간(척수)": 47.84,
+  "허리수조": 16.44
+ }
+}

@@ -19,6 +19,7 @@ export function tissueOf(o) {
   // 눈알: 투명 매질·공막·포도막·망막(이름에 nerve·ligament 가 들어도 눈 조직으로)
   if (has(/\bcornea|\blens\b|vitreous|aqueous humo/) && !has(/zonule|suspensory|ligament/)) return 'clear';
   if (has(/sclera\b|\bsclera |corneo.?scleral|limbus/) && !has(/venous sinus|schlemm/)) return 'sclera';
+  if (has(/choroid plexus|plexus choroid/)) return 'plexus';   // 맥락얼기: 눈 맥락막(choroid)과 다른 혈관 조직
   if (has(/\biris\b|choroid|ciliary (body|process|muscle)|optic choroid/)) return 'uvea';
   if (has(/retina|macula|fovea|optic (nerve head|disc)|ora serrata/)) return 'retina';
   if (has(/conjunctiva/)) return 'mucosa';
@@ -56,13 +57,15 @@ export function tissueOf(o) {
   if (has(/lacteal|lymphatic|lymph vessel|lymph capillar|thoracic duct|cisterna chyli/) && !has(/node|follicle|nodule|endolymph|perilymph/)) return 'lymph';
   // 담관·담세관: 교과서 관례대로 초록빛 노랑
   if (has(/\bbile\b|biliary|hering/)) return 'bile';
+  if (has(/articular capsule|joint capsule|capsule of .*joint/) && !has(/bursa/)) return 'jcapsule';   // 관절주머니: 인대와 같은 섬유 조직이지만 도판에서 따로 보이게
   if (has(/tendon|aponeuros|intersection|ligament|fascia/)) return 'tendon';
   if (has(/enamel/)) return 'enamel';
   if (has(/dentin|cementum/)) return 'dentin';
   if (has(/pulp/)) return 'pulp';
   if (has(/gingiva|mucosa/)) return 'mucosa';
   if (has(/cartilage|disk|disc/)) return 'cartilage';
-  if (has(/spongy|cancellous|trabecul/)) return 'spongy';
+  if (has(/serous pericard|pericardial cavity|pericardial space/)) return 'serosa';   // 장막심장막·심장막안: 얇고 반들한 장막
+  if (has(/spongy|cancellous|trabecul/) && !has(/carneae|septomarginal|cordis/)) return 'spongy';   // 심장 살기둥(trabeculae carneae)은 뼈가 아니다
   if (has(/\bbone\b|skeleton|vertebra|\brib\b|skull/)) return 'bone';
   if (has(/cartery|artery|aorta|arterial/)) return 'artery';
   if (has(/cvein|vein|vena|venous|sinus/)) return 'vein';
@@ -74,9 +77,9 @@ export function tissueOf(o) {
   return 'organ';
 }
 
-const ATLAS = { muscle: 0xb5463c, tendon: 0xece3cf, bone: 0xe8dfc8, cartilage: 0xcfe0e6, artery: 0xc8322b, vein: 0x3b5aa8, nerve: 0xf0d050,
+const ATLAS = { muscle: 0xb5463c, tendon: 0xe2e8ea, bone: 0xe8dfc8, cartilage: 0xcfe0e6, artery: 0xc8322b, vein: 0x3b5aa8, nerve: 0xf0d050,
   valve: 0xf1e6cf, brain: 0xc9a99c, lung: 0xe9a5a0, organ: 0xb9786a, enamel: 0xf6f3ea, dentin: 0xeadbb2, pulp: 0xc9474f, mucosa: 0xe39a9c,
-  kcortex: 0xb8604c, medulla: 0x8e3434, papilla: 0xd9a48c, capsule: 0xe9e0d2, fat: 0xf0d58a, spongy: 0xcf9a78,
+  kcortex: 0xb8604c, medulla: 0x8e3434, papilla: 0xd9a48c, capsule: 0xe9e0d2, jcapsule: 0xc4d0d8, plexus: 0xb4525c, serosa: 0xeadbd2, fat: 0xf0d58a, spongy: 0xcf9a78,
   white: 0xf3ece2, grey: 0xb39184, csf: 0x7fb6d9, clear: 0xdcecf2, sclera: 0xf4f1ea, uvea: 0x6b4a3a, retina: 0xe0956e, lymph: 0xc9dc8a, bile: 0x9cbf3a, nucleus: 0x5b4a8a, lymphoid: 0x9c82b4, follicle: 0x5f437f, lymphmed: 0xd8b6c8,
   zglom: 0xd9893c, zfasc: 0xefd27e, zret: 0xa4553d, amed: 0x8c6d8c, thyroid: 0xb35a4c, parathy: 0xd9a35e,
   colloid: 0xe8a3bd, islet: 0xdcc6d6, parietal: 0xe4889a, chief: 0x8466b0, zymogen: 0xe0909e };
@@ -84,7 +87,7 @@ const ATLAS = { muscle: 0xb5463c, tendon: 0xece3cf, bone: 0xe8dfc8, cartilage: 0
 const CLEAR_OPACITY = 0.28;
 const REAL = { muscle: 0x8e2a24, tendon: 0xeee6d2, bone: 0xe3d7bc, cartilage: 0xd5e2e4, artery: 0xa3221d, vein: 0x4b3f6e, nerve: 0xf2e2b0,
   valve: 0xf0e2c8, brain: 0xd9b7a9, lung: 0xd88d8a, organ: 0x8a3d2f, enamel: 0xf4efe2, dentin: 0xe6d3a3, pulp: 0xb33a40, mucosa: 0xd9817f,
-  kcortex: 0x9a4a38, medulla: 0x6e2226, papilla: 0xc98e78, capsule: 0xe6dccb, fat: 0xe8c66e, spongy: 0xb47a62,
+  kcortex: 0x9a4a38, medulla: 0x6e2226, papilla: 0xc98e78, capsule: 0xe6dccb, jcapsule: 0xd3d8da, plexus: 0x9a3e48, serosa: 0xe2d0c6, fat: 0xe8c66e, spongy: 0xb47a62,
   white: 0xeee3d3, grey: 0xa88676, csf: 0x9cc4dc, clear: 0xe6f0f4, sclera: 0xf0ebe0, uvea: 0x4e3226, retina: 0xc9744f, lymph: 0xe2e0b0, bile: 0x8aa83e, nucleus: 0x4f3f78, lymphoid: 0xc09aa6, follicle: 0x9c7088, lymphmed: 0xd9b4b4,
   zglom: 0xc67a34, zfasc: 0xe2c16a, zret: 0x8e4632, amed: 0x7a5c78, thyroid: 0x9c4438, parathy: 0xc98f4e,
   colloid: 0xd98fa8, islet: 0xcdb2c4, parietal: 0xd27a8a, chief: 0x7a5c9e, zymogen: 0xcf7f8e };
@@ -145,7 +148,7 @@ function realMaterial(tissue, geo, ud) {
   const P = { muscle: [0.55, 0.30, 0.08], tendon: [0.30, 0.65, 0.35], bone: [0.75, 0.0, 0.0], cartilage: [0.35, 0.3, 0.3], artery: [0.35, 0.2, 0.25], vein: [0.4, 0.2, 0.2],
     nerve: [0.45, 0.4, 0.15], enamel: [0.18, 0.2, 0.6], dentin: [0.6, 0.0, 0.0], pulp: [0.5, 0.3, 0.2], mucosa: [0.45, 0.35, 0.25], organ: [0.5, 0.25, 0.2],
     brain: [0.55, 0.25, 0.15], lung: [0.6, 0.2, 0.1], valve: [0.4, 0.4, 0.2], kcortex: [0.6, 0.2, 0.15], medulla: [0.55, 0.2, 0.15], papilla: [0.5, 0.2, 0.2],
-    capsule: [0.3, 0.5, 0.5], fat: [0.45, 0.3, 0.3], white: [0.5, 0.3, 0.2], grey: [0.55, 0.25, 0.15], csf: [0.15, 0.1, 0.8],
+    capsule: [0.3, 0.5, 0.5], jcapsule: [0.4, 0.4, 0.3], plexus: [0.45, 0.3, 0.4], serosa: [0.3, 0.3, 0.7], fat: [0.45, 0.3, 0.3], white: [0.5, 0.3, 0.2], grey: [0.55, 0.25, 0.15], csf: [0.15, 0.1, 0.8],
     clear: [0.05, 0.0, 1.0], sclera: [0.4, 0.3, 0.5], uvea: [0.6, 0.3, 0.1], retina: [0.5, 0.3, 0.3], lymph: [0.35, 0.3, 0.45], bile: [0.4, 0.3, 0.4], nucleus: [0.5, 0.2, 0.2], lymphoid: [0.55, 0.25, 0.2], follicle: [0.55, 0.25, 0.2], lymphmed: [0.5, 0.25, 0.2], zglom: [0.5, 0.25, 0.2], zfasc: [0.5, 0.25, 0.2], zret: [0.5, 0.25, 0.2], amed: [0.5, 0.25, 0.2], thyroid: [0.5, 0.3, 0.2], parathy: [0.5, 0.25, 0.2], colloid: [0.3, 0.2, 0.6], islet: [0.55, 0.25, 0.2], parietal: [0.5, 0.25, 0.25], chief: [0.5, 0.25, 0.25], zymogen: [0.5, 0.25, 0.25] }[tissue] || [0.5, 0.2, 0.1];
   const m = new THREE.MeshPhysicalMaterial({ color: col, roughness: P[0], sheen: P[1], sheenColor: new THREE.Color(tissue === 'muscle' ? 0xffb0a0 : 0xffffff), sheenRoughness: 0.5,
     clearcoat: P[2], clearcoatRoughness: 0.35, side: THREE.DoubleSide });

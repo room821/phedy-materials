@@ -1,0 +1,511 @@
+{
+ "id": "joint-ankle-foot-3d",
+ "version": 1,
+ "title_ko": "왼쪽 발목·뒤발(정강뼈·종아리뼈 아래끝, 발목뼈 7개, 발허리뼈 바닥은 BodyParts3D 실측; 연골·관절주머니·인대·발바닥널힘줄·발꿈치힘줄 아래끝은 실측 뼈 위에 만든 근사)",
+ "file": "joint-ankle-foot.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "BodyParts3D 왼쪽 정강뼈·종아리뼈·발목뼈 7개·발허리뼈 5개(몸 좌표 그대로, 옮기지 않음). BodyParts3D·HuBMAP 에 발목 연골·인대가 대부분 없어 관절연골 셋·발목관절 주머니·세모인대 네 부분·가쪽 인대 셋·아래 정강종아리인대 둘·스프링인대·짧은/긴발바닥인대·발바닥널힘줄·발꿈치힘줄 아래끝(BodyParts3D 발꿈치힘줄 가운데 선을 따름)은 room821 이 실측 뼈 겉에 맞춰 만든 근사(made: true, Gray 354~358 참고)",
+ "license": "CC BY 4.0",
+ "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0 / 연골·인대·널힘줄·힘줄 끝 근사 room821",
+ "parts": [
+  {
+   "name_ko": "왼쪽 정강뼈",
+   "name_en": "left tibia (distal end)",
+   "group": "bone",
+   "nodes": [
+    "tibia_dist_L"
+   ],
+   "aliases_ko": [
+    "정강뼈",
+    "경골",
+    "안쪽복사",
+    "내측복사"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 정강뼈 아래쪽 약 7 cm, 몸 좌표 그대로). 면을 잘게 나눠 다듬음"
+  },
+  {
+   "name_ko": "왼쪽 종아리뼈",
+   "name_en": "left fibula (distal end)",
+   "group": "bone",
+   "nodes": [
+    "fibula_dist_L"
+   ],
+   "aliases_ko": [
+    "종아리뼈",
+    "비골",
+    "가쪽복사",
+    "외측복사"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D 왼쪽 종아리뼈 아래쪽 약 9 cm, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 목말뼈",
+   "name_en": "left talus",
+   "group": "bone",
+   "nodes": [
+    "talus_L"
+   ],
+   "aliases_ko": [
+    "목말뼈",
+    "거골",
+    "발목뼈"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 발꿈치뼈",
+   "name_en": "left calcaneus",
+   "group": "bone",
+   "nodes": [
+    "calcaneus_L"
+   ],
+   "aliases_ko": [
+    "발꿈치뼈",
+    "종골",
+    "발목뼈",
+    "목말받침돌기"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 발배뼈",
+   "name_en": "left navicular",
+   "group": "bone",
+   "nodes": [
+    "navicular_L"
+   ],
+   "aliases_ko": [
+    "발배뼈",
+    "주상골",
+    "발목뼈",
+    "발배뼈거친면"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 입방뼈",
+   "name_en": "left cuboid",
+   "group": "bone",
+   "nodes": [
+    "cuboid_L"
+   ],
+   "aliases_ko": [
+    "입방뼈",
+    "입방골",
+    "발목뼈"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 안쪽쐐기뼈",
+   "name_en": "left medial cuneiform",
+   "group": "bone",
+   "nodes": [
+    "med_cun_L"
+   ],
+   "aliases_ko": [
+    "안쪽쐐기뼈",
+    "내측설상골",
+    "쐐기뼈",
+    "발목뼈"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 중간쐐기뼈",
+   "name_en": "left intermediate cuneiform",
+   "group": "bone",
+   "nodes": [
+    "int_cun_L"
+   ],
+   "aliases_ko": [
+    "중간쐐기뼈",
+    "중간설상골",
+    "쐐기뼈",
+    "발목뼈"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 가쪽쐐기뼈",
+   "name_en": "left lateral cuneiform",
+   "group": "bone",
+   "nodes": [
+    "lat_cun_L"
+   ],
+   "aliases_ko": [
+    "가쪽쐐기뼈",
+    "외측설상골",
+    "쐐기뼈",
+    "발목뼈"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸 좌표 그대로)"
+  },
+  {
+   "name_ko": "왼쪽 첫째발허리뼈",
+   "name_en": "left first metatarsal (base)",
+   "group": "bone",
+   "nodes": [
+    "mtfirst_base_L"
+   ],
+   "aliases_ko": [
+    "첫째발허리뼈",
+    "첫째 발허리뼈",
+    "발허리뼈",
+    "중족골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 20 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 둘째발허리뼈",
+   "name_en": "left second metatarsal (base)",
+   "group": "bone",
+   "nodes": [
+    "mtsecond_base_L"
+   ],
+   "aliases_ko": [
+    "둘째발허리뼈",
+    "둘째 발허리뼈",
+    "발허리뼈",
+    "중족골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 20 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 셋째발허리뼈",
+   "name_en": "left third metatarsal (base)",
+   "group": "bone",
+   "nodes": [
+    "mtthird_base_L"
+   ],
+   "aliases_ko": [
+    "셋째발허리뼈",
+    "셋째 발허리뼈",
+    "발허리뼈",
+    "중족골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 20 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 넷째발허리뼈",
+   "name_en": "left fourth metatarsal (base)",
+   "group": "bone",
+   "nodes": [
+    "mtfourth_base_L"
+   ],
+   "aliases_ko": [
+    "넷째발허리뼈",
+    "넷째 발허리뼈",
+    "발허리뼈",
+    "중족골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 20 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 다섯째발허리뼈",
+   "name_en": "left fifth metatarsal (base)",
+   "group": "bone",
+   "nodes": [
+    "mtfifth_base_L"
+   ],
+   "aliases_ko": [
+    "다섯째발허리뼈",
+    "다섯째 발허리뼈",
+    "발허리뼈",
+    "중족골"
+   ],
+   "made": false,
+   "note": "실측(BodyParts3D, 몸쪽 바닥 약 20 mm 만 남기고 뼈 긴축에 수직으로 자름)"
+  },
+  {
+   "name_ko": "왼쪽 목말뼈 도르래 관절연골",
+   "name_en": "articular cartilage of trochlea of left talus",
+   "group": "cartilage",
+   "nodes": [
+    "talus_cart_L"
+   ],
+   "aliases_ko": [
+    "목말뼈 도르래 연골",
+    "거골 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 목말뼈 도르래 윗면과 안쪽·가쪽 복사면(정강뼈·종아리뼈와 4.5 mm 안으로 마주 보는 면)에 덧씌움. 목말밑관절·목말발배관절 연골은 없음"
+  },
+  {
+   "name_ko": "왼쪽 정강뼈 아래 관절연골",
+   "name_en": "articular cartilage of inferior articular surface of left tibia",
+   "group": "cartilage",
+   "nodes": [
+    "tibia_cart_L"
+   ],
+   "aliases_ko": [
+    "정강뼈 아래관절면 연골",
+    "경골 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 정강뼈 아래관절면(천장)과 안쪽복사 관절면에 덧씌움"
+  },
+  {
+   "name_ko": "왼쪽 가쪽복사 관절연골",
+   "name_en": "articular cartilage of lateral malleolus of left fibula",
+   "group": "cartilage",
+   "nodes": [
+    "fibula_cart_L"
+   ],
+   "aliases_ko": [
+    "가쪽복사 연골",
+    "종아리뼈 연골",
+    "관절연골"
+   ],
+   "made": true,
+   "note": "만든 근사: 실측 종아리뼈 가쪽복사의 목말뼈 닿는 면에 덧씌움"
+  },
+  {
+   "name_ko": "왼쪽 발목관절 관절주머니",
+   "name_en": "articular capsule of left ankle joint (talocrural joint, fibrous membrane)",
+   "group": "ligament",
+   "nodes": [
+    "capsule_L"
+   ],
+   "aliases_ko": [
+    "관절주머니",
+    "발목관절 주머니",
+    "관절낭",
+    "족관절낭"
+   ],
+   "made": true,
+   "note": "만든 근사: 정강뼈·종아리뼈 아래 관절면 가장자리(양 복사 포함)에서 목말뼈 목(앞)·몸통 가장자리(옆·뒤)까지 끊김 없이 감싸는 소매(두께 1.4 mm). 앞뒤는 얇고 느슨, 옆은 곁인대가 덮음"
+  },
+  {
+   "name_ko": "왼쪽 세모인대 정강발배부분",
+   "name_en": "tibionavicular part of left deltoid ligament",
+   "group": "ligament",
+   "nodes": [
+    "dlt_tib_nav_L"
+   ],
+   "aliases_ko": [
+    "세모인대",
+    "삼각인대",
+    "안쪽곁인대",
+    "정강발배인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 세모인대 부채의 맨 앞 영역. 안쪽복사 앞 가장자리에서 목말뼈 목 안쪽 겉을 지나 발배뼈거친면으로 감. 이웃 부분과 경계를 맞댄 한 장의 판(두께 1.6 mm 남짓)"
+  },
+  {
+   "name_ko": "왼쪽 세모인대 앞정강목말부분",
+   "name_en": "anterior tibiotalar part of left deltoid ligament",
+   "group": "ligament",
+   "nodes": [
+    "dlt_atib_tal_L"
+   ],
+   "aliases_ko": [
+    "세모인대",
+    "삼각인대",
+    "안쪽곁인대",
+    "앞정강목말인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 세모인대 부채의 앞 가운데 영역. 안쪽복사 앞쪽에서 목말뼈 목 안쪽으로 감. 실제로는 정강발배부분 밑의 깊은 층이지만 이 묶음은 한 장의 판을 면 영역으로 나눠 겉에 보임"
+  },
+  {
+   "name_ko": "왼쪽 세모인대 정강발꿈치부분",
+   "name_en": "tibiocalcaneal part of left deltoid ligament",
+   "group": "ligament",
+   "nodes": [
+    "dlt_tib_calc_L"
+   ],
+   "aliases_ko": [
+    "세모인대",
+    "삼각인대",
+    "안쪽곁인대",
+    "정강발꿈치인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 세모인대 부채의 가운데 영역. 안쪽복사 끝에서 거의 수직으로 목말받침돌기 안쪽 가장자리로 감"
+  },
+  {
+   "name_ko": "왼쪽 세모인대 뒤정강목말부분",
+   "name_en": "posterior tibiotalar part of left deltoid ligament",
+   "group": "ligament",
+   "nodes": [
+    "dlt_ptib_tal_L"
+   ],
+   "aliases_ko": [
+    "세모인대",
+    "삼각인대",
+    "안쪽곁인대",
+    "뒤정강목말인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 세모인대 부채의 뒤 영역. 안쪽복사 뒤 가장자리에서 목말뼈 뒤돌기 안쪽결절로 감. 부채에서 가장 두꺼움(최대 2.4 mm 남짓). 실제로는 깊은 층"
+  },
+  {
+   "name_ko": "왼쪽 앞목말종아리인대",
+   "name_en": "left anterior talofibular ligament",
+   "group": "ligament",
+   "nodes": [
+    "atfl_L"
+   ],
+   "aliases_ko": [
+    "앞목말종아리인대",
+    "전거비인대",
+    "가쪽곁인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 가쪽복사 앞 가장자리에서 앞안쪽으로 거의 수평하게 목말뼈 목 가쪽으로 가는 납작한 띠(폭 7.5~10.5 mm, 두께 2.0 mm). 발목 삠에서 가장 흔히 다침"
+  },
+  {
+   "name_ko": "왼쪽 발꿈치종아리인대",
+   "name_en": "left calcaneofibular ligament",
+   "group": "ligament",
+   "nodes": [
+    "cfl_L"
+   ],
+   "aliases_ko": [
+    "발꿈치종아리인대",
+    "종비인대",
+    "가쪽곁인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 가쪽복사 끝에서 뒤아래로 발꿈치뼈 가쪽면으로 가는 둥근 끈(폭 6.5 mm, 두께 3.0 mm). 종아리근 힘줄 밑을 지남(힘줄은 없음)"
+  },
+  {
+   "name_ko": "왼쪽 뒤목말종아리인대",
+   "name_en": "left posterior talofibular ligament",
+   "group": "ligament",
+   "nodes": [
+    "ptfl_L"
+   ],
+   "aliases_ko": [
+    "뒤목말종아리인대",
+    "후거비인대",
+    "가쪽곁인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 가쪽복사 안쪽 뒤 오목(복사오목)에서 거의 수평하게 뒤안쪽으로 목말뼈 뒤돌기 가쪽결절로 가는 두꺼운 띠(폭 7.5 mm, 두께 2.8 mm)"
+  },
+  {
+   "name_ko": "왼쪽 앞정강종아리인대",
+   "name_en": "left anterior inferior tibiofibular ligament",
+   "group": "ligament",
+   "nodes": [
+    "aitfl_L"
+   ],
+   "aliases_ko": [
+    "앞정강종아리인대",
+    "전하경비인대",
+    "정강종아리인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 정강뼈 아래끝 앞가쪽 결절에서 아래가쪽으로 비스듬히 가쪽복사 앞 가장자리로 가는 납작한 띠(폭 12 mm). 정강뼈와 종아리뼈를 묶음"
+  },
+  {
+   "name_ko": "왼쪽 뒤정강종아리인대",
+   "name_en": "left posterior inferior tibiofibular ligament",
+   "group": "ligament",
+   "nodes": [
+    "pitfl_L"
+   ],
+   "aliases_ko": [
+    "뒤정강종아리인대",
+    "후하경비인대",
+    "정강종아리인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 정강뼈 아래끝 뒤가쪽에서 아래가쪽으로 가쪽복사 뒤로 가는 두꺼운 띠(폭 11 mm)"
+  },
+  {
+   "name_ko": "왼쪽 발바닥발꿈치발배인대",
+   "name_en": "left plantar calcaneonavicular ligament (spring ligament)",
+   "group": "ligament",
+   "nodes": [
+    "spring_L"
+   ],
+   "aliases_ko": [
+    "발바닥발꿈치발배인대",
+    "스프링인대",
+    "용수철인대",
+    "족저종주인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 목말받침돌기 앞 가장자리에서 발배뼈 바닥 안쪽으로 가는 넓고 두꺼운 판(폭 10 mm, 두께 3 mm). 목말뼈머리 안쪽 아래를 받쳐 안쪽 세로활을 지탱"
+  },
+  {
+   "name_ko": "왼쪽 짧은발바닥인대",
+   "name_en": "left short plantar ligament (plantar calcaneocuboid ligament)",
+   "group": "ligament",
+   "nodes": [
+    "short_plantar_L"
+   ],
+   "aliases_ko": [
+    "짧은발바닥인대",
+    "단족저인대",
+    "발바닥발꿈치입방인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 발꿈치뼈 앞결절 바닥에서 입방뼈 바닥 뒤쪽으로 가는 짧고 넓은 판(폭 16 mm). 긴발바닥인대 깊은 쪽"
+  },
+  {
+   "name_ko": "왼쪽 긴발바닥인대",
+   "name_en": "left long plantar ligament",
+   "group": "ligament",
+   "nodes": [
+    "long_plantar_L"
+   ],
+   "aliases_ko": [
+    "긴발바닥인대",
+    "장족저인대"
+   ],
+   "made": true,
+   "note": "만든 근사: 발꿈치뼈 바닥(융기 앞)에서 입방뼈 능선 위를 지나 둘째~넷째 발허리뼈 바닥으로 가는 긴 판(폭 14~20 mm). 입방뼈 고랑과 함께 긴종아리근 힘줄 굴을 만듦(힘줄은 없음). BodyParts3D 의 같은 이름 메시는 발가락 쪽 갈래가 있는 다른 모양이라 쓰지 않음"
+  },
+  {
+   "name_ko": "왼쪽 발바닥널힘줄",
+   "name_en": "left plantar aponeurosis",
+   "group": "tendon",
+   "nodes": [
+    "plantar_apo_L"
+   ],
+   "aliases_ko": [
+    "발바닥널힘줄",
+    "족저건막",
+    "발바닥근막"
+   ],
+   "made": true,
+   "note": "만든 근사: 발꿈치뼈융기 안쪽돌기에 붙어 시작해 발 아치를 따라 뼈·발바닥 인대 아래 3 mm 남짓에 붙어 앞으로 넓어지는 판(가운데 두께 약 1.8 mm, 가장자리 0.7 mm)과, 그 앞에서 첫째~다섯째 발허리뼈 머리 바닥으로 가는 다섯 갈래(폭 8~6 mm). 판과 갈래는 겹쳐 이어진 따로 닫힌 조각 여섯. 발허리뼈 머리 자리는 BodyParts3D 발허리뼈 전체에서 잡았고(이 묶음에는 바닥만 있음, 머리는 skeleton 묶음), 실제로는 널힘줄과 뼈 사이에 발바닥 근육층이 있어 더 떨어져 있음"
+  },
+  {
+   "name_ko": "왼쪽 발꿈치힘줄",
+   "name_en": "left calcaneal tendon (Achilles tendon)",
+   "group": "tendon",
+   "nodes": [
+    "achilles_L"
+   ],
+   "aliases_ko": [
+    "발꿈치힘줄",
+    "아킬레스힘줄",
+    "아킬레스건",
+    "종골건"
+   ],
+   "made": true,
+   "note": "만든 근사: BodyParts3D 왼쪽 발꿈치힘줄 아래쪽 약 10 cm 의 가운데 선(몸 좌표)을 따라 다시 만든 힘줄. 위(장딴지 쪽)는 폭 28 mm·두께 3 mm 로 넓고 얇고, 가운데(닿는 곳 위 4~6 cm)는 13x7 mm 로 둥글며, 아래 절반은 발꿈치뼈융기 뒷면에 붙어 폭 21 mm 로 넓어지며 끝남. 융기 위쪽 뒷면과는 1 mm 남짓 떨어짐(발꿈치힘줄밑 윤활주머니 자리, 주머니는 없음). 원래 메시는 점이 적은 납작한 판이고 아래 끝이 뼈를 뚫어 쓰지 않음"
+  }
+ ]
+}
