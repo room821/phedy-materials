@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>분자 보기 부품 시험</title>
+<style>
+  html, body { margin: 0; font: 14px/1.45 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; color: #1b1d22; background: #fff; }
+  main { display: grid; grid-template-columns: 1fr 260px; height: 100vh; }
+  #view { position: relative; min-height: 360px; }
+  aside { border-left: 1px solid #e4e6ea; padding: 14px; overflow: auto; }
+  h1 { font-size: 16px; margin: 0 0 4px; }
+  h2 { font-size: 12px; margin: 16px 0 6px; color: #50545c; font-weight: 600; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; }
+  button { font: inherit; border: 1px solid #d5d8dd; background: #fff; border-radius: 6px; padding: 4px 9px; cursor: pointer; }
+  button[aria-pressed="true"] { background: #1b1d22; color: #fff; border-color: #1b1d22; }
+  #legend div { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+  #legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; border: 1px solid rgba(0,0,0,.15); }
+  #note { font-size: 12px; color: #50545c; white-space: pre-wrap; }
+  #pick { font-size: 12px; color: #50545c; min-height: 1.4em; }
+  @media (max-width: 720px) { main { grid-template-columns: 1fr; grid-template-rows: 60vh auto; } aside { border-left: 0; border-top: 1px solid #e4e6ea; } }
+</style>
+</head>
+<body>
+<main>
+  <div id="view"></div>
+  <aside>
+    <h1 id="title">불러오는 중</h1>
+    <div id="pick">원자를 누르면 잔기 이름이 나와요.</div>
+    <h2>보기</h2><div class="row" id="reps"></div>
+    <h2>색</h2><div class="row" id="colors"></div>
+    <div id="legend"></div>
+    <h2>자리</h2><div class="row" id="sites"></div>
+    <p id="note"></p>
+  </aside>
+</main>
+<script type="module">
+// 모형은 fetch 로 읽지 않고 스크립트 모듈(.glb.js·meta.js)로 import 한다(게시형 아티팩트는 jsDelivr npm 스크립트만 열림).
+// 쓰는 법: demo.html?id=insulin            -> 같은 판 npm 묶음의 mol/insulin/v1/insulin.glb.js, meta.js
+//          demo.html?glb=<주소>&meta=<주소>  -> 다른 곳(.glb·meta.json 도 됨, 로컬 시험용)
+import { mount } from './molecule.js';
+const q = new URLSearchParams(location.search);
+const id = q.get('id') || 'hemoglobin-deoxy';
+const ROOT = new URL('../../../', import.meta.url).href;   // 묶음 뿌리(parts/molecule-viewer/v1 에서 세 칸 위)
+const glb = q.get('glb') || `${ROOT}mol/${id}/v1/${id}.glb.js`;
+const meta = q.get('meta') || `${ROOT}mol/${id}/v1/meta.js`;
+const $ = (s) => document.querySelector(s);
+const REP_KO = { cartoon: '띠', ballstick: '막대공', surface: '겉면', stick: '막대', spacefill: '공간 채움' };
+const COL_KO = { chain: '사슬', element: '원소', ss: '이차구조', hydrophobicity: '소수성', molecule: '분자 무리' };
+
+const v = await mount($('#view'), {
+  model: glb, meta, background: '#ffffff',
+  onPickAtom: (a) => { const r = v.residueInfo(a); $('#pick').textContent = `${r.chain_ko || ''} ${r.resn}${r.kind === 'small' ? '' : ' ' + r.seq} · ${r.element_ko}${r.ss ? ' · ' + r.ss : ''}`; },
+});
+$('#title').textContent = v.meta.title_ko || v.meta.name_ko;
+
+function group(box, items, label, onPick, current) {
+  box.innerHTML = '';
+  for (const it of items) {
+    const b = document.createElement('button');
+    b.textContent = label(it); b.setAttribute('aria-pressed', String(it === current));
+    b.addEventListener('click', () => { box.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true'); onPick(it); });
+    box.appendChild(b);
+  }
+}
+function legend() {
+  $('#legend').innerHTML = v.legend().slice(0, 12).map((l) => `<div><i style="background:${l.color}"></i>${l.label}</div>`).join('');
+}
+group($('#reps'), v.reps, (r) => REP_KO[r] || r, (r) => v.setRep(r), v.reps[0]);
+group($('#colors'), v.colors, (c) => COL_KO[c] || c, (c) => { v.setColor(c); legend(); }, v.colors[0]);
+group($('#sites'), [null, ...v.sites], (s) => (s ? s.name_ko : '전체'), (s) => {
+  if (!s) { v.clearSite(); v.focus(() => true, { distance: 1.4 }); $('#note').textContent = ''; return; }
+  v.showSite(s.key, { dim: true });
+  const ms = (v.meta.sites || []).find((x) => x.key === s.key);
+  $('#note').textContent = (ms && ms.note_ko) || '';
+}, null);
+legend();
+v.focus(() => true, { from: [0, 0, 1], distance: 1.4, duration: 0 });
+window.__v = v;
+</script>
+</body>
+</html>

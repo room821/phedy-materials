@@ -1,0 +1,79 @@
+{
+ "id": "aspirin",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "아스피린(아세틸살리실산)",
+ "name_ko": "아스피린(아세틸살리실산)",
+ "name_en": "Acetylsalicylic acid",
+ "aliases_ko": [
+  "아세틸살리실산",
+  "ASA",
+  "아스피린"
+ ],
+ "file": "aspirin.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 0.80 x 0.66 x 0.27 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 2244,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2244",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 21,
+  "bonds": 21,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "acetyl",
+   "name_ko": "아세틸기(효소로 넘어가는 부분)",
+   "note_ko": "COX 의 Ser530 에 이 아세틸기를 넘긴다(비가역). 남는 것이 살리실산.",
+   "color": "#e07020",
+   "smarts": "CC(=O)Oc"
+  },
+  {
+   "key": "cooh",
+   "name_ko": "카복실기",
+   "note_ko": "산성(pKa 약 3.5). 위 점막 자극의 한 원인.",
+   "color": "#e04040",
+   "smarts": "c-C(=O)[OH]"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "아스피린(아세틸살리실산)",
+   "name_en": "Acetylsalicylic acid",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_aspirin",
+    "stick_aspirin",
+    "spacefill_aspirin"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 2244,
+   "formula": "C9H8O4",
+   "iupac": "2-acetyloxybenzoic acid"
+  }
+ ],
+ "formula": "C9H8O4",
+ "iupac": "2-acetyloxybenzoic acid",
+ "molecular_weight": "180.16",
+ "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+ "xlogp": 1.2,
+ "stereocentres": []
+}

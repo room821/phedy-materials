@@ -1,0 +1,79 @@
+{
+ "id": "acetylcholine",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "아세틸콜린(신경전달물질)",
+ "name_ko": "아세틸콜린",
+ "name_en": "Acetylcholine",
+ "aliases_ko": [
+  "ACh",
+  "아세틸콜린"
+ ],
+ "file": "acetylcholine.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 0.90 x 0.34 x 0.42 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 187,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/187",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 26,
+  "bonds": 25,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "quat",
+   "name_ko": "4차 암모늄(양전하)",
+   "note_ko": "늘 양전하. 니코틴 수용체 방향족 상자(Trp149 등)와 양이온-π.",
+   "color": "#3b6fc4",
+   "smarts": "C[N+](C)(C)C"
+  },
+  {
+   "key": "ester",
+   "name_ko": "아세틸 에스터",
+   "note_ko": "아세틸콜린에스터레이스가 여기를 끊어 아세트산 + 콜린.",
+   "color": "#e04040",
+   "with_h": false,
+   "smarts": "CC(=O)OC"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "아세틸콜린",
+   "name_en": "Acetylcholine",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_acetylcholine",
+    "stick_acetylcholine",
+    "spacefill_acetylcholine"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 187,
+   "formula": "C7H16NO2+",
+   "iupac": "2-acetyloxyethyl(trimethyl)azanium"
+  }
+ ],
+ "formula": "C7H16NO2+",
+ "iupac": "2-acetyloxyethyl(trimethyl)azanium",
+ "molecular_weight": "146.21",
+ "smiles": "CC(=O)OCC[N+](C)(C)C",
+ "xlogp": 0.2,
+ "stereocentres": []
+}

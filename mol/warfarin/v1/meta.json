@@ -1,0 +1,78 @@
+{
+ "id": "warfarin",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "와파린(쿠마린 항응고제)",
+ "name_ko": "와파린",
+ "name_en": "Warfarin",
+ "aliases_ko": [
+  "와파린",
+  "쿠마딘",
+  "비타민 K 길항제"
+ ],
+ "file": "warfarin.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 1.02 x 0.92 x 0.53 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 54678486,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/54678486",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 39,
+  "bonds": 41,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "coumarin",
+   "name_ko": "4-하이드록시쿠마린 고리",
+   "note_ko": "비타민 K 와 닮아 비타민 K 에폭사이드 환원효소(VKORC1)를 막는다.",
+   "color": "#3b6fc4",
+   "smarts": "O=c1oc2ccccc2c(O)c1"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "와파린",
+   "name_en": "Warfarin",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_warfarin",
+    "stick_warfarin",
+    "spacefill_warfarin"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 54678486,
+   "formula": "C19H16O4",
+   "iupac": "4-hydroxy-3-(3-oxo-1-phenylbutyl)chromen-2-one"
+  }
+ ],
+ "formula": "C19H16O4",
+ "iupac": "4-hydroxy-3-(3-oxo-1-phenylbutyl)chromen-2-one",
+ "molecular_weight": "308.3",
+ "smiles": "CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O",
+ "xlogp": 2.7,
+ "stereocentres": [
+  {
+   "atom": 4,
+   "cip": "R",
+   "element": "C"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "metformin",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "메트포민(비구아나이드)",
+ "name_ko": "메트포민",
+ "name_en": "Metformin",
+ "aliases_ko": [
+  "메트포르민",
+  "다이메틸비구아나이드",
+  "글루코파지"
+ ],
+ "file": "metformin.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 0.70 x 0.44 x 0.31 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 4091,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4091",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 20,
+  "bonds": 19,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "biguanide",
+   "name_ko": "비구아나이드",
+   "note_ko": "구아니딘 둘이 이어진 강한 염기. 생리 pH 에서 양전하, 친수성이라 간·장 세포로 운반체(OCT1)를 통해 들어간다.",
+   "color": "#3b6fc4",
+   "smarts": "[#7]~[#6](~[#7])~[#7]~[#6](~[#7])~[#7]"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "메트포민",
+   "name_en": "Metformin",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_metformin",
+    "stick_metformin",
+    "spacefill_metformin"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 4091,
+   "formula": "C4H11N5",
+   "iupac": "3-(diaminomethylidene)-1,1-dimethylguanidine"
+  }
+ ],
+ "formula": "C4H11N5",
+ "iupac": "3-(diaminomethylidene)-1,1-dimethylguanidine",
+ "molecular_weight": "129.16",
+ "smiles": "CN(C)C(=N)N=C(N)N",
+ "xlogp": -1.3,
+ "stereocentres": []
+}

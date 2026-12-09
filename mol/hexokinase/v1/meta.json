@@ -1,0 +1,368 @@
+{
+ "id": "hexokinase",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "헥소키네이스 I(포도당·포도당 6-인산 결합)",
+ "name_ko": "헥소키네이스 I",
+ "name_en": "Human hexokinase I with glucose and glucose-6-phosphate",
+ "aliases_ko": [
+  "헥소키나아제",
+  "헥소카이네이스",
+  "헥소키나제",
+  "HK1",
+  "육탄당 인산화효소"
+ ],
+ "file": "hexokinase.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 긴 축이 X, 다음 축이 Y(주축 맞추기, 회전만 하고 거울상으로 뒤집지 않음). 크기 약 13.5 x 6.1 x 6.0 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "1HKB",
+  "url": "https://www.rcsb.org/structure/1HKB",
+  "title": "Crystal structure of recombinant human brain hexokinase type I complexed with glucose and glucose-6-phosphate",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit), 사슬 A",
+  "removed": [
+   "사슬 B(결정 속 두 번째 분자)"
+  ]
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 1HKB (Aleshin AE, Zeng C, Bartunik HD, Fromm HJ, Honzatko RB. J Mol Biol 1998;282:345-357), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "결합 자리 둘레 잔기만(나머지는 띠로)",
+ "counts": {
+  "atoms": 7090,
+  "residues": 899,
+  "chains": 1,
+  "ballstick_atoms": 1100,
+  "bonds": 7194,
+  "surface_faces": 36000
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "헥소키네이스 I 사슬",
+   "name_en": "Hexokinase I chain A",
+   "color": "#5a8f3c",
+   "desc_ko": "917개 아미노산. 앞쪽 절반(1-475, 조절 부위)과 뒤쪽 절반(476-917, 촉매 부위)이 서로 닮은 두 반쪽이다."
+  }
+ ],
+ "ligands": [
+  {
+   "code": "BGC",
+   "name_ko": "포도당",
+   "name_en": "beta-D-glucose",
+   "color": "#e8a020",
+   "aliases_ko": [
+    "글루코스",
+    "베타-D-포도당"
+   ],
+   "separate": true
+  },
+  {
+   "code": "G6P",
+   "name_ko": "포도당 6-인산",
+   "name_en": "Glucose 6-phosphate",
+   "color": "#c03080",
+   "aliases_ko": [
+    "글루코스 6-인산",
+    "G6P"
+   ],
+   "separate": true
+  },
+  {
+   "code": "CA",
+   "name_ko": "칼슘 이온",
+   "name_en": "Calcium ion",
+   "group": "ion"
+  }
+ ],
+ "sites": [
+  {
+   "key": "glc_c",
+   "name_ko": "촉매 반쪽 포도당 자리",
+   "pocket_of": "BGC A 920",
+   "cut": 3.6,
+   "max_residues": 12,
+   "chain_tag": false,
+   "color": "#e8a020",
+   "aliases_ko": [
+    "활성 자리",
+    "기질 자리",
+    "포도당 결합 자리"
+   ],
+   "note_ko": "뒤쪽 절반(촉매)의 포도당 자리. Asp657 이 포도당 6번 OH 를 활성화하고, Glu708·Glu742·Asn656·Ser603 등이 포도당 OH 와 수소 결합한다. 포도당이 붙으면 두 작은 엽이 닫히는 유도 맞춤(induced fit)이 일어난다.",
+   "residues_resolved": [
+    "A:SER603",
+    "A:PHE604",
+    "A:THR620",
+    "A:LYS621",
+    "A:ASN656",
+    "A:ASP657",
+    "A:THR658",
+    "A:ILE677",
+    "A:ASN683",
+    "A:GLU708",
+    "A:GLN739",
+    "A:GLU742"
+   ]
+  },
+  {
+   "key": "g6p_c",
+   "name_ko": "촉매 반쪽 G6P 자리(산물 억제)",
+   "pocket_of": "G6P A 921",
+   "cut": 3.6,
+   "max_residues": 12,
+   "chain_tag": false,
+   "color": "#c03080",
+   "aliases_ko": [
+    "산물 억제",
+    "G6P 억제 자리"
+   ],
+   "note_ko": "산물 포도당 6-인산(G6P)이 붙는 자리. 헥소키네이스 I 은 G6P 에 억제되어 세포에 G6P 가 쌓이면 포도당 인산화를 멈춘다(간의 글루코키네이스는 G6P 에 억제되지 않는다).",
+   "residues_resolved": [
+    "A:ASP532",
+    "A:THR536",
+    "A:SER603",
+    "A:ASP657",
+    "A:GLY679",
+    "A:THR680",
+    "A:ASP861",
+    "A:THR863",
+    "A:SER897"
+   ]
+  },
+  {
+   "key": "glc_n",
+   "name_ko": "조절 반쪽 포도당 자리",
+   "pocket_of": "BGC A 918",
+   "cut": 3.6,
+   "max_residues": 12,
+   "chain_tag": false,
+   "color": "#f0c040",
+   "aliases_ko": [
+    "N 쪽 포도당 자리"
+   ],
+   "note_ko": "앞쪽 절반에도 포도당·G6P 자리가 있다(촉매 활성은 없음, 조절 역할).",
+   "residues_resolved": [
+    "A:SER155",
+    "A:PHE156",
+    "A:THR172",
+    "A:LYS173",
+    "A:ASN208",
+    "A:ASP209",
+    "A:ASN235",
+    "A:GLU260",
+    "A:GLN291",
+    "A:GLU294"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "헥소키네이스 I 사슬",
+   "name_en": "Hexokinase I chain A",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "효소 사슬"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "16-914",
+   "desc_ko": "917개 아미노산. 앞쪽 절반(1-475, 조절 부위)과 뒤쪽 절반(476-917, 촉매 부위)이 서로 닮은 두 반쪽이다."
+  },
+  {
+   "name_ko": "포도당(조절 반쪽)",
+   "name_en": "beta-D-glucose (BGC A 918)",
+   "group": "ligand",
+   "nodes": [
+    "lig_BGC_A918"
+   ],
+   "aliases_ko": [
+    "글루코스",
+    "베타-D-포도당"
+   ],
+   "made": false,
+   "pdb_ligand": "BGC A 918",
+   "residues_in_unit": [
+    "BGC"
+   ]
+  },
+  {
+   "name_ko": "포도당 6-인산(조절 반쪽)",
+   "name_en": "Glucose 6-phosphate (G6P A 919)",
+   "group": "ligand",
+   "nodes": [
+    "lig_G6P_A919"
+   ],
+   "aliases_ko": [
+    "글루코스 6-인산",
+    "G6P"
+   ],
+   "made": false,
+   "pdb_ligand": "G6P A 919",
+   "residues_in_unit": [
+    "G6P"
+   ]
+  },
+  {
+   "name_ko": "포도당(촉매 반쪽)",
+   "name_en": "beta-D-glucose (BGC A 920)",
+   "group": "ligand",
+   "nodes": [
+    "lig_BGC_A920"
+   ],
+   "aliases_ko": [
+    "글루코스",
+    "베타-D-포도당"
+   ],
+   "made": false,
+   "pdb_ligand": "BGC A 920",
+   "residues_in_unit": [
+    "BGC"
+   ]
+  },
+  {
+   "name_ko": "포도당 6-인산(촉매 반쪽)",
+   "name_en": "Glucose 6-phosphate (G6P A 921)",
+   "group": "ligand",
+   "nodes": [
+    "lig_G6P_A921"
+   ],
+   "aliases_ko": [
+    "글루코스 6-인산",
+    "G6P"
+   ],
+   "made": false,
+   "pdb_ligand": "G6P A 921",
+   "residues_in_unit": [
+    "G6P"
+   ]
+  },
+  {
+   "name_ko": "칼슘 이온 1",
+   "name_en": "Calcium ion (CA A 922)",
+   "group": "ion",
+   "nodes": [
+    "lig_CA_A922"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pdb_ligand": "CA A 922",
+   "residues_in_unit": [
+    "CA"
+   ]
+  },
+  {
+   "name_ko": "칼슘 이온 2",
+   "name_en": "Calcium ion (CA A 923)",
+   "group": "ion",
+   "nodes": [
+    "lig_CA_A923"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pdb_ligand": "CA A 923",
+   "residues_in_unit": [
+    "CA"
+   ]
+  },
+  {
+   "name_ko": "촉매 반쪽 포도당 자리",
+   "name_en": "glc_c",
+   "group": "site",
+   "nodes": [
+    "site_glc_c"
+   ],
+   "aliases_ko": [
+    "활성 자리",
+    "기질 자리",
+    "포도당 결합 자리"
+   ],
+   "made": false,
+   "site": "glc_c",
+   "residues": [
+    "A:SER603",
+    "A:PHE604",
+    "A:THR620",
+    "A:LYS621",
+    "A:ASN656",
+    "A:ASP657",
+    "A:THR658",
+    "A:ILE677",
+    "A:ASN683",
+    "A:GLU708",
+    "A:GLN739",
+    "A:GLU742"
+   ],
+   "desc_ko": "뒤쪽 절반(촉매)의 포도당 자리. Asp657 이 포도당 6번 OH 를 활성화하고, Glu708·Glu742·Asn656·Ser603 등이 포도당 OH 와 수소 결합한다. 포도당이 붙으면 두 작은 엽이 닫히는 유도 맞춤(induced fit)이 일어난다."
+  },
+  {
+   "name_ko": "촉매 반쪽 G6P 자리(산물 억제)",
+   "name_en": "g6p_c",
+   "group": "site",
+   "nodes": [
+    "site_g6p_c"
+   ],
+   "aliases_ko": [
+    "산물 억제",
+    "G6P 억제 자리"
+   ],
+   "made": false,
+   "site": "g6p_c",
+   "residues": [
+    "A:ASP532",
+    "A:THR536",
+    "A:SER603",
+    "A:ASP657",
+    "A:GLY679",
+    "A:THR680",
+    "A:ASP861",
+    "A:THR863",
+    "A:SER897"
+   ],
+   "desc_ko": "산물 포도당 6-인산(G6P)이 붙는 자리. 헥소키네이스 I 은 G6P 에 억제되어 세포에 G6P 가 쌓이면 포도당 인산화를 멈춘다(간의 글루코키네이스는 G6P 에 억제되지 않는다)."
+  },
+  {
+   "name_ko": "조절 반쪽 포도당 자리",
+   "name_en": "glc_n",
+   "group": "site",
+   "nodes": [
+    "site_glc_n"
+   ],
+   "aliases_ko": [
+    "N 쪽 포도당 자리"
+   ],
+   "made": false,
+   "site": "glc_n",
+   "residues": [
+    "A:SER155",
+    "A:PHE156",
+    "A:THR172",
+    "A:LYS173",
+    "A:ASN208",
+    "A:ASP209",
+    "A:ASN235",
+    "A:GLU260",
+    "A:GLN291",
+    "A:GLU294"
+   ],
+   "desc_ko": "앞쪽 절반에도 포도당·G6P 자리가 있다(촉매 활성은 없음, 조절 역할)."
+  }
+ ]
+}

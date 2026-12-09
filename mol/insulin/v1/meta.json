@@ -1,0 +1,338 @@
+{
+ "id": "insulin",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "인슐린(A·B 사슬, 이황화 결합 셋, 아연)",
+ "name_ko": "인슐린",
+ "name_en": "Pig insulin (2Zn crystal form, dimer with two zinc ions)",
+ "aliases_ko": [
+  "인슐린 이량체",
+  "인슐린 단량체",
+  "췌장 호르몬",
+  "이자 호르몬"
+ ],
+ "file": "insulin.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 긴 축이 X, 다음 축이 Y(주축 맞추기, 회전만 하고 거울상으로 뒤집지 않음). 크기 약 4.3 x 3.2 x 2.3 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "4INS",
+  "url": "https://www.rcsb.org/structure/4INS",
+  "title": "The structure of 2Zn pig insulin crystals at 1.5 A resolution",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit)",
+  "removed": []
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 4INS (Baker EN, Blundell TL, Cutfield JF, et al. Philos Trans R Soc Lond B 1988;319:369-456), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "모든 원자",
+ "counts": {
+  "atoms": 808,
+  "residues": 102,
+  "chains": 4,
+  "ballstick_atoms": 806,
+  "bonds": 828,
+  "surface_faces": 24000
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "A 사슬(분자 1)",
+   "name_en": "Insulin A chain, molecule 1",
+   "color": "#d64541",
+   "desc_ko": "21개 아미노산."
+  },
+  {
+   "id": "B",
+   "name_ko": "B 사슬(분자 1)",
+   "name_en": "Insulin B chain, molecule 1",
+   "color": "#3b6fc4",
+   "desc_ko": "30개 아미노산."
+  },
+  {
+   "id": "C",
+   "name_ko": "A 사슬(분자 2)",
+   "name_en": "Insulin A chain, molecule 2",
+   "color": "#f08a7e"
+  },
+  {
+   "id": "D",
+   "name_ko": "B 사슬(분자 2)",
+   "name_en": "Insulin B chain, molecule 2",
+   "color": "#86aee6"
+  }
+ ],
+ "ligands": [
+  {
+   "code": "ZN",
+   "name_ko": "아연 이온",
+   "name_en": "Zinc ion",
+   "group": "ion",
+   "aliases_ko": [
+    "아연",
+    "Zn2+"
+   ],
+   "note_ko": "세 이량체가 아연 두 개를 사이에 두고 육량체로 모인다(이자 베타세포 분비 과립 안 저장 형태). 이 파일에는 이량체 하나와 아연 둘만 있다."
+  }
+ ],
+ "sites": [
+  {
+   "key": "ss",
+   "name_ko": "이황화 결합 셋(분자 1)",
+   "residues": [
+    "A:6",
+    "A:7",
+    "A:11",
+    "A:20",
+    "B:7",
+    "B:19"
+   ],
+   "color": "#e6c832",
+   "aliases_ko": [
+    "이황화 결합",
+    "다이설파이드",
+    "시스테인 다리",
+    "S-S 결합"
+   ],
+   "note_ko": "A6-A11(사슬 안), A7-B7, A20-B19(사슬 사이). 프로인슐린에서 C 펩타이드가 잘려 나가도 두 사슬이 이 다리로 붙어 있다.",
+   "residues_resolved": [
+    "A:CYS6",
+    "A:CYS7",
+    "A:CYS11",
+    "A:CYS20",
+    "B:CYS7",
+    "B:CYS19"
+   ]
+  },
+  {
+   "key": "dimer",
+   "name_ko": "이량체 접촉면(B24-B26)",
+   "residues": [
+    "B:24",
+    "B:25",
+    "B:26",
+    "D:24",
+    "D:25",
+    "D:26"
+   ],
+   "color": "#a040c0",
+   "aliases_ko": [
+    "이량체 접촉",
+    "B 사슬 끝",
+    "Phe-Phe-Tyr"
+   ],
+   "note_ko": "B 사슬 C 끝의 Phe24-Phe25-Tyr26 이 두 분자 사이 역평행 베타 병풍을 만든다. 속효성 인슐린 유사체(리스프로: B28·B29 자리 바꿈, 아스파트: B28 Asp)는 이 근처를 바꿔 이량체·육량체가 빨리 풀리게 했다.",
+   "residues_resolved": [
+    "B:PHE24",
+    "B:PHE25",
+    "B:TYR26",
+    "D:PHE24",
+    "D:PHE25",
+    "D:TYR26"
+   ]
+  },
+  {
+   "key": "zinc",
+   "name_ko": "아연 자리(His B10)",
+   "residues": [
+    "B:10",
+    "D:10"
+   ],
+   "ligand": [
+    "ZN B 101",
+    "ZN D 101"
+   ],
+   "color": "#7d80b0",
+   "aliases_ko": [
+    "히스티딘 B10",
+    "아연 결합"
+   ],
+   "note_ko": "B 사슬 10번 히스티딘이 아연에 배위한다. 육량체에서는 세 분자의 His B10 이 아연 하나를 둘러싼다.",
+   "residues_resolved": [
+    "B:HIS10",
+    "D:HIS10"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "A 사슬(분자 1)",
+   "name_en": "Insulin A chain, molecule 1",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "A사슬",
+    "A 사슬"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "1-21",
+   "desc_ko": "21개 아미노산."
+  },
+  {
+   "name_ko": "B 사슬(분자 1)",
+   "name_en": "Insulin B chain, molecule 1",
+   "group": "chain",
+   "nodes": [
+    "cartoon_B",
+    "atoms_B",
+    "surface_B"
+   ],
+   "aliases_ko": [
+    "B사슬",
+    "B 사슬"
+   ],
+   "made": false,
+   "chain": "B",
+   "residues": "1-30",
+   "desc_ko": "30개 아미노산."
+  },
+  {
+   "name_ko": "A 사슬(분자 2)",
+   "name_en": "Insulin A chain, molecule 2",
+   "group": "chain",
+   "nodes": [
+    "cartoon_C",
+    "atoms_C",
+    "surface_C"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "chain": "C",
+   "residues": "1-21"
+  },
+  {
+   "name_ko": "B 사슬(분자 2)",
+   "name_en": "Insulin B chain, molecule 2",
+   "group": "chain",
+   "nodes": [
+    "cartoon_D",
+    "atoms_D",
+    "surface_D"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "chain": "D",
+   "residues": "1-30"
+  },
+  {
+   "name_ko": "아연 이온(B1)",
+   "name_en": "Zinc ion (ZN B 101)",
+   "group": "ion",
+   "nodes": [
+    "lig_ZN_B101"
+   ],
+   "aliases_ko": [
+    "아연",
+    "Zn2+"
+   ],
+   "made": false,
+   "pdb_ligand": "ZN B 101",
+   "residues_in_unit": [
+    "ZN"
+   ],
+   "desc_ko": "세 이량체가 아연 두 개를 사이에 두고 육량체로 모인다(이자 베타세포 분비 과립 안 저장 형태). 이 파일에는 이량체 하나와 아연 둘만 있다."
+  },
+  {
+   "name_ko": "아연 이온(B2)",
+   "name_en": "Zinc ion (ZN D 101)",
+   "group": "ion",
+   "nodes": [
+    "lig_ZN_D101"
+   ],
+   "aliases_ko": [
+    "아연",
+    "Zn2+"
+   ],
+   "made": false,
+   "pdb_ligand": "ZN D 101",
+   "residues_in_unit": [
+    "ZN"
+   ],
+   "desc_ko": "세 이량체가 아연 두 개를 사이에 두고 육량체로 모인다(이자 베타세포 분비 과립 안 저장 형태). 이 파일에는 이량체 하나와 아연 둘만 있다."
+  },
+  {
+   "name_ko": "이황화 결합 셋(분자 1)",
+   "name_en": "ss",
+   "group": "site",
+   "nodes": [
+    "site_ss"
+   ],
+   "aliases_ko": [
+    "이황화 결합",
+    "다이설파이드",
+    "시스테인 다리",
+    "S-S 결합"
+   ],
+   "made": false,
+   "site": "ss",
+   "residues": [
+    "A:CYS6",
+    "A:CYS7",
+    "A:CYS11",
+    "A:CYS20",
+    "B:CYS7",
+    "B:CYS19"
+   ],
+   "desc_ko": "A6-A11(사슬 안), A7-B7, A20-B19(사슬 사이). 프로인슐린에서 C 펩타이드가 잘려 나가도 두 사슬이 이 다리로 붙어 있다."
+  },
+  {
+   "name_ko": "이량체 접촉면(B24-B26)",
+   "name_en": "dimer",
+   "group": "site",
+   "nodes": [
+    "site_dimer"
+   ],
+   "aliases_ko": [
+    "이량체 접촉",
+    "B 사슬 끝",
+    "Phe-Phe-Tyr"
+   ],
+   "made": false,
+   "site": "dimer",
+   "residues": [
+    "B:PHE24",
+    "B:PHE25",
+    "B:TYR26",
+    "D:PHE24",
+    "D:PHE25",
+    "D:TYR26"
+   ],
+   "desc_ko": "B 사슬 C 끝의 Phe24-Phe25-Tyr26 이 두 분자 사이 역평행 베타 병풍을 만든다. 속효성 인슐린 유사체(리스프로: B28·B29 자리 바꿈, 아스파트: B28 Asp)는 이 근처를 바꿔 이량체·육량체가 빨리 풀리게 했다."
+  },
+  {
+   "name_ko": "아연 자리(His B10)",
+   "name_en": "zinc",
+   "group": "site",
+   "nodes": [
+    "site_zinc"
+   ],
+   "aliases_ko": [
+    "히스티딘 B10",
+    "아연 결합"
+   ],
+   "made": false,
+   "site": "zinc",
+   "residues": [
+    "B:HIS10",
+    "D:HIS10"
+   ],
+   "desc_ko": "B 사슬 10번 히스티딘이 아연에 배위한다. 육량체에서는 세 분자의 His B10 이 아연 하나를 둘러싼다."
+  }
+ ]
+}

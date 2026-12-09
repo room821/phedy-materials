@@ -1,0 +1,107 @@
+{
+ "id": "glucose",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "포도당(β-D-글루코피라노스, 의자 모양 고리)",
+ "name_ko": "포도당(β-D-글루코피라노스)",
+ "name_en": "beta-D-glucopyranose",
+ "aliases_ko": [
+  "글루코스",
+  "β-포도당",
+  "덱스트로스",
+  "혈당",
+  "D-글루코스"
+ ],
+ "file": "glucose.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 0.62 x 0.56 x 0.28 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 64689,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/64689",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 24,
+  "bonds": 24,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "anomeric",
+   "name_ko": "아노머 탄소(C1)의 OH",
+   "note_ko": "C1 의 OH 가 고리 평면 위(β)를 향한다. α 형은 아래. 녹말은 α-1,4, 셀룰로스는 β-1,4 결합.",
+   "color": "#ffb020",
+   "smarts": "[OX2H][CX4;R]([OX2;R])"
+  },
+  {
+   "key": "c6",
+   "name_ko": "C6 의 CH2OH(인산이 붙는 자리)",
+   "note_ko": "헥소키네이스가 이 OH 에 인산을 붙여 포도당 6-인산을 만든다.",
+   "color": "#c03080",
+   "smarts": "[CH2;!R][OH]"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "포도당(β-D-글루코피라노스)",
+   "name_en": "beta-D-glucopyranose",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_glucose",
+    "stick_glucose",
+    "spacefill_glucose"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 64689,
+   "formula": "C6H12O6",
+   "iupac": "(2R,3R,4S,5S,6R)-6-(hydroxymethyl)oxane-2,3,4,5-tetrol"
+  }
+ ],
+ "formula": "C6H12O6",
+ "iupac": "(2R,3R,4S,5S,6R)-6-(hydroxymethyl)oxane-2,3,4,5-tetrol",
+ "molecular_weight": "180.16",
+ "smiles": "C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)O)O)O)O)O",
+ "xlogp": -2.6,
+ "stereocentres": [
+  {
+   "atom": 6,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 7,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 8,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 9,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 10,
+   "cip": "R",
+   "element": "C"
+  }
+ ]
+}

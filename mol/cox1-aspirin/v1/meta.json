@@ -1,0 +1,296 @@
+{
+ "id": "cox1-aspirin",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "COX-1 + 아스피린(Ser530 아세틸화, 살리실산)",
+ "name_ko": "사이클로옥시제네이스-1(아스피린 아세틸화)",
+ "name_en": "Ovine cyclooxygenase-1 acetylated at Ser530 by aspirin, with salicylate",
+ "aliases_ko": [
+  "COX-1",
+  "콕스-1",
+  "고리산소화효소-1",
+  "사이클로옥시게나제",
+  "프로스타글란딘 H2 합성효소",
+  "PGHS-1",
+  "PTGS1"
+ ],
+ "file": "cox1-aspirin.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 긴 축이 X, 다음 축이 Y(주축 맞추기, 회전만 하고 거울상으로 뒤집지 않음). 크기 약 7.3 x 5.4 x 6.0 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "3N8Y",
+  "url": "https://www.rcsb.org/structure/3N8Y",
+  "title": "Structure of aspirin acetylated cyclooxygenase-1 in complex with diclofenac",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit), 사슬 B",
+  "removed": [
+   "사슬 A(결정 속 짝 분자; 실제 효소는 이량체)",
+   "다이클로페낙(이 사슬에서 살리실산과 같은 자리를 나눠 쓰는 다른 자리 원자라 뺌)",
+   "옥틸글루코사이드(세제)"
+  ]
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 3N8Y (Sidhu RS, Lee JY, Yuan C, Smith WL. Biochemistry 2010;49:7069-7079), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "결합 자리 둘레 잔기만(나머지는 띠로)",
+ "counts": {
+  "atoms": 4632,
+  "residues": 553,
+  "chains": 1,
+  "ballstick_atoms": 998,
+  "bonds": 4796,
+  "surface_faces": 34000
+ },
+ "chains": [
+  {
+   "id": "B",
+   "name_ko": "COX-1 사슬",
+   "name_en": "Prostaglandin H2 synthase-1 (chain B)",
+   "color": "#4a8fb0",
+   "desc_ko": "막 결합 단백질. EGF 영역, 막 결합 영역(나선 넷), 촉매 영역(사이클로옥시제네이스 자리 + 퍼옥시데이스 자리)."
+  }
+ ],
+ "ligands": [
+  {
+   "code": "HEM",
+   "name_ko": "헴",
+   "name_en": "Heme (protoporphyrin IX with Fe)",
+   "color": "#2e9e4f",
+   "group": "heme",
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "note_ko": "퍼옥시데이스 자리의 헴. PGG2 → PGH2 단계를 맡는다."
+  },
+  {
+   "code": "SAL",
+   "name_ko": "살리실산",
+   "name_en": "Salicylic acid (aspirin after acetyl transfer)",
+   "color": "#e04040",
+   "aliases_ko": [
+    "살리실레이트",
+    "아스피린 남은 조각"
+   ],
+   "note_ko": "아스피린이 아세틸기를 Ser530 에 넘기고 남은 조각. 이 결정에서 절반쯤 차 있다."
+  }
+ ],
+ "sites": [
+  {
+   "key": "ser530",
+   "name_ko": "아세틸화된 Ser530",
+   "residues": [
+    "B:530"
+   ],
+   "ligand": [
+    "SAL B 900"
+   ],
+   "color": "#e07020",
+   "aliases_ko": [
+    "Ser530",
+    "세린 530",
+    "아세틸화 자리",
+    "아스피린 작용 자리"
+   ],
+   "note_ko": "아스피린은 COX 통로 속 Ser530 의 OH 에 아세틸기를 공유 결합으로 넘긴다(되돌릴 수 없음). 불룩해진 아세틸기가 통로를 막아 아라키돈산이 Tyr385 까지 못 들어간다. 혈소판은 핵이 없어 새 효소를 못 만들므로 효과가 혈소판 수명(약 7~10일) 내내 간다.",
+   "residues_resolved": [
+    "B:OAS530"
+   ]
+  },
+  {
+   "key": "channel",
+   "name_ko": "COX 통로(Arg120·Tyr355·Tyr385)",
+   "residues": [
+    "B:120",
+    "B:355",
+    "B:385",
+    "B:530",
+    "B:348",
+    "B:523"
+   ],
+   "color": "#a040c0",
+   "aliases_ko": [
+    "사이클로옥시제네이스 자리",
+    "기질 통로",
+    "NSAID 결합 자리"
+   ],
+   "note_ko": "막 쪽 입구(Arg120·Tyr355)에서 안쪽 촉매 Tyr385 까지 이어진 긴 소수성 통로. 이부프로펜·나프록센 같은 NSAID 는 입구 Arg120 근처에 되돌릴 수 있게 붙어 막는다. Ile523 은 COX-2 에서 Val 이라 COX-2 선택 억제제(셀레콕시브)가 옆 주머니로 들어갈 수 있다.",
+   "residues_resolved": [
+    "B:ARG120",
+    "B:TYR348",
+    "B:TYR355",
+    "B:TYR385",
+    "B:ILE523",
+    "B:OAS530"
+   ]
+  },
+  {
+   "key": "peroxidase",
+   "name_ko": "퍼옥시데이스 자리(헴)",
+   "residues": [
+    "B:207",
+    "B:388"
+   ],
+   "ligand": [
+    "HEM B 601"
+   ],
+   "color": "#2e9e4f",
+   "aliases_ko": [
+    "과산화효소 자리",
+    "POX 자리"
+   ],
+   "note_ko": "효소 위쪽의 헴 자리. 사이클로옥시제네이스 자리가 만든 PGG2 를 PGH2 로 바꾼다. 아스피린은 이 자리를 막지 않는다.",
+   "residues_resolved": [
+    "B:HIS207",
+    "B:HIS388"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "COX-1 사슬",
+   "name_en": "Prostaglandin H2 synthase-1 (chain B)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_B",
+    "atoms_B",
+    "surface_B"
+   ],
+   "aliases_ko": [
+    "효소 사슬",
+    "PGHS-1 사슬"
+   ],
+   "made": false,
+   "chain": "B",
+   "residues": "32-584",
+   "desc_ko": "막 결합 단백질. EGF 영역, 막 결합 영역(나선 넷), 촉매 영역(사이클로옥시제네이스 자리 + 퍼옥시데이스 자리)."
+  },
+  {
+   "name_ko": "헴",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM B 601)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_B601"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM B 601",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "퍼옥시데이스 자리의 헴. PGG2 → PGH2 단계를 맡는다."
+  },
+  {
+   "name_ko": "살리실산",
+   "name_en": "Salicylic acid (aspirin after acetyl transfer) (SAL B 900)",
+   "group": "ligand",
+   "nodes": [
+    "lig_SAL_B900"
+   ],
+   "aliases_ko": [
+    "살리실레이트",
+    "아스피린 남은 조각"
+   ],
+   "made": false,
+   "pdb_ligand": "SAL B 900",
+   "residues_in_unit": [
+    "SAL"
+   ],
+   "desc_ko": "아스피린이 아세틸기를 Ser530 에 넘기고 남은 조각. 이 결정에서 절반쯤 차 있다."
+  },
+  {
+   "name_ko": "당사슬(COX-1)",
+   "name_en": "N-linked glycan residues on chain B",
+   "group": "glycan",
+   "nodes": [
+    "glycan_B"
+   ],
+   "aliases_ko": [
+    "글리칸",
+    "당",
+    "당 사슬",
+    "N-글리칸"
+   ],
+   "made": false
+  },
+  {
+   "name_ko": "아세틸화된 Ser530",
+   "name_en": "ser530",
+   "group": "site",
+   "nodes": [
+    "site_ser530"
+   ],
+   "aliases_ko": [
+    "Ser530",
+    "세린 530",
+    "아세틸화 자리",
+    "아스피린 작용 자리"
+   ],
+   "made": false,
+   "site": "ser530",
+   "residues": [
+    "B:OAS530"
+   ],
+   "desc_ko": "아스피린은 COX 통로 속 Ser530 의 OH 에 아세틸기를 공유 결합으로 넘긴다(되돌릴 수 없음). 불룩해진 아세틸기가 통로를 막아 아라키돈산이 Tyr385 까지 못 들어간다. 혈소판은 핵이 없어 새 효소를 못 만들므로 효과가 혈소판 수명(약 7~10일) 내내 간다."
+  },
+  {
+   "name_ko": "COX 통로(Arg120·Tyr355·Tyr385)",
+   "name_en": "channel",
+   "group": "site",
+   "nodes": [
+    "site_channel"
+   ],
+   "aliases_ko": [
+    "사이클로옥시제네이스 자리",
+    "기질 통로",
+    "NSAID 결합 자리"
+   ],
+   "made": false,
+   "site": "channel",
+   "residues": [
+    "B:ARG120",
+    "B:TYR348",
+    "B:TYR355",
+    "B:TYR385",
+    "B:ILE523",
+    "B:OAS530"
+   ],
+   "desc_ko": "막 쪽 입구(Arg120·Tyr355)에서 안쪽 촉매 Tyr385 까지 이어진 긴 소수성 통로. 이부프로펜·나프록센 같은 NSAID 는 입구 Arg120 근처에 되돌릴 수 있게 붙어 막는다. Ile523 은 COX-2 에서 Val 이라 COX-2 선택 억제제(셀레콕시브)가 옆 주머니로 들어갈 수 있다."
+  },
+  {
+   "name_ko": "퍼옥시데이스 자리(헴)",
+   "name_en": "peroxidase",
+   "group": "site",
+   "nodes": [
+    "site_peroxidase"
+   ],
+   "aliases_ko": [
+    "과산화효소 자리",
+    "POX 자리"
+   ],
+   "made": false,
+   "site": "peroxidase",
+   "residues": [
+    "B:HIS207",
+    "B:HIS388"
+   ],
+   "desc_ko": "효소 위쪽의 헴 자리. 사이클로옥시제네이스 자리가 만든 PGG2 를 PGH2 로 바꾼다. 아스피린은 이 자리를 막지 않는다."
+  }
+ ]
+}

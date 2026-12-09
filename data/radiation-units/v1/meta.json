@@ -1,0 +1,43 @@
+{
+ "id": "radiation-units",
+ "kind": "dataset",
+ "name_ko": "방사선 단위·환산·물리 상수·ICRP 가중계수·선량한도",
+ "name_en": "Radiation quantities and units, conversions, physical constants, ICRP weighting factors and dose limits",
+ "columns": [
+  {
+   "key": "units[]",
+   "name_ko": "양·SI 단위·옛 단위·환산(old_to_si: 옛 단위 1 = SI 몇)",
+   "unit": "각 줄의 si_unit"
+  },
+  {
+   "key": "constants[]",
+   "name_ko": "물리 상수(값·단위·정의값인지)",
+   "unit": "각 줄의 unit"
+  },
+  {
+   "key": "radiation_weighting_icrp103[] / icrp60[]",
+   "name_ko": "방사선가중계수 w_R",
+   "unit": "무차원"
+  },
+  {
+   "key": "tissue_weighting[]",
+   "name_ko": "조직가중계수 w_T(ICRP 103·60·26 나란히)",
+   "unit": "무차원(합 1)"
+  },
+  {
+   "key": "dose_limits_icrp[]",
+   "name_ko": "선량한도(ICRP 권고)",
+   "unit": "mSv"
+  }
+ ],
+ "rows": 59,
+ "source": "ICRP Publication 103 (2007, Ann. ICRP 37(2-4)): w_R, w_T, 선량한도. ICRP Publication 60 (1991): 옛 w_R·w_T. ICRP Publication 26 (1977): 옛 w_T. ICRP Publication 118 (2012): 수정체 한도. 상수: CODATA 2018 (NIST, physics.nist.gov/cuu). W_air: ICRU Report 90 (2016). 단위 정의: BIPM SI Brochure 9판(2019).",
+ "source_url": "https://www.icrp.org/publication.asp?id=ICRP%20Publication%20103 ; https://physics.nist.gov/cuu/Constants/",
+ "license": "숫자(가중계수·한도·상수)는 사실 자료로 인용, 설명 문장은 직접 씀(ICRP 원문을 옮기지 않음). CODATA 값은 NIST 공공 자료.",
+ "retrieved": "2026-12-09",
+ "not_included_ko": [
+  "국내 법령(원자력안전법 시행령 별표, 진단용 방사선 안전관리 규칙)의 한도 값: 국내 값은 ICRP 권고와 다를 수 있으니 법령 원문으로 확인",
+  "운영량 Hp(10)·H*(10) 환산계수",
+  "ICRP 116 선량환산계수"
+ ]
+}

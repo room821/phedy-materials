@@ -1,0 +1,322 @@
+{
+ "id": "nachr",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "니코틴성 아세틸콜린 수용체(오량체 이온 통로, 닫힘)",
+ "name_ko": "니코틴성 아세틸콜린 수용체",
+ "name_en": "Nicotinic acetylcholine receptor (Torpedo marmorata, closed)",
+ "aliases_ko": [
+  "니코틴 수용체",
+  "nAChR",
+  "아세틸콜린 수용체",
+  "신경근 접합부 수용체",
+  "리간드 개폐 이온 통로",
+  "Cys-고리 수용체"
+ ],
+ "file": "nachr.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 통로 축이 Y, +Y 가 시냅스 틈(세포 밖, 리간드 결합 부분), 아래가 세포 안. 크기 약 8.4 x 15.9 x 7.9 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "2BG9",
+  "url": "https://www.rcsb.org/structure/2BG9",
+  "title": "Refined structure of the nicotinic acetylcholine receptor at 4 A resolution",
+  "method": "전자현미경(관 모양 2차원 결정)",
+  "assembly": "비대칭 단위(asymmetric unit)",
+  "removed": []
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 2BG9 (Unwin N. J Mol Biol 2005;346:967-989), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "결합 자리 둘레 잔기만(나머지는 띠로)",
+ "counts": {
+  "atoms": 14924,
+  "residues": 1849,
+  "chains": 5,
+  "ballstick_atoms": 891,
+  "bonds": 15309,
+  "surface_faces": 39998
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "α 소단위(1)",
+   "name_en": "Alpha subunit (A)",
+   "color": "#d64541"
+  },
+  {
+   "id": "B",
+   "name_ko": "β 소단위",
+   "name_en": "Beta subunit (B)",
+   "color": "#3b6fc4"
+  },
+  {
+   "id": "C",
+   "name_ko": "δ 소단위",
+   "name_en": "Delta subunit (C)",
+   "color": "#3b9a6a"
+  },
+  {
+   "id": "D",
+   "name_ko": "α 소단위(2)",
+   "name_en": "Alpha subunit (D)",
+   "color": "#f08a7e"
+  },
+  {
+   "id": "E",
+   "name_ko": "γ 소단위",
+   "name_en": "Gamma subunit (E)",
+   "color": "#e0a030"
+  }
+ ],
+ "ligands": [],
+ "sites": [
+  {
+   "key": "ach_ag",
+   "name_ko": "ACh 결합 자리(α-γ 사이)",
+   "residues": [
+    "A:93",
+    "A:149",
+    "A:190",
+    "A:192",
+    "A:193",
+    "A:198",
+    "E:54"
+   ],
+   "color": "#e07020",
+   "aliases_ko": [
+    "아세틸콜린 결합 자리",
+    "작용제 자리",
+    "방향족 상자"
+   ],
+   "note_ko": "α 소단위의 고리 C(Tyr190·Cys192-Cys193·Tyr198)와 Trp149·Tyr93, 이웃 γ 의 Trp 가 '방향족 상자'를 만들어 아세틸콜린의 4차 암모늄(+)을 양이온-π 작용으로 붙잡는다. 두 자리 모두 차야 통로가 열린다.",
+   "residues_resolved": [
+    "A:TYR93",
+    "A:TRP149",
+    "A:TYR190",
+    "A:CYS192",
+    "A:CYS193",
+    "A:TYR198",
+    "E:TRP54"
+   ]
+  },
+  {
+   "key": "ach_ad",
+   "name_ko": "ACh 결합 자리(α-δ 사이)",
+   "residues": [
+    "D:93",
+    "D:149",
+    "D:190",
+    "D:192",
+    "D:193",
+    "D:198",
+    "C:57"
+   ],
+   "color": "#e07020",
+   "aliases_ko": [
+    "둘째 결합 자리"
+   ],
+   "note_ko": "두 번째 ACh 자리. α-δ 사이. 투보쿠라린·α-붕가로톡신 같은 차단제도 이 자리를 막는다.",
+   "residues_resolved": [
+    "C:TRP57",
+    "D:TYR93",
+    "D:TRP149",
+    "D:TYR190",
+    "D:CYS192",
+    "D:CYS193",
+    "D:TYR198"
+   ]
+  },
+  {
+   "key": "gate",
+   "name_ko": "통로 문(M2 9' 류신 고리)",
+   "residues": [
+    "A:251",
+    "B:257",
+    "C:265",
+    "D:251",
+    "E:259"
+   ],
+   "color": "#a040c0",
+   "aliases_ko": [
+    "게이트",
+    "M2 나선",
+    "이온 통로 문",
+    "소수성 문"
+   ],
+   "note_ko": "다섯 소단위의 M2 나선이 통로 벽을 만든다. 가운데 높이(9')의 류신 다섯이 안쪽으로 모여 닫힌 통로에서 물이 빠진 좁은 소수성 고리가 되어 이온을 막는다.",
+   "residues_resolved": [
+    "A:LEU251",
+    "B:LEU257",
+    "C:LEU265",
+    "D:LEU251",
+    "E:LEU259"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "α 소단위(1)",
+   "name_en": "Alpha subunit (A)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "알파 소단위",
+    "알파1"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "1-437"
+  },
+  {
+   "name_ko": "β 소단위",
+   "name_en": "Beta subunit (B)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_B",
+    "atoms_B",
+    "surface_B"
+   ],
+   "aliases_ko": [
+    "베타 소단위"
+   ],
+   "made": false,
+   "chain": "B",
+   "residues": "1-469"
+  },
+  {
+   "name_ko": "δ 소단위",
+   "name_en": "Delta subunit (C)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_C",
+    "atoms_C",
+    "surface_C"
+   ],
+   "aliases_ko": [
+    "델타 소단위"
+   ],
+   "made": false,
+   "chain": "C",
+   "residues": "1-484"
+  },
+  {
+   "name_ko": "α 소단위(2)",
+   "name_en": "Alpha subunit (D)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_D",
+    "atoms_D",
+    "surface_D"
+   ],
+   "aliases_ko": [
+    "알파2"
+   ],
+   "made": false,
+   "chain": "D",
+   "residues": "1-437"
+  },
+  {
+   "name_ko": "γ 소단위",
+   "name_en": "Gamma subunit (E)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_E",
+    "atoms_E",
+    "surface_E"
+   ],
+   "aliases_ko": [
+    "감마 소단위"
+   ],
+   "made": false,
+   "chain": "E",
+   "residues": "1-476"
+  },
+  {
+   "name_ko": "ACh 결합 자리(α-γ 사이)",
+   "name_en": "ach_ag",
+   "group": "site",
+   "nodes": [
+    "site_ach_ag"
+   ],
+   "aliases_ko": [
+    "아세틸콜린 결합 자리",
+    "작용제 자리",
+    "방향족 상자"
+   ],
+   "made": false,
+   "site": "ach_ag",
+   "residues": [
+    "A:TYR93",
+    "A:TRP149",
+    "A:TYR190",
+    "A:CYS192",
+    "A:CYS193",
+    "A:TYR198",
+    "E:TRP54"
+   ],
+   "desc_ko": "α 소단위의 고리 C(Tyr190·Cys192-Cys193·Tyr198)와 Trp149·Tyr93, 이웃 γ 의 Trp 가 '방향족 상자'를 만들어 아세틸콜린의 4차 암모늄(+)을 양이온-π 작용으로 붙잡는다. 두 자리 모두 차야 통로가 열린다."
+  },
+  {
+   "name_ko": "ACh 결합 자리(α-δ 사이)",
+   "name_en": "ach_ad",
+   "group": "site",
+   "nodes": [
+    "site_ach_ad"
+   ],
+   "aliases_ko": [
+    "둘째 결합 자리"
+   ],
+   "made": false,
+   "site": "ach_ad",
+   "residues": [
+    "C:TRP57",
+    "D:TYR93",
+    "D:TRP149",
+    "D:TYR190",
+    "D:CYS192",
+    "D:CYS193",
+    "D:TYR198"
+   ],
+   "desc_ko": "두 번째 ACh 자리. α-δ 사이. 투보쿠라린·α-붕가로톡신 같은 차단제도 이 자리를 막는다."
+  },
+  {
+   "name_ko": "통로 문(M2 9' 류신 고리)",
+   "name_en": "gate",
+   "group": "site",
+   "nodes": [
+    "site_gate"
+   ],
+   "aliases_ko": [
+    "게이트",
+    "M2 나선",
+    "이온 통로 문",
+    "소수성 문"
+   ],
+   "made": false,
+   "site": "gate",
+   "residues": [
+    "A:LEU251",
+    "B:LEU257",
+    "C:LEU265",
+    "D:LEU251",
+    "E:LEU259"
+   ],
+   "desc_ko": "다섯 소단위의 M2 나선이 통로 벽을 만든다. 가운데 높이(9')의 류신 다섯이 안쪽으로 모여 닫힌 통로에서 물이 빠진 좁은 소수성 고리가 되어 이온을 막는다."
+  }
+ ]
+}

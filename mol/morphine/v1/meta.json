@@ -1,0 +1,105 @@
+{
+ "id": "morphine",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "모르핀(아편 알칼로이드)",
+ "name_ko": "모르핀",
+ "name_en": "Morphine",
+ "aliases_ko": [
+  "몰핀",
+  "아편 알칼로이드",
+  "마약성 진통제"
+ ],
+ "file": "morphine.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 0.87 x 0.73 x 0.55 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 5288826,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5288826",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 40,
+  "bonds": 44,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "amine",
+   "name_ko": "3차 아민(N-메틸)",
+   "note_ko": "생리 pH 에서 양전하. μ 오피오이드 수용체의 Asp 와 염다리.",
+   "color": "#3b6fc4",
+   "smarts": "CN(C)C"
+  },
+  {
+   "key": "phenol",
+   "name_ko": "3번 페놀 OH",
+   "note_ko": "여기를 메틸화하면 코데인(간 CYP2D6 이 다시 모르핀으로).",
+   "color": "#e04040",
+   "smarts": "c[OH]"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "모르핀",
+   "name_en": "Morphine",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_morphine",
+    "stick_morphine",
+    "spacefill_morphine"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 5288826,
+   "formula": "C17H19NO3",
+   "iupac": "(4R,4aR,7S,7aR,12bS)-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinoline-7,9-diol"
+  }
+ ],
+ "formula": "C17H19NO3",
+ "iupac": "(4R,4aR,7S,7aR,12bS)-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinoline-7,9-diol",
+ "molecular_weight": "285.34",
+ "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O",
+ "xlogp": 0.8,
+ "stereocentres": [
+  {
+   "atom": 4,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 5,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 6,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 7,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 13,
+   "cip": "S",
+   "element": "C"
+  }
+ ]
+}

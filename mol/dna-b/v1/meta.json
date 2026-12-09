@@ -1,0 +1,288 @@
+{
+ "id": "dna-b",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "B형 DNA 이중나선(12염기쌍, CGCGAATTCGCG)",
+ "name_ko": "B형 DNA 이중나선",
+ "name_en": "B-DNA double helix (Dickerson-Drew dodecamer CGCGAATTCGCG)",
+ "aliases_ko": [
+  "DNA",
+  "디엔에이",
+  "이중나선",
+  "데옥시리보핵산",
+  "B-DNA",
+  "드루-디커슨 12량체"
+ ],
+ "file": "dna-b.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 나선 축이 Y(세로). 크기 약 2.3 x 4.2 x 2.1 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "1BNA",
+  "url": "https://www.rcsb.org/structure/1BNA",
+  "title": "Structure of a B-DNA dodecamer: conformation and dynamics",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit)",
+  "removed": []
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 1BNA (Drew HR, Wing RM, Takano T, Broka C, Tanaka S, Itakura K, Dickerson RE. PNAS 1981;78:2179-2183), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "모든 원자",
+ "counts": {
+  "atoms": 486,
+  "residues": 24,
+  "chains": 2,
+  "ballstick_atoms": 486,
+  "bonds": 544,
+  "surface_faces": 23998
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "가닥 A(5'-CGCGAATTCGCG-3')",
+   "name_en": "Strand A",
+   "color": "#3b6fc4"
+  },
+  {
+   "id": "B",
+   "name_ko": "가닥 B(상보 가닥)",
+   "name_en": "Strand B",
+   "color": "#e07020"
+  }
+ ],
+ "ligands": [],
+ "sites": [
+  {
+   "key": "gc",
+   "name_ko": "G-C 염기쌍(수소 결합 셋)",
+   "residues": [
+    "A:4",
+    "B:21"
+   ],
+   "color": "#3aa655",
+   "aliases_ko": [
+    "GC 쌍",
+    "구아닌-사이토신"
+   ],
+   "note_ko": "구아닌과 사이토신은 수소 결합 세 개로 짝짓는다.",
+   "residues_resolved": [
+    "A:DG4",
+    "B:DC21"
+   ]
+  },
+  {
+   "key": "at",
+   "name_ko": "A-T 염기쌍(수소 결합 둘)",
+   "residues": [
+    "A:5",
+    "B:20"
+   ],
+   "color": "#e04848",
+   "aliases_ko": [
+    "AT 쌍",
+    "아데닌-타이민"
+   ],
+   "note_ko": "아데닌과 타이민은 수소 결합 두 개로 짝짓는다.",
+   "residues_resolved": [
+    "A:DA5",
+    "B:DT20"
+   ]
+  },
+  {
+   "key": "ecori",
+   "name_ko": "EcoRI 인식 서열 GAATTC",
+   "residues": [
+    "A:4-9",
+    "B:16-21"
+   ],
+   "labels_max": 2,
+   "color": "#a040c0",
+   "aliases_ko": [
+    "제한효소 자리",
+    "EcoRI",
+    "GAATTC"
+   ],
+   "note_ko": "제한효소 EcoRI 가 알아보는 6염기쌍 회문 서열. 이 12량체는 EcoRI 자리를 가운데 품도록 만들었다.",
+   "sticks": false,
+   "residues_resolved": [
+    "A:DG4",
+    "A:DA5",
+    "A:DA6",
+    "A:DT7",
+    "A:DT8",
+    "A:DC9",
+    "B:DG16",
+    "B:DA17",
+    "B:DA18",
+    "B:DT19",
+    "B:DT20",
+    "B:DC21"
+   ]
+  },
+  {
+   "key": "minor",
+   "name_ko": "좁은 홈(AATT)",
+   "residues": [
+    "A:5-8",
+    "B:17-20"
+   ],
+   "labels_max": 0,
+   "color": "#2080d0",
+   "aliases_ko": [
+    "작은 홈",
+    "소홈",
+    "minor groove"
+   ],
+   "note_ko": "가운데 AATT 구간은 좁은 홈이 특히 좁다. 네트롭신 같은 약물이 이 홈에 들어간다.",
+   "sticks": false,
+   "residues_resolved": [
+    "A:DA5",
+    "A:DA6",
+    "A:DT7",
+    "A:DT8",
+    "B:DA17",
+    "B:DA18",
+    "B:DT19",
+    "B:DT20"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "가닥 A(5'-CGCGAATTCGCG-3')",
+   "name_en": "Strand A",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "가닥 A",
+    "첫째 가닥"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "1-12"
+  },
+  {
+   "name_ko": "가닥 B(상보 가닥)",
+   "name_en": "Strand B",
+   "group": "chain",
+   "nodes": [
+    "cartoon_B",
+    "atoms_B",
+    "surface_B"
+   ],
+   "aliases_ko": [
+    "가닥 B",
+    "둘째 가닥",
+    "상보 가닥"
+   ],
+   "made": false,
+   "chain": "B",
+   "residues": "13-24"
+  },
+  {
+   "name_ko": "G-C 염기쌍(수소 결합 셋)",
+   "name_en": "gc",
+   "group": "site",
+   "nodes": [
+    "site_gc"
+   ],
+   "aliases_ko": [
+    "GC 쌍",
+    "구아닌-사이토신"
+   ],
+   "made": false,
+   "site": "gc",
+   "residues": [
+    "A:DG4",
+    "B:DC21"
+   ],
+   "desc_ko": "구아닌과 사이토신은 수소 결합 세 개로 짝짓는다."
+  },
+  {
+   "name_ko": "A-T 염기쌍(수소 결합 둘)",
+   "name_en": "at",
+   "group": "site",
+   "nodes": [
+    "site_at"
+   ],
+   "aliases_ko": [
+    "AT 쌍",
+    "아데닌-타이민"
+   ],
+   "made": false,
+   "site": "at",
+   "residues": [
+    "A:DA5",
+    "B:DT20"
+   ],
+   "desc_ko": "아데닌과 타이민은 수소 결합 두 개로 짝짓는다."
+  },
+  {
+   "name_ko": "EcoRI 인식 서열 GAATTC",
+   "name_en": "ecori",
+   "group": "site",
+   "nodes": [],
+   "aliases_ko": [
+    "제한효소 자리",
+    "EcoRI",
+    "GAATTC"
+   ],
+   "made": false,
+   "site": "ecori",
+   "residues": [
+    "A:DG4",
+    "A:DA5",
+    "A:DA6",
+    "A:DT7",
+    "A:DT8",
+    "A:DC9",
+    "B:DG16",
+    "B:DA17",
+    "B:DA18",
+    "B:DT19",
+    "B:DT20",
+    "B:DC21"
+   ],
+   "desc_ko": "제한효소 EcoRI 가 알아보는 6염기쌍 회문 서열. 이 12량체는 EcoRI 자리를 가운데 품도록 만들었다."
+  },
+  {
+   "name_ko": "좁은 홈(AATT)",
+   "name_en": "minor",
+   "group": "site",
+   "nodes": [],
+   "aliases_ko": [
+    "작은 홈",
+    "소홈",
+    "minor groove"
+   ],
+   "made": false,
+   "site": "minor",
+   "residues": [
+    "A:DA5",
+    "A:DA6",
+    "A:DT7",
+    "A:DT8",
+    "B:DA17",
+    "B:DA18",
+    "B:DT19",
+    "B:DT20"
+   ],
+   "desc_ko": "가운데 AATT 구간은 좁은 홈이 특히 좁다. 네트롭신 같은 약물이 이 홈에 들어간다."
+  }
+ ]
+}

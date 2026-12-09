@@ -1,0 +1,68 @@
+{
+ "id": "photon-attenuation",
+ "kind": "dataset",
+ "name_ko": "광자 질량감쇠계수·질량에너지흡수계수(물질 17종)",
+ "name_en": "X-ray mass attenuation and mass energy-absorption coefficients (17 materials)",
+ "columns": [
+  {
+   "key": "energy_MeV",
+   "name_ko": "광자 에너지",
+   "unit": "MeV"
+  },
+  {
+   "key": "mu_rho_cm2_g",
+   "name_ko": "질량감쇠계수 μ/ρ",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "mu_en_rho_cm2_g",
+   "name_ko": "질량에너지흡수계수 μen/ρ",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "edge",
+   "name_ko": "흡수 끝(같은 에너지가 두 줄: 앞 줄은 끝 아래, 이 줄은 끝 위)",
+   "unit": null
+  }
+ ],
+ "per_material": [
+  "name_ko",
+  "name_en",
+  "Z",
+  "density_g_cm3",
+  "Z_over_A",
+  "composition(Z: 무게 비율)",
+  "source_page",
+  "rows"
+ ],
+ "materials": {
+  "water": "물(액체)",
+  "soft-tissue": "연조직(ICRU-44)",
+  "cortical-bone": "치밀뼈(피질골, ICRU-44)",
+  "adipose": "지방조직(ICRU-44)",
+  "lung": "허파 조직(폐, ICRU-44)",
+  "air": "공기(건조, 해수면)",
+  "pmma": "PMMA(아크릴)",
+  "concrete": "콘크리트(보통)",
+  "aluminium": "알루미늄(Al)",
+  "copper": "구리(Cu)",
+  "molybdenum": "몰리브데넘(Mo)",
+  "rhodium": "로듐(Rh)",
+  "iodine": "아이오딘(I)",
+  "barium": "바륨(Ba)",
+  "gadolinium": "가돌리늄(Gd)",
+  "tungsten": "텅스텐(W)",
+  "lead": "납(Pb)"
+ },
+ "rows": 804,
+ "energy_range_MeV": [
+  0.001,
+  20
+ ],
+ "source": "NIST Standard Reference Database 126: X-Ray Mass Attenuation Coefficients (J. H. Hubbell and S. M. Seltzer), Table 3(원소)·Table 4(화합물·혼합물). 밀도는 Table 1·2.",
+ "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/",
+ "citation": "Hubbell, J.H. and Seltzer, S.M. (2004), Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficients (version 1.4). NIST, Gaithersburg, MD. DOI 10.18434/T4D01F",
+ "license": "Public domain (U.S. Government work, NIST Standard Reference Data; 17 U.S.C. 105). 출처 표시 권장.",
+ "retrieved": "2026-12-09",
+ "measured_or_computed": "NIST 평가값(이론 계산 기반 표준 참조 자료). 측정값 아님."
+}

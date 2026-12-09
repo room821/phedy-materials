@@ -1,0 +1,80 @@
+{
+ "id": "paracetamol",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "아세트아미노펜(파라세타몰)",
+ "name_ko": "아세트아미노펜(파라세타몰)",
+ "name_en": "Paracetamol (acetaminophen)",
+ "aliases_ko": [
+  "파라세타몰",
+  "타이레놀",
+  "APAP",
+  "아세트아미노펜"
+ ],
+ "file": "paracetamol.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 0.88 x 0.45 x 0.18 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 1983,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1983",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 20,
+  "bonds": 20,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "amide",
+   "name_ko": "아마이드(아세트아마이드)",
+   "note_ko": "간에서 일부가 NAPQI 로 바뀌어 과량이면 간 손상. 해독은 글루타싸이온(해독제 N-아세틸시스테인).",
+   "color": "#3b6fc4",
+   "smarts": "CC(=O)N"
+  },
+  {
+   "key": "phenol",
+   "name_ko": "페놀 OH",
+   "note_ko": "파라(para) 자리 OH. 글루쿠론산·황산과 짝지어 배설.",
+   "color": "#e04040",
+   "smarts": "c[OH]"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "아세트아미노펜(파라세타몰)",
+   "name_en": "Paracetamol (acetaminophen)",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_paracetamol",
+    "stick_paracetamol",
+    "spacefill_paracetamol"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 1983,
+   "formula": "C8H9NO2",
+   "iupac": "N-(4-hydroxyphenyl)acetamide"
+  }
+ ],
+ "formula": "C8H9NO2",
+ "iupac": "N-(4-hydroxyphenyl)acetamide",
+ "molecular_weight": "151.16",
+ "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+ "xlogp": 0.5,
+ "stereocentres": []
+}

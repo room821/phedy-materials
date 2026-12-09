@@ -1,0 +1,119 @@
+{
+ "id": "cholesterol",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "콜레스테롤(스테로이드 고리 넷)",
+ "name_ko": "콜레스테롤",
+ "name_en": "Cholesterol",
+ "aliases_ko": [
+  "콜레스테린",
+  "스테롤"
+ ],
+ "file": "cholesterol.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 1.59 x 0.70 x 0.59 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 5997,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5997",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 74,
+  "bonds": 77,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "oh",
+   "name_ko": "3β-OH(물 쪽 머리)",
+   "note_ko": "분자에서 유일한 친수 부분. 막에서는 인지질 머리 쪽을 향한다.",
+   "color": "#e04040",
+   "smarts": "[CX4][OX2H]"
+  },
+  {
+   "key": "rings",
+   "name_ko": "스테로이드 고리 넷",
+   "note_ko": "A·B·C·D 네 고리(육각 셋 + 오각 하나)가 붙은 판판한 뼈대. 스테로이드 호르몬·담즙산·비타민 D 의 공통 뼈대.",
+   "color": "#3b6fc4",
+   "smarts": "[#6]1~[#6]~[#6]~[#6]2~[#6](~[#6]~1)~[#6]~[#6]~[#6]1~[#6]~2~[#6]~[#6]~[#6]2~[#6]~[#6]~[#6]~[#6]~1~2"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "콜레스테롤",
+   "name_en": "Cholesterol",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_cholesterol",
+    "stick_cholesterol",
+    "spacefill_cholesterol"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 5997,
+   "formula": "C27H46O",
+   "iupac": "(3S,8S,9S,10R,13R,14S,17R)-10,13-dimethyl-17-[(2R)-6-methylheptan-2-yl]-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-ol"
+  }
+ ],
+ "formula": "C27H46O",
+ "iupac": "(3S,8S,9S,10R,13R,14S,17R)-10,13-dimethyl-17-[(2R)-6-methylheptan-2-yl]-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-ol",
+ "molecular_weight": "386.7",
+ "smiles": "C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C",
+ "xlogp": 8.7,
+ "stereocentres": [
+  {
+   "atom": 1,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 2,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 3,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 4,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 5,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 7,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 12,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 21,
+   "cip": "S",
+   "element": "C"
+  }
+ ]
+}

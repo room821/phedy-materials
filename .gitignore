@@ -2,3 +2,6 @@ models/**/*.glb.js
 models/**/meta.js
 node_modules/
 *.tgz
+mol/**/*.glb.js
+mol/**/meta.js
+data/**/data.js

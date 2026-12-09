@@ -1,0 +1,117 @@
+{
+ "id": "atp",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "ATP(아데노신 삼인산)",
+ "name_ko": "ATP(아데노신 삼인산)",
+ "name_en": "Adenosine 5'-triphosphate",
+ "aliases_ko": [
+  "아데노신 삼인산",
+  "에이티피",
+  "아데노신 트라이포스페이트"
+ ],
+ "file": "atp.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 1.02 x 1.00 x 0.60 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 5957,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5957",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 47,
+  "bonds": 49,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "triphosphate",
+   "name_ko": "인산 셋(α·β·γ)",
+   "note_ko": "고에너지 인산 무수물 결합 둘(α-β, β-γ). γ 인산이 떨어지며 ADP + Pi 가 된다.",
+   "color": "#e07020",
+   "smarts": "P(=O)(O)O"
+  },
+  {
+   "key": "ribose",
+   "name_ko": "리보스(2′-OH 있음)",
+   "note_ko": "DNA 의 데옥시리보스와 달리 2′ 탄소에 OH 가 있다.",
+   "color": "#3fae5a",
+   "smarts": "[C;R]1O[C;R][C;R](O)[C;R]1O"
+  },
+  {
+   "key": "adenine",
+   "name_ko": "아데닌 염기",
+   "note_ko": "퓨린 고리 둘.",
+   "color": "#3b6fc4",
+   "smarts": "c1ncc2ncnc2n1"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "ATP(아데노신 삼인산)",
+   "name_en": "Adenosine 5'-triphosphate",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_atp",
+    "stick_atp",
+    "spacefill_atp"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 5957,
+   "formula": "C10H16N5O13P3",
+   "iupac": "[[(2R,3S,4R,5R)-5-(6-aminopurin-9-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] phosphono hydrogen phosphate"
+  }
+ ],
+ "formula": "C10H16N5O13P3",
+ "iupac": "[[(2R,3S,4R,5R)-5-(6-aminopurin-9-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] phosphono hydrogen phosphate",
+ "molecular_weight": "507.18",
+ "smiles": "C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+ "xlogp": -5.7,
+ "stereocentres": [
+  {
+   "atom": 0,
+   "cip": "S",
+   "element": "P"
+  },
+  {
+   "atom": 1,
+   "cip": "S",
+   "element": "P"
+  },
+  {
+   "atom": 21,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 22,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 23,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 24,
+   "cip": "R",
+   "element": "C"
+  }
+ ]
+}

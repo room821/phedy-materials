@@ -1,0 +1,102 @@
+{
+ "id": "atropine",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "아트로핀(무스카린 수용체 길항제)",
+ "name_ko": "아트로핀",
+ "name_en": "Atropine",
+ "aliases_ko": [
+  "아트로핀",
+  "히오시아민 라세미",
+  "항콜린제",
+  "벨라돈나 알칼로이드"
+ ],
+ "file": "atropine.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 1.26 x 0.54 x 0.44 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 174174,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/174174",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 44,
+  "bonds": 46,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "tropane",
+   "name_ko": "트로페인 고리(질소 다리)",
+   "note_ko": "양전하 질소가 아세틸콜린의 4차 암모늄 자리를 흉내.",
+   "color": "#3b6fc4",
+   "smarts": "C1CC2CCC(C1)N2"
+  },
+  {
+   "key": "ester",
+   "name_ko": "에스터(트로핀산)",
+   "note_ko": "아세틸콜린 에스터와 닮은 자리.",
+   "color": "#e04040",
+   "with_h": false,
+   "smarts": "C(=O)OC"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "아트로핀",
+   "name_en": "Atropine",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_atropine",
+    "stick_atropine",
+    "spacefill_atropine"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 174174,
+   "formula": "C17H23NO3",
+   "iupac": "[(1S,5R)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl] 3-hydroxy-2-phenylpropanoate"
+  }
+ ],
+ "formula": "C17H23NO3",
+ "iupac": "[(1S,5R)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl] 3-hydroxy-2-phenylpropanoate",
+ "molecular_weight": "289.4",
+ "smiles": "CN1[C@@H]2CC[C@H]1CC(C2)OC(=O)C(CO)C3=CC=CC=C3",
+ "xlogp": 1.8,
+ "stereocentres": [
+  {
+   "atom": 4,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 5,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 10,
+   "cip": "s",
+   "element": "C"
+  },
+  {
+   "atom": 13,
+   "cip": "S",
+   "element": "C"
+  }
+ ]
+}

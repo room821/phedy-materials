@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>역제곱 법칙 — inverse-square-sim 시험 페이지</title>
+<style>body{margin:16px auto;max-width:960px;padding:0 12px;background:#fff;color:#1d232b;font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif} h1{font-size:20px;margin:8px 0}</style>
+</head><body>
+<h1>역제곱 법칙</h1>
+<div id="sim"></div>
+<script type="module">
+import { mount } from './index.js';
+const data = undefined;
+const sim = mount(document.getElementById('sim'), { data, ...{ doseRateAt1m: 100, distanceM: 2 } });
+await sim.ready;
+window.sim = sim;
+</script>
+</body></html>

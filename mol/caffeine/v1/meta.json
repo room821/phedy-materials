@@ -1,0 +1,72 @@
+{
+ "id": "caffeine",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "카페인(메틸잔틴)",
+ "name_ko": "카페인",
+ "name_en": "Caffeine",
+ "aliases_ko": [
+  "카페인",
+  "1,3,7-트라이메틸잔틴",
+  "메틸잔틴"
+ ],
+ "file": "caffeine.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 0.74 x 0.64 x 0.18 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 2519,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2519",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 24,
+  "bonds": 25,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "methyl",
+   "name_ko": "N-메틸기 셋",
+   "note_ko": "1·3·7번 질소의 메틸. 아데노신 수용체 길항.",
+   "color": "#e0a030",
+   "smarts": "[CH3]n"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "카페인",
+   "name_en": "Caffeine",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_caffeine",
+    "stick_caffeine",
+    "spacefill_caffeine"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 2519,
+   "formula": "C8H10N4O2",
+   "iupac": "1,3,7-trimethylpurine-2,6-dione"
+  }
+ ],
+ "formula": "C8H10N4O2",
+ "iupac": "1,3,7-trimethylpurine-2,6-dione",
+ "molecular_weight": "194.19",
+ "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+ "xlogp": -0.1,
+ "stereocentres": []
+}

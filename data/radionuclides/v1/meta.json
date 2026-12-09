@@ -1,0 +1,60 @@
+{
+ "id": "radionuclides",
+ "kind": "dataset",
+ "name_ko": "의료·방사선방어 핵종 27종(반감기·붕괴 방식·주요 방출선)",
+ "name_en": "Radionuclides used in medicine and radiation protection (27): half-life, decay mode, main emissions",
+ "columns": [
+  {
+   "key": "id",
+   "name_ko": "핵종",
+   "unit": null
+  },
+  {
+   "key": "half_life",
+   "name_ko": "반감기(값)",
+   "unit": "half_life_unit 칸: s, m(분), h, d, Y(년)"
+  },
+  {
+   "key": "half_life_s",
+   "name_ko": "반감기(초)",
+   "unit": "s"
+  },
+  {
+   "key": "decay_modes[].mode",
+   "name_ko": "붕괴 방식(B- β−, EC+B+ 전자포획·양전자, A 알파, IT 핵이성질체 전이)",
+   "unit": null
+  },
+  {
+   "key": "decay_modes[].percent",
+   "name_ko": "분기 비율",
+   "unit": "%"
+  },
+  {
+   "key": "decay_modes[].daughter",
+   "name_ko": "딸 핵종(바닥 상태 이름, 준안정은 to_metastable 참고)",
+   "unit": null
+  },
+  {
+   "key": "emissions[].energy_keV",
+   "name_ko": "방출 에너지(감마·X선·알파)",
+   "unit": "keV"
+  },
+  {
+   "key": "emissions[].mean_energy_keV / max_energy_keV",
+   "name_ko": "베타 평균·최대 에너지",
+   "unit": "keV"
+  },
+  {
+   "key": "emissions[].yield_percent",
+   "name_ko": "붕괴 100번당 방출 수(수율)",
+   "unit": "%"
+  }
+ ],
+ "filter_ko": "방출선은 수율 1% 이상만. X선은 K 껍질 선만, 많은 것부터 넷. 내부전환·오제 전자는 뺌. 소멸 광자(511 keV)는 양전자 수율 x2 로 이 스크립트가 덧붙임(derived: true).",
+ "rows": 27,
+ "emission_rows": 120,
+ "source": "IAEA Nuclear Data Section, LiveChart of Nuclides API (relnsd/v1), 원자료는 ENSDF 평가(각 핵종 ensdf_ref·ensdf_cutoff 칸). NNDC NuDat 와 같은 ENSDF 를 쓴다.",
+ "source_url": "https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html (API: https://nds.iaea.org/relnsd/v1/data)",
+ "license": "IAEA LiveChart 자료는 공개·무료(출처 표시: IAEA Nuclear Data Section, LiveChart of Nuclides). 원자료 ENSDF 는 공개 평가 자료.",
+ "retrieved": "2026-12-09"
+}

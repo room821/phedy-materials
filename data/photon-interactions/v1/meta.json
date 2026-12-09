@@ -1,0 +1,84 @@
+{
+ "id": "photon-interactions",
+ "kind": "dataset",
+ "name_ko": "광자 상호작용별 단면적(간섭성·콤프턴·광전·쌍생성, XCOM)과 우세 영역 경계",
+ "name_en": "Photon interaction partial cross sections (XCOM) and dominance boundaries",
+ "columns": [
+  {
+   "key": "energy_MeV",
+   "name_ko": "광자 에너지",
+   "unit": "MeV"
+  },
+  {
+   "key": "coherent",
+   "name_ko": "간섭성(레일리) 산란",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "incoherent",
+   "name_ko": "비간섭성(콤프턴) 산란",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "photoelectric",
+   "name_ko": "광전 흡수",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "pair_nuclear",
+   "name_ko": "쌍생성(핵 전기장)",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "pair_electron",
+   "name_ko": "삼중쌍생성(전자 전기장)",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "total_with_coherent",
+   "name_ko": "전체 감쇠(간섭성 포함)",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "total_without_coherent",
+   "name_ko": "전체 감쇠(간섭성 뺌)",
+   "unit": "cm2/g"
+  },
+  {
+   "key": "edge",
+   "name_ko": "흡수 끝 표시(예 \"82 K\")",
+   "unit": null
+  }
+ ],
+ "materials": {
+  "water": "물",
+  "soft-tissue": "연조직(ICRU-44)",
+  "cortical-bone": "치밀뼈(ICRU-44)",
+  "h": "수소(H)",
+  "c": "탄소(C)",
+  "o": "산소(O)",
+  "al": "알루미늄(Al)",
+  "ca": "칼슘(Ca)",
+  "fe": "철(Fe)",
+  "cu": "구리(Cu)",
+  "mo": "몰리브데넘(Mo)",
+  "sn": "주석(Sn)",
+  "i": "아이오딘(I)",
+  "ba": "바륨(Ba)",
+  "gd": "가돌리늄(Gd)",
+  "w": "텅스텐(W)",
+  "lead": "납(Pb)",
+  "u": "우라늄(U)"
+ },
+ "dominance_boundaries_note": "E_pe_eq_compton: 광전 흡수와 콤프턴 산란 단면적이 같아지는 에너지(이보다 낮으면 광전 우세). E_compton_eq_pair: 콤프턴과 쌍생성(핵+전자) 합이 같아지는 에너지. 표 격자 사이를 로그-로그 직선으로 보간해 이 스크립트가 계산한 값.",
+ "rows": 1193,
+ "energy_range_MeV": [
+  0.001,
+  100
+ ],
+ "source": "NIST XCOM: Photon Cross Sections Database (M. J. Berger, J. H. Hubbell, S. M. Seltzer 외), 표준 격자, 단위 cm2/g. 물·연조직·치밀뼈는 NIST XAAMDI Table 2 의 ICRU-44 무게 비율로 혼합물 계산.",
+ "source_url": "https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html",
+ "citation": "Berger, M.J., Hubbell, J.H., Seltzer, S.M., Chang, J., Coursey, J.S., Sukumar, R., Zucker, D.S., and Olsen, K. (2010), XCOM: Photon Cross Section Database (version 1.5). NIST, Gaithersburg, MD. DOI 10.18434/T48G6X",
+ "license": "Public domain (U.S. Government work, NIST Standard Reference Data; 17 U.S.C. 105). 출처 표시 권장.",
+ "retrieved": "2026-12-09"
+}

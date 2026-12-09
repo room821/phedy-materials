@@ -1,0 +1,522 @@
+{
+ "id": "hemoglobin-oxy",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "산소헤모글로빈(R 상태, 헴마다 O2 하나)",
+ "name_ko": "산소헤모글로빈",
+ "name_en": "Human oxyhaemoglobin (R state)",
+ "aliases_ko": [
+  "옥시헤모글로빈",
+  "헤모글로빈",
+  "혈색소",
+  "R 상태 헤모글로빈",
+  "이완 상태"
+ ],
+ "file": "hemoglobin-oxy.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 긴 축이 X, 다음 축이 Y(주축 맞추기, 회전만 하고 거울상으로 뒤집지 않음). 크기 약 6.5 x 5.7 x 5.6 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "1HHO",
+  "url": "https://www.rcsb.org/structure/1HHO",
+  "title": "Structure of human oxyhaemoglobin at 2.1 A resolution",
+  "method": "X선 결정학",
+  "assembly": "생물학적 조립 1(BIOMT)",
+  "removed": [
+   "인산 이온(PO4)"
+  ]
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 1HHO (Shaanan B. J Mol Biol 1983;171:31-59), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "결합 자리 둘레 잔기만(나머지는 띠로)",
+ "counts": {
+  "atoms": 4564,
+  "residues": 574,
+  "chains": 4,
+  "ballstick_atoms": 1195,
+  "bonds": 4704,
+  "surface_faces": 40000
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "α1 사슬",
+   "name_en": "Alpha-1 globin chain (A)",
+   "color": "#d64541"
+  },
+  {
+   "id": "B",
+   "name_ko": "β1 사슬",
+   "name_en": "Beta-1 globin chain (B)",
+   "color": "#3b6fc4"
+  },
+  {
+   "id": "C",
+   "name_ko": "α2 사슬",
+   "name_en": "Alpha-2 globin chain (symmetry copy of A)",
+   "color": "#f08a7e"
+  },
+  {
+   "id": "D",
+   "name_ko": "β2 사슬",
+   "name_en": "Beta-2 globin chain (symmetry copy of B)",
+   "color": "#86aee6"
+  }
+ ],
+ "ligands": [
+  {
+   "code": "HEM",
+   "name_ko": "헴",
+   "name_en": "Heme (protoporphyrin IX with Fe)",
+   "color": "#2e9e4f",
+   "group": "heme",
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "note_ko": "Fe2+ 가 O2 를 받아 고리 평면 안으로 들어온다(탈산소에서는 근위 히스티딘 쪽으로 빠져 있음)."
+  },
+  {
+   "code": "OXY",
+   "name_ko": "산소 분자",
+   "name_en": "Dioxygen (O2)",
+   "color": "#ff0d0d",
+   "group": "ligand",
+   "aliases_ko": [
+    "산소",
+    "O2",
+    "결합한 산소"
+   ],
+   "note_ko": "Fe2+ 에 굽은(end-on) 모양으로 붙은 O2."
+  }
+ ],
+ "sites": [
+  {
+   "key": "heme_a1",
+   "name_ko": "헴 주머니(α1)",
+   "residues": [
+    "A:58",
+    "A:87"
+   ],
+   "ligand": [
+    "HEM A 143",
+    "OXY A 150"
+   ],
+   "aliases_ko": [
+    "근위 히스티딘",
+    "원위 히스티딘",
+    "산소 결합 자리"
+   ],
+   "note_ko": "Fe2+ 아래 근위 His(F8), 위에 O2. 원위 His(E7)가 O2 와 수소 결합해 붙잡고, CO 가 곧게 붙지 못하게 막는다.",
+   "residues_resolved": [
+    "A:HIS58",
+    "A:HIS87"
+   ]
+  },
+  {
+   "key": "heme_b1",
+   "name_ko": "헴 주머니(β1)",
+   "residues": [
+    "B:63",
+    "B:92"
+   ],
+   "ligand": [
+    "HEM B 147",
+    "OXY B 150"
+   ],
+   "note_ko": "β 사슬 헴과 O2.",
+   "residues_resolved": [
+    "B:HIS63",
+    "B:HIS92"
+   ]
+  },
+  {
+   "key": "a1b2",
+   "name_ko": "α1β2 접촉면",
+   "residues": [
+    "A:38",
+    "A:41",
+    "A:42",
+    "A:44",
+    "A:94",
+    "A:97",
+    "D:37",
+    "D:40",
+    "D:97",
+    "D:99",
+    "D:102",
+    "D:145"
+   ],
+   "color": "#a040c0",
+   "aliases_ko": [
+    "미끄럼 접촉면"
+   ],
+   "note_ko": "R 상태에서는 α1 Asp94 와 β2 Asn102 가 수소 결합한다. 탈산소 모형과 같은 이름으로 두어 번갈아 볼 수 있다.",
+   "residues_resolved": [
+    "A:THR38",
+    "A:THR41",
+    "A:TYR42",
+    "A:PRO44",
+    "A:ASP94",
+    "A:ASN97",
+    "D:TRP37",
+    "D:ARG40",
+    "D:HIS97",
+    "D:ASP99",
+    "D:ASN102",
+    "D:TYR145"
+   ]
+  },
+  {
+   "key": "bpg",
+   "name_ko": "2,3-BPG 결합 자리",
+   "residues": [
+    "B:1",
+    "B:2",
+    "B:82",
+    "B:143",
+    "D:1",
+    "D:2",
+    "D:82",
+    "D:143"
+   ],
+   "color": "#e07020",
+   "aliases_ko": [
+    "BPG 자리",
+    "가운데 구멍"
+   ],
+   "note_ko": "R 상태에서는 두 β 사슬이 가까워져 가운데 구멍이 좁아지고 2,3-BPG 가 들어갈 수 없다.",
+   "residues_resolved": [
+    "B:VAL1",
+    "B:HIS2",
+    "B:LYS82",
+    "B:HIS143",
+    "D:VAL1",
+    "D:HIS2",
+    "D:LYS82",
+    "D:HIS143"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "α1 사슬",
+   "name_en": "Alpha-1 globin chain (A)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "알파1 사슬",
+    "알파 사슬"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "1-141"
+  },
+  {
+   "name_ko": "β1 사슬",
+   "name_en": "Beta-1 globin chain (B)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_B",
+    "atoms_B",
+    "surface_B"
+   ],
+   "aliases_ko": [
+    "베타1 사슬",
+    "베타 사슬"
+   ],
+   "made": false,
+   "chain": "B",
+   "residues": "1-146"
+  },
+  {
+   "name_ko": "α2 사슬",
+   "name_en": "Alpha-2 globin chain (symmetry copy of A)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_C",
+    "atoms_C",
+    "surface_C"
+   ],
+   "aliases_ko": [
+    "알파2 사슬"
+   ],
+   "made": false,
+   "chain": "C",
+   "residues": "1-141"
+  },
+  {
+   "name_ko": "β2 사슬",
+   "name_en": "Beta-2 globin chain (symmetry copy of B)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_D",
+    "atoms_D",
+    "surface_D"
+   ],
+   "aliases_ko": [
+    "베타2 사슬"
+   ],
+   "made": false,
+   "chain": "D",
+   "residues": "1-146"
+  },
+  {
+   "name_ko": "헴(α1)",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM A 143)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_A143"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM A 143",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "Fe2+ 가 O2 를 받아 고리 평면 안으로 들어온다(탈산소에서는 근위 히스티딘 쪽으로 빠져 있음)."
+  },
+  {
+   "name_ko": "산소 분자(α1)",
+   "name_en": "Dioxygen (O2) (OXY A 150)",
+   "group": "ligand",
+   "nodes": [
+    "lig_OXY_A150"
+   ],
+   "aliases_ko": [
+    "산소",
+    "O2",
+    "결합한 산소"
+   ],
+   "made": false,
+   "pdb_ligand": "OXY A 150",
+   "residues_in_unit": [
+    "OXY"
+   ],
+   "desc_ko": "Fe2+ 에 굽은(end-on) 모양으로 붙은 O2."
+  },
+  {
+   "name_ko": "헴(β1)",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM B 147)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_B147"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM B 147",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "Fe2+ 가 O2 를 받아 고리 평면 안으로 들어온다(탈산소에서는 근위 히스티딘 쪽으로 빠져 있음)."
+  },
+  {
+   "name_ko": "산소 분자(β1)",
+   "name_en": "Dioxygen (O2) (OXY B 150)",
+   "group": "ligand",
+   "nodes": [
+    "lig_OXY_B150"
+   ],
+   "aliases_ko": [
+    "산소",
+    "O2",
+    "결합한 산소"
+   ],
+   "made": false,
+   "pdb_ligand": "OXY B 150",
+   "residues_in_unit": [
+    "OXY"
+   ],
+   "desc_ko": "Fe2+ 에 굽은(end-on) 모양으로 붙은 O2."
+  },
+  {
+   "name_ko": "헴(α2)",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM A 143 #2)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_A143_2"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM A 143 #2",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "Fe2+ 가 O2 를 받아 고리 평면 안으로 들어온다(탈산소에서는 근위 히스티딘 쪽으로 빠져 있음)."
+  },
+  {
+   "name_ko": "산소 분자(α2)",
+   "name_en": "Dioxygen (O2) (OXY A 150 #2)",
+   "group": "ligand",
+   "nodes": [
+    "lig_OXY_A150_2"
+   ],
+   "aliases_ko": [
+    "산소",
+    "O2",
+    "결합한 산소"
+   ],
+   "made": false,
+   "pdb_ligand": "OXY A 150 #2",
+   "residues_in_unit": [
+    "OXY"
+   ],
+   "desc_ko": "Fe2+ 에 굽은(end-on) 모양으로 붙은 O2."
+  },
+  {
+   "name_ko": "헴(β2)",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM B 147 #2)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_B147_2"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM B 147 #2",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "Fe2+ 가 O2 를 받아 고리 평면 안으로 들어온다(탈산소에서는 근위 히스티딘 쪽으로 빠져 있음)."
+  },
+  {
+   "name_ko": "산소 분자(β2)",
+   "name_en": "Dioxygen (O2) (OXY B 150 #2)",
+   "group": "ligand",
+   "nodes": [
+    "lig_OXY_B150_2"
+   ],
+   "aliases_ko": [
+    "산소",
+    "O2",
+    "결합한 산소"
+   ],
+   "made": false,
+   "pdb_ligand": "OXY B 150 #2",
+   "residues_in_unit": [
+    "OXY"
+   ],
+   "desc_ko": "Fe2+ 에 굽은(end-on) 모양으로 붙은 O2."
+  },
+  {
+   "name_ko": "헴 주머니(α1)",
+   "name_en": "heme_a1",
+   "group": "site",
+   "nodes": [
+    "site_heme_a1"
+   ],
+   "aliases_ko": [
+    "근위 히스티딘",
+    "원위 히스티딘",
+    "산소 결합 자리"
+   ],
+   "made": false,
+   "site": "heme_a1",
+   "residues": [
+    "A:HIS58",
+    "A:HIS87"
+   ],
+   "desc_ko": "Fe2+ 아래 근위 His(F8), 위에 O2. 원위 His(E7)가 O2 와 수소 결합해 붙잡고, CO 가 곧게 붙지 못하게 막는다."
+  },
+  {
+   "name_ko": "헴 주머니(β1)",
+   "name_en": "heme_b1",
+   "group": "site",
+   "nodes": [
+    "site_heme_b1"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "site": "heme_b1",
+   "residues": [
+    "B:HIS63",
+    "B:HIS92"
+   ],
+   "desc_ko": "β 사슬 헴과 O2."
+  },
+  {
+   "name_ko": "α1β2 접촉면",
+   "name_en": "a1b2",
+   "group": "site",
+   "nodes": [
+    "site_a1b2"
+   ],
+   "aliases_ko": [
+    "미끄럼 접촉면"
+   ],
+   "made": false,
+   "site": "a1b2",
+   "residues": [
+    "A:THR38",
+    "A:THR41",
+    "A:TYR42",
+    "A:PRO44",
+    "A:ASP94",
+    "A:ASN97",
+    "D:TRP37",
+    "D:ARG40",
+    "D:HIS97",
+    "D:ASP99",
+    "D:ASN102",
+    "D:TYR145"
+   ],
+   "desc_ko": "R 상태에서는 α1 Asp94 와 β2 Asn102 가 수소 결합한다. 탈산소 모형과 같은 이름으로 두어 번갈아 볼 수 있다."
+  },
+  {
+   "name_ko": "2,3-BPG 결합 자리",
+   "name_en": "bpg",
+   "group": "site",
+   "nodes": [
+    "site_bpg"
+   ],
+   "aliases_ko": [
+    "BPG 자리",
+    "가운데 구멍"
+   ],
+   "made": false,
+   "site": "bpg",
+   "residues": [
+    "B:VAL1",
+    "B:HIS2",
+    "B:LYS82",
+    "B:HIS143",
+    "D:VAL1",
+    "D:HIS2",
+    "D:LYS82",
+    "D:HIS143"
+   ],
+   "desc_ko": "R 상태에서는 두 β 사슬이 가까워져 가운데 구멍이 좁아지고 2,3-BPG 가 들어갈 수 없다."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "popc",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "POPC(포스파티딜콜린, 막 인지질)",
+ "name_ko": "POPC(포스파티딜콜린)",
+ "name_en": "1-Palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine",
+ "aliases_ko": [
+  "포스파티딜콜린",
+  "레시틴",
+  "인지질",
+  "막 인지질",
+  "PC"
+ ],
+ "file": "popc.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 2.71 x 1.28 x 0.72 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 5497103,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5497103",
+  "coords": [
+   "PubChem 에 3D 형태가 없어 PubChem SMILES 로 RDKit(ETKDG + MMFF) 형태 300개를 만들고 가장 가늘고 긴(꼬리가 나란한) 것을 골랐다"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 134,
+  "bonds": 133,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "head",
+   "name_ko": "친수성 머리(콜린 + 인산)",
+   "note_ko": "양전하 콜린과 음전하 인산. 막 바깥(물)을 향한다.",
+   "color": "#3b6fc4",
+   "smarts": "C[N+](C)(C)CCOP(=O)([O-])O"
+  },
+  {
+   "key": "cis",
+   "name_ko": "올레산 꼬리의 시스 이중 결합",
+   "note_ko": "이 꺾임이 꼬리를 굽혀 막을 유연하게 한다.",
+   "color": "#e07020",
+   "smarts": "C/C=C\\C"
+  },
+  {
+   "key": "ester",
+   "name_ko": "에스터 결합 둘(글리세롤-지방산)",
+   "note_ko": "글리세롤 골격에 지방산 둘이 에스터로 붙는다.",
+   "color": "#e04040",
+   "with_h": false,
+   "smarts": "C(=O)OC"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "POPC(포스파티딜콜린)",
+   "name_en": "1-Palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_popc",
+    "stick_popc",
+    "spacefill_popc"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 5497103,
+   "formula": "C42H82NO8P",
+   "iupac": "[(2R)-3-hexadecanoyloxy-2-[(Z)-octadec-9-enoyl]oxypropyl] 2-(trimethylazaniumyl)ethyl phosphate"
+  }
+ ],
+ "formula": "C42H82NO8P",
+ "iupac": "[(2R)-3-hexadecanoyloxy-2-[(Z)-octadec-9-enoyl]oxypropyl] 2-(trimethylazaniumyl)ethyl phosphate",
+ "molecular_weight": "760.1",
+ "smiles": "CCCCCCCCCCCCCCCC(=O)OC[C@H](COP(=O)([O-])OCC[N+](C)(C)C)OC(=O)CCCCCCC/C=C\\CCCCCCCC",
+ "xlogp": 13.6,
+ "stereocentres": [
+  {
+   "atom": 19,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 22,
+   "cip": "Tet_CCW",
+   "element": "P"
+  }
+ ]
+}

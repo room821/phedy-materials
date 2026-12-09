@@ -1,0 +1,86 @@
+{
+ "id": "ibuprofen",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "이부프로펜((S)형, 활성 거울상)",
+ "name_ko": "이부프로펜((S)-이부프로펜)",
+ "name_en": "(S)-Ibuprofen",
+ "aliases_ko": [
+  "이부프로펜",
+  "덱시부프로펜",
+  "애드빌",
+  "부루펜"
+ ],
+ "file": "ibuprofen.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 1.06 x 0.44 x 0.34 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 39912,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/39912",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 33,
+  "bonds": 33,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "propionic",
+   "name_ko": "프로피온산(카복실기)",
+   "note_ko": "아릴프로피온산계 NSAID 공통. 카복실기가 COX 통로 입구 Arg120 과 짝짓는다.",
+   "color": "#e04040",
+   "smarts": "C(C)C(=O)[OH]"
+  },
+  {
+   "key": "isobutyl",
+   "name_ko": "아이소뷰틸기(소수성 꼬리)",
+   "note_ko": "COX 통로 안쪽 소수성 공간으로.",
+   "color": "#e0a030",
+   "smarts": "CC(C)Cc"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "이부프로펜((S)-이부프로펜)",
+   "name_en": "(S)-Ibuprofen",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_ibuprofen",
+    "stick_ibuprofen",
+    "spacefill_ibuprofen"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 39912,
+   "formula": "C13H18O2",
+   "iupac": "(2S)-2-[4-(2-methylpropyl)phenyl]propanoic acid"
+  }
+ ],
+ "formula": "C13H18O2",
+ "iupac": "(2S)-2-[4-(2-methylpropyl)phenyl]propanoic acid",
+ "molecular_weight": "206.28",
+ "smiles": "C[C@@H](C1=CC=C(C=C1)CC(C)C)C(=O)O",
+ "xlogp": 3.5,
+ "stereocentres": [
+  {
+   "atom": 6,
+   "cip": "S",
+   "element": "C"
+  }
+ ]
+}

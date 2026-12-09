@@ -1,0 +1,59 @@
+{
+ "id": "xray-lines",
+ "kind": "dataset",
+ "name_ko": "특성 X선 에너지(Kα·Kβ·L)와 흡수 끝(K·L) — W, Mo, Rh, Cu, Pb, I, Ba, Gd",
+ "name_en": "Characteristic X-ray transition energies and absorption edges (W, Mo, Rh, Cu, Pb, I, Ba, Gd)",
+ "columns": [
+  {
+   "key": "element",
+   "name_ko": "원소",
+   "unit": null
+  },
+  {
+   "key": "Z",
+   "name_ko": "원자번호",
+   "unit": null
+  },
+  {
+   "key": "transition_iupac",
+   "name_ko": "IUPAC 전이 이름(KL3 = L3 전자가 K 빈자리로)",
+   "unit": null
+  },
+  {
+   "key": "line",
+   "name_ko": "지그반 이름(Kα1 등)",
+   "unit": null
+  },
+  {
+   "key": "energy_keV",
+   "name_ko": "에너지",
+   "unit": "keV"
+  },
+  {
+   "key": "energy_eV",
+   "name_ko": "에너지",
+   "unit": "eV"
+  },
+  {
+   "key": "value_from",
+   "name_ko": "쓴 값(direct 측정값 > combined > theory 순으로 있는 것)",
+   "unit": null
+  },
+  {
+   "key": "theory_eV",
+   "name_ko": "이론값",
+   "unit": "eV"
+  },
+  {
+   "key": "blend",
+   "name_ko": "측정에서 갈라지지 않은 선 묶음",
+   "unit": null
+  }
+ ],
+ "rows": 109,
+ "source": "NIST Standard Reference Database 128: X-ray Transition Energies (R. D. Deslattes, E. G. Kessler Jr. 외). W·Mo·Rh 의 K 선 세기 비(K_relative_intensity)는 IAEA LiveChart(ENSDF) Ta-182·Tc-95·Pd-103 붕괴 자료.",
+ "source_url": "https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html",
+ "citation": "Deslattes, R.D., Kessler, E.G. Jr., Indelicato, P., de Billy, L., Lindroth, E., Anton, J., Coursey, J.S., Schwab, D.J., Chang, C., Sukumar, R., Olsen, K., and Dragoset, R.A. (2005), X-ray Transition Energies (version 1.2). NIST. DOI 10.18434/T4859Z",
+ "license": "Public domain (U.S. Government work, NIST Standard Reference Data; 17 U.S.C. 105). 출처 표시 권장.",
+ "retrieved": "2026-12-09"
+}

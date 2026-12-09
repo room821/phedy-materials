@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지수 감쇠와 반가층 — attenuation-sim 시험 페이지</title>
+<style>body{margin:16px auto;max-width:960px;padding:0 12px;background:#fff;color:#1d232b;font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif} h1{font-size:20px;margin:8px 0}</style>
+</head><body>
+<h1>지수 감쇠와 반가층</h1>
+<div id="sim"></div>
+<script type="module">
+import { mount } from './index.js';
+// 데이터는 data.js(export default) 를 import 로 읽는다(fetch 를 쓰지 않음).
+// 자리: 저장소(npm) 배치 data/<id>/v1/data.js, 작업 폴더 배치 out-data/<id>/data.js, 시험 서버 data/<id>/data.js 차례로 시도.
+// jsDelivr 에서는 'https://cdn.jsdelivr.net/npm/phedy-materials@<판>/data/<id>/v1/data.js' 를 import 하면 된다.
+const pick = async (id) => { for (const u of [`../../../data/${id}/v1/data.js`, `../../../out-data/${id}/data.js`, `../../../data/${id}/data.js`]) { try { return (await import(new URL(u, location.href).href)).default; } catch (e) {} } throw new Error(id + ' 데이터를 못 찾았어요'); };
+const data = await pick('photon-attenuation');
+const sim = mount(document.getElementById('sim'), { data, ...{ material: 'water', energyKeV: 60 } });
+await sim.ready;
+window.sim = sim;
+</script>
+</body></html>

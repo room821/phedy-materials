@@ -1,0 +1,252 @@
+{
+ "id": "myoglobin",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "미오글로빈(향유고래, 산소 결합형)",
+ "name_ko": "미오글로빈",
+ "name_en": "Sperm whale oxymyoglobin",
+ "aliases_ko": [
+  "마이오글로빈",
+  "근육 헤모글로빈",
+  "산소미오글로빈",
+  "옥시미오글로빈",
+  "Mb"
+ ],
+ "file": "myoglobin.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 긴 축이 X, 다음 축이 Y(주축 맞추기, 회전만 하고 거울상으로 뒤집지 않음). 크기 약 4.6 x 4.2 x 2.9 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "1A6M",
+  "url": "https://www.rcsb.org/structure/1A6M",
+  "title": "Oxy-myoglobin, atomic resolution",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit)",
+  "removed": [
+   "황산 이온(SO4)",
+   "두 번째 자리 원자(altloc B)"
+  ]
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 1A6M (Vojtechovsky J, Chu K, Berendzen J, Sweet RM, Schlichting I. Biophys J 1999;77:2153-2174), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "모든 원자",
+ "counts": {
+  "atoms": 1249,
+  "residues": 151,
+  "chains": 1,
+  "ballstick_atoms": 1204,
+  "bonds": 1283,
+  "surface_faces": 30000
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "글로빈 사슬",
+   "name_en": "Myoglobin chain",
+   "color": "#c8553d",
+   "desc_ko": "153개 아미노산, 알파 나선 8개(A~H). 사슬 하나에 헴 하나."
+  }
+ ],
+ "ligands": [
+  {
+   "code": "HEM",
+   "name_ko": "헴",
+   "name_en": "Heme (protoporphyrin IX with Fe)",
+   "color": "#2e9e4f",
+   "group": "heme",
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "note_ko": "프로토포르피린 IX + Fe2+. 미오글로빈 하나에 하나."
+  },
+  {
+   "code": "OXY",
+   "name_ko": "산소 분자",
+   "name_en": "Dioxygen (O2)",
+   "color": "#ff0d0d",
+   "group": "ligand",
+   "aliases_ko": [
+    "산소",
+    "O2",
+    "결합한 산소"
+   ],
+   "note_ko": "Fe2+ 에 굽은(end-on) 모양으로 붙은 O2."
+  }
+ ],
+ "sites": [
+  {
+   "key": "heme",
+   "name_ko": "헴 주머니",
+   "residues": [
+    "A:64",
+    "A:93"
+   ],
+   "ligand": [
+    "HEM A 154",
+    "OXY A 157"
+   ],
+   "aliases_ko": [
+    "근위 히스티딘",
+    "원위 히스티딘",
+    "산소 결합 자리"
+   ],
+   "note_ko": "Fe2+ 와 근위 His93(F8) 배위, 그 반대쪽에 O2, O2 와 수소 결합하는 원위 His64(E7).",
+   "residues_resolved": [
+    "A:HIS64",
+    "A:HIS93"
+   ]
+  },
+  {
+   "key": "pocket",
+   "name_ko": "헴을 둘러싼 소수성 잔기",
+   "pocket_of": "HEM A 154",
+   "cut": 4.0,
+   "max_residues": 14,
+   "chain_tag": false,
+   "color": "#e07020",
+   "aliases_ko": [
+    "소수성 주머니",
+    "헴 주머니 벽"
+   ],
+   "note_ko": "헴에서 4 Å 안 잔기. Leu·Val·Phe·Ile 같은 소수성 잔기가 대부분이라 Fe2+ 가 물에 닿아 Fe3+ 로 산화되지 않는다.",
+   "residues_resolved": [
+    "A:THR39",
+    "A:LYS42",
+    "A:PHE43",
+    "A:ARG45",
+    "A:HIS64",
+    "A:THR67",
+    "A:VAL68",
+    "A:LEU89",
+    "A:SER92",
+    "A:HIS93",
+    "A:HIS97",
+    "A:ILE99",
+    "A:TYR103",
+    "A:PHE138"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "글로빈 사슬",
+   "name_en": "Myoglobin chain",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "미오글로빈 사슬",
+    "단백질 사슬"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "1-151",
+   "desc_ko": "153개 아미노산, 알파 나선 8개(A~H). 사슬 하나에 헴 하나."
+  },
+  {
+   "name_ko": "헴",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM A 154)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_A154"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM A 154",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "프로토포르피린 IX + Fe2+. 미오글로빈 하나에 하나."
+  },
+  {
+   "name_ko": "산소 분자",
+   "name_en": "Dioxygen (O2) (OXY A 157)",
+   "group": "ligand",
+   "nodes": [
+    "lig_OXY_A157"
+   ],
+   "aliases_ko": [
+    "산소",
+    "O2",
+    "결합한 산소"
+   ],
+   "made": false,
+   "pdb_ligand": "OXY A 157",
+   "residues_in_unit": [
+    "OXY"
+   ],
+   "desc_ko": "Fe2+ 에 굽은(end-on) 모양으로 붙은 O2."
+  },
+  {
+   "name_ko": "헴 주머니",
+   "name_en": "heme",
+   "group": "site",
+   "nodes": [
+    "site_heme"
+   ],
+   "aliases_ko": [
+    "근위 히스티딘",
+    "원위 히스티딘",
+    "산소 결합 자리"
+   ],
+   "made": false,
+   "site": "heme",
+   "residues": [
+    "A:HIS64",
+    "A:HIS93"
+   ],
+   "desc_ko": "Fe2+ 와 근위 His93(F8) 배위, 그 반대쪽에 O2, O2 와 수소 결합하는 원위 His64(E7)."
+  },
+  {
+   "name_ko": "헴을 둘러싼 소수성 잔기",
+   "name_en": "pocket",
+   "group": "site",
+   "nodes": [
+    "site_pocket"
+   ],
+   "aliases_ko": [
+    "소수성 주머니",
+    "헴 주머니 벽"
+   ],
+   "made": false,
+   "site": "pocket",
+   "residues": [
+    "A:THR39",
+    "A:LYS42",
+    "A:PHE43",
+    "A:ARG45",
+    "A:HIS64",
+    "A:THR67",
+    "A:VAL68",
+    "A:LEU89",
+    "A:SER92",
+    "A:HIS93",
+    "A:HIS97",
+    "A:ILE99",
+    "A:TYR103",
+    "A:PHE138"
+   ],
+   "desc_ko": "헴에서 4 Å 안 잔기. Leu·Val·Phe·Ile 같은 소수성 잔기가 대부분이라 Fe2+ 가 물에 닿아 Fe3+ 로 산화되지 않는다."
+  }
+ ]
+}

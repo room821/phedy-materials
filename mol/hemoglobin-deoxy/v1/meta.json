@@ -1,0 +1,535 @@
+{
+ "id": "hemoglobin-deoxy",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "탈산소헤모글로빈(T 상태, 사슬 넷·헴 넷)",
+ "name_ko": "탈산소헤모글로빈",
+ "name_en": "Human deoxyhaemoglobin (T state)",
+ "aliases_ko": [
+  "디옥시헤모글로빈",
+  "데옥시헤모글로빈",
+  "헤모글로빈",
+  "혈색소",
+  "T 상태 헤모글로빈",
+  "긴장 상태"
+ ],
+ "file": "hemoglobin-deoxy.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 긴 축이 X, 다음 축이 Y(주축 맞추기, 회전만 하고 거울상으로 뒤집지 않음). 크기 약 6.6 x 5.6 x 5.4 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "2HHB",
+  "url": "https://www.rcsb.org/structure/2HHB",
+  "title": "The crystal structure of human deoxyhaemoglobin at 1.74 A resolution",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit), 사슬 A, B, C, D",
+  "removed": []
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 2HHB (Fermi G, Perutz MF, Shaanan B, Fourme R. J Mol Biol 1984;175:159-174), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "결합 자리 둘레 잔기만(나머지는 띠로)",
+ "counts": {
+  "atoms": 4556,
+  "residues": 574,
+  "chains": 4,
+  "ballstick_atoms": 1197,
+  "bonds": 4700,
+  "surface_faces": 39998
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "α1 사슬",
+   "name_en": "Alpha-1 globin chain (A)",
+   "color": "#d64541",
+   "desc_ko": "알파 글로빈 141개 아미노산. 나선 7개(A~H 중 D 없음)가 헴 하나를 감싼다."
+  },
+  {
+   "id": "B",
+   "name_ko": "β1 사슬",
+   "name_en": "Beta-1 globin chain (B)",
+   "color": "#3b6fc4",
+   "desc_ko": "베타 글로빈 146개 아미노산. 나선 8개(A~H)가 헴 하나를 감싼다."
+  },
+  {
+   "id": "C",
+   "name_ko": "α2 사슬",
+   "name_en": "Alpha-2 globin chain (C)",
+   "color": "#f08a7e"
+  },
+  {
+   "id": "D",
+   "name_ko": "β2 사슬",
+   "name_en": "Beta-2 globin chain (D)",
+   "color": "#86aee6"
+  }
+ ],
+ "ligands": [
+  {
+   "code": "HEM",
+   "name_ko": "헴",
+   "name_en": "Heme (protoporphyrin IX with Fe)",
+   "color": "#2e9e4f",
+   "group": "heme",
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "note_ko": "프로토포르피린 IX 고리 가운데 Fe2+ 하나. 탈산소 상태에서 Fe 는 고리 평면에서 근위 히스티딘 쪽으로 약 0.4~0.6 Å 빠져 있다."
+  }
+ ],
+ "sites": [
+  {
+   "key": "heme_a1",
+   "name_ko": "헴 주머니(α1)",
+   "name_en": "Heme pocket of alpha-1",
+   "residues": [
+    "A:58",
+    "A:87"
+   ],
+   "ligand": "HEM A 142",
+   "aliases_ko": [
+    "근위 히스티딘",
+    "원위 히스티딘",
+    "α 헴 주머니"
+   ],
+   "note_ko": "근위 히스티딘(F8)이 Fe 에 직접 배위하고, 원위 히스티딘(E7)은 반대쪽에서 결합한 O2 와 수소 결합한다. 탈산소 상태라 O2 자리는 비어 있다.",
+   "residues_resolved": [
+    "A:HIS58",
+    "A:HIS87"
+   ]
+  },
+  {
+   "key": "heme_b1",
+   "name_ko": "헴 주머니(β1)",
+   "name_en": "Heme pocket of beta-1",
+   "residues": [
+    "B:63",
+    "B:92"
+   ],
+   "ligand": "HEM B 148",
+   "aliases_ko": [
+    "β 헴 주머니"
+   ],
+   "note_ko": "β 사슬의 근위 His92(F8), 원위 His63(E7).",
+   "residues_resolved": [
+    "B:HIS63",
+    "B:HIS92"
+   ]
+  },
+  {
+   "key": "a1b2",
+   "name_ko": "α1β2 접촉면",
+   "name_en": "Alpha1-beta2 interface",
+   "residues": [
+    "A:38",
+    "A:41",
+    "A:42",
+    "A:44",
+    "A:94",
+    "A:97",
+    "D:37",
+    "D:40",
+    "D:97",
+    "D:99",
+    "D:102",
+    "D:145"
+   ],
+   "color": "#a040c0",
+   "aliases_ko": [
+    "알파1베타2 접촉면",
+    "미끄럼 접촉면"
+   ],
+   "note_ko": "T→R 전환 때 미끄러지는 면. 탈산소(T)에서는 α1 Tyr42 와 β2 Asp99 가 수소 결합한다(이 구조에서 4 Å 안). 산소가 붙으면 이 결합이 끊기고 β2 Asn102 와 α1 Asp94 가 새로 붙는다.",
+   "residues_resolved": [
+    "A:THR38",
+    "A:THR41",
+    "A:TYR42",
+    "A:PRO44",
+    "A:ASP94",
+    "A:ASN97",
+    "D:TRP37",
+    "D:ARG40",
+    "D:HIS97",
+    "D:ASP99",
+    "D:ASN102",
+    "D:TYR145"
+   ]
+  },
+  {
+   "key": "bpg",
+   "name_ko": "2,3-BPG 결합 자리",
+   "name_en": "2,3-BPG binding cavity",
+   "residues": [
+    "B:1",
+    "B:2",
+    "B:82",
+    "B:143",
+    "D:1",
+    "D:2",
+    "D:82",
+    "D:143"
+   ],
+   "color": "#e07020",
+   "aliases_ko": [
+    "2,3-비스포스포글리세르산 자리",
+    "BPG 자리",
+    "2,3-DPG 자리",
+    "가운데 구멍"
+   ],
+   "note_ko": "두 β 사슬 사이 가운데 구멍. 양전하 잔기(N 끝 Val1 아미노기, His2, Lys82, His143)가 음전하 2,3-BPG 를 잡아 T 상태를 안정시킨다(산소 친화도 낮춤). 이 결정에는 BPG 가 없고 자리만 보인다. 태아 헤모글로빈은 γ 사슬 143 이 Ser 이라 BPG 를 덜 잡는다.",
+   "residues_resolved": [
+    "B:VAL1",
+    "B:HIS2",
+    "B:LYS82",
+    "B:HIS143",
+    "D:VAL1",
+    "D:HIS2",
+    "D:LYS82",
+    "D:HIS143"
+   ]
+  },
+  {
+   "key": "bohr",
+   "name_ko": "β His146 염다리(보어 효과)",
+   "name_en": "Beta His146 - Asp94 salt bridge",
+   "residues": [
+    "B:94",
+    "B:146",
+    "D:94",
+    "D:146"
+   ],
+   "color": "#2080d0",
+   "aliases_ko": [
+    "보어 효과",
+    "His146",
+    "염다리"
+   ],
+   "note_ko": "탈산소 상태에서 β 사슬 끝 His146 이 양성자를 받아 같은 사슬 Asp94 와 염다리를 만든다. 산성(H+ 많음)일수록 이 염다리가 굳어 산소를 내놓기 쉬워진다(보어 효과의 큰 몫).",
+   "residues_resolved": [
+    "B:ASP94",
+    "B:HIS146",
+    "D:ASP94",
+    "D:HIS146"
+   ]
+  },
+  {
+   "key": "sickle",
+   "name_ko": "β6 글루탐산(겸상 적혈구 자리)",
+   "name_en": "Beta Glu6 (sickle cell mutation site)",
+   "residues": [
+    "B:6",
+    "D:6"
+   ],
+   "color": "#c02060",
+   "aliases_ko": [
+    "겸상 적혈구",
+    "낫적혈구",
+    "Glu6Val",
+    "HbS"
+   ],
+   "note_ko": "겸상 적혈구 빈혈은 β 사슬 6번 글루탐산이 발린으로 바뀐 것(HbS). 겉에 드러난 소수성 발린이 다른 탈산소 HbS 의 소수성 홈에 붙어 긴 섬유로 쌓인다. 이 구조는 정상 HbA 다.",
+   "residues_resolved": [
+    "B:GLU6",
+    "D:GLU6"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "α1 사슬",
+   "name_en": "Alpha-1 globin chain (A)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "알파1 사슬",
+    "알파 사슬",
+    "α 사슬"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "1-141",
+   "desc_ko": "알파 글로빈 141개 아미노산. 나선 7개(A~H 중 D 없음)가 헴 하나를 감싼다."
+  },
+  {
+   "name_ko": "β1 사슬",
+   "name_en": "Beta-1 globin chain (B)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_B",
+    "atoms_B",
+    "surface_B"
+   ],
+   "aliases_ko": [
+    "베타1 사슬",
+    "베타 사슬",
+    "β 사슬"
+   ],
+   "made": false,
+   "chain": "B",
+   "residues": "1-146",
+   "desc_ko": "베타 글로빈 146개 아미노산. 나선 8개(A~H)가 헴 하나를 감싼다."
+  },
+  {
+   "name_ko": "α2 사슬",
+   "name_en": "Alpha-2 globin chain (C)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_C",
+    "atoms_C",
+    "surface_C"
+   ],
+   "aliases_ko": [
+    "알파2 사슬"
+   ],
+   "made": false,
+   "chain": "C",
+   "residues": "1-141"
+  },
+  {
+   "name_ko": "β2 사슬",
+   "name_en": "Beta-2 globin chain (D)",
+   "group": "chain",
+   "nodes": [
+    "cartoon_D",
+    "atoms_D",
+    "surface_D"
+   ],
+   "aliases_ko": [
+    "베타2 사슬"
+   ],
+   "made": false,
+   "chain": "D",
+   "residues": "1-146"
+  },
+  {
+   "name_ko": "헴(α1)",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM A 142)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_A142"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM A 142",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "프로토포르피린 IX 고리 가운데 Fe2+ 하나. 탈산소 상태에서 Fe 는 고리 평면에서 근위 히스티딘 쪽으로 약 0.4~0.6 Å 빠져 있다."
+  },
+  {
+   "name_ko": "헴(β1)",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM B 148)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_B148"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM B 148",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "프로토포르피린 IX 고리 가운데 Fe2+ 하나. 탈산소 상태에서 Fe 는 고리 평면에서 근위 히스티딘 쪽으로 약 0.4~0.6 Å 빠져 있다."
+  },
+  {
+   "name_ko": "헴(α2)",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM C 142)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_C142"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM C 142",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "프로토포르피린 IX 고리 가운데 Fe2+ 하나. 탈산소 상태에서 Fe 는 고리 평면에서 근위 히스티딘 쪽으로 약 0.4~0.6 Å 빠져 있다."
+  },
+  {
+   "name_ko": "헴(β2)",
+   "name_en": "Heme (protoporphyrin IX with Fe) (HEM D 148)",
+   "group": "heme",
+   "nodes": [
+    "lig_HEM_D148"
+   ],
+   "aliases_ko": [
+    "헴기",
+    "철 포르피린",
+    "프로토포르피린"
+   ],
+   "made": false,
+   "pdb_ligand": "HEM D 148",
+   "residues_in_unit": [
+    "HEM"
+   ],
+   "desc_ko": "프로토포르피린 IX 고리 가운데 Fe2+ 하나. 탈산소 상태에서 Fe 는 고리 평면에서 근위 히스티딘 쪽으로 약 0.4~0.6 Å 빠져 있다."
+  },
+  {
+   "name_ko": "헴 주머니(α1)",
+   "name_en": "Heme pocket of alpha-1",
+   "group": "site",
+   "nodes": [
+    "site_heme_a1"
+   ],
+   "aliases_ko": [
+    "근위 히스티딘",
+    "원위 히스티딘",
+    "α 헴 주머니"
+   ],
+   "made": false,
+   "site": "heme_a1",
+   "residues": [
+    "A:HIS58",
+    "A:HIS87"
+   ],
+   "desc_ko": "근위 히스티딘(F8)이 Fe 에 직접 배위하고, 원위 히스티딘(E7)은 반대쪽에서 결합한 O2 와 수소 결합한다. 탈산소 상태라 O2 자리는 비어 있다."
+  },
+  {
+   "name_ko": "헴 주머니(β1)",
+   "name_en": "Heme pocket of beta-1",
+   "group": "site",
+   "nodes": [
+    "site_heme_b1"
+   ],
+   "aliases_ko": [
+    "β 헴 주머니"
+   ],
+   "made": false,
+   "site": "heme_b1",
+   "residues": [
+    "B:HIS63",
+    "B:HIS92"
+   ],
+   "desc_ko": "β 사슬의 근위 His92(F8), 원위 His63(E7)."
+  },
+  {
+   "name_ko": "α1β2 접촉면",
+   "name_en": "Alpha1-beta2 interface",
+   "group": "site",
+   "nodes": [
+    "site_a1b2"
+   ],
+   "aliases_ko": [
+    "알파1베타2 접촉면",
+    "미끄럼 접촉면"
+   ],
+   "made": false,
+   "site": "a1b2",
+   "residues": [
+    "A:THR38",
+    "A:THR41",
+    "A:TYR42",
+    "A:PRO44",
+    "A:ASP94",
+    "A:ASN97",
+    "D:TRP37",
+    "D:ARG40",
+    "D:HIS97",
+    "D:ASP99",
+    "D:ASN102",
+    "D:TYR145"
+   ],
+   "desc_ko": "T→R 전환 때 미끄러지는 면. 탈산소(T)에서는 α1 Tyr42 와 β2 Asp99 가 수소 결합한다(이 구조에서 4 Å 안). 산소가 붙으면 이 결합이 끊기고 β2 Asn102 와 α1 Asp94 가 새로 붙는다."
+  },
+  {
+   "name_ko": "2,3-BPG 결합 자리",
+   "name_en": "2,3-BPG binding cavity",
+   "group": "site",
+   "nodes": [
+    "site_bpg"
+   ],
+   "aliases_ko": [
+    "2,3-비스포스포글리세르산 자리",
+    "BPG 자리",
+    "2,3-DPG 자리",
+    "가운데 구멍"
+   ],
+   "made": false,
+   "site": "bpg",
+   "residues": [
+    "B:VAL1",
+    "B:HIS2",
+    "B:LYS82",
+    "B:HIS143",
+    "D:VAL1",
+    "D:HIS2",
+    "D:LYS82",
+    "D:HIS143"
+   ],
+   "desc_ko": "두 β 사슬 사이 가운데 구멍. 양전하 잔기(N 끝 Val1 아미노기, His2, Lys82, His143)가 음전하 2,3-BPG 를 잡아 T 상태를 안정시킨다(산소 친화도 낮춤). 이 결정에는 BPG 가 없고 자리만 보인다. 태아 헤모글로빈은 γ 사슬 143 이 Ser 이라 BPG 를 덜 잡는다."
+  },
+  {
+   "name_ko": "β His146 염다리(보어 효과)",
+   "name_en": "Beta His146 - Asp94 salt bridge",
+   "group": "site",
+   "nodes": [
+    "site_bohr"
+   ],
+   "aliases_ko": [
+    "보어 효과",
+    "His146",
+    "염다리"
+   ],
+   "made": false,
+   "site": "bohr",
+   "residues": [
+    "B:ASP94",
+    "B:HIS146",
+    "D:ASP94",
+    "D:HIS146"
+   ],
+   "desc_ko": "탈산소 상태에서 β 사슬 끝 His146 이 양성자를 받아 같은 사슬 Asp94 와 염다리를 만든다. 산성(H+ 많음)일수록 이 염다리가 굳어 산소를 내놓기 쉬워진다(보어 효과의 큰 몫)."
+  },
+  {
+   "name_ko": "β6 글루탐산(겸상 적혈구 자리)",
+   "name_en": "Beta Glu6 (sickle cell mutation site)",
+   "group": "site",
+   "nodes": [
+    "site_sickle"
+   ],
+   "aliases_ko": [
+    "겸상 적혈구",
+    "낫적혈구",
+    "Glu6Val",
+    "HbS"
+   ],
+   "made": false,
+   "site": "sickle",
+   "residues": [
+    "B:GLU6",
+    "D:GLU6"
+   ],
+   "desc_ko": "겸상 적혈구 빈혈은 β 사슬 6번 글루탐산이 발린으로 바뀐 것(HbS). 겉에 드러난 소수성 발린이 다른 탈산소 HbS 의 소수성 홈에 붙어 긴 섬유로 쌓인다. 이 구조는 정상 HbA 다."
+  }
+ ]
+}

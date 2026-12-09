@@ -1,0 +1,310 @@
+{
+ "id": "b2ar-carazolol",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "베타2 아드레날린 수용체 + 카라졸롤(차단제, 비활성형)",
+ "name_ko": "베타2 아드레날린 수용체(차단제 결합)",
+ "name_en": "Human beta2-adrenergic receptor bound to the inverse agonist carazolol (inactive state)",
+ "aliases_ko": [
+  "β2 수용체",
+  "베타2 수용체",
+  "β2AR",
+  "아드레날린 수용체",
+  "G 단백질 결합 수용체",
+  "GPCR",
+  "막관통 7회 수용체"
+ ],
+ "file": "b2ar-carazolol.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 막을 지나는 축이 Y, +Y 가 세포 밖(두 번째 세포 밖 고리 쪽). 크기 약 4.6 x 6.5 x 3.8 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "2RH1",
+  "url": "https://www.rcsb.org/structure/2RH1",
+  "title": "High resolution crystal structure of human B2-adrenergic G protein-coupled receptor",
+  "method": "X선 결정학(지질 입방상)",
+  "assembly": "비대칭 단위(asymmetric unit)",
+  "removed": [
+   "T4 라이소자임(결정화용 융합 단백질, 잔기 1002-1161)",
+   "황산 이온",
+   "부탄다이올·아세트아마이드·PEG",
+   "말토스 조각"
+  ]
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 2RH1 (Cherezov V, Rosenbaum DM, Hanson MA, et al. Science 2007;318:1258-1265), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "결합 자리 둘레 잔기만(나머지는 띠로)",
+ "counts": {
+  "atoms": 2391,
+  "residues": 282,
+  "chains": 1,
+  "ballstick_atoms": 1093,
+  "bonds": 2464,
+  "surface_faces": 34000
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "β2 수용체",
+   "name_en": "Beta2-adrenergic receptor",
+   "color": "#4a7fc1",
+   "desc_ko": "세포막을 일곱 번 지나는 나선(TM1~TM7). 결정을 얻으려고 셋째 세포 안 고리에 넣은 T4 라이소자임은 뺐다."
+  }
+ ],
+ "ligands": [
+  {
+   "code": "CAU",
+   "name_ko": "카라졸롤",
+   "name_en": "Carazolol (beta-blocker, inverse agonist)",
+   "color": "#e8a020",
+   "aliases_ko": [
+    "차단제",
+    "베타 차단제",
+    "역작용제"
+   ],
+   "note_ko": "베타 차단제(역작용제). 프로프라놀롤처럼 아릴옥시프로판올아민 뼈대: 2차 아민과 수산기가 Asp113·Asn312 를 붙잡는다."
+  },
+  {
+   "code": "CLR",
+   "name_ko": "콜레스테롤",
+   "name_en": "Cholesterol",
+   "color": "#b0b0b0",
+   "aliases_ko": [
+    "막 콜레스테롤"
+   ],
+   "note_ko": "결정 속에서 수용체 바깥 면에 붙은 막 콜레스테롤."
+  },
+  {
+   "code": "PLM",
+   "name_ko": "팔미트산(Cys341 팔미토일화)",
+   "name_en": "Palmitate on Cys341",
+   "color": "#b0b0b0",
+   "aliases_ko": [
+    "팔미토일기"
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "key": "orthosteric",
+   "name_ko": "카라졸롤 결합 주머니",
+   "pocket_of": "CAU A 408",
+   "cut": 4.0,
+   "max_residues": 14,
+   "chain_tag": false,
+   "aliases_ko": [
+    "결합 주머니",
+    "오르토스테릭 자리",
+    "리간드 자리",
+    "약물 결합 자리"
+   ],
+   "note_ko": "막 바깥쪽 1/3 깊이의 주머니. 아민(+)이 Asp113 과 염다리, 수산기가 Asn312·Asp113 과 수소 결합. 작용제(아드레날린)는 카테콜 OH 로 Ser203·Ser207 까지 붙잡아 TM5 를 당긴다(활성형 모형 b2ar-gs 와 비교).",
+   "residues_resolved": [
+    "A:TRP109",
+    "A:ASP113",
+    "A:VAL114",
+    "A:PHE193",
+    "A:SER203",
+    "A:SER204",
+    "A:SER207",
+    "A:TRP286",
+    "A:PHE289",
+    "A:PHE290",
+    "A:ASN293",
+    "A:TYR308",
+    "A:ASN312",
+    "A:TYR316"
+   ]
+  },
+  {
+   "key": "ionic_lock",
+   "name_ko": "이온 자물쇠(DRY-TM6)",
+   "residues": [
+    "A:130",
+    "A:131",
+    "A:268"
+   ],
+   "color": "#a040c0",
+   "aliases_ko": [
+    "DRY 모티프",
+    "이온 잠금"
+   ],
+   "note_ko": "TM3 의 DRY 모티프 Arg131 과 TM6 Glu268. 비활성형에서 가깝게 붙어 TM6 를 닫아 둔다(이 구조에서는 조금 벌어져 있음). 활성화되면 TM6 가 바깥으로 크게 벌어진다.",
+   "residues_resolved": [
+    "A:ASP130",
+    "A:ARG131",
+    "A:GLU268"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "β2 수용체",
+   "name_en": "Beta2-adrenergic receptor",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "수용체",
+    "베타2 아드레날린 수용체"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "29-342",
+   "desc_ko": "세포막을 일곱 번 지나는 나선(TM1~TM7). 결정을 얻으려고 셋째 세포 안 고리에 넣은 T4 라이소자임은 뺐다."
+  },
+  {
+   "name_ko": "카라졸롤",
+   "name_en": "Carazolol (beta-blocker, inverse agonist) (CAU A 408)",
+   "group": "ligand",
+   "nodes": [
+    "lig_CAU_A408"
+   ],
+   "aliases_ko": [
+    "차단제",
+    "베타 차단제",
+    "역작용제"
+   ],
+   "made": false,
+   "pdb_ligand": "CAU A 408",
+   "residues_in_unit": [
+    "CAU"
+   ],
+   "desc_ko": "베타 차단제(역작용제). 프로프라놀롤처럼 아릴옥시프로판올아민 뼈대: 2차 아민과 수산기가 Asp113·Asn312 를 붙잡는다."
+  },
+  {
+   "name_ko": "콜레스테롤(β2AR 1)",
+   "name_en": "Cholesterol (CLR A 412)",
+   "group": "ligand",
+   "nodes": [
+    "lig_CLR_A412"
+   ],
+   "aliases_ko": [
+    "막 콜레스테롤"
+   ],
+   "made": false,
+   "pdb_ligand": "CLR A 412",
+   "residues_in_unit": [
+    "CLR"
+   ],
+   "desc_ko": "결정 속에서 수용체 바깥 면에 붙은 막 콜레스테롤."
+  },
+  {
+   "name_ko": "콜레스테롤(β2AR 2)",
+   "name_en": "Cholesterol (CLR A 413)",
+   "group": "ligand",
+   "nodes": [
+    "lig_CLR_A413"
+   ],
+   "aliases_ko": [
+    "막 콜레스테롤"
+   ],
+   "made": false,
+   "pdb_ligand": "CLR A 413",
+   "residues_in_unit": [
+    "CLR"
+   ],
+   "desc_ko": "결정 속에서 수용체 바깥 면에 붙은 막 콜레스테롤."
+  },
+  {
+   "name_ko": "콜레스테롤(β2AR 3)",
+   "name_en": "Cholesterol (CLR A 414)",
+   "group": "ligand",
+   "nodes": [
+    "lig_CLR_A414"
+   ],
+   "aliases_ko": [
+    "막 콜레스테롤"
+   ],
+   "made": false,
+   "pdb_ligand": "CLR A 414",
+   "residues_in_unit": [
+    "CLR"
+   ],
+   "desc_ko": "결정 속에서 수용체 바깥 면에 붙은 막 콜레스테롤."
+  },
+  {
+   "name_ko": "팔미트산(Cys341 팔미토일화)",
+   "name_en": "Palmitate on Cys341 (PLM A 415)",
+   "group": "ligand",
+   "nodes": [
+    "lig_PLM_A415"
+   ],
+   "aliases_ko": [
+    "팔미토일기"
+   ],
+   "made": false,
+   "pdb_ligand": "PLM A 415",
+   "residues_in_unit": [
+    "PLM"
+   ]
+  },
+  {
+   "name_ko": "카라졸롤 결합 주머니",
+   "name_en": "orthosteric",
+   "group": "site",
+   "nodes": [
+    "site_orthosteric"
+   ],
+   "aliases_ko": [
+    "결합 주머니",
+    "오르토스테릭 자리",
+    "리간드 자리",
+    "약물 결합 자리"
+   ],
+   "made": false,
+   "site": "orthosteric",
+   "residues": [
+    "A:TRP109",
+    "A:ASP113",
+    "A:VAL114",
+    "A:PHE193",
+    "A:SER203",
+    "A:SER204",
+    "A:SER207",
+    "A:TRP286",
+    "A:PHE289",
+    "A:PHE290",
+    "A:ASN293",
+    "A:TYR308",
+    "A:ASN312",
+    "A:TYR316"
+   ],
+   "desc_ko": "막 바깥쪽 1/3 깊이의 주머니. 아민(+)이 Asp113 과 염다리, 수산기가 Asn312·Asp113 과 수소 결합. 작용제(아드레날린)는 카테콜 OH 로 Ser203·Ser207 까지 붙잡아 TM5 를 당긴다(활성형 모형 b2ar-gs 와 비교)."
+  },
+  {
+   "name_ko": "이온 자물쇠(DRY-TM6)",
+   "name_en": "ionic_lock",
+   "group": "site",
+   "nodes": [
+    "site_ionic_lock"
+   ],
+   "aliases_ko": [
+    "DRY 모티프",
+    "이온 잠금"
+   ],
+   "made": false,
+   "site": "ionic_lock",
+   "residues": [
+    "A:ASP130",
+    "A:ARG131",
+    "A:GLU268"
+   ],
+   "desc_ko": "TM3 의 DRY 모티프 Arg131 과 TM6 Glu268. 비활성형에서 가깝게 붙어 TM6 를 닫아 둔다(이 구조에서는 조금 벌어져 있음). 활성화되면 TM6 가 바깥으로 크게 벌어진다."
+  }
+ ]
+}

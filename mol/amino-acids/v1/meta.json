@@ -1,0 +1,483 @@
+{
+ "id": "amino-acids",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "표준 아미노산 20가지(L형, 곁사슬 성질별)",
+ "name_ko": "표준 아미노산 20가지",
+ "name_en": "The 20 standard L-amino acids",
+ "aliases_ko": [
+  "아미노산",
+  "20가지 아미노산",
+  "표준 아미노산",
+  "단백질 구성 아미노산"
+ ],
+ "file": "amino-acids.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 20개를 5열 격자로 늘어놓음(간격 1.1 nm), 분자마다 긴 축이 X. 크기 약 5.13 x 3.67 x 0.46 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": [
+   750,
+   5950,
+   6287,
+   6106,
+   6306,
+   6137,
+   145742,
+   6140,
+   6305,
+   6057,
+   5951,
+   6288,
+   5862,
+   6267,
+   5961,
+   5960,
+   33032,
+   5962,
+   6322,
+   6274
+  ],
+  "url": "https://pubchem.ncbi.nlm.nih.gov/",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity",
+  "molecule"
+ ],
+ "counts": {
+  "atoms": 384,
+  "bonds": 370,
+  "molecules": 20
+ },
+ "sites": [
+  {
+   "key": "alpha",
+   "name_ko": "α-탄소(카이랄, 글라이신 빼고)",
+   "note_ko": "아미노기·카복실기·수소·곁사슬(R)이 붙은 탄소. 글라이신은 R 이 H 라 카이랄이 아니다.",
+   "color": "#f2b705",
+   "with_h": false,
+   "first_only": true,
+   "label": "α-탄소",
+   "smarts": "[NX3][CX4;H1,H2]C(=O)[OX2H,OX1-]"
+  },
+  {
+   "key": "amine",
+   "name_ko": "아미노기",
+   "note_ko": "펩타이드 결합에서 다음 아미노산의 카복실기와 만난다. 프롤린은 고리 안 2차 아민.",
+   "color": "#3b6fc4",
+   "first_only": true,
+   "smarts": "[NX3;H2,H1;!$(NC=O)][CX4]C(=O)[OX2H,OX1-]"
+  },
+  {
+   "key": "carboxyl",
+   "name_ko": "카복실기",
+   "note_ko": "펩타이드 결합에서 물 하나가 빠진다.",
+   "color": "#e04040",
+   "first_only": true,
+   "smarts": "[CX4]C(=O)[OX2H]"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "글라이신",
+   "name_en": "Glycine",
+   "group": "비극성",
+   "nodes": [
+    "ballstick_glycine",
+    "stick_glycine",
+    "spacefill_glycine"
+   ],
+   "aliases_ko": [
+    "Gly G",
+    "Gly",
+    "글리신"
+   ],
+   "made": false,
+   "pubchem_cid": 750,
+   "formula": "C2H5NO2",
+   "iupac": "2-aminoacetic acid",
+   "desc_ko": "Gly G, 비극성 곁사슬."
+  },
+  {
+   "name_ko": "알라닌",
+   "name_en": "Alanine",
+   "group": "비극성",
+   "nodes": [
+    "ballstick_alanine",
+    "stick_alanine",
+    "spacefill_alanine"
+   ],
+   "aliases_ko": [
+    "Ala A",
+    "Ala"
+   ],
+   "made": false,
+   "pubchem_cid": 5950,
+   "formula": "C3H7NO2",
+   "iupac": "(2S)-2-aminopropanoic acid",
+   "desc_ko": "Ala A, 비극성 곁사슬."
+  },
+  {
+   "name_ko": "발린",
+   "name_en": "Valine",
+   "group": "비극성",
+   "nodes": [
+    "ballstick_valine",
+    "stick_valine",
+    "spacefill_valine"
+   ],
+   "aliases_ko": [
+    "Val V",
+    "Val"
+   ],
+   "made": false,
+   "pubchem_cid": 6287,
+   "formula": "C5H11NO2",
+   "iupac": "(2S)-2-amino-3-methylbutanoic acid",
+   "desc_ko": "Val V, 비극성 곁사슬."
+  },
+  {
+   "name_ko": "류신",
+   "name_en": "Leucine",
+   "group": "비극성",
+   "nodes": [
+    "ballstick_leucine",
+    "stick_leucine",
+    "spacefill_leucine"
+   ],
+   "aliases_ko": [
+    "Leu L",
+    "Leu"
+   ],
+   "made": false,
+   "pubchem_cid": 6106,
+   "formula": "C6H13NO2",
+   "iupac": "(2S)-2-amino-4-methylpentanoic acid",
+   "desc_ko": "Leu L, 비극성 곁사슬."
+  },
+  {
+   "name_ko": "아이소류신",
+   "name_en": "Isoleucine",
+   "group": "비극성",
+   "nodes": [
+    "ballstick_isoleucine",
+    "stick_isoleucine",
+    "spacefill_isoleucine"
+   ],
+   "aliases_ko": [
+    "Ile I",
+    "Ile",
+    "이소류신"
+   ],
+   "made": false,
+   "pubchem_cid": 6306,
+   "formula": "C6H13NO2",
+   "iupac": "(2S,3S)-2-amino-3-methylpentanoic acid",
+   "desc_ko": "Ile I, 비극성 곁사슬."
+  },
+  {
+   "name_ko": "메싸이오닌",
+   "name_en": "Methionine",
+   "group": "비극성",
+   "nodes": [
+    "ballstick_methionine",
+    "stick_methionine",
+    "spacefill_methionine"
+   ],
+   "aliases_ko": [
+    "Met M",
+    "Met",
+    "메티오닌"
+   ],
+   "made": false,
+   "pubchem_cid": 6137,
+   "formula": "C5H11NO2S",
+   "iupac": "(2S)-2-amino-4-methylsulfanylbutanoic acid",
+   "desc_ko": "Met M, 비극성 곁사슬."
+  },
+  {
+   "name_ko": "프롤린",
+   "name_en": "Proline",
+   "group": "비극성",
+   "nodes": [
+    "ballstick_proline",
+    "stick_proline",
+    "spacefill_proline"
+   ],
+   "aliases_ko": [
+    "Pro P",
+    "Pro"
+   ],
+   "made": false,
+   "pubchem_cid": 145742,
+   "formula": "C5H9NO2",
+   "iupac": "(2S)-pyrrolidine-2-carboxylic acid",
+   "desc_ko": "Pro P, 비극성 곁사슬."
+  },
+  {
+   "name_ko": "페닐알라닌",
+   "name_en": "Phenylalanine",
+   "group": "방향족",
+   "nodes": [
+    "ballstick_phenylalanine",
+    "stick_phenylalanine",
+    "spacefill_phenylalanine"
+   ],
+   "aliases_ko": [
+    "Phe F",
+    "Phe"
+   ],
+   "made": false,
+   "pubchem_cid": 6140,
+   "formula": "C9H11NO2",
+   "iupac": "(2S)-2-amino-3-phenylpropanoic acid",
+   "desc_ko": "Phe F, 방향족 곁사슬."
+  },
+  {
+   "name_ko": "트립토판",
+   "name_en": "Tryptophan",
+   "group": "방향족",
+   "nodes": [
+    "ballstick_tryptophan",
+    "stick_tryptophan",
+    "spacefill_tryptophan"
+   ],
+   "aliases_ko": [
+    "Trp W",
+    "Trp"
+   ],
+   "made": false,
+   "pubchem_cid": 6305,
+   "formula": "C11H12N2O2",
+   "iupac": "(2S)-2-amino-3-(1H-indol-3-yl)propanoic acid",
+   "desc_ko": "Trp W, 방향족 곁사슬."
+  },
+  {
+   "name_ko": "타이로신",
+   "name_en": "Tyrosine",
+   "group": "방향족",
+   "nodes": [
+    "ballstick_tyrosine",
+    "stick_tyrosine",
+    "spacefill_tyrosine"
+   ],
+   "aliases_ko": [
+    "Tyr Y",
+    "Tyr",
+    "티로신"
+   ],
+   "made": false,
+   "pubchem_cid": 6057,
+   "formula": "C9H11NO3",
+   "iupac": "(2S)-2-amino-3-(4-hydroxyphenyl)propanoic acid",
+   "desc_ko": "Tyr Y, 방향족 곁사슬."
+  },
+  {
+   "name_ko": "세린",
+   "name_en": "Serine",
+   "group": "극성",
+   "nodes": [
+    "ballstick_serine",
+    "stick_serine",
+    "spacefill_serine"
+   ],
+   "aliases_ko": [
+    "Ser S",
+    "Ser"
+   ],
+   "made": false,
+   "pubchem_cid": 5951,
+   "formula": "C3H7NO3",
+   "iupac": "(2S)-2-amino-3-hydroxypropanoic acid",
+   "desc_ko": "Ser S, 극성 곁사슬."
+  },
+  {
+   "name_ko": "트레오닌",
+   "name_en": "Threonine",
+   "group": "극성",
+   "nodes": [
+    "ballstick_threonine",
+    "stick_threonine",
+    "spacefill_threonine"
+   ],
+   "aliases_ko": [
+    "Thr T",
+    "Thr",
+    "트레오닌"
+   ],
+   "made": false,
+   "pubchem_cid": 6288,
+   "formula": "C4H9NO3",
+   "iupac": "(2S,3R)-2-amino-3-hydroxybutanoic acid",
+   "desc_ko": "Thr T, 극성 곁사슬."
+  },
+  {
+   "name_ko": "시스테인",
+   "name_en": "Cysteine",
+   "group": "극성",
+   "nodes": [
+    "ballstick_cysteine",
+    "stick_cysteine",
+    "spacefill_cysteine"
+   ],
+   "aliases_ko": [
+    "Cys C",
+    "Cys",
+    "시스테인"
+   ],
+   "made": false,
+   "pubchem_cid": 5862,
+   "formula": "C3H7NO2S",
+   "iupac": "(2R)-2-amino-3-sulfanylpropanoic acid",
+   "desc_ko": "Cys C, 극성 곁사슬."
+  },
+  {
+   "name_ko": "아스파라진",
+   "name_en": "Asparagine",
+   "group": "극성",
+   "nodes": [
+    "ballstick_asparagine",
+    "stick_asparagine",
+    "spacefill_asparagine"
+   ],
+   "aliases_ko": [
+    "Asn N",
+    "Asn"
+   ],
+   "made": false,
+   "pubchem_cid": 6267,
+   "formula": "C4H8N2O3",
+   "iupac": "(2S)-2,4-diamino-4-oxobutanoic acid",
+   "desc_ko": "Asn N, 극성 곁사슬."
+  },
+  {
+   "name_ko": "글루타민",
+   "name_en": "Glutamine",
+   "group": "극성",
+   "nodes": [
+    "ballstick_glutamine",
+    "stick_glutamine",
+    "spacefill_glutamine"
+   ],
+   "aliases_ko": [
+    "Gln Q",
+    "Gln"
+   ],
+   "made": false,
+   "pubchem_cid": 5961,
+   "formula": "C5H10N2O3",
+   "iupac": "(2S)-2,5-diamino-5-oxopentanoic acid",
+   "desc_ko": "Gln Q, 극성 곁사슬."
+  },
+  {
+   "name_ko": "아스파르트산",
+   "name_en": "Aspartic acid",
+   "group": "산성(음전하)",
+   "nodes": [
+    "ballstick_aspartic",
+    "stick_aspartic",
+    "spacefill_aspartic"
+   ],
+   "aliases_ko": [
+    "Asp D",
+    "Asp",
+    "아스파트산",
+    "아스파테이트"
+   ],
+   "made": false,
+   "pubchem_cid": 5960,
+   "formula": "C4H7NO4",
+   "iupac": "(2S)-2-aminobutanedioic acid",
+   "desc_ko": "Asp D, 산성(음전하) 곁사슬."
+  },
+  {
+   "name_ko": "글루탐산",
+   "name_en": "Glutamic acid",
+   "group": "산성(음전하)",
+   "nodes": [
+    "ballstick_glutamic",
+    "stick_glutamic",
+    "spacefill_glutamic"
+   ],
+   "aliases_ko": [
+    "Glu E",
+    "Glu",
+    "글루타메이트"
+   ],
+   "made": false,
+   "pubchem_cid": 33032,
+   "formula": "C5H9NO4",
+   "iupac": "(2S)-2-aminopentanedioic acid",
+   "desc_ko": "Glu E, 산성(음전하) 곁사슬."
+  },
+  {
+   "name_ko": "라이신",
+   "name_en": "Lysine",
+   "group": "염기성(양전하)",
+   "nodes": [
+    "ballstick_lysine",
+    "stick_lysine",
+    "spacefill_lysine"
+   ],
+   "aliases_ko": [
+    "Lys K",
+    "Lys"
+   ],
+   "made": false,
+   "pubchem_cid": 5962,
+   "formula": "C6H14N2O2",
+   "iupac": "(2S)-2,6-diaminohexanoic acid",
+   "desc_ko": "Lys K, 염기성(양전하) 곁사슬."
+  },
+  {
+   "name_ko": "아르지닌",
+   "name_en": "Arginine",
+   "group": "염기성(양전하)",
+   "nodes": [
+    "ballstick_arginine",
+    "stick_arginine",
+    "spacefill_arginine"
+   ],
+   "aliases_ko": [
+    "Arg R",
+    "Arg",
+    "아르기닌"
+   ],
+   "made": false,
+   "pubchem_cid": 6322,
+   "formula": "C6H14N4O2",
+   "iupac": "(2S)-2-amino-5-(diaminomethylideneamino)pentanoic acid",
+   "desc_ko": "Arg R, 염기성(양전하) 곁사슬."
+  },
+  {
+   "name_ko": "히스티딘",
+   "name_en": "Histidine",
+   "group": "염기성(양전하)",
+   "nodes": [
+    "ballstick_histidine",
+    "stick_histidine",
+    "spacefill_histidine"
+   ],
+   "aliases_ko": [
+    "His H",
+    "His"
+   ],
+   "made": false,
+   "pubchem_cid": 6274,
+   "formula": "C6H9N3O2",
+   "iupac": "(2S)-2-amino-3-(1H-imidazol-5-yl)propanoic acid",
+   "desc_ko": "His H, 염기성(양전하) 곁사슬."
+  }
+ ]
+}

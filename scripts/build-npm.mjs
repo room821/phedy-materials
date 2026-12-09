@@ -4,9 +4,9 @@ import { readdirSync, readFileSync, writeFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 let n = 0;
-for (const model of readdirSync('models')) {
-  for (const ver of readdirSync(join('models', model))) {
-    const dir = join('models', model, ver);
+for (const [root, model] of [...readdirSync('models').map((m) => ['models', m]), ...(statSync('mol', { throwIfNoEntry: false }) ? readdirSync('mol').map((m) => ['mol', m]) : [])]) {   // 분자(mol/)도 같은 방식(12-09)
+  for (const ver of readdirSync(join(root, model))) {
+    const dir = join(root, model, ver);
     if (!statSync(dir).isDirectory()) continue;
     for (const f of readdirSync(dir)) {
       const p = join(dir, f);
@@ -17,6 +17,16 @@ for (const model of readdirSync('models')) {
         writeFileSync(join(dir, 'meta.js'), `export default ${JSON.stringify(JSON.parse(readFileSync(p, 'utf8')), null, 1)};\n`);
         n++;
       }
+    }
+  }
+}
+// 데이터 표: data/<id>/v*/data.json 옆에 data.js(아티팩트는 fetch 가 막혀 import 로만 읽는다, 12-09)
+import { existsSync } from 'node:fs';
+if (existsSync('data')) {
+  for (const id of readdirSync('data')) {
+    for (const ver of readdirSync(join('data', id))) {
+      const p = join('data', id, ver, 'data.json');
+      if (existsSync(p)) { writeFileSync(join('data', id, ver, 'data.js'), `export default ${JSON.stringify(JSON.parse(readFileSync(p, 'utf8')))};\n`); n++; }
     }
   }
 }

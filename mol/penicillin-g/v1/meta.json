@@ -1,0 +1,95 @@
+{
+ "id": "penicillin-g",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "페니실린 G(β-락탐 항생제)",
+ "name_ko": "페니실린 G(벤질페니실린)",
+ "name_en": "Benzylpenicillin",
+ "aliases_ko": [
+  "벤질페니실린",
+  "페니실린",
+  "β-락탐"
+ ],
+ "file": "penicillin-g.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 1.32 x 0.63 x 0.41 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 5904,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5904",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 41,
+  "bonds": 43,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "lactam",
+   "name_ko": "β-락탐 고리",
+   "note_ko": "팽팽한 사각 고리. 세균 트랜스펩티데이스(PBP)의 Ser 을 아실화해 세포벽 교차 결합을 막는다. β-락타메이스가 이 고리를 깨면 내성.",
+   "color": "#e04040",
+   "smarts": "O=C1CCN1"
+  },
+  {
+   "key": "thiazolidine",
+   "name_ko": "티아졸리딘 고리",
+   "note_ko": "황이 든 오각 고리. β-락탐과 붙어 페남 뼈대.",
+   "color": "#f2b705",
+   "smarts": "C1SCCN1"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "페니실린 G(벤질페니실린)",
+   "name_en": "Benzylpenicillin",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_penicillin-g",
+    "stick_penicillin-g",
+    "spacefill_penicillin-g"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 5904,
+   "formula": "C16H18N2O4S",
+   "iupac": "(2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenylacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+  }
+ ],
+ "formula": "C16H18N2O4S",
+ "iupac": "(2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenylacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+ "molecular_weight": "334.4",
+ "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C",
+ "xlogp": 1.8,
+ "stereocentres": [
+  {
+   "atom": 7,
+   "cip": "R",
+   "element": "C"
+  },
+  {
+   "atom": 9,
+   "cip": "S",
+   "element": "C"
+  },
+  {
+   "atom": 10,
+   "cip": "R",
+   "element": "C"
+  }
+ ]
+}

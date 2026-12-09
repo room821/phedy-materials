@@ -1,0 +1,385 @@
+{
+ "id": "collagen",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "콜라겐 삼중나선(Gly-X-Y 반복, 하이드록시프롤린)",
+ "name_ko": "콜라겐 삼중나선",
+ "name_en": "Collagen triple helix (collagen-like peptide T3-785)",
+ "aliases_ko": [
+  "콜라겐",
+  "교원질",
+  "삼중 나선",
+  "트리플 헬릭스",
+  "트로포콜라겐"
+ ],
+ "file": "collagen.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 긴 축이 X, 다음 축이 Y(주축 맞추기, 회전만 하고 거울상으로 뒤집지 않음). 크기 약 9.1 x 1.5 x 1.4 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "1BKV",
+  "url": "https://www.rcsb.org/structure/1BKV",
+  "title": "Collagen-like peptide T3-785 (staggered packing)",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit)",
+  "removed": [
+   "아세트산(ACY)"
+  ]
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 1BKV (Kramer RZ, Bella J, Mayville P, Brodsky B, Berman HM. Nat Struct Biol 1999;6:454-457), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "모든 원자",
+ "counts": {
+  "atoms": 563,
+  "residues": 89,
+  "chains": 3,
+  "ballstick_atoms": 563,
+  "bonds": 601,
+  "surface_faces": 24000
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "가닥 1",
+   "name_en": "Strand A",
+   "color": "#d64541"
+  },
+  {
+   "id": "B",
+   "name_ko": "가닥 2",
+   "name_en": "Strand B",
+   "color": "#3b8f4a"
+  },
+  {
+   "id": "C",
+   "name_ko": "가닥 3",
+   "name_en": "Strand C",
+   "color": "#3b6fc4"
+  }
+ ],
+ "ligands": [],
+ "sites": [
+  {
+   "key": "gly",
+   "name_ko": "글라이신(셋째 자리마다)",
+   "resnames": [
+    "GLY"
+   ],
+   "labels_max": 3,
+   "color": "#f2b705",
+   "aliases_ko": [
+    "글리신",
+    "Gly",
+    "Gly-X-Y"
+   ],
+   "note_ko": "세 가닥이 꼬인 축 가운데로 향하는 자리에는 곁사슬이 없는 Gly 만 들어간다. 그래서 서열이 Gly-X-Y 로 반복된다. 이 자리 Gly 가 다른 아미노산으로 바뀌면 골형성 부전증처럼 콜라겐이 약해진다.",
+   "residues_resolved": [
+    "A:GLY3",
+    "A:GLY6",
+    "A:GLY9",
+    "A:GLY12",
+    "A:GLY15",
+    "A:GLY18",
+    "A:GLY21",
+    "A:GLY24",
+    "A:GLY27",
+    "A:GLY30",
+    "B:GLY33",
+    "B:GLY36",
+    "B:GLY39",
+    "B:GLY42",
+    "B:GLY45",
+    "B:GLY48",
+    "B:GLY51",
+    "B:GLY54",
+    "B:GLY57",
+    "B:GLY60",
+    "C:GLY63",
+    "C:GLY66",
+    "C:GLY69",
+    "C:GLY72",
+    "C:GLY75",
+    "C:GLY78",
+    "C:GLY81",
+    "C:GLY84",
+    "C:GLY87",
+    "C:GLY90"
+   ]
+  },
+  {
+   "key": "hyp",
+   "name_ko": "하이드록시프롤린",
+   "resnames": [
+    "HYP"
+   ],
+   "labels_max": 3,
+   "color": "#e07020",
+   "aliases_ko": [
+    "히드록시프롤린",
+    "Hyp",
+    "4-하이드록시프롤린"
+   ],
+   "note_ko": "Y 자리 프롤린에 수산기(-OH)가 붙은 것(프롤릴 수산화효소, 비타민 C 필요). 삼중나선을 단단하게 한다. 비타민 C 가 모자라면 괴혈병.",
+   "residues_resolved": [
+    "A:HYP2",
+    "A:HYP5",
+    "A:HYP8",
+    "A:HYP20",
+    "A:HYP23",
+    "A:HYP26",
+    "A:HYP29",
+    "B:HYP32",
+    "B:HYP35",
+    "B:HYP38",
+    "B:HYP50",
+    "B:HYP53",
+    "B:HYP56",
+    "B:HYP59",
+    "C:HYP62",
+    "C:HYP65",
+    "C:HYP68",
+    "C:HYP80",
+    "C:HYP83",
+    "C:HYP86",
+    "C:HYP89"
+   ]
+  },
+  {
+   "key": "t3",
+   "name_ko": "3형 콜라겐 서열 구간",
+   "residues": [
+    "A:13-21",
+    "B:43-51",
+    "C:73-81"
+   ],
+   "labels_max": 2,
+   "color": "#a040c0",
+   "aliases_ko": [
+    "가운데 구간"
+   ],
+   "note_ko": "가운데 구간은 사람 3형 콜라겐 서열(Gly-Ile-Thr-Gly-Ala-Arg-Gly-Leu-Ala-Gly)이고 양쪽은 (Pro-Hyp-Gly) 반복이다.",
+   "sticks": false,
+   "residues_resolved": [
+    "A:ALA13",
+    "A:ARG14",
+    "A:GLY15",
+    "A:LEU16",
+    "A:ALA17",
+    "A:GLY18",
+    "A:PRO19",
+    "A:HYP20",
+    "A:GLY21",
+    "B:ALA43",
+    "B:ARG44",
+    "B:GLY45",
+    "B:LEU46",
+    "B:ALA47",
+    "B:GLY48",
+    "B:PRO49",
+    "B:HYP50",
+    "B:GLY51",
+    "C:ALA73",
+    "C:ARG74",
+    "C:GLY75",
+    "C:LEU76",
+    "C:ALA77",
+    "C:GLY78",
+    "C:PRO79",
+    "C:HYP80",
+    "C:GLY81"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "가닥 1",
+   "name_en": "Strand A",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "첫째 가닥",
+    "알파 사슬 1"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "2-30"
+  },
+  {
+   "name_ko": "가닥 2",
+   "name_en": "Strand B",
+   "group": "chain",
+   "nodes": [
+    "cartoon_B",
+    "atoms_B",
+    "surface_B"
+   ],
+   "aliases_ko": [
+    "둘째 가닥",
+    "알파 사슬 2"
+   ],
+   "made": false,
+   "chain": "B",
+   "residues": "31-60"
+  },
+  {
+   "name_ko": "가닥 3",
+   "name_en": "Strand C",
+   "group": "chain",
+   "nodes": [
+    "cartoon_C",
+    "atoms_C",
+    "surface_C"
+   ],
+   "aliases_ko": [
+    "셋째 가닥",
+    "알파 사슬 3"
+   ],
+   "made": false,
+   "chain": "C",
+   "residues": "61-90"
+  },
+  {
+   "name_ko": "글라이신(셋째 자리마다)",
+   "name_en": "gly",
+   "group": "site",
+   "nodes": [
+    "site_gly"
+   ],
+   "aliases_ko": [
+    "글리신",
+    "Gly",
+    "Gly-X-Y"
+   ],
+   "made": false,
+   "site": "gly",
+   "residues": [
+    "A:GLY3",
+    "A:GLY6",
+    "A:GLY9",
+    "A:GLY12",
+    "A:GLY15",
+    "A:GLY18",
+    "A:GLY21",
+    "A:GLY24",
+    "A:GLY27",
+    "A:GLY30",
+    "B:GLY33",
+    "B:GLY36",
+    "B:GLY39",
+    "B:GLY42",
+    "B:GLY45",
+    "B:GLY48",
+    "B:GLY51",
+    "B:GLY54",
+    "B:GLY57",
+    "B:GLY60",
+    "C:GLY63",
+    "C:GLY66",
+    "C:GLY69",
+    "C:GLY72",
+    "C:GLY75",
+    "C:GLY78",
+    "C:GLY81",
+    "C:GLY84",
+    "C:GLY87",
+    "C:GLY90"
+   ],
+   "desc_ko": "세 가닥이 꼬인 축 가운데로 향하는 자리에는 곁사슬이 없는 Gly 만 들어간다. 그래서 서열이 Gly-X-Y 로 반복된다. 이 자리 Gly 가 다른 아미노산으로 바뀌면 골형성 부전증처럼 콜라겐이 약해진다."
+  },
+  {
+   "name_ko": "하이드록시프롤린",
+   "name_en": "hyp",
+   "group": "site",
+   "nodes": [
+    "site_hyp"
+   ],
+   "aliases_ko": [
+    "히드록시프롤린",
+    "Hyp",
+    "4-하이드록시프롤린"
+   ],
+   "made": false,
+   "site": "hyp",
+   "residues": [
+    "A:HYP2",
+    "A:HYP5",
+    "A:HYP8",
+    "A:HYP20",
+    "A:HYP23",
+    "A:HYP26",
+    "A:HYP29",
+    "B:HYP32",
+    "B:HYP35",
+    "B:HYP38",
+    "B:HYP50",
+    "B:HYP53",
+    "B:HYP56",
+    "B:HYP59",
+    "C:HYP62",
+    "C:HYP65",
+    "C:HYP68",
+    "C:HYP80",
+    "C:HYP83",
+    "C:HYP86",
+    "C:HYP89"
+   ],
+   "desc_ko": "Y 자리 프롤린에 수산기(-OH)가 붙은 것(프롤릴 수산화효소, 비타민 C 필요). 삼중나선을 단단하게 한다. 비타민 C 가 모자라면 괴혈병."
+  },
+  {
+   "name_ko": "3형 콜라겐 서열 구간",
+   "name_en": "t3",
+   "group": "site",
+   "nodes": [],
+   "aliases_ko": [
+    "가운데 구간"
+   ],
+   "made": false,
+   "site": "t3",
+   "residues": [
+    "A:ALA13",
+    "A:ARG14",
+    "A:GLY15",
+    "A:LEU16",
+    "A:ALA17",
+    "A:GLY18",
+    "A:PRO19",
+    "A:HYP20",
+    "A:GLY21",
+    "B:ALA43",
+    "B:ARG44",
+    "B:GLY45",
+    "B:LEU46",
+    "B:ALA47",
+    "B:GLY48",
+    "B:PRO49",
+    "B:HYP50",
+    "B:GLY51",
+    "C:ALA73",
+    "C:ARG74",
+    "C:GLY75",
+    "C:LEU76",
+    "C:ALA77",
+    "C:GLY78",
+    "C:PRO79",
+    "C:HYP80",
+    "C:GLY81"
+   ],
+   "desc_ko": "가운데 구간은 사람 3형 콜라겐 서열(Gly-Ile-Thr-Gly-Ala-Arg-Gly-Leu-Ala-Gly)이고 양쪽은 (Pro-Hyp-Gly) 반복이다."
+  }
+ ]
+}

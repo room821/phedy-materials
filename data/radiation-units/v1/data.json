@@ -1,0 +1,437 @@
+{
+ "id": "radiation-units",
+ "units": [
+  {
+   "quantity_ko": "방사능",
+   "quantity_en": "Activity",
+   "si_unit": "Bq(베크렐)",
+   "si_definition": "1 Bq = 1 s^-1(1초에 1번 붕괴)",
+   "old_unit": "Ci(퀴리)",
+   "old_to_si": 37000000000.0,
+   "conversion_ko": "1 Ci = 3.7 x 10^10 Bq = 37 GBq, 1 mCi = 37 MBq, 1 μCi = 37 kBq",
+   "exact": true
+  },
+  {
+   "quantity_ko": "조사선량",
+   "quantity_en": "Exposure",
+   "si_unit": "C/kg",
+   "si_definition": "공기 1 kg 에서 만들어진 한 부호 이온의 전하",
+   "old_unit": "R(뢴트겐)",
+   "old_to_si": 0.000258,
+   "conversion_ko": "1 R = 2.58 x 10^-4 C/kg",
+   "exact": true
+  },
+  {
+   "quantity_ko": "흡수선량",
+   "quantity_en": "Absorbed dose",
+   "si_unit": "Gy(그레이)",
+   "si_definition": "1 Gy = 1 J/kg",
+   "old_unit": "rad",
+   "old_to_si": 0.01,
+   "conversion_ko": "1 rad = 0.01 Gy = 10 mGy, 1 Gy = 100 rad",
+   "exact": true
+  },
+  {
+   "quantity_ko": "커마",
+   "quantity_en": "Kerma",
+   "si_unit": "Gy",
+   "si_definition": "하전되지 않은 입자가 질량 1 kg 에서 하전 입자에게 넘긴 운동에너지(J/kg)",
+   "old_unit": null,
+   "old_to_si": null,
+   "conversion_ko": "흡수선량과 단위는 같다(정의가 다름)",
+   "exact": true
+  },
+  {
+   "quantity_ko": "등가선량",
+   "quantity_en": "Equivalent dose",
+   "si_unit": "Sv(시버트)",
+   "si_definition": "H_T = Σ_R w_R · D_T,R (J/kg)",
+   "old_unit": "rem",
+   "old_to_si": 0.01,
+   "conversion_ko": "1 rem = 0.01 Sv = 10 mSv, 1 Sv = 100 rem",
+   "exact": true
+  },
+  {
+   "quantity_ko": "유효선량",
+   "quantity_en": "Effective dose",
+   "si_unit": "Sv",
+   "si_definition": "E = Σ_T w_T · H_T",
+   "old_unit": "rem",
+   "old_to_si": 0.01,
+   "conversion_ko": "1 rem = 0.01 Sv",
+   "exact": true
+  }
+ ],
+ "derived": [
+  {
+   "name_ko": "1 R 에 해당하는 공기 커마(근사)",
+   "value": 0.00876,
+   "unit": "Gy",
+   "how_ko": "2.58e-4 C/kg x (W_air/e = 33.97 J/C) = 8.76 mGy. 전자평형·제동복사 무시 가정",
+   "source": "ICRU Report 90 (W_air = 33.97 eV)"
+  },
+  {
+   "name_ko": "공기 속 이온쌍 하나 만드는 평균 에너지 W_air",
+   "value": 33.97,
+   "unit": "eV",
+   "how_ko": "건조 공기, 전자",
+   "source": "ICRU Report 90 (2016)"
+  }
+ ],
+ "constants": [
+  {
+   "name_ko": "빛의 속력",
+   "symbol": "c",
+   "value": 299792458,
+   "unit": "m/s",
+   "exact": true
+  },
+  {
+   "name_ko": "플랑크 상수",
+   "symbol": "h",
+   "value": 6.62607015e-34,
+   "unit": "J s",
+   "exact": true
+  },
+  {
+   "name_ko": "기본 전하",
+   "symbol": "e",
+   "value": 1.602176634e-19,
+   "unit": "C",
+   "exact": true
+  },
+  {
+   "name_ko": "전자볼트",
+   "symbol": "eV",
+   "value": 1.602176634e-19,
+   "unit": "J",
+   "exact": true
+  },
+  {
+   "name_ko": "아보가드로 수",
+   "symbol": "N_A",
+   "value": 6.02214076e+23,
+   "unit": "mol^-1",
+   "exact": true
+  },
+  {
+   "name_ko": "전자 정지 에너지",
+   "symbol": "m_e c^2",
+   "value": 0.51099895,
+   "unit": "MeV",
+   "exact": false
+  },
+  {
+   "name_ko": "양성자 정지 에너지",
+   "symbol": "m_p c^2",
+   "value": 938.27208816,
+   "unit": "MeV",
+   "exact": false
+  },
+  {
+   "name_ko": "중성자 정지 에너지",
+   "symbol": "m_n c^2",
+   "value": 939.56542052,
+   "unit": "MeV",
+   "exact": false
+  },
+  {
+   "name_ko": "원자질량단위 에너지",
+   "symbol": "u c^2",
+   "value": 931.49410242,
+   "unit": "MeV",
+   "exact": false
+  },
+  {
+   "name_ko": "고전 전자 반지름",
+   "symbol": "r_e",
+   "value": 2.8179403262e-15,
+   "unit": "m",
+   "exact": false
+  },
+  {
+   "name_ko": "톰슨 단면적",
+   "symbol": "σ_T",
+   "value": 6.6524587321e-29,
+   "unit": "m^2",
+   "exact": false
+  },
+  {
+   "name_ko": "플랑크 상수 x 빛의 속력",
+   "symbol": "hc",
+   "value": 1.23984198,
+   "unit": "keV nm",
+   "exact": true,
+   "note_ko": "E(keV) = 1.24 / λ(nm). 정의값 h·c 를 e 로 나눈 값(유효숫자 9자리로 자름)"
+  },
+  {
+   "name_ko": "전자 콤프턴 파장",
+   "symbol": "λ_C",
+   "value": 2.42631023867e-12,
+   "unit": "m",
+   "exact": false
+  }
+ ],
+ "radiation_weighting_icrp103": [
+  {
+   "radiation_ko": "광자(X선·감마선)",
+   "w_R": 1
+  },
+  {
+   "radiation_ko": "전자·뮤온",
+   "w_R": 1
+  },
+  {
+   "radiation_ko": "양성자·하전 파이온",
+   "w_R": 2
+  },
+  {
+   "radiation_ko": "알파 입자·핵분열 조각·무거운 이온",
+   "w_R": 20
+  },
+  {
+   "radiation_ko": "중성자",
+   "w_R": "에너지에 따른 연속 함수(아래 neutron_wR_103)",
+   "max_about": 20.7
+  }
+ ],
+ "neutron_wR_icrp103": {
+  "formula": [
+   {
+    "range_MeV": "< 1",
+    "expr": "2.5 + 18.2 * exp(-(ln E)^2 / 6)"
+   },
+   {
+    "range_MeV": "1 ~ 50",
+    "expr": "5.0 + 17.0 * exp(-(ln 2E)^2 / 6)"
+   },
+   {
+    "range_MeV": "> 50",
+    "expr": "2.5 + 3.25 * exp(-(ln 0.04E)^2 / 6)"
+   }
+  ],
+  "note_ko": "E 는 중성자 에너지(MeV). 약 1 MeV 에서 가장 크다(약 20.7)."
+ },
+ "radiation_weighting_icrp60": [
+  {
+   "radiation_ko": "광자",
+   "w_R": 1
+  },
+  {
+   "radiation_ko": "전자·뮤온",
+   "w_R": 1
+  },
+  {
+   "radiation_ko": "중성자 < 10 keV",
+   "w_R": 5
+  },
+  {
+   "radiation_ko": "중성자 10 ~ 100 keV",
+   "w_R": 10
+  },
+  {
+   "radiation_ko": "중성자 100 keV ~ 2 MeV",
+   "w_R": 20
+  },
+  {
+   "radiation_ko": "중성자 2 ~ 20 MeV",
+   "w_R": 10
+  },
+  {
+   "radiation_ko": "중성자 > 20 MeV",
+   "w_R": 5
+  },
+  {
+   "radiation_ko": "양성자(되튐 양성자 제외) > 2 MeV",
+   "w_R": 5
+  },
+  {
+   "radiation_ko": "알파 입자·핵분열 조각·무거운 핵",
+   "w_R": 20
+  }
+ ],
+ "tissue_weighting": [
+  {
+   "tissue_ko": "적색골수",
+   "tissue_en": "Red bone marrow",
+   "w_T_icrp103": 0.12,
+   "w_T_icrp60": 0.12,
+   "w_T_icrp26": 0.12
+  },
+  {
+   "tissue_ko": "결장(잘록창자)",
+   "tissue_en": "Colon",
+   "w_T_icrp103": 0.12,
+   "w_T_icrp60": 0.12,
+   "w_T_icrp26": null
+  },
+  {
+   "tissue_ko": "허파(폐)",
+   "tissue_en": "Lung",
+   "w_T_icrp103": 0.12,
+   "w_T_icrp60": 0.12,
+   "w_T_icrp26": 0.12
+  },
+  {
+   "tissue_ko": "위",
+   "tissue_en": "Stomach",
+   "w_T_icrp103": 0.12,
+   "w_T_icrp60": 0.12,
+   "w_T_icrp26": null
+  },
+  {
+   "tissue_ko": "젖가슴(유방)",
+   "tissue_en": "Breast",
+   "w_T_icrp103": 0.12,
+   "w_T_icrp60": 0.05,
+   "w_T_icrp26": 0.15
+  },
+  {
+   "tissue_ko": "나머지 조직",
+   "tissue_en": "Remainder tissues",
+   "w_T_icrp103": 0.12,
+   "w_T_icrp60": 0.05,
+   "w_T_icrp26": 0.3
+  },
+  {
+   "tissue_ko": "생식샘",
+   "tissue_en": "Gonads",
+   "w_T_icrp103": 0.08,
+   "w_T_icrp60": 0.2,
+   "w_T_icrp26": 0.25
+  },
+  {
+   "tissue_ko": "방광",
+   "tissue_en": "Bladder",
+   "w_T_icrp103": 0.04,
+   "w_T_icrp60": 0.05,
+   "w_T_icrp26": null
+  },
+  {
+   "tissue_ko": "식도",
+   "tissue_en": "Oesophagus",
+   "w_T_icrp103": 0.04,
+   "w_T_icrp60": 0.05,
+   "w_T_icrp26": null
+  },
+  {
+   "tissue_ko": "간",
+   "tissue_en": "Liver",
+   "w_T_icrp103": 0.04,
+   "w_T_icrp60": 0.05,
+   "w_T_icrp26": null
+  },
+  {
+   "tissue_ko": "갑상샘",
+   "tissue_en": "Thyroid",
+   "w_T_icrp103": 0.04,
+   "w_T_icrp60": 0.05,
+   "w_T_icrp26": 0.03
+  },
+  {
+   "tissue_ko": "뼈 표면",
+   "tissue_en": "Bone surface",
+   "w_T_icrp103": 0.01,
+   "w_T_icrp60": 0.01,
+   "w_T_icrp26": 0.03
+  },
+  {
+   "tissue_ko": "뇌",
+   "tissue_en": "Brain",
+   "w_T_icrp103": 0.01,
+   "w_T_icrp60": null,
+   "w_T_icrp26": null
+  },
+  {
+   "tissue_ko": "침샘",
+   "tissue_en": "Salivary glands",
+   "w_T_icrp103": 0.01,
+   "w_T_icrp60": null,
+   "w_T_icrp26": null
+  },
+  {
+   "tissue_ko": "피부",
+   "tissue_en": "Skin",
+   "w_T_icrp103": 0.01,
+   "w_T_icrp60": 0.01,
+   "w_T_icrp26": null
+  }
+ ],
+ "remainder_tissues_icrp103": [
+  "부신",
+  "가슴 밖 기도(코·인두·후두 등)",
+  "쓸개",
+  "심장",
+  "콩팥",
+  "림프절",
+  "근육",
+  "입 점막",
+  "이자",
+  "전립샘(남)",
+  "작은창자",
+  "지라",
+  "가슴샘",
+  "자궁·자궁목(여)"
+ ],
+ "dose_limits_icrp": [
+  {
+   "category_ko": "직업 피폭",
+   "quantity_ko": "유효선량",
+   "limit": "20 mSv/년(정해진 5년 평균), 어느 한 해도 50 mSv 넘지 않음",
+   "source": "ICRP Publication 103 (2007)"
+  },
+  {
+   "category_ko": "직업 피폭",
+   "quantity_ko": "등가선량: 눈 수정체",
+   "limit": "20 mSv/년(정해진 5년 평균), 어느 한 해도 50 mSv 넘지 않음",
+   "source": "ICRP Publication 118 (2012, 2011 서울 성명). ICRP 103 의 원래 값은 150 mSv/년"
+  },
+  {
+   "category_ko": "직업 피폭",
+   "quantity_ko": "등가선량: 피부(1 cm2 평균)",
+   "limit": "500 mSv/년",
+   "source": "ICRP Publication 103"
+  },
+  {
+   "category_ko": "직업 피폭",
+   "quantity_ko": "등가선량: 손·발",
+   "limit": "500 mSv/년",
+   "source": "ICRP Publication 103"
+  },
+  {
+   "category_ko": "일반인 피폭",
+   "quantity_ko": "유효선량",
+   "limit": "1 mSv/년(특별한 경우 5년 평균이 1 mSv/년을 넘지 않으면 한 해는 더 높을 수 있음)",
+   "source": "ICRP Publication 103"
+  },
+  {
+   "category_ko": "일반인 피폭",
+   "quantity_ko": "등가선량: 눈 수정체",
+   "limit": "15 mSv/년",
+   "source": "ICRP Publication 103"
+  },
+  {
+   "category_ko": "일반인 피폭",
+   "quantity_ko": "등가선량: 피부",
+   "limit": "50 mSv/년",
+   "source": "ICRP Publication 103"
+  },
+  {
+   "category_ko": "임신한 작업자",
+   "quantity_ko": "배아·태아",
+   "limit": "임신을 알린 뒤 남은 임신 기간 동안 약 1 mSv",
+   "source": "ICRP Publication 103"
+  },
+  {
+   "category_ko": "의료 피폭(환자)",
+   "quantity_ko": "-",
+   "limit": "선량한도를 두지 않음(정당화·최적화, 진단참고준위 DRL 로 관리)",
+   "source": "ICRP Publication 103, 105"
+  }
+ ],
+ "protection_principles_ko": [
+  "정당화(justification)",
+  "최적화(optimization, ALARA)",
+  "선량한도 적용(dose limitation)"
+ ]
+}

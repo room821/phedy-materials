@@ -1,0 +1,73 @@
+{
+ "id": "palmitic-acid",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "팔미트산(포화 지방산 C16)",
+ "name_ko": "팔미트산",
+ "name_en": "Hexadecanoic acid (palmitic acid)",
+ "aliases_ko": [
+  "헥사데칸산",
+  "팔미틴산",
+  "포화 지방산",
+  "C16:0"
+ ],
+ "file": "palmitic-acid.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 2.20 x 0.27 x 0.20 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 985,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/985",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 50,
+  "bonds": 49,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "cooh",
+   "name_ko": "카복실기(머리)",
+   "note_ko": "물에서는 COO- 로 이온화. 트라이글리세라이드·인지질에서는 이 자리가 에스터가 된다.",
+   "color": "#e04040",
+   "smarts": "C(=O)[OH]"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "팔미트산",
+   "name_en": "Hexadecanoic acid (palmitic acid)",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_palmitic-acid",
+    "stick_palmitic-acid",
+    "spacefill_palmitic-acid"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 985,
+   "formula": "C16H32O2",
+   "iupac": "hexadecanoic acid"
+  }
+ ],
+ "formula": "C16H32O2",
+ "iupac": "hexadecanoic acid",
+ "molecular_weight": "256.42",
+ "smiles": "CCCCCCCCCCCCCCCC(=O)O",
+ "xlogp": 6.4,
+ "stereocentres": []
+}

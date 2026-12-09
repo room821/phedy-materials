@@ -1,0 +1,470 @@
+{
+ "id": "mhc1-peptide",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "MHC 1형(HLA-A2) + 바이러스 펩타이드",
+ "name_ko": "MHC 1형 분자(HLA-A2)와 펩타이드",
+ "name_en": "MHC class I molecule HLA-A*02:01 presenting a viral peptide",
+ "aliases_ko": [
+  "MHC I",
+  "MHC 클래스 I",
+  "주조직적합복합체 1형",
+  "HLA-A2",
+  "HLA 1형",
+  "사람 백혈구 항원",
+  "항원 제시"
+ ],
+ "file": "mhc1-peptide.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. Y 가 막에서 펩타이드 홈 쪽(+Y 가 홈, 아래가 막 쪽 α3·β2m). 크기 약 5.4 x 7.3 x 5.0 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "1HHK",
+  "url": "https://www.rcsb.org/structure/1HHK",
+  "title": "HLA-A2 with the HTLV-1 Tax peptide LLFGYPVYV",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit), 사슬 A, B, C",
+  "removed": [
+   "결정 속 두 번째 복합체(사슬 D·E·F)"
+  ]
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 1HHK (Madden DR, Garboczi DN, Wiley DC. Cell 1993;75:693-708), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "결합 자리 둘레 잔기만(나머지는 띠로)",
+ "counts": {
+  "atoms": 3161,
+  "residues": 384,
+  "chains": 3,
+  "ballstick_atoms": 1092,
+  "bonds": 3255,
+  "surface_faces": 34000
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "무거운 사슬(α 사슬)",
+   "name_en": "HLA-A2 heavy chain",
+   "color": "#4a7fc1",
+   "desc_ko": "α1·α2 도메인이 펩타이드 홈(나선 둘 + 병풍 바닥)을, α3 도메인이 막 쪽 다리를 만든다."
+  },
+  {
+   "id": "B",
+   "name_ko": "β2-마이크로글로불린",
+   "name_en": "Beta-2-microglobulin",
+   "color": "#3b9a6a"
+  },
+  {
+   "id": "C",
+   "name_ko": "Tax 펩타이드(9개)",
+   "name_en": "HTLV-1 Tax peptide LLFGYPVYV",
+   "color": "#e04040",
+   "desc_ko": "사람 T세포 백혈병 바이러스 1형 Tax 단백질 11-19번 9개 아미노산."
+  }
+ ],
+ "ligands": [],
+ "sites": [
+  {
+   "key": "groove",
+   "name_ko": "펩타이드 홈(α1·α2 나선)",
+   "residues": [
+    "A:57-85",
+    "A:138-175"
+   ],
+   "labels_max": 0,
+   "color": "#a040c0",
+   "aliases_ko": [
+    "펩타이드 결합 홈",
+    "결합 홈"
+   ],
+   "note_ko": "나선 두 개가 벽, 베타 병풍 여덟 가닥이 바닥인 홈에 8~10개 펩타이드가 길게 눕는다. T세포 수용체는 위에서 나선 둘과 펩타이드를 함께 읽는다.",
+   "sticks": false,
+   "residues_resolved": [
+    "A:PRO57",
+    "A:GLU58",
+    "A:TYR59",
+    "A:TRP60",
+    "A:ASP61",
+    "A:GLY62",
+    "A:GLU63",
+    "A:THR64",
+    "A:ARG65",
+    "A:LYS66",
+    "A:VAL67",
+    "A:LYS68",
+    "A:ALA69",
+    "A:HIS70",
+    "A:SER71",
+    "A:GLN72",
+    "A:THR73",
+    "A:HIS74",
+    "A:ARG75",
+    "A:VAL76",
+    "A:ASP77",
+    "A:LEU78",
+    "A:GLY79",
+    "A:THR80",
+    "A:LEU81",
+    "A:ARG82",
+    "A:GLY83",
+    "A:TYR84",
+    "A:TYR85",
+    "A:MET138",
+    "A:ALA139",
+    "A:ALA140",
+    "A:GLN141",
+    "A:THR142",
+    "A:THR143",
+    "A:LYS144",
+    "A:HIS145",
+    "A:LYS146",
+    "A:TRP147",
+    "A:GLU148",
+    "A:ALA149",
+    "A:ALA150",
+    "A:HIS151",
+    "A:VAL152",
+    "A:ALA153",
+    "A:GLU154",
+    "A:GLN155",
+    "A:LEU156",
+    "A:ARG157",
+    "A:ALA158",
+    "A:TYR159",
+    "A:LEU160",
+    "A:GLU161",
+    "A:GLY162",
+    "A:THR163",
+    "A:CYS164",
+    "A:VAL165",
+    "A:GLU166",
+    "A:TRP167",
+    "A:LEU168",
+    "A:ARG169",
+    "A:ARG170",
+    "A:TYR171",
+    "A:LEU172",
+    "A:GLU173",
+    "A:ASN174",
+    "A:GLY175"
+   ]
+  },
+  {
+   "key": "pocket_b",
+   "name_ko": "B 주머니(P2 고정 잔기)",
+   "residues": [
+    "A:7",
+    "A:9",
+    "A:24",
+    "A:45",
+    "A:63",
+    "A:66",
+    "A:67",
+    "A:70",
+    "A:99",
+    "C:2"
+   ],
+   "color": "#e07020",
+   "chain_tag": false,
+   "aliases_ko": [
+    "B 포켓",
+    "앵커 주머니"
+   ],
+   "note_ko": "HLA-A2 는 펩타이드 2번 자리(P2)의 Leu·Met 을 B 주머니에, 마지막 자리(P9)의 Val·Leu 를 F 주머니에 꽂아 붙잡는다(고정 잔기, anchor).",
+   "residues_resolved": [
+    "A:TYR7",
+    "A:PHE9",
+    "A:ALA24",
+    "A:MET45",
+    "A:GLU63",
+    "A:LYS66",
+    "A:VAL67",
+    "A:HIS70",
+    "A:TYR99",
+    "C:LEU2"
+   ]
+  },
+  {
+   "key": "pocket_f",
+   "name_ko": "F 주머니(P9 고정 잔기)",
+   "residues": [
+    "A:77",
+    "A:80",
+    "A:81",
+    "A:84",
+    "A:95",
+    "A:116",
+    "A:123",
+    "A:143",
+    "A:146",
+    "A:147",
+    "C:9"
+   ],
+   "color": "#e07020",
+   "chain_tag": false,
+   "aliases_ko": [
+    "F 포켓"
+   ],
+   "note_ko": "펩타이드 C 끝 고정 잔기 자리. Tyr84·Thr143·Lys146 이 펩타이드 끝 카복실기를 붙잡는다.",
+   "residues_resolved": [
+    "A:ASP77",
+    "A:THR80",
+    "A:LEU81",
+    "A:TYR84",
+    "A:VAL95",
+    "A:TYR116",
+    "A:TYR123",
+    "A:THR143",
+    "A:LYS146",
+    "A:TRP147",
+    "C:VAL9"
+   ]
+  },
+  {
+   "key": "cd8",
+   "name_ko": "CD8 결합 고리(α3)",
+   "residues": [
+    "A:223-229"
+   ],
+   "color": "#2080d0",
+   "aliases_ko": [
+    "CD8 자리"
+   ],
+   "note_ko": "α3 도메인의 고리에 세포독성 T세포의 CD8 이 붙는다. 그래서 MHC I 은 CD8+ T세포에게 펩타이드를 보인다.",
+   "residues_resolved": [
+    "A:ASP223",
+    "A:GLN224",
+    "A:THR225",
+    "A:GLN226",
+    "A:ASP227",
+    "A:THR228",
+    "A:GLU229"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "무거운 사슬(α 사슬)",
+   "name_en": "HLA-A2 heavy chain",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "알파 사슬",
+    "HLA 무거운 사슬",
+    "α1·α2·α3"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "1-275",
+   "desc_ko": "α1·α2 도메인이 펩타이드 홈(나선 둘 + 병풍 바닥)을, α3 도메인이 막 쪽 다리를 만든다."
+  },
+  {
+   "name_ko": "β2-마이크로글로불린",
+   "name_en": "Beta-2-microglobulin",
+   "group": "chain",
+   "nodes": [
+    "cartoon_B",
+    "surface_B"
+   ],
+   "aliases_ko": [
+    "베타2 마이크로글로불린",
+    "β2m"
+   ],
+   "made": false,
+   "chain": "B",
+   "residues": "0-99"
+  },
+  {
+   "name_ko": "Tax 펩타이드(9개)",
+   "name_en": "HTLV-1 Tax peptide LLFGYPVYV",
+   "group": "chain",
+   "nodes": [
+    "cartoon_C",
+    "atoms_C",
+    "surface_C"
+   ],
+   "aliases_ko": [
+    "펩타이드",
+    "항원 펩타이드",
+    "에피토프"
+   ],
+   "made": false,
+   "chain": "C",
+   "residues": "1-9",
+   "desc_ko": "사람 T세포 백혈병 바이러스 1형 Tax 단백질 11-19번 9개 아미노산."
+  },
+  {
+   "name_ko": "펩타이드 홈(α1·α2 나선)",
+   "name_en": "groove",
+   "group": "site",
+   "nodes": [],
+   "aliases_ko": [
+    "펩타이드 결합 홈",
+    "결합 홈"
+   ],
+   "made": false,
+   "site": "groove",
+   "residues": [
+    "A:PRO57",
+    "A:GLU58",
+    "A:TYR59",
+    "A:TRP60",
+    "A:ASP61",
+    "A:GLY62",
+    "A:GLU63",
+    "A:THR64",
+    "A:ARG65",
+    "A:LYS66",
+    "A:VAL67",
+    "A:LYS68",
+    "A:ALA69",
+    "A:HIS70",
+    "A:SER71",
+    "A:GLN72",
+    "A:THR73",
+    "A:HIS74",
+    "A:ARG75",
+    "A:VAL76",
+    "A:ASP77",
+    "A:LEU78",
+    "A:GLY79",
+    "A:THR80",
+    "A:LEU81",
+    "A:ARG82",
+    "A:GLY83",
+    "A:TYR84",
+    "A:TYR85",
+    "A:MET138",
+    "A:ALA139",
+    "A:ALA140",
+    "A:GLN141",
+    "A:THR142",
+    "A:THR143",
+    "A:LYS144",
+    "A:HIS145",
+    "A:LYS146",
+    "A:TRP147",
+    "A:GLU148",
+    "A:ALA149",
+    "A:ALA150",
+    "A:HIS151",
+    "A:VAL152",
+    "A:ALA153",
+    "A:GLU154",
+    "A:GLN155",
+    "A:LEU156",
+    "A:ARG157",
+    "A:ALA158",
+    "A:TYR159",
+    "A:LEU160",
+    "A:GLU161",
+    "A:GLY162",
+    "A:THR163",
+    "A:CYS164",
+    "A:VAL165",
+    "A:GLU166",
+    "A:TRP167",
+    "A:LEU168",
+    "A:ARG169",
+    "A:ARG170",
+    "A:TYR171",
+    "A:LEU172",
+    "A:GLU173",
+    "A:ASN174",
+    "A:GLY175"
+   ],
+   "desc_ko": "나선 두 개가 벽, 베타 병풍 여덟 가닥이 바닥인 홈에 8~10개 펩타이드가 길게 눕는다. T세포 수용체는 위에서 나선 둘과 펩타이드를 함께 읽는다."
+  },
+  {
+   "name_ko": "B 주머니(P2 고정 잔기)",
+   "name_en": "pocket_b",
+   "group": "site",
+   "nodes": [
+    "site_pocket_b"
+   ],
+   "aliases_ko": [
+    "B 포켓",
+    "앵커 주머니"
+   ],
+   "made": false,
+   "site": "pocket_b",
+   "residues": [
+    "A:TYR7",
+    "A:PHE9",
+    "A:ALA24",
+    "A:MET45",
+    "A:GLU63",
+    "A:LYS66",
+    "A:VAL67",
+    "A:HIS70",
+    "A:TYR99",
+    "C:LEU2"
+   ],
+   "desc_ko": "HLA-A2 는 펩타이드 2번 자리(P2)의 Leu·Met 을 B 주머니에, 마지막 자리(P9)의 Val·Leu 를 F 주머니에 꽂아 붙잡는다(고정 잔기, anchor)."
+  },
+  {
+   "name_ko": "F 주머니(P9 고정 잔기)",
+   "name_en": "pocket_f",
+   "group": "site",
+   "nodes": [
+    "site_pocket_f"
+   ],
+   "aliases_ko": [
+    "F 포켓"
+   ],
+   "made": false,
+   "site": "pocket_f",
+   "residues": [
+    "A:ASP77",
+    "A:THR80",
+    "A:LEU81",
+    "A:TYR84",
+    "A:VAL95",
+    "A:TYR116",
+    "A:TYR123",
+    "A:THR143",
+    "A:LYS146",
+    "A:TRP147",
+    "C:VAL9"
+   ],
+   "desc_ko": "펩타이드 C 끝 고정 잔기 자리. Tyr84·Thr143·Lys146 이 펩타이드 끝 카복실기를 붙잡는다."
+  },
+  {
+   "name_ko": "CD8 결합 고리(α3)",
+   "name_en": "cd8",
+   "group": "site",
+   "nodes": [
+    "site_cd8"
+   ],
+   "aliases_ko": [
+    "CD8 자리"
+   ],
+   "made": false,
+   "site": "cd8",
+   "residues": [
+    "A:ASP223",
+    "A:GLN224",
+    "A:THR225",
+    "A:GLN226",
+    "A:ASP227",
+    "A:THR228",
+    "A:GLU229"
+   ],
+   "desc_ko": "α3 도메인의 고리에 세포독성 T세포의 CD8 이 붙는다. 그래서 MHC I 은 CD8+ T세포에게 펩타이드를 보인다."
+  }
+ ]
+}

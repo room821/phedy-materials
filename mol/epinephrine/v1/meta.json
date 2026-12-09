@@ -1,0 +1,86 @@
+{
+ "id": "epinephrine",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "에피네프린(아드레날린, (R)형)",
+ "name_ko": "에피네프린(아드레날린)",
+ "name_en": "(R)-Epinephrine",
+ "aliases_ko": [
+  "아드레날린",
+  "에피네프린",
+  "카테콜아민",
+  "에피펜"
+ ],
+ "file": "epinephrine.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm). 분자 가운데가 원점, 긴 축이 X(주축 맞추기, 회전만). 크기 약 0.87 x 0.46 x 0.38 nm.",
+ "source": {
+  "db": "PubChem",
+  "cid": 5816,
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5816",
+  "coords": [
+   "PubChem 3D 형태(conformer)"
+  ]
+ },
+ "license": "공공 영역(PubChem 화합물 자료, NCBI/NLM)",
+ "credit": "PubChem (NCBI/NLM) 3D 형태, 공공 영역. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "ballstick",
+  "stick",
+  "spacefill"
+ ],
+ "colorings": [
+  "element",
+  "hydrophobicity"
+ ],
+ "counts": {
+  "atoms": 26,
+  "bonds": 26,
+  "molecules": 1
+ },
+ "sites": [
+  {
+   "key": "catechol",
+   "name_ko": "카테콜(OH 둘)",
+   "note_ko": "β2 수용체 Ser203·Ser207 과 수소 결합. COMT 가 메틸화해 분해.",
+   "color": "#e04040",
+   "smarts": "c([OH])c[OH]"
+  },
+  {
+   "key": "amine",
+   "name_ko": "2차 아민(N-메틸)",
+   "note_ko": "β2 수용체 Asp113 과 염다리.",
+   "color": "#3b6fc4",
+   "smarts": "[NH]C"
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "에피네프린(아드레날린)",
+   "name_en": "(R)-Epinephrine",
+   "group": "molecule",
+   "nodes": [
+    "ballstick_epinephrine",
+    "stick_epinephrine",
+    "spacefill_epinephrine"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pubchem_cid": 5816,
+   "formula": "C9H13NO3",
+   "iupac": "4-[(1R)-1-hydroxy-2-(methylamino)ethyl]benzene-1,2-diol"
+  }
+ ],
+ "formula": "C9H13NO3",
+ "iupac": "4-[(1R)-1-hydroxy-2-(methylamino)ethyl]benzene-1,2-diol",
+ "molecular_weight": "183.20",
+ "smiles": "CNC[C@@H](C1=CC(=C(C=C1)O)O)O",
+ "xlogp": -1.4,
+ "stereocentres": [
+  {
+   "atom": 4,
+   "cip": "R",
+   "element": "C"
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "ace-lisinopril",
+ "kind": "molecule",
+ "version": 1,
+ "title_ko": "안지오텐신 전환효소 + 리시노프릴(ACE 억제제)",
+ "name_ko": "안지오텐신 전환효소(리시노프릴 결합)",
+ "name_en": "Human angiotensin-converting enzyme (testis ACE) with lisinopril",
+ "aliases_ko": [
+  "ACE",
+  "안지오텐신 변환효소",
+  "앤지오텐신 전환효소",
+  "펩티딜 다이펩티데이스 A",
+  "키니네이스 II"
+ ],
+ "file": "ace-lisinopril.glb",
+ "units": "nm",
+ "axes": "자기 좌표(nm, 1 = 10 Å). 원점 = 고분자 원자 가운데. 긴 축이 X, 다음 축이 Y(주축 맞추기, 회전만 하고 거울상으로 뒤집지 않음). 크기 약 7.6 x 6.2 x 5.3 nm.",
+ "source": {
+  "db": "RCSB PDB",
+  "pdb_id": "1O86",
+  "url": "https://www.rcsb.org/structure/1O86",
+  "title": "Crystal structure of human angiotensin converting enzyme in complex with lisinopril",
+  "method": "X선 결정학",
+  "assembly": "비대칭 단위(asymmetric unit)",
+  "removed": [
+   "유리 글라이신(GLY 2000, 결정 속 첨가물)",
+   "당사슬 일부"
+  ]
+ },
+ "license": "CC0 1.0 (PDB 자료는 공공 영역)",
+ "credit": "RCSB PDB 1O86 (Natesh R, Schwager SLU, Sturrock ED, Acharya KR. Nature 2003;421:551-554), CC0. 모형 변환 room821 phedy-materials",
+ "representations": [
+  "cartoon",
+  "ballstick",
+  "surface"
+ ],
+ "colorings": [
+  "chain",
+  "element",
+  "ss",
+  "hydrophobicity"
+ ],
+ "ballstick_scope": "결합 자리 둘레 잔기만(나머지는 띠로)",
+ "counts": {
+  "atoms": 4692,
+  "residues": 574,
+  "chains": 1,
+  "ballstick_atoms": 995,
+  "bonds": 4829,
+  "surface_faces": 34000
+ },
+ "chains": [
+  {
+   "id": "A",
+   "name_ko": "ACE 사슬",
+   "name_en": "tACE chain A",
+   "color": "#6a7fc8",
+   "desc_ko": "고환형 ACE = 체세포형 ACE 의 C 영역과 같다. 나선이 대부분인 타원체, 가운데 깊은 틈에 아연 활성 자리."
+  }
+ ],
+ "ligands": [
+  {
+   "code": "LPR",
+   "name_ko": "리시노프릴",
+   "name_en": "Lisinopril",
+   "color": "#e04040",
+   "aliases_ko": [
+    "ACE 억제제",
+    "리시노프릴 약물"
+   ],
+   "note_ko": "에날라프릴라트에 라이신 곁사슬을 단 ACE 억제제. 카복실기가 아연에 배위하고, 프롤린 끝 카복실기는 Lys511·Tyr520 과, 라이신 아민은 Glu162 와 붙는다."
+  },
+  {
+   "code": "ZN",
+   "name_ko": "아연 이온",
+   "name_en": "Zinc ion",
+   "group": "ion",
+   "aliases_ko": [
+    "아연",
+    "Zn2+"
+   ]
+  },
+  {
+   "code": "CL",
+   "name_ko": "염화 이온",
+   "name_en": "Chloride ion",
+   "group": "ion",
+   "aliases_ko": [
+    "염소 이온",
+    "Cl-"
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "key": "zinc",
+   "name_ko": "아연 활성 자리(HEXXH)",
+   "residues": [
+    "A:383",
+    "A:384",
+    "A:387",
+    "A:411"
+   ],
+   "ligand": [
+    "ZN A 701"
+   ],
+   "color": "#7d80b0",
+   "aliases_ko": [
+    "HEMGH",
+    "아연 결합 모티프",
+    "촉매 자리"
+   ],
+   "note_ko": "His383·His387(HEMGH 모티프)과 Glu411 이 Zn2+ 를 붙잡고, Glu384 가 물 분자를 활성화해 펩타이드 결합을 끊는다. 안지오텐신 I 의 끝 두 아미노산(His-Leu)을 잘라 안지오텐신 II 를 만든다.",
+   "residues_resolved": [
+    "A:HIS383",
+    "A:GLU384",
+    "A:HIS387",
+    "A:GLU411"
+   ]
+  },
+  {
+   "key": "pocket",
+   "name_ko": "리시노프릴 결합 주머니",
+   "pocket_of": "LPR A 702",
+   "cut": 4.0,
+   "max_residues": 14,
+   "chain_tag": false,
+   "aliases_ko": [
+    "억제제 자리",
+    "S1·S1'·S2' 주머니"
+   ],
+   "note_ko": "리시노프릴이 기질(안지오텐신 I 끝)을 흉내 내어 S1·S1'·S2' 주머니에 앉는다. 프롤린 끝 카복실기 ↔ Lys511·Tyr520, 가운데 카복실기 ↔ Zn2+, 페닐프로필기 → S1 주머니, 라이신 아민 ↔ Glu162.",
+   "residues_resolved": [
+    "A:GLU162",
+    "A:GLN281",
+    "A:HIS353",
+    "A:ALA354",
+    "A:HIS383",
+    "A:GLU384",
+    "A:HIS387",
+    "A:GLU411",
+    "A:PHE457",
+    "A:LYS511",
+    "A:PHE512",
+    "A:HIS513",
+    "A:TYR520",
+    "A:TYR523"
+   ]
+  },
+  {
+   "key": "chloride",
+   "name_ko": "염화 이온 자리 둘",
+   "residues": [
+    "A:186",
+    "A:489",
+    "A:522"
+   ],
+   "ligand": [
+    "CL A 703",
+    "CL A 704"
+   ],
+   "color": "#1fa01f",
+   "aliases_ko": [
+    "염소 이온 자리",
+    "Cl 자리"
+   ],
+   "note_ko": "ACE 는 염화 이온이 있어야 잘 일한다. Cl2(Arg522 근처)가 활성 자리 가까이에서 기질 결합을 돕는다.",
+   "residues_resolved": [
+    "A:ARG186",
+    "A:ARG489",
+    "A:ARG522"
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name_ko": "ACE 사슬",
+   "name_en": "tACE chain A",
+   "group": "chain",
+   "nodes": [
+    "cartoon_A",
+    "atoms_A",
+    "surface_A"
+   ],
+   "aliases_ko": [
+    "효소 사슬"
+   ],
+   "made": false,
+   "chain": "A",
+   "residues": "40-617",
+   "desc_ko": "고환형 ACE = 체세포형 ACE 의 C 영역과 같다. 나선이 대부분인 타원체, 가운데 깊은 틈에 아연 활성 자리."
+  },
+  {
+   "name_ko": "GLN",
+   "name_en": "GLN (GLN A 618)",
+   "group": "ligand",
+   "nodes": [
+    "lig_GLN_A618"
+   ],
+   "aliases_ko": [],
+   "made": false,
+   "pdb_ligand": "GLN A 618",
+   "residues_in_unit": [
+    "GLN"
+   ]
+  },
+  {
+   "name_ko": "아연 이온",
+   "name_en": "Zinc ion (ZN A 701)",
+   "group": "ion",
+   "nodes": [
+    "lig_ZN_A701"
+   ],
+   "aliases_ko": [
+    "아연",
+    "Zn2+"
+   ],
+   "made": false,
+   "pdb_ligand": "ZN A 701",
+   "residues_in_unit": [
+    "ZN"
+   ]
+  },
+  {
+   "name_ko": "리시노프릴",
+   "name_en": "Lisinopril (LPR A 702)",
+   "group": "ligand",
+   "nodes": [
+    "lig_LPR_A702"
+   ],
+   "aliases_ko": [
+    "ACE 억제제",
+    "리시노프릴 약물"
+   ],
+   "made": false,
+   "pdb_ligand": "LPR A 702",
+   "residues_in_unit": [
+    "LPR"
+   ],
+   "desc_ko": "에날라프릴라트에 라이신 곁사슬을 단 ACE 억제제. 카복실기가 아연에 배위하고, 프롤린 끝 카복실기는 Lys511·Tyr520 과, 라이신 아민은 Glu162 와 붙는다."
+  },
+  {
+   "name_ko": "염화 이온(ACE 1)",
+   "name_en": "Chloride ion (CL A 703)",
+   "group": "ion",
+   "nodes": [
+    "lig_CL_A703"
+   ],
+   "aliases_ko": [
+    "염소 이온",
+    "Cl-"
+   ],
+   "made": false,
+   "pdb_ligand": "CL A 703",
+   "residues_in_unit": [
+    "CL"
+   ]
+  },
+  {
+   "name_ko": "염화 이온(ACE 2)",
+   "name_en": "Chloride ion (CL A 704)",
+   "group": "ion",
+   "nodes": [
+    "lig_CL_A704"
+   ],
+   "aliases_ko": [
+    "염소 이온",
+    "Cl-"
+   ],
+   "made": false,
+   "pdb_ligand": "CL A 704",
+   "residues_in_unit": [
+    "CL"
+   ]
+  },
+  {
+   "name_ko": "아연 활성 자리(HEXXH)",
+   "name_en": "zinc",
+   "group": "site",
+   "nodes": [
+    "site_zinc"
+   ],
+   "aliases_ko": [
+    "HEMGH",
+    "아연 결합 모티프",
+    "촉매 자리"
+   ],
+   "made": false,
+   "site": "zinc",
+   "residues": [
+    "A:HIS383",
+    "A:GLU384",
+    "A:HIS387",
+    "A:GLU411"
+   ],
+   "desc_ko": "His383·His387(HEMGH 모티프)과 Glu411 이 Zn2+ 를 붙잡고, Glu384 가 물 분자를 활성화해 펩타이드 결합을 끊는다. 안지오텐신 I 의 끝 두 아미노산(His-Leu)을 잘라 안지오텐신 II 를 만든다."
+  },
+  {
+   "name_ko": "리시노프릴 결합 주머니",
+   "name_en": "pocket",
+   "group": "site",
+   "nodes": [
+    "site_pocket"
+   ],
+   "aliases_ko": [
+    "억제제 자리",
+    "S1·S1'·S2' 주머니"
+   ],
+   "made": false,
+   "site": "pocket",
+   "residues": [
+    "A:GLU162",
+    "A:GLN281",
+    "A:HIS353",
+    "A:ALA354",
+    "A:HIS383",
+    "A:GLU384",
+    "A:HIS387",
+    "A:GLU411",
+    "A:PHE457",
+    "A:LYS511",
+    "A:PHE512",
+    "A:HIS513",
+    "A:TYR520",
+    "A:TYR523"
+   ],
+   "desc_ko": "리시노프릴이 기질(안지오텐신 I 끝)을 흉내 내어 S1·S1'·S2' 주머니에 앉는다. 프롤린 끝 카복실기 ↔ Lys511·Tyr520, 가운데 카복실기 ↔ Zn2+, 페닐프로필기 → S1 주머니, 라이신 아민 ↔ Glu162."
+  },
+  {
+   "name_ko": "염화 이온 자리 둘",
+   "name_en": "chloride",
+   "group": "site",
+   "nodes": [
+    "site_chloride"
+   ],
+   "aliases_ko": [
+    "염소 이온 자리",
+    "Cl 자리"
+   ],
+   "made": false,
+   "site": "chloride",
+   "residues": [
+    "A:ARG186",
+    "A:ARG489",
+    "A:ARG522"
+   ],
+   "desc_ko": "ACE 는 염화 이온이 있어야 잘 일한다. Cl2(Arg522 근처)가 활성 자리 가까이에서 기질 결합을 돕는다."
+  }
+ ]
+}
