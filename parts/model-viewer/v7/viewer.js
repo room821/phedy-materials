@@ -40,6 +40,16 @@ export { clock };
 const isModule = (u) => /\.m?js(\?|#|$)/.test(String(u));
 const low = (s) => String(s ?? '').trim().toLowerCase();
 
+// CDN 보조 모듈이 다른 three 판의 재질을 돌려줘도 renderer 와 같은 생성자로 복사한다.
+// 외부 재질의 clone() 을 쓰면 새 renderer 의 폐기된 onBuild 훅이 호출될 수 있다.
+function cloneMaterial(material) {
+  const Type = THREE[material.type];
+  const copy = Type && material.constructor !== Type ? new Type().copy(material) : material.clone();
+  copy.onBeforeCompile = material.onBeforeCompile;
+  copy.customProgramCacheKey = material.customProgramCacheKey;
+  return copy;
+}
+
 async function loadMeta(meta) {
   if (!meta) return null;
   if (typeof meta === 'object') return meta;
@@ -98,7 +108,7 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
   const meshes = [];
   gltf.scene.traverse((o) => {
     if (!o.isMesh) return;
-    o.material = o.material.clone();
+    o.material = cloneMaterial(o.material);
     // 파일을 줄이려고 노멀을 뺀 모형: 여기서 다시 만든다(GLTFLoader 가 켠 평면 음영도 끈다)
     // 양자화된 모형(KHR_mesh_quantization: 정수 꼭짓점 + 노드 배율)은 float 로 풀고 노드 변환을 꼭짓점에 굽는다.
     // 조직 셰이더가 부위 좌표를 mm 로 읽으므로(looks.js) 꼭짓점이 실제 몸 좌표여야 결·얼룩 크기가 맞다.
@@ -145,7 +155,7 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
   for (const p of parts) for (const n of p.nodes) partOfNode.set(n, p);
   const meshesOf = (p) => {
     const out = [];
-    for (const n of p.nodes) n.traverse((o) => { if (o.isMesh) out.push(o); });
+    for (const n of p.nodes) n.traverse((o) => { if (o.isMesh && !o.userData._cap) out.push(o); });
     return out;
   };
 
@@ -160,6 +170,47 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
     return parts.filter((p) => low(p.name_ko).includes(s) || low(p.name_en).includes(s) || p.aliases.some((a) => low(a).includes(s)));
   }
   const meshSet = (q) => new Set(select(q).flatMap(meshesOf));
+
+  const colors = new Map(), transforms = new Map();
+  function colorMesh(m, color, opacity) {
+    let saved = colors.get(m);
+    if (!saved) {
+      saved = { material: m.material, base: m.userData._base };
+      colors.set(m, saved);
+      // 수업 색은 꼭짓점 색·조직 셰이더·텍스처와 곱하지 않는 단색이다.
+      m.material = new THREE.MeshStandardMaterial({ side: m.material.side,
+        roughness: m.material.roughness ?? 0.6, metalness: 0,
+        opacity: saved.base.opacity, transparent: saved.base.transparent, depthWrite: saved.base.depthWrite });
+      if (saved.base.emissive) m.material.emissive.copy(saved.base.emissive);
+    }
+    saved.color = color; saved.opacity = opacity;
+    m.material.color.set(color);
+    const op = opacity ?? saved.base.opacity;
+    const transparent = opacity == null ? saved.base.transparent : op < 1;
+    const depthWrite = opacity == null ? saved.base.depthWrite : op >= 1;
+    m.material.opacity = op; m.material.transparent = transparent; m.material.depthWrite = depthWrite;
+    m.userData._base = { ...saved.base, color: m.material.color.clone(), opacity: op,
+      emissive: saved.base.emissive || new THREE.Color('#000000'), transparent, depthWrite };
+    m.material.needsUpdate = true;
+  }
+  function clearMeshColor(m) {
+    const saved = colors.get(m);
+    if (!saved) return;
+    m.material.dispose(); m.material = saved.material; m.userData._base = saved.base;
+    colors.delete(m);
+  }
+
+  const selectedNodes = (q) => [...new Set(select(q).flatMap((p) => p.nodes))];
+  function transformRoots(q) {
+    const nodes = selectedNodes(q), all = new Set(nodes);
+    return nodes.filter((n) => { for (let p = n.parent; p; p = p.parent) if (all.has(p)) return false; return true; });
+  }
+  function triple(value, fallback, scalar = false) {
+    const a = value == null ? fallback : scalar && typeof value === 'number' ? [value, value, value]
+      : value.isVector3 ? value.toArray() : value;
+    if (!Array.isArray(a) || a.length !== 3 || !a.every(Number.isFinite)) throw new TypeError('좌표는 유한한 수 셋이어야 합니다.');
+    return a;
+  }
 
   function restore(m) {
     const b = m.userData._base;
@@ -193,8 +244,9 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
     for (const m of meshes) {
       m.material.clippingPlanes = clipState ? [clipState.plane] : null;
       m.material.needsUpdate = true;
-      for (const ch of [...m.children]) if (ch.userData._cap) m.remove(ch);
+      for (const ch of [...m.children]) if (ch.userData._cap) { m.remove(ch); ch.material.dispose(); }
     }
+    for (const cap of capRoot.children) cap.material.dispose();
     capRoot.clear();
     if (!clipState || !clipState.fill) return;
     const pl = clipState.plane;
@@ -233,13 +285,63 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
   }
 
   const api = {
-    setLook(name) { applyLook(r, scene, meshes, name); applyClip(); return api; },   // 'schematic' 도식 | 'atlas' 도판 | 'realistic' 사실
+    setLook(name) {
+      const keep = [...colors].map(([m, s]) => [m, s.color, s.opacity]);
+      keep.forEach(([m]) => clearMeshColor(m));
+      applyLook(r, scene, meshes, name);
+      keep.forEach(([m, color, opacity]) => colorMesh(m, color, opacity));
+      applyClip(); return api;
+    },   // 'schematic' 도식 | 'atlas' 도판 | 'realistic' 사실
     tissueOf(q) { return [...meshSet(q)].map((m) => m.userData._tissue || tissueOf(m)); },
     scene: gltf.scene, three: THREE, camera: cam, controls: ctl, renderer: r,
     meta: info, credit: info && info.credit,
     paths: Object.keys((info && info.paths) || {}),   // v.flow('path:<이름>') 로 쓰는 관 가운데 길 이름
     parts: parts.map(({ key, name_ko, name_en, group, region, made }) => ({ key, name_ko, name_en, group, region, made })),
     find: (q) => select(q).map((p) => p.key),
+    nodes: selectedNodes,
+    setColor(q, color, { opacity } = {}) {
+      if (opacity != null && (!Number.isFinite(opacity) || opacity < 0 || opacity > 1)) throw new RangeError('opacity 는 0~1이어야 합니다.');
+      const c = new THREE.Color(color);
+      meshSet(q).forEach((m) => colorMesh(m, c, opacity)); applyClip(); return api;
+    },
+    clearColor(q) { (q == null ? [...colors.keys()] : meshSet(q)).forEach(clearMeshColor); applyClip(); return api; },
+    transform(q, { scale, position, rotation, about = 'center' } = {}) {
+      const s = triple(scale, [1, 1, 1], true), t = triple(position, [0, 0, 0]), rot = triple(rotation, [0, 0, 0]);
+      const explicit = about === 'center' ? null : triple(about, [0, 0, 0]);
+      const nodes = transformRoots(q);
+      if (!nodes.length) return api;
+      // 기준 상태에서 상자를 구한다. 같은 호출을 반복해도 크기·이동이 누적되지 않는다.
+      for (const n of nodes) {
+        if (n.matrixAutoUpdate) n.updateMatrix();
+        if (!transforms.has(n)) transforms.set(n, { matrix: n.matrix.clone(), auto: n.matrixAutoUpdate });
+        n.matrix.copy(transforms.get(n).matrix);
+        n.matrixAutoUpdate = false;
+      }
+      const box = new THREE.Box3();
+      nodes.forEach((n) => { n.updateWorldMatrix(true, true); box.expandByObject(n); });
+      const pivot = explicit ? new THREE.Vector3(...explicit) : box.getCenter(new THREE.Vector3());
+      const M = new THREE.Matrix4().makeTranslation(...t)
+        .multiply(new THREE.Matrix4().makeTranslation(pivot.x, pivot.y, pivot.z))
+        .multiply(new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(...rot, 'XYZ')))
+        .multiply(new THREE.Matrix4().makeScale(...s))
+        .multiply(new THREE.Matrix4().makeTranslation(-pivot.x, -pivot.y, -pivot.z));
+      for (const n of nodes) {
+        const parentW = n.parent ? n.parent.matrixWorld : new THREE.Matrix4();
+        const baseW = new THREE.Matrix4().multiplyMatrices(parentW, transforms.get(n).matrix);
+        n.matrix.copy(parentW).invert().multiply(M).multiply(baseW);
+        n.matrix.decompose(n.position, n.quaternion, n.scale); n.updateWorldMatrix(false, true);
+      }
+      applyClip(); return api;
+    },
+    resetTransform(q) {
+      const all = q == null ? [...transforms.keys()] : selectedNodes(q);
+      for (const n of all) {
+        const saved = transforms.get(n); if (!saved) continue;
+        n.matrix.copy(saved.matrix); n.matrix.decompose(n.position, n.quaternion, n.scale);
+        n.matrixAutoUpdate = saved.auto; transforms.delete(n); n.updateWorldMatrix(true, true);
+      }
+      applyClip(); return api;
+    },
     reset() { meshes.forEach(restore); api.clearLabels(); return api; },
     show(q) { meshSet(q).forEach((m) => { m.visible = true; }); return api; },
     hide(q) { meshSet(q).forEach((m) => { m.visible = false; }); return api; },

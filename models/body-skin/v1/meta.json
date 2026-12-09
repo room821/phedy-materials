@@ -1,0 +1,1631 @@
+{
+  "id": "body-skin-3d",
+  "version": 1,
+  "title_ko": "전신 피부 · 부위별 벗기기",
+  "file": "body-skin.glb",
+  "units": "m",
+  "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽; (raw x,z,-y)/1000; no recenter",
+  "source": "BodyParts3D landmarks + cited anatomy/histology; constructed details marked made: true",
+  "license": "CC BY 4.0",
+  "credit": "BodyParts3D, © DBCLS, CC BY 4.0; 근사 구조: room821 phedy-materials / ladder-hand",
+  "parts": [
+    {
+      "name_ko": "왼쪽 위팔 피부",
+      "name_en": "Left upper arm skin",
+      "group": "skin",
+      "nodes": [
+        "skin_arm_L"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.138407,
+          1.00806,
+          -0.0106345
+        ],
+        [
+          0.26719099999999996,
+          1.34904,
+          0.147132
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "arm_L",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.12878399999999995,
+          0.34098000000000006,
+          0.1577665
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 위팔 피부",
+      "name_en": "Right upper arm skin",
+      "group": "skin",
+      "nodes": [
+        "skin_arm_R"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.268494,
+          1.00677,
+          -0.0112187
+        ],
+        [
+          -0.14044800000000002,
+          1.34901,
+          0.14864
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "arm_R",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.128046,
+          0.3422400000000001,
+          0.1598587
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 손등 피부",
+      "name_en": "Left dorsum of hand skin",
+      "group": "skin",
+      "nodes": [
+        "skin_dorsum_L"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.21928777560795076,
+          0.7125022668143268,
+          0.09878403102938296
+        ],
+        [
+          0.305814681101166,
+          0.7958474560683918,
+          0.14135916255207884
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "dorsum_L",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.08652690549321523,
+          0.08334518925406498,
+          0.042575131522695875
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 손등 피부",
+      "name_en": "Right dorsum of hand skin",
+      "group": "skin",
+      "nodes": [
+        "skin_dorsum_R"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.30840055661871707,
+          0.712790932235843,
+          0.09854607913368992
+        ],
+        [
+          -0.2205795612985084,
+          0.7974754355702453,
+          0.14161222354997827
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "dorsum_R",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.08782099532020868,
+          0.08468450333440225,
+          0.04306614441628835
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "얼굴 피부",
+      "name_en": "Facial skin",
+      "group": "skin",
+      "nodes": [
+        "skin_face"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.0686665,
+          1.40909,
+          0.110401
+        ],
+        [
+          0.06786879999999999,
+          1.5999,
+          0.205245
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "face",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.1365353,
+          0.19081000000000015,
+          0.09484400000000001
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 집게손가락 피부",
+      "name_en": "Left index finger skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_L_index"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.2711304852816939,
+          0.655927,
+          0.12803671847301784
+        ],
+        [
+          0.318455,
+          0.7345877043883008,
+          0.19981000000000002
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_L_index",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.047324514718306065,
+          0.07866070438830075,
+          0.07177328152698217
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 새끼손가락 피부",
+      "name_en": "Left little finger skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_L_little"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.21428299999999997,
+          0.672361,
+          0.12880497900925467
+        ],
+        [
+          0.24606303070576838,
+          0.7434242643765735,
+          0.193291
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_L_little",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.0317800307057684,
+          0.07106326437657351,
+          0.06448602099074532
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 가운데손가락 피부",
+      "name_en": "Left middle finger skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_L_middle"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.2498832935948926,
+          0.647309,
+          0.12703180093253638
+        ],
+        [
+          0.28576999999999997,
+          0.7363714930040635,
+          0.20685800000000001
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_L_middle",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.035886706405107355,
+          0.08906249300406344,
+          0.07982619906746363
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 반지손가락 피부",
+      "name_en": "Left ring finger skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_L_ring"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.23280470238889092,
+          0.659903,
+          0.12629815645342554
+        ],
+        [
+          0.26641127062930625,
+          0.7415593982523462,
+          0.20893899999999999
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_L_ring",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.03360656824041533,
+          0.08165639825234616,
+          0.08264084354657444
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 엄지손가락 피부",
+      "name_en": "Left thumb skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_L_thumb"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.2922720251581862,
+          0.7137939999999999,
+          0.12027288501361805
+        ],
+        [
+          0.332825,
+          0.772130417380011,
+          0.182961
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_L_thumb",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.040552974841813805,
+          0.05833641738001105,
+          0.06268811498638197
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 집게손가락 피부",
+      "name_en": "Right index finger skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_R_index"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.319697,
+          0.655983,
+          0.12721839345767574
+        ],
+        [
+          -0.27088756888136006,
+          0.7351099496813468,
+          0.199764
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_R_index",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.048809431118639945,
+          0.07912694968134681,
+          0.07254560654232425
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 새끼손가락 피부",
+      "name_en": "Right little finger skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_R_little"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.24638540599778996,
+          0.672373,
+          0.12879621011067077
+        ],
+        [
+          -0.215584,
+          0.7429831368093479,
+          0.19328399999999998
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_R_little",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.030801405997789966,
+          0.07061013680934791,
+          0.06448778988932921
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 가운데손가락 피부",
+      "name_en": "Right middle finger skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_R_middle"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.287146,
+          0.647308,
+          0.12694400589432836
+        ],
+        [
+          -0.2506021117606696,
+          0.7362342441373025,
+          0.20685599999999998
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_R_middle",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.03654388823933041,
+          0.08892624413730255,
+          0.07991199410567162
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 반지손가락 피부",
+      "name_en": "Right ring finger skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_R_ring"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.2640220812359443,
+          0.659895,
+          0.12735322865192727
+        ],
+        [
+          -0.23094640708145253,
+          0.7415654600943622,
+          0.208935
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_R_ring",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.03307567415449175,
+          0.08167046009436219,
+          0.08158177134807273
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 엄지손가락 피부",
+      "name_en": "Right thumb skin",
+      "group": "skin",
+      "nodes": [
+        "skin_finger_R_thumb"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.33411900000000005,
+          0.7082656752671636,
+          0.120463181060429
+        ],
+        [
+          -0.29404704425375716,
+          0.772571787924062,
+          0.18296199999999999
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "finger_R_thumb",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.04007195574624289,
+          0.06430611265689845,
+          0.06249881893957099
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 발 피부",
+      "name_en": "Left foot skin",
+      "group": "skin",
+      "nodes": [
+        "skin_foot_L"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.0340228,
+          -0.07811119999999999,
+          0.00393325
+        ],
+        [
+          0.174851,
+          0.0155715,
+          0.246761
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "foot_L",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.14082820000000001,
+          0.0936827,
+          0.24282775
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 발 피부",
+      "name_en": "Right foot skin",
+      "group": "skin",
+      "nodes": [
+        "skin_foot_R"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.176148,
+          -0.0781066,
+          0.00393089
+        ],
+        [
+          -0.0352861,
+          0.0157686,
+          0.24678299999999997
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "foot_R",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.14086189999999998,
+          0.09387519999999999,
+          0.24285210999999998
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 아래팔 피부",
+      "name_en": "Left forearm skin",
+      "group": "skin",
+      "nodes": [
+        "skin_forearm_L"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.172982,
+          0.7840394633795397,
+          0.0114889
+        ],
+        [
+          0.29757142746218473,
+          1.08387,
+          0.14563790823516118
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "forearm_L",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.12458942746218474,
+          0.2998305366204602,
+          0.13414900823516118
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 아래팔 피부",
+      "name_en": "Right forearm skin",
+      "group": "skin",
+      "nodes": [
+        "skin_forearm_R"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.29841891281444993,
+          0.7853060933919799,
+          0.01359
+        ],
+        [
+          -0.174068,
+          1.07754,
+          0.14526959216188465
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "forearm_R",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.12435091281444993,
+          0.29223390660802007,
+          0.13167959216188466
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "머리 피부",
+      "name_en": "Scalp skin",
+      "group": "skin",
+      "nodes": [
+        "skin_head"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.0799918,
+          1.4088699999999998,
+          -0.0246857
+        ],
+        [
+          0.07864360000000001,
+          1.64136,
+          0.171413
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "head",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.1586354,
+          0.23249000000000009,
+          0.19609870000000001
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 종아리 피부",
+      "name_en": "Left leg skin",
+      "group": "skin",
+      "nodes": [
+        "skin_leg_L"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.0213197,
+          -0.041222299999999996,
+          -0.0115353
+        ],
+        [
+          0.139217,
+          0.386396,
+          0.130002
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "leg_L",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.11789730000000001,
+          0.4276183,
+          0.1415373
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 종아리 피부",
+      "name_en": "Right leg skin",
+      "group": "skin",
+      "nodes": [
+        "skin_leg_R"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.14069399999999999,
+          -0.042562800000000005,
+          -0.0115214
+        ],
+        [
+          -0.0226247,
+          0.383721,
+          0.130169
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "leg_R",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.11806929999999999,
+          0.4262838,
+          0.1416904
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "목 피부",
+      "name_en": "Neck skin",
+      "group": "skin",
+      "nodes": [
+        "skin_neck"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.0829585,
+          1.3523399999999999,
+          -0.015952400000000002
+        ],
+        [
+          0.0778471,
+          1.44774,
+          0.143361
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "neck",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.1608056,
+          0.09540000000000015,
+          0.1593134
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 손바닥 피부",
+      "name_en": "Left palm skin",
+      "group": "skin",
+      "nodes": [
+        "skin_palm_L"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.218779,
+          0.7285134038727882,
+          0.11346492491201762
+        ],
+        [
+          0.3168599183155121,
+          0.8063162197249008,
+          0.162688
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "palm_L",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.09808091831551208,
+          0.07780281585211257,
+          0.049223075087982376
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 손바닥 피부",
+      "name_en": "Right palm skin",
+      "group": "skin",
+      "nodes": [
+        "skin_palm_R"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.31814836036125643,
+          0.7293289935188976,
+          0.11484819472923112
+        ],
+        [
+          -0.22006399999999998,
+          0.8067376208764634,
+          0.16269999999999998
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "palm_R",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.09808436036125645,
+          0.07740862735756582,
+          0.04785180527076886
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "왼쪽 넓적다리 피부",
+      "name_en": "Left thigh skin",
+      "group": "skin",
+      "nodes": [
+        "skin_thigh_L"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          0.0031527599999999997,
+          0.351917,
+          -0.011348800000000001
+        ],
+        [
+          0.168976,
+          0.8598239999999999,
+          0.17679
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "thigh_L",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.16582323999999998,
+          0.5079069999999999,
+          0.1881388
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "오른쪽 넓적다리 피부",
+      "name_en": "Right thigh skin",
+      "group": "skin",
+      "nodes": [
+        "skin_thigh_R"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.170266,
+          0.349609,
+          -0.012324
+        ],
+        [
+          -0.00197011,
+          0.860121,
+          0.17679599999999998
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "thigh_R",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.16829589,
+          0.5105120000000001,
+          0.18911999999999998
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "몸통 뒷면 피부",
+      "name_en": "Posterior trunk skin",
+      "group": "skin",
+      "nodes": [
+        "skin_trunk_back"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.209262,
+          0.645988,
+          -0.0452476
+        ],
+        [
+          0.208601,
+          1.40767,
+          0.13866499999999998
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "trunk_back",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.417863,
+          0.761682,
+          0.18391259999999998
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    },
+    {
+      "name_ko": "몸통 앞면 피부",
+      "name_en": "Anterior trunk skin",
+      "group": "skin",
+      "nodes": [
+        "skin_trunk_front"
+      ],
+      "aliases_ko": [],
+      "made": true,
+      "kind": "skin",
+      "closed": true,
+      "bounds": [
+        [
+          -0.187893,
+          0.657447,
+          0.044220999999999996
+        ],
+        [
+          0.184059,
+          1.3935499999999998,
+          0.225523
+        ]
+      ],
+      "note_ko": "겉면·속면은 원본 FJ2810 표면을 그대로 사용. 손의 경계는 관절·손목·손 가장자리 평면. 얇은 절단 벽만 새로 이어 한 연결 성분의 닫힌 조각으로 만들었다.",
+      "fma": "FMA7163",
+      "source_fj": "FJ2810",
+      "region": "trunk_front",
+      "source_surface_made": false,
+      "cut_wall_made": true,
+      "dimensions_from_mesh": {
+        "extents": [
+          0.371952,
+          0.7361029999999998,
+          0.18130200000000002
+        ],
+        "unit": "m",
+        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
+      },
+      "source_ids": [
+        "bp3d"
+      ]
+    }
+  ],
+  "level": 0,
+  "unit_um": 1000000,
+  "coordinate_system": "bp3d_body_metre",
+  "dimensions": [
+    {
+      "name_ko": "전신 위아래 범위",
+      "made_value": 1.7194711999999999,
+      "unit": "m",
+      "reference": "unchanged FJ2810 surface",
+      "source_ids": [
+        "bp3d"
+      ],
+      "tolerance": "surface error <0.1 um",
+      "status": "source_mesh"
+    }
+  ],
+  "sources": {
+    "bp3d": {
+      "title": "BodyParts3D 4.0, DBCLS: FJ2810 / FMA7163 and skeleton landmarks",
+      "url": "https://lifesciencedb.jp/bp3d/",
+      "license": "CC BY 4.0",
+      "evidence": "supplied local OBJ and existing skeleton GLB; load: (x,z,-y)/1000"
+    },
+    "nail": {
+      "title": "Wollina et al. 2001. Calculation of nail plate and nail matrix parameters by 20 MHz ultrasound",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11301643/",
+      "evidence": "control means 0.397–0.481 mm across digits; not an index-specific 0.5 mm measurement"
+    },
+    "nail_ultrasound": {
+      "title": "Nail unit ultrasound: a complete guide of the nail diseases (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5573700/",
+      "evidence": "plate 0.3–0.65 mm; matrix length 1–5.3 mm, mean 3.4 mm"
+    },
+    "skin_oct": {
+      "title": "Adams et al. Finger pad friction and its role in grip and touch (2013), Fig 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3565724/",
+      "evidence": "finger-pad OCT, stratum corneum about 300 um; fingerprint ridge dimensions in Fig 1"
+    },
+    "skin_histology": {
+      "title": "Vela-Romera et al. 2019. Characterization of the human ridged and non-ridged skin",
+      "url": "https://doi.org/10.1007/s00418-018-1701-x",
+      "evidence": "ridged skin 30–60 viable epithelial layers; layer proportions here are teaching choices, not copied measurements"
+    },
+    "duke": {
+      "title": "Duke Histology: UCSF 180 human fingertip and UMich 112 plantar skin",
+      "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-Skin/SS-Skin.html",
+      "evidence": "deep interlocking rete ridges; eccrine coils; Meissner in papillae; Pacinian at dermis/hypodermis"
+    },
+    "meissner": {
+      "title": "Histology, Meissner Corpuscle, StatPearls",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK518980/",
+      "evidence": "diameter 20–40 um, length 80–150 um"
+    },
+    "duke_size": {
+      "title": "Duke DPT Histology: Skin",
+      "url": "https://histology.oit.duke.edu/DPT/Skin/skinHistology.html",
+      "evidence": "Meissner about 150 um long; Pacinian up to 1 mm diameter"
+    },
+    "capillary": {
+      "title": "Braverman 2000. The Cutaneous Microcirculation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15528510",
+      "evidence": "continuous cutaneous endothelium; external basement membrane can be multilaminar; thin laminae 25–100 nm"
+    },
+    "wall": {
+      "title": "Dermal Capillary Clearance: Physiology and Modeling (2005)",
+      "url": "https://stacks.cdc.gov/view/cdc/189941/cdc_189941_DS1.pdf",
+      "evidence": "non-nuclear capillary endothelium 0.2–0.7 um; simplified model uses 0.35 um"
+    },
+    "basement": {
+      "title": "Sarin 2010. Physiologic upper limits of pore size of different blood capillary types",
+      "url": "https://vascularcell.com/index.php/vc/article/download/10.1186-2040-2384-2-14/68?inline=1",
+      "evidence": "continuous non-sinusoidal basement membrane 60–100 nm"
+    },
+    "nailfold": {
+      "title": "Ingegnoli et al. 2013. Nailfold capillary patterns in healthy subjects",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0026286213001027",
+      "evidence": "median projected loop length 207 um; intercapillary distance 143 um. This is axial length, not total centerline arc length"
+    },
+    "glomus": {
+      "title": "Arteriovenous Anastomosis in Human Hand Digital Skin (2021)",
+      "url": "https://www.jstage.jst.go.jp/article/tdcpublication/62/2/62_2020-0036/_pdf",
+      "evidence": "clusters 0.3–0.6 mm; 0.5–1.5 mm below basal layer; channels 10–30 um"
+    },
+    "glomus_3d": {
+      "title": "Arterio-venous Anastomoses of the Sucquet–Hoyer Type (2024)",
+      "url": "https://doi.org/10.1093/mam/ozae012",
+      "evidence": "coiled AV channels, lumina 10–30 um; epithelioid smooth muscle wall"
+    },
+    "rbc": {
+      "title": "Evans and Fung 1972. Improved measurements of the erythrocyte geometry",
+      "url": "https://doi.org/10.1016/0026-2862(72)90069-6",
+      "evidence": "resting biconcave geometry; representative measured diameter 7.82 ± 0.62 um, min thickness 0.81 ± 0.35, max 2.58 ± 0.27 (reported again in RBC shape study Table 1)"
+    },
+    "rbc_table": {
+      "title": "Non-uniform distribution of myosin-mediated forces governs red blood cell membrane curvature (2020), Table 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7274484/",
+      "evidence": "Evans–Fung measured ranges, supporting BRIEF target 7.5 / 2.5 / 1.0 um"
+    },
+    "brief": {
+      "title": "BRIEF.md project dimensions",
+      "url": "BRIEF.md",
+      "evidence": "required lumen diameter 5–8 um and RBC targets; other unsourced choices explicitly marked illustrative"
+    }
+  },
+  "notes_ko": "겹쳐 띄우기/확대 연결: skeleton-body-3d와 중심 이동 없이 겹친다. 한 단위=1000000 um. 오른쪽 집게손가락 피부의 [-0.3047839705218648, 0.6711434264735755, 0.19125486079904938] m에서 fingertip-3d로 들어간다.",
+  "notes": "겹쳐 띄우기/확대 연결: skeleton-body-3d와 중심 이동 없이 겹친다. 한 단위=1000000 um. 오른쪽 집게손가락 피부의 [-0.3047839705218648, 0.6711434264735755, 0.19125486079904938] m에서 fingertip-3d로 들어간다.",
+  "limitations_ko": [
+    "전신 겉면·속면은 원본 좌표를 보존한다. 절단 벽은 새 근사이며 원본 실측 피부로 해석하지 않는다. 조각을 합칠 때 서로 맞닿는 내부 절단 벽은 전체 외피에서 제외한다.",
+    "손목·손허리손가락관절·손 가장자리 경계는 뼈로 계산한 매끈한 평면이다. 실제 개인의 비평면 피부 주름을 실측한 것은 아니다. 손 이외의 부위 경계는 연결성분 정리 후에도 원본 삼각형 해상도에 따른 굴곡이 있다.",
+    "임상 피부절·피판 영역이 아니라 교육용 벗기기 영역이다."
+  ],
+  "children": [
+    "fingertip-3d"
+  ],
+  "made": true,
+  "revision": 2,
+  "child_links": [
+    {
+      "child": "fingertip-3d",
+      "part": "오른쪽 집게손가락 피부",
+      "anchor": [
+        -0.3047839705218648,
+        0.6711434264735755,
+        0.19125486079904938
+      ],
+      "normal": [
+        0.6451112185206265,
+        0.538505663582524,
+        0.5420730264718748
+      ],
+      "unit_um": 1000000
+    }
+  ],
+  "partition_method": "edge-connected island reassignment; bone-derived MCP, wrist and hand-edge planar clipping; source surfaces plus paired thin cut walls",
+  "anatomical_planes": {
+    "L": {
+      "wrist": [
+        0.2559727010833561,
+        0.7923834782829489,
+        0.11880309436730829
+      ],
+      "wrist_axis": [
+        0.14174430910628777,
+        -0.9303028711655059,
+        0.3382973821021927
+      ],
+      "edge_origin": [
+        0.2775323113899006,
+        0.7530163473380463,
+        0.13052724709942826
+      ],
+      "palmar_normal": [
+        0.06796607990145022,
+        0.3500875534322911,
+        0.9342479954030527
+      ],
+      "digits": {
+        "index": {
+          "mcp_origin": [
+            0.2872579441030871,
+            0.7199035172741898,
+            0.13747397758036578
+          ],
+          "axis": [
+            0.28940392125034,
+            -0.7079184385658336,
+            0.6442801057796518
+          ],
+          "lateral_axis": [
+            0.9562253694234457,
+            0.24429002046373177,
+            -0.16110688617444163
+          ],
+          "halfwidth_m": 0.016
+        },
+        "middle": {
+          "mcp_origin": [
+            0.2658951075800934,
+            0.720849606866851,
+            0.137415264233039
+          ],
+          "axis": [
+            0.13353568161496743,
+            -0.7630308932535156,
+            0.6324176449755083
+          ],
+          "lateral_axis": [
+            0.9907298997751495,
+            0.08671495540313855,
+            -0.10456950894478673
+          ],
+          "halfwidth_m": 0.016
+        },
+        "ring": {
+          "mcp_origin": [
+            0.24913533788006206,
+            0.7253723228347915,
+            0.13770978468902045
+          ],
+          "axis": [
+            0.019567892186319068,
+            -0.7383165838012543,
+            0.6741703936538819
+          ],
+          "lateral_axis": [
+            0.9976683037825745,
+            -0.029677634680378782,
+            -0.061458877531065485
+          ],
+          "halfwidth_m": 0.016
+        },
+        "little": {
+          "mcp_origin": [
+            0.23177550840346428,
+            0.7330836461645759,
+            0.14134599297746106
+          ],
+          "axis": [
+            -0.14910955566248707,
+            -0.8010585220976899,
+            0.5797168141297961
+          ],
+          "lateral_axis": [
+            0.9828076798257774,
+            -0.1846176945218693,
+            -0.0023176162110920702
+          ],
+          "halfwidth_m": 0.016
+        },
+        "thumb": {
+          "mcp_origin": [
+            0.3051783166162098,
+            0.7641986406960247,
+            0.14808400714364983
+          ],
+          "axis": [
+            0.3186676629001159,
+            -0.8291070516965854,
+            0.45938264817989566
+          ],
+          "lateral_axis": [
+            0.9477137527567486,
+            0.26999578691894416,
+            -0.1701203041430989
+          ],
+          "halfwidth_m": 0.013
+        }
+      }
+    },
+    "R": {
+      "wrist": [
+        -0.25548284841775065,
+        0.7933997256965697,
+        0.11946690008949726
+      ],
+      "wrist_axis": [
+        -0.1398789316359857,
+        -0.9352162341655164,
+        0.3252760056285206
+      ],
+      "edge_origin": [
+        -0.27522176698985495,
+        0.7582222950008786,
+        0.12993565866952062
+      ],
+      "palmar_normal": [
+        -0.05593877947962349,
+        0.33544480752183475,
+        0.9403975936044122
+      ],
+      "digits": {
+        "index": {
+          "mcp_origin": [
+            -0.2872709954468265,
+            0.7193660964219073,
+            0.13583977947852646
+          ],
+          "axis": [
+            -0.2785326543687215,
+            -0.7247747830663305,
+            0.6301754313534192
+          ],
+          "lateral_axis": [
+            0.9591689246804591,
+            -0.2434859891835623,
+            0.14390811998853292
+          ],
+          "halfwidth_m": 0.016
+        },
+        "middle": {
+          "mcp_origin": [
+            -0.2665659868437299,
+            0.721114621630521,
+            0.1375692899076506
+          ],
+          "axis": [
+            -0.12532707573963833,
+            -0.7646376054921891,
+            0.632156987111368
+          ],
+          "lateral_axis": [
+            0.9920231858909323,
+            -0.08789134853198435,
+            0.09036099550156662
+          ],
+          "halfwidth_m": 0.016
+        },
+        "ring": {
+          "mcp_origin": [
+            -0.24714951268648452,
+            0.7262867608666094,
+            0.13880107805232925
+          ],
+          "axis": [
+            -0.042685516165536515,
+            -0.7297286618440416,
+            0.6824031263065741
+          ],
+          "lateral_axis": [
+            0.998187505268889,
+            -0.00214719367296866,
+            0.06014228033922906
+          ],
+          "halfwidth_m": 0.016
+        },
+        "little": {
+          "mcp_origin": [
+            -0.22950596554146913,
+            0.7340437179640983,
+            0.1423688601708478
+          ],
+          "axis": [
+            0.09927157269585822,
+            -0.8077117335793529,
+            0.5811599696234483
+          ],
+          "lateral_axis": [
+            0.9913425233098511,
+            0.13071996318982287,
+            0.0123406929022977
+          ],
+          "halfwidth_m": 0.016
+        },
+        "thumb": {
+          "mcp_origin": [
+            -0.30642543893882873,
+            0.7649876600316076,
+            0.1487735251939225
+          ],
+          "axis": [
+            -0.3056125897132338,
+            -0.8271578449676121,
+            0.47160454251131456
+          ],
+          "lateral_axis": [
+            0.9521559453530526,
+            -0.2655061956798856,
+            0.1513456830716659
+          ],
+          "halfwidth_m": 0.013
+        }
+      }
+    }
+  },
+  "island_reassignments": [
+    1974,
+    401
+  ],
+  "source_sha256": "21406d8210a3e1e6127f1bcfb97d6ebdfa16cb831c1e04de1b04e0aa7efa1148",
+  "source_surface_face_counts": {
+    "arm_L": 6416,
+    "arm_R": 6381,
+    "dorsum_L": 2823,
+    "dorsum_R": 2856,
+    "face": 11289,
+    "finger_L_index": 3587,
+    "finger_L_little": 3888,
+    "finger_L_middle": 4048,
+    "finger_L_ring": 4663,
+    "finger_L_thumb": 5592,
+    "finger_R_index": 3699,
+    "finger_R_little": 3457,
+    "finger_R_middle": 4145,
+    "finger_R_ring": 5166,
+    "finger_R_thumb": 5713,
+    "foot_L": 13242,
+    "foot_R": 13181,
+    "forearm_L": 5871,
+    "forearm_R": 5859,
+    "head": 12120,
+    "leg_L": 8993,
+    "leg_R": 9312,
+    "neck": 2194,
+    "palm_L": 3784,
+    "palm_R": 3800,
+    "thigh_L": 10572,
+    "thigh_R": 10765,
+    "trunk_back": 22088,
+    "trunk_front": 29862
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공통 실험대 · phedy 가상 실험대</title>
+<style>body{margin:0;background:#edf2ee;color:#1c302d;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}main{max-width:1160px;margin:32px auto;padding:0 16px}nav{font-size:13px;margin-bottom:14px}a{color:#087e68}footer{font-size:12px;color:#5e716d;padding:14px 0}@media(max-width:600px){main{margin:14px auto;padding:0 8px}}</style></head><body>
+<main><nav><a href="../../index.html">가상 실험대 목록</a> / 공통 실험대</nav><div id="sim"></div><footer>SI 단위 · 외부 라이브러리 없음 · <a href="./guide.md">사용 안내</a></footer></main>
+<script type="module">
+import { mount } from "./index.js";
+
+const experiment = {
+  title: '공통 실험대 · 용수철 예제', subtitle: '힘과 늘어난 길이 · 측정 기록과 선형 맞춤',
+  defaults: { extension: 0.1, stiffness: 10 },
+  controls: [{key:'extension', label:'늘어난 길이 (m)', min:0, max:0.5, step:0.01}],
+  axes: {x:'늘어난 길이 (m)', y:'힘 (N)'},
+  measure: s => ({x:s.extension, y:s.stiffness*s.extension}),
+  draw(svg,s) {
+    const ns = 'http://www.w3.org/2000/svg';
+    const path = document.createElementNS(ns,'path');
+    let d='M80,160 L140,160';
+    for(let i=0;i<20;i++) d+=' L'+(145+i*(10+20*s.extension))+','+(i%2?185:135);
+    d+=' L'+(370+400*s.extension)+',160';
+    path.setAttribute('d',d);path.setAttribute('fill','none');path.setAttribute('stroke','#087e68');path.setAttribute('stroke-width','4');svg.append(path);
+  },
+  readout:s=>[['용수철 상수',s.stiffness+' N/m'],['이론 힘',(s.stiffness*s.extension).toPrecision(3)+' N']],
+  note:'훅의 법칙을 따르는 이상 용수철 예제.', seriesKey:s=>String(s.stiffness)
+};
+
+window.sim = mount(document.getElementById('sim'), { experiment });
+</script></body></html>

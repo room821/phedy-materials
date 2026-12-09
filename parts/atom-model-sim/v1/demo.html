@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>원자 모형의 변천 · phedy-materials</title>
+<style>body{margin:24px auto;padding:0 12px;max-width:1040px;background:#fff;color:#1d232b;font:14px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}h1{font-size:22px;margin:12px 0 0}.intro{color:#596675;margin:5px 0 14px}a{color:#185db4}#error{color:#a62715}</style></head>
+<body><h1>원자 모형의 변천</h1><p class="intro">방사선물리 · 수업용 시각 자료</p><main id="sim"></main><p id="error" role="alert"></p>
+<noscript>자바스크립트 실행 필요</noscript>
+<script type="module">
+import { mount } from "./index.js";
+window.sim = mount(document.getElementById('sim'));
+</script>
+<script>if(location.protocol==='file:')document.getElementById('error').textContent='ES 모듈 보안 정책: 로컬 HTTP 서버에서 실행 필요. 폴더에서 python3 -m http.server 8765 실행 후 localhost:8765 주소 사용.';</script>
+</body></html>

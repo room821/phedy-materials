@@ -31,7 +31,8 @@ const COLOR_ALIAS = { chain: 'chain', '사슬': 'chain', element: 'element', cpk
   '이차구조': 'ss', '이차 구조': 'ss', hydrophobicity: 'hydrophobicity', hydrophobic: 'hydrophobicity', '소수성': 'hydrophobicity', molecule: 'molecule', '분자': 'molecule' };
 const CPK = { H: '#ffffff', C: '#909090', N: '#3050f8', O: '#ff0d0d', S: '#e6c832', P: '#ff8000', FE: '#e06633', ZN: '#7d80b0', CL: '#1ff01f',
   BR: '#a62929', CA: '#3dff00', NA: '#ab5cf2', MG: '#8aff00', K: '#8f40d4', SE: '#ffa100', F: '#90e050', I: '#940094', CU: '#c88033', MN: '#9c7ac7' };
-const EL_KO = { H: '수소', C: '탄소', N: '질소', O: '산소', S: '황', P: '인', FE: '철', ZN: '아연', CL: '염소', BR: '브로민', CA: '칼슘', NA: '나트륨', MG: '마그네슘', K: '칼륨', F: '플루오린', I: '아이오딘' };
+const EL_KO = { H: '수소', C: '탄소', N: '질소', O: '산소', S: '황', P: '인', FE: '철', ZN: '아연', CL: '염소', BR: '브로민', CA: '칼슘', NA: '나트륨', MG: '마그네슘', K: '칼륨', F: '플루오린', I: '아이오딘', SE: '셀레늄', CU: '구리', MN: '망가니즈', CO: '코발트', NI: '니켈', MO: '몰리브데넘', CD: '카드뮴', HG: '수은', LI: '리튬', AL: '알루미늄', SR: '스트론튬', BA: '바륨', W: '텅스텐', V: '바나듐', CR: '크로뮴', AG: '은', AU: '금', PT: '백금', PB: '납', CS: '세슘', RB: '루비듐' };
+const METALS = new Set('LI NA K RB CS MG CA SR BA AL V CR MN FE CO NI CU ZN MO CD W HG AG AU PT PB'.split(' '));
 const SS_COL = { H: '#d6336c', E: '#f2b705', C: '#bdbdbd' };
 const BASE_COL = { A: '#e04848', T: '#3a6fd8', U: '#3a6fd8', G: '#3aa655', C: '#f0c020' };
 const HYD_POS = '#e07020', HYD_NEG = '#2f6fc0', HYD_MID = '#f2f2f2';
@@ -51,6 +52,7 @@ export async function mount(el, opts = {}) {
     const mol = root.userData && root.userData.mol;
     if (!mol) continue;
     const T = decode(mol);
+    T.root = root; T.model = tables.length;
     tables.push(T);
     root.traverse((o) => {
       if (!o.isMesh || !o.userData.atom_runs) return;
@@ -70,6 +72,78 @@ export async function mount(el, opts = {}) {
   const T0 = tables[0];
   const small = T0.kind === 'small';
   const metaSites = ((v.meta && v.meta.sites) || []);
+  const chainColors = new Map();
+
+  function chainMatches(c, query) {
+    const q = low(query);
+    return low(c.id) === q || low(c.name_ko) === q || low(c.name_ko).replace(/\s*사슬$/, '') === q;
+  }
+  const chainColor = (c) => chainColors.get(c.id) || c.color;
+
+  // 좌표 표가 없는 v1 GLB: atom_runs 의 원자 공을 우선 읽고, 나머지는 구간 상자 중심을 쓴다.
+  // mol_build.py 는 공을 먼저 만들고 원자 번호로 stable 정렬한다. 공의 첫 6(oct)/12(ico)
+  // 꼭짓점이 대칭이므로 결합 막대가 같은 구간에 붙어도 중심이 밀리지 않는다.
+  v.scene.updateWorldMatrix(true, true);
+  for (const T of tables) T.positions = new Array(T.nA);
+  for (const m of meshes) {
+    const T = m.userData._T, attr = m.geometry.attributes.position, runs = m.userData.atom_runs;
+    const rep = m.userData.rep;
+    const sphereRep = ['ballstick', 'ligand', 'site', 'stick', 'spacefill'].includes(rep);
+    const oct = T.kind !== 'small' && (rep !== 'ligand' || m.userData.ligand === 'glycan');
+    const count = oct ? 6 : 12;
+    let start = 0;
+    for (let k = 0; k < runs.length; k += 2) {
+      const index = runs[k], end = start + runs[k + 1], box = new THREE.Box3();
+      for (let i = start; i < end; i++) box.expandByPoint(new THREE.Vector3().fromBufferAttribute(attr, i));
+      let point = box.getCenter(new THREE.Vector3()), source = 'bounds';
+      if (sphereRep && end - start >= count) {
+        const pts = Array.from({ length: count }, (_, i) => new THREE.Vector3().fromBufferAttribute(attr, start + i));
+        const center = pts.reduce((c, p) => c.add(p), new THREE.Vector3()).multiplyScalar(1 / count);
+        const radii = pts.map((p) => p.distanceTo(center)), r = radii[0];
+        // 메시 분할로 공 중간부터 시작한 구간을 정확한 중심으로 오인하지 않는다.
+        // 원통 고리도 등거리일 수 있으므로 원본 공의 반대편 꼭짓점 짝과 입체 부피도 검사한다.
+        const eps = Math.max(1e-6, r * 1e-3);
+        const pairs = oct ? [[0, 1], [2, 3], [4, 5]] : [[0, 3], [1, 2], [4, 7], [5, 6], [8, 11], [9, 10]];
+        const [a, b, c] = [0, 2, 4].map((i) => pts[i].clone().sub(center));
+        const volume = Math.abs(a.x * (b.y * c.z - b.z * c.y) - a.y * (b.x * c.z - b.z * c.x) + a.z * (b.x * c.y - b.y * c.x));
+        if (r > 0 && volume > r ** 3 * 0.1 && radii.every((x) => Math.abs(x - r) < eps)
+          && pairs.every(([i, j]) => pts[i].clone().add(pts[j]).multiplyScalar(0.5).distanceTo(center) < eps)) {
+          point = center; source = 'sphere';
+        }
+      }
+      const rank = source === 'sphere' ? 0 : sphereRep ? 1 : rep === 'cartoon' ? 2 : 3;
+      const old = T.positions[index];
+      if (!old || rank < old.rank) T.positions[index] = { point, node: m, source, rank };
+      start = end;
+    }
+  }
+
+  function atomRecord(T, index) {
+    if (!T || !Number.isInteger(index) || index < 0 || index >= T.nA) return null;
+    const p = T.positions[index]; if (!p) return null;
+    p.node.updateWorldMatrix(true, false);
+    const r = T.atomRes[index], ch = T.mol.chains[T.R.chain[r]], element = T.el[index];
+    return { index, element, element_ko: EL_KO[element] || element, chain: ch && ch.id,
+      resn: T.R.name[r], seq: T.R.seq[r], position: p.point.clone().applyMatrix4(p.node.matrixWorld).toArray(),
+      model: T.model, positionSource: p.source };
+  }
+
+  // 금속은 실제로 좌표를 찾은 원자만 자리로 만든다. 기존 주머니와 구별되는 한 원자 자리다.
+  for (const T of tables) {
+    for (let i = 0; i < T.nA; i++) {
+      if (!METALS.has(T.el[i]) || !T.positions[i]) continue;
+      const r = T.atomRes[i], ch = T.mol.chains[T.R.chain[r]], resn = T.R.name[r];
+      const ligand = ((v.meta && v.meta.ligands) || []).find((l) => l.code === resn);
+      const name_ko = `${EL_KO[T.el[i]] || T.el[i]} 자리(${ligand?.name_ko || resn} ${ch?.id || ''} ${T.R.seq[r]})`;
+      const key = `metal_${T.model}_${i}`;
+      const local = T.positions[i].point.clone().applyMatrix4(T.positions[i].node.matrixWorld).applyMatrix4(T.root.matrixWorld.clone().invert());
+      const site = { key, name_ko, atoms: [[i, i + 1]], labels: [[...local.toArray(), name_ko]], color: CPK[T.el[i]] || '#ffb020',
+        nodes: [], _metal: true, _atom: i, _T: T };
+      T.extraSites.push(site);
+      const mask = new Uint8Array(T.nA); mask[i] = 1; T.siteMask[key] = mask;
+    }
+  }
+  const allSites = tables.flatMap((T) => [...(T.mol.sites || []), ...T.extraSites]);
 
   // ---- 상태
   const st = { rep: null, color: null, site: null, dim: false, surfaceOpacity: 1, withCartoon: false, siteColor: null };
@@ -87,7 +161,7 @@ export async function mount(el, opts = {}) {
       for (const [a, b] of s.atoms) m.fill(1, a, b);
       siteMask[s.key] = m;
     }
-    return { mol, kind: mol.kind, nA, el, atomRes, R, siteMask, cache: {} };
+    return { mol, kind: mol.kind, nA, el, atomRes, R, siteMask, cache: {}, extraSites: [] };
   }
 
   function gradient(t) {   // -1 친수 .. +1 소수
@@ -120,7 +194,7 @@ export async function mount(el, opts = {}) {
       } else if (mode === 'hydrophobicity') {
         const h = T.R.hyd[r];
         c = h == null ? C('#c8c8c8') : gradient(h / 4.5);
-      } else c = C(chains[T.R.chain[r]].color);   // chain
+      } else c = C(chainColor(chains[T.R.chain[r]]));   // chain
       out[3 * i] = c.r; out[3 * i + 1] = c.g; out[3 * i + 2] = c.b;
     }
     return (T.cache[mode] = out);
@@ -191,7 +265,7 @@ export async function mount(el, opts = {}) {
   function findSite(q) {
     if (q && typeof q === 'object') return q;
     const s = low(q);
-    const all = T0.mol.sites || [];
+    const all = allSites;
     const alias = (k) => (metaSites.find((x) => x.key === k) || {}).aliases_ko || [];
     return all.find((x) => low(x.key) === s || low(x.name_ko) === s || alias(x.key).some((a) => low(a) === s))
       || all.find((x) => low(x.name_ko).includes(s) || alias(x.key).some((a) => low(a).includes(s))) || null;
@@ -203,7 +277,7 @@ export async function mount(el, opts = {}) {
   el.appendChild(layer);
   let tags = [];
   const v3 = new THREE.Vector3();
-  function clearTags() { tags.forEach((t) => t.div.remove()); tags = []; }
+  function clearTags() { tags = tags.filter((t) => { if (t.mark) return true; t.div.remove(); return false; }); }
   function makeTags(site) {
     clearTags();
     for (const [x, y, z, text] of site.labels || []) {
@@ -217,8 +291,9 @@ export async function mount(el, opts = {}) {
   v.onFrame(() => {
     if (!tags.length) return;
     const w = el.clientWidth, h = el.clientHeight;
-    const root = v.scene.children[0];
     for (const t of tags) {
+      const root = t.root || v.scene.children[0];
+      root?.updateWorldMatrix(true, false);
       v3.copy(t.p); if (root) v3.applyMatrix4(root.matrixWorld); v3.project(v.camera);
       t.div.style.display = v3.z < 1 ? '' : 'none';
       t.div.style.left = `${(v3.x * 0.5 + 0.5) * w}px`; t.div.style.top = `${(-v3.y * 0.5 + 0.5) * h}px`;
@@ -277,12 +352,12 @@ export async function mount(el, opts = {}) {
   api.hide = (q) => { meshes.forEach((m) => { m.visible = true; }); v.hide(q); meshes.forEach((m) => { if (!m.visible) m.userData._userHidden = true; }); applyVis(); return api; };
   api.show = (q) => { meshes.forEach((m) => { m.visible = false; }); v.show(q); meshes.forEach((m) => { if (m.visible) m.userData._userHidden = false; }); applyVis(); return api; };
   api.isolate = (q) => { v.isolate(q); meshes.forEach((m) => { m.userData._userHidden = !m.visible; }); applyVis(); return api; };
-  api.reset = () => { v.reset(); meshes.forEach((m) => { m.userData._userHidden = false; m.material.color.set('#ffffff'); }); st.site = null; st.dim = false; clearTags(); applyVis(); paint(); return api; };
+  api.reset = () => { v.reset(); meshes.forEach((m) => { m.userData._userHidden = false; m.material.color.set('#ffffff'); }); removeMarks(new Set(siteMarks)); st.site = null; st.dim = false; clearTags(); applyVis(); paint(); return api; };
   api.unghost = (q) => { v.unghost(q); applyVis(); return api; };
 
   api.reps = small ? ['ballstick', 'stick', 'spacefill'] : ['cartoon', 'ballstick', 'surface'];
   api.colors = T0.mol.colorings.slice();
-  api.sites = (T0.mol.sites || []).map((s) => ({ key: s.key, name_ko: s.name_ko }));
+  api.sites = allSites.map((s) => ({ key: s.key, name_ko: s.name_ko }));
   api.mol = { kind: T0.kind, chains: T0.mol.chains, atoms: T0.nA, residues: T0.R.first_atom.length, partialBallstick: !!T0.mol.partial_ballstick };
   api.setRep = (r, { opacity = null, withCartoon = false } = {}) => {
     st.rep = normRep(r);
@@ -296,21 +371,91 @@ export async function mount(el, opts = {}) {
     st.color = (small && (m === 'chain' || m === 'ss')) ? 'element' : m;
     paint(); return api;
   };
+  api.setChainColors = (palette) => {
+    if (!palette || typeof palette !== 'object' || Array.isArray(palette)) throw new TypeError('사슬 색은 { 사슬: 색 } 객체여야 합니다.');
+    const updates = [];
+    for (const [query, color] of Object.entries(palette)) {
+      const found = tables.flatMap((T) => T.mol.chains.filter((c) => chainMatches(c, query)));
+      if (!found.length) throw new Error('없는 사슬: ' + query);
+      const hex = '#' + C(color).getHexString();
+      found.forEach((c) => updates.push([c.id, hex]));
+    }
+    updates.forEach(([id, color]) => chainColors.set(id, color));
+    tables.forEach((T) => { delete T.cache.chain; });
+    if (st.color === 'chain') paint();
+    return api;
+  };
+  api.atoms = ({ element, chain, residue, ligand } = {}) => {
+    const matches = (q, test) => q == null || (Array.isArray(q) ? q : [q]).some(test);
+    const out = [];
+    for (const T of tables) for (let i = 0; i < T.nA; i++) {
+      const r = T.atomRes[i], R = T.R, ch = T.mol.chains[R.chain[r]];
+      const isLigand = ['l', 'g', 'i'].includes(R.kind[r]);
+      if (!matches(element, (x) => low(x) === low(T.el[i]) || low(x) === low(EL_KO[T.el[i]]))) continue;
+      if (!matches(chain, (x) => ch && chainMatches(ch, x))) continue;
+      if (!matches(residue, (x) => typeof x === 'number' ? R.seq[r] === x
+        : typeof x === 'object' && x ? (x.resn == null || low(x.resn) === low(R.name[r])) && (x.seq == null || x.seq === R.seq[r])
+        : [R.name[r], String(R.seq[r]), `${R.name[r]}${R.seq[r]}`, `${ch?.id}:${R.seq[r]}`].some((s) => low(s) === low(x)))) continue;
+      if (typeof ligand === 'boolean' ? isLigand !== ligand : !matches(ligand, (x) => isLigand &&
+        (low(x) === low(R.name[r]) || ((v.meta && v.meta.ligands) || []).some((l) => l.code === R.name[r] && low(l.name_ko) === low(x))))) continue;
+      const a = atomRecord(T, i); if (a) out.push(a);
+    }
+    return out;
+  };
+  const marks = [], siteMarks = new Set();
+  function removeMarks(remove) {
+    tags = tags.filter((t) => { if (!remove.has(t.mark)) return true; t.div.remove(); return false; });
+    for (let i = marks.length - 1; i >= 0; i--) if (remove.has(marks[i])) {
+      const m = marks.splice(i, 1)[0]; m.removeFromParent(); m.geometry.dispose(); m.material.dispose(); siteMarks.delete(m);
+    }
+  }
+  api.markAtoms = (list, { color = '#ffb020', radius = 0.065, label = null } = {}) => {
+    if (!Number.isFinite(radius) || radius <= 0) throw new RangeError('radius 는 양수여야 합니다.');
+    const resolved = list.map((a) => typeof a === 'number' ? atomRecord(T0, a)
+      : a && atomRecord(tables[a.model ?? 0], a.index)).filter(Boolean);
+    for (const a of resolved) {
+      const geo = new THREE.SphereGeometry(radius, 16, 12), mat = new THREE.MeshBasicMaterial({ color, depthTest: false });
+      const ball = new THREE.Mesh(geo, mat); ball.renderOrder = 20;
+      v.scene.add(ball); v.scene.updateWorldMatrix(true, false);
+      ball.position.copy(v.scene.worldToLocal(new THREE.Vector3(...a.position)));
+      marks.push(ball);
+      if (label) {
+        const d = document.createElement('div'); d.textContent = label === true ? `${a.element_ko} ${a.chain || ''}:${a.resn}${a.seq}` : String(label);
+        d.style.cssText = 'position:absolute;transform:translate(-50%,-130%);padding:2px 6px;background:#222;color:white;white-space:nowrap';
+        layer.appendChild(d); tags.push({ div: d, p: ball.position.clone(), root: v.scene, mark: ball });
+      }
+    }
+    return api;
+  };
+  api.clearMarks = () => {
+    removeMarks(new Set(marks));
+    return api;
+  };
+  api.atomPositionCoverage = tables.map((T) => ({ model: T.model, total: T.nA, positioned: T.positions.filter(Boolean).length,
+    sphere: T.positions.filter((p) => p?.source === 'sphere').length }));
   api.showSite = (q, { color = null, dim = true, labels = true, focus = true, from = null, distance = 1.8, duration = 600 } = {}) => {
     const s = findSite(q);
     if (!s) { console.warn('없는 자리: ' + q + ' (있는 자리: ' + api.sites.map((x) => x.name_ko).join(', ') + ')'); return api; }
     st.site = s; st.dim = dim; st.siteColor = color;
+    removeMarks(new Set(siteMarks)); clearTags();
+    if (s._metal) {
+      const first = marks.length;
+      api.markAtoms([atomRecord(s._T, s._atom)], { color: color || s.color, label: labels ? s.name_ko : null });
+      marks.slice(first).forEach((m) => siteMarks.add(m));
+    }
     applyVis(); paint();
-    if (labels) makeTags(s); else clearTags();
+    if (!s._metal) { if (labels) makeTags(s); else clearTags(); }
     if (focus) {
-      const root = v.scene.children[0];
-      const pts = (s.labels || []).map(([x, y, z]) => new THREE.Vector3(x, y, z).applyMatrix4(root.matrixWorld));
+      const root = s._T?.root || v.scene.children[0];
+      root.updateWorldMatrix(true, false);
+      const pts = s._metal ? [new THREE.Vector3(...atomRecord(s._T, s._atom).position)]
+        : (s.labels || []).map(([x, y, z]) => new THREE.Vector3(x, y, z).applyMatrix4(root.matrixWorld));
       // 겉면 보기에서는 자리가 겉면 속에 묻혀 있을 수 있어 카메라가 겉면 안으로 들어가지 않게 멀리서 본다.
       focusPoints(pts, { from, distance, duration, minSize: !small && st.rep === 'surface' ? sizeAll * 0.75 : null });
     }
     return api;
   };
-  api.clearSite = () => { st.site = null; st.dim = false; clearTags(); applyVis(); paint(); return api; };
+  api.clearSite = () => { removeMarks(new Set(siteMarks)); st.site = null; st.dim = false; clearTags(); applyVis(); paint(); return api; };
   api.focusSite = (q, o = {}) => api.showSite(q, { dim: false, labels: false, ...o });
   api.residueInfo = (a, T = T0) => {
     const r = T.atomRes[a], R = T.R, ch = T.mol.chains[R.chain[r]];
@@ -331,7 +476,7 @@ export async function mount(el, opts = {}) {
     }
     if (m === 'hydrophobicity') return [{ label: small ? '기름을 좋아함(소수성)' : '소수성', color: HYD_POS }, { label: '중간', color: HYD_MID }, { label: small ? '물을 좋아함(친수성)' : '친수성', color: HYD_NEG }];
     if (m === 'molecule') return (v.meta && v.meta.parts || []).map((p, i) => ({ label: p.name_ko, color: (mol.mol_colors || [])[i] || '#909090' }));
-    const out = mol.chains.map((c) => ({ label: c.name_ko, color: c.color }));
+    const out = mol.chains.map((c) => ({ label: c.name_ko, color: chainColor(c) }));
     for (const [k, c] of Object.entries(mol.ligand_colors || {})) {
       const lp = ((v.meta && v.meta.ligands) || []).find((x) => x.code === k);
       out.push({ label: (lp && lp.name_ko) || k, color: c });
