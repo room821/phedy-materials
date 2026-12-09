@@ -1,0 +1,810 @@
+{
+ "id": "nasal-sinuses-3d",
+ "version": 1,
+ "title_ko": "코안·곁코굴(코중격·코선반·콧길·위턱굴·이마굴·벌집굴·나비굴·배출구, 기존 머리뼈 자리에 맞춘 근사)",
+ "file": "nasal-sinuses.glb",
+ "units": "m",
+ "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
+ "source": "room821 이 만든 근사(made: true). skeleton 의 위턱뼈·이마뼈·나비뼈·벌집뼈·보습뼈·코연골·아래코선반을 0.4 mm 격자로 채운 뒤: 코안 공기 = 두 벽 사이의 빈 칸(바깥으로 새지 않게 줄마다 양쪽 벽 안만), 곁코굴 = 각 뼈 부피 속에서 벽 0.8~1.1 mm 를 남기고 깎아 낸 칸(위턱굴은 둥근 덮개 안, 벌집굴은 보로노이로 칸 나눔), 콧길 = 코선반 밑·위 자리로 나눈 공기 칸. 배출구는 굴과 콧길이 가장 가까운 곳. 코눈물관은 eye-ear 것을 쓰고 끝만 이음.",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials (기준: BodyParts3D (c) DBCLS CC BY 4.0 의 몸 좌표 뼈)",
+ "parts": [
+  {
+   "name_ko": "코중격(점막으로 덮인 판)",
+   "name_en": "nasal septum, mucosa-covered plate (over vomer, perpendicular plate and septal cartilage)",
+   "group": "mucosa",
+   "nodes": [
+    "nasal_septum_mucosa"
+   ],
+   "aliases_ko": [
+    "비중격",
+    "코사이막"
+   ],
+   "made": true,
+   "desc_ko": "좌우 코안을 나누는 가운데 벽이에요. 속은 뒤아래 보습뼈, 뒤위 벌집뼈 수직판, 앞 코중격연골(skeleton)이고 양면을 점막이 덮어요. 뼈 모형 사이 빈 곳까지 한 판으로 메웠어요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "아래코선반(점막)",
+   "name_en": "inferior nasal concha, mucosa covered (over inferior nasal concha bone)",
+   "group": "mucosa",
+   "nodes": [
+    "inferior_nasal_concha_mucosa"
+   ],
+   "aliases_ko": [
+    "하비갑개",
+    "아래코선반"
+   ],
+   "made": true,
+   "desc_ko": "코안 가쪽벽에서 늘어진 가장 큰 선반이에요. 뼈(skeleton 아래코선반)를 두꺼운 점막(정맥 얼기 많음)이 덮어요. 아래가 아래콧길이에요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "중간코선반(점막)",
+   "name_en": "middle nasal concha, mucosa covered (part of ethmoid)",
+   "group": "mucosa",
+   "nodes": [
+    "middle_nasal_concha_mucosa"
+   ],
+   "aliases_ko": [
+    "중비갑개",
+    "중간코선반"
+   ],
+   "made": true,
+   "desc_ko": "벌집뼈의 일부인 선반이에요. 아래(중간콧길)에 위턱굴·이마굴·앞·중간 벌집굴이 열려요. 모양은 BodyParts3D 벌집뼈 아래 가장자리를 따른 근사예요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "위코선반(점막)",
+   "name_en": "superior nasal concha, mucosa covered (part of ethmoid)",
+   "group": "mucosa",
+   "nodes": [
+    "superior_nasal_concha_mucosa"
+   ],
+   "aliases_ko": [
+    "상비갑개",
+    "위코선반"
+   ],
+   "made": true,
+   "desc_ko": "벌집뼈의 작은 위쪽 선반이에요. 아래(위콧길)에 뒤 벌집굴이 열려요. 위 뒤가 나비벌집오목이에요. 근사예요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "아래콧길(공기)",
+   "name_en": "inferior nasal meatus (air space under inferior concha)",
+   "group": "air_space",
+   "nodes": [
+    "inferior_nasal_meatus"
+   ],
+   "aliases_ko": [
+    "하비도"
+   ],
+   "made": true,
+   "desc_ko": "아래코선반 밑의 공기 길이에요. 앞쪽 가쪽벽으로 코눈물관이 열려요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "중간콧길(공기)",
+   "name_en": "middle nasal meatus (air space under middle concha)",
+   "group": "air_space",
+   "nodes": [
+    "middle_nasal_meatus"
+   ],
+   "aliases_ko": [
+    "중비도"
+   ],
+   "made": true,
+   "desc_ko": "중간코선반 밑이에요. 반달틈새로 이마굴(이마코관)·앞 벌집굴·위턱굴이, 벌집뼈 융기 위로 중간 벌집굴이 열려요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "위콧길(공기)",
+   "name_en": "superior nasal meatus (air space under superior concha)",
+   "group": "air_space",
+   "nodes": [
+    "superior_nasal_meatus"
+   ],
+   "aliases_ko": [
+    "상비도"
+   ],
+   "made": true,
+   "desc_ko": "위코선반 밑의 좁은 공기 길이에요. 뒤 벌집굴이 열려요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "나비벌집오목(공기)",
+   "name_en": "sphenoethmoidal recess (air space above superior concha, in front of sphenoid)",
+   "group": "air_space",
+   "nodes": [
+    "sphenoethmoidal_recess"
+   ],
+   "aliases_ko": [
+    "접형사골함요"
+   ],
+   "made": true,
+   "desc_ko": "위코선반 위 뒤, 나비뼈 몸통 앞의 오목이에요. 나비굴이 여기로 열려요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "온콧길(공기)",
+   "name_en": "common nasal meatus (air space between septum and conchae)",
+   "group": "air_space",
+   "nodes": [
+    "common_nasal_meatus"
+   ],
+   "aliases_ko": [
+    "총비도"
+   ],
+   "made": true,
+   "desc_ko": "코중격과 코선반 안쪽면 사이 위아래로 트인 공기 길이에요. 숨이 가장 많이 지나요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "코안뜰(공기)",
+   "name_en": "nasal vestibule (air space inside nostril)",
+   "group": "air_space",
+   "nodes": [
+    "nasal_vestibule"
+   ],
+   "aliases_ko": [
+    "비전정"
+   ],
+   "made": true,
+   "desc_ko": "콧구멍 바로 안쪽, 코날개 연골로 둘러싼 부분이에요. 피부와 코털로 덮여요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "위턱굴",
+   "name_en": "maxillary sinus (paranasal air space, mucosa lined)",
+   "group": "paranasal_air_space",
+   "nodes": [
+    "maxillary_sinus"
+   ],
+   "aliases_ko": [
+    "상악동",
+    "위턱동"
+   ],
+   "made": true,
+   "desc_ko": "위턱뼈 몸통 속 가장 큰 곁코굴이에요. 안쪽벽 위쪽의 구멍으로 중간콧길(반달틈새)에 열려요. 구멍이 바닥보다 높아 고름이 잘 고여요. 바닥은 위 어금니 뿌리와 가까워요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "이마굴",
+   "name_en": "frontal sinus (paranasal air space, mucosa lined)",
+   "group": "paranasal_air_space",
+   "nodes": [
+    "frontal_sinus"
+   ],
+   "aliases_ko": [
+    "전두동",
+    "이마동"
+   ],
+   "made": true,
+   "desc_ko": "미간 뒤 이마뼈 속 좌우 한 쌍이에요(가운데 칸막이). 이마코관으로 중간콧길 앞쪽에 열려요. 크기는 사람마다 많이 달라요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "나비굴",
+   "name_en": "sphenoidal sinus (paranasal air space, mucosa lined)",
+   "group": "paranasal_air_space",
+   "nodes": [
+    "sphenoidal_sinus"
+   ],
+   "aliases_ko": [
+    "접형동",
+    "나비동"
+   ],
+   "made": true,
+   "desc_ko": "나비뼈 몸통 속 좌우 한 쌍이에요. 앞벽 구멍으로 나비벌집오목에 열려요. 위로 뇌하수체, 옆으로 해면정맥굴·속목동맥과 가까워요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "앞벌집굴",
+   "name_en": "anterior ethmoidal cells (paranasal air spaces, mucosa lined)",
+   "group": "paranasal_air_space",
+   "nodes": [
+    "ethmoidal_cells_anterior"
+   ],
+   "aliases_ko": [
+    "사골동",
+    "벌집굴",
+    "사골봉소"
+   ],
+   "made": true,
+   "desc_ko": "벌집뼈 미로 속 작은 공기 칸 무리예요. 중간콧길(반달틈새·벌집깔때기)로 열려요. 칸 수·경계는 근사(보로노이로 나눔)예요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "중간벌집굴",
+   "name_en": "middle ethmoidal cells (paranasal air spaces, mucosa lined)",
+   "group": "paranasal_air_space",
+   "nodes": [
+    "ethmoidal_cells_middle"
+   ],
+   "aliases_ko": [
+    "사골동",
+    "벌집굴",
+    "사골봉소"
+   ],
+   "made": true,
+   "desc_ko": "벌집뼈 미로 속 작은 공기 칸 무리예요. 중간콧길의 벌집뼈융기 위·옆으로 열려요. 칸 수·경계는 근사(보로노이로 나눔)예요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "뒤벌집굴",
+   "name_en": "posterior ethmoidal cells (paranasal air spaces, mucosa lined)",
+   "group": "paranasal_air_space",
+   "nodes": [
+    "ethmoidal_cells_posterior"
+   ],
+   "aliases_ko": [
+    "사골동",
+    "벌집굴",
+    "사골봉소"
+   ],
+   "made": true,
+   "desc_ko": "벌집뼈 미로 속 작은 공기 칸 무리예요. 위콧길로 열려요. 칸 수·경계는 근사(보로노이로 나눔)예요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "곁코굴 구멍(배출구)",
+   "name_en": "ostia of paranasal sinuses and nasolacrimal duct opening (drainage openings, mucosa ring)",
+   "group": "landmark",
+   "nodes": [
+    "ostia_of_paranasal_air_spaces"
+   ],
+   "aliases_ko": [
+    "자연공",
+    "배출구",
+    "굴 구멍"
+   ],
+   "made": true,
+   "desc_ko": "곁코굴과 코눈물관이 콧길로 열리는 자리를 고리로 표시했어요. 위턱굴·이마굴·앞·중간 벌집굴 -> 중간콧길, 뒤 벌집굴 -> 위콧길, 나비굴 -> 나비벌집오목, 코눈물관 -> 아래콧길. 흐름 길은 meta.paths 에 있어요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  },
+  {
+   "name_ko": "이마코관·코눈물관 끝·반달틈새",
+   "name_en": "frontonasal duct, lower end of nasolacrimal duct and semilunar hiatus groove (mucosa)",
+   "group": "mucosa",
+   "nodes": [
+    "frontonasal_duct_and_nasolacrimal_end"
+   ],
+   "aliases_ko": [
+    "전두비관",
+    "반달틈새",
+    "반월열공"
+   ],
+   "made": true,
+   "desc_ko": "이마굴에서 중간콧길 앞으로 내려가는 이마코관, eye-ear 코눈물관 아래 끝에서 아래콧길 구멍까지 잇는 짧은 끝, 중간콧길 가쪽벽의 반달틈새 홈이에요. 근사예요.",
+   "credit": "room821",
+   "license": "CC BY 4.0",
+   "source_note": "직접 만듦(근사): 기존 몸 좌표 묶음(skeleton·teeth3·muscles-head_neck·gap·hub-tonsil·hub-larynx-thymus·eye-ear)과 BodyParts3D 자리에 맞춰 빚음"
+  }
+ ],
+ "paths": {
+  "maxillary_sinus_to_middle_meatus_left": [
+   [
+    0.02124,
+    1.49093,
+    0.14717
+   ],
+   [
+    0.01543,
+    1.49541,
+    0.14992
+   ],
+   [
+    0.0144,
+    1.496,
+    0.1504
+   ],
+   [
+    0.0144,
+    1.4958,
+    0.1504
+   ],
+   [
+    0.0144,
+    1.4938,
+    0.1504
+   ]
+  ],
+  "frontal_sinus_to_middle_meatus_left": [
+   [
+    0.00739,
+    1.53889,
+    0.16846
+   ],
+   [
+    0.0036,
+    1.533,
+    0.1708
+   ],
+   [
+    0.00492,
+    1.52076,
+    0.17048
+   ],
+   [
+    0.0088,
+    1.5058,
+    0.1656
+   ]
+  ],
+  "anterior_ethmoidal_cells_to_middle_meatus_left": [
+   [
+    0.00762,
+    1.51061,
+    0.15328
+   ],
+   [
+    0.0059,
+    1.50618,
+    0.14947
+   ],
+   [
+    0.0056,
+    1.5052,
+    0.1488
+   ],
+   [
+    0.0056,
+    1.505,
+    0.1488
+   ],
+   [
+    0.0056,
+    1.503,
+    0.1488
+   ]
+  ],
+  "middle_ethmoidal_cells_to_middle_meatus_left": [
+   [
+    0.00861,
+    1.51557,
+    0.14641
+   ],
+   [
+    0.00605,
+    1.50659,
+    0.14572
+   ],
+   [
+    0.0056,
+    1.5048,
+    0.1456
+   ],
+   [
+    0.0056,
+    1.5046,
+    0.1456
+   ],
+   [
+    0.0056,
+    1.5026,
+    0.1456
+   ]
+  ],
+  "posterior_ethmoidal_cells_to_superior_meatus_left": [
+   [
+    0.00874,
+    1.51286,
+    0.13375
+   ],
+   [
+    0.00777,
+    1.51706,
+    0.13498
+   ],
+   [
+    0.0076,
+    1.5178,
+    0.135
+   ],
+   [
+    0.0076,
+    1.5178,
+    0.1348
+   ],
+   [
+    0.0076,
+    1.5178,
+    0.1328
+   ]
+  ],
+  "sphenoidal_sinus_to_sphenoethmoidal_recess_left": [
+   [
+    0.00628,
+    1.51861,
+    0.11262
+   ],
+   [
+    0.00264,
+    1.52744,
+    0.12059
+   ],
+   [
+    0.002,
+    1.5288,
+    0.122
+   ],
+   [
+    0.002,
+    1.5286,
+    0.122
+   ],
+   [
+    0.002,
+    1.5266,
+    0.122
+   ]
+  ],
+  "nasolacrimal_duct_to_inferior_meatus_left": [
+   [
+    0.01393,
+    1.51866,
+    0.16224
+   ],
+   [
+    0.01434,
+    1.51186,
+    0.16142
+   ],
+   [
+    0.01489,
+    1.50469,
+    0.16065
+   ],
+   [
+    0.01386,
+    1.49614,
+    0.15794
+   ],
+   [
+    0.01271,
+    1.48777,
+    0.15566
+   ],
+   [
+    0.01305,
+    1.48798,
+    0.15563
+   ],
+   [
+    0.0134,
+    1.4882,
+    0.1556
+   ]
+  ],
+  "semilunar_hiatus_left": [
+   [
+    0.0088,
+    1.5058,
+    0.1656
+   ],
+   [
+    0.0098,
+    1.50413,
+    0.16368
+   ],
+   [
+    0.01079,
+    1.50246,
+    0.16176
+   ],
+   [
+    0.01175,
+    1.50086,
+    0.15977
+   ],
+   [
+    0.01257,
+    1.49951,
+    0.15754
+   ],
+   [
+    0.01339,
+    1.49815,
+    0.15531
+   ],
+   [
+    0.01392,
+    1.49705,
+    0.15288
+   ],
+   [
+    0.0144,
+    1.496,
+    0.1504
+   ]
+  ],
+  "maxillary_sinus_to_middle_meatus_right": [
+   [
+    -0.02155,
+    1.49102,
+    0.14839
+   ],
+   [
+    -0.01887,
+    1.49916,
+    0.15928
+   ],
+   [
+    -0.0184,
+    1.5008,
+    0.1612
+   ],
+   [
+    -0.0184,
+    1.501,
+    0.1612
+   ],
+   [
+    -0.0184,
+    1.503,
+    0.1612
+   ]
+  ],
+  "frontal_sinus_to_middle_meatus_right": [
+   [
+    -0.00757,
+    1.53881,
+    0.16862
+   ],
+   [
+    -0.0072,
+    1.5326,
+    0.1712
+   ],
+   [
+    -0.00782,
+    1.52036,
+    0.1706
+   ],
+   [
+    -0.0104,
+    1.5054,
+    0.1652
+   ]
+  ],
+  "anterior_ethmoidal_cells_to_middle_meatus_right": [
+   [
+    -0.00721,
+    1.51644,
+    0.15639
+   ],
+   [
+    -0.00856,
+    1.50842,
+    0.15708
+   ],
+   [
+    -0.0086,
+    1.5066,
+    0.1572
+   ],
+   [
+    -0.0084,
+    1.5062,
+    0.1572
+   ],
+   [
+    -0.00751,
+    1.50441,
+    0.1572
+   ]
+  ],
+  "middle_ethmoidal_cells_to_middle_meatus_right": [
+   [
+    -0.00864,
+    1.51401,
+    0.1478
+   ],
+   [
+    -0.01116,
+    1.50737,
+    0.14865
+   ],
+   [
+    -0.0116,
+    1.506,
+    0.1488
+   ],
+   [
+    -0.0116,
+    1.5058,
+    0.1488
+   ],
+   [
+    -0.0116,
+    1.5038,
+    0.1488
+   ]
+  ],
+  "posterior_ethmoidal_cells_to_superior_meatus_right": [
+   [
+    -0.00871,
+    1.51226,
+    0.13447
+   ],
+   [
+    -0.00947,
+    1.51527,
+    0.13475
+   ],
+   [
+    -0.0096,
+    1.5158,
+    0.1346
+   ],
+   [
+    -0.0096,
+    1.5158,
+    0.1344
+   ],
+   [
+    -0.0096,
+    1.5158,
+    0.1324
+   ]
+  ],
+  "sphenoidal_sinus_to_sphenoethmoidal_recess_right": [
+   [
+    -0.00625,
+    1.5187,
+    0.11262
+   ],
+   [
+    -0.00978,
+    1.52576,
+    0.12059
+   ],
+   [
+    -0.0104,
+    1.5268,
+    0.122
+   ],
+   [
+    -0.0104,
+    1.5266,
+    0.122
+   ],
+   [
+    -0.0104,
+    1.5246,
+    0.122
+   ]
+  ],
+  "nasolacrimal_duct_to_inferior_meatus_right": [
+   [
+    -0.01523,
+    1.51863,
+    0.16169
+   ],
+   [
+    -0.01559,
+    1.51181,
+    0.16153
+   ],
+   [
+    -0.01595,
+    1.50469,
+    0.16073
+   ],
+   [
+    -0.01495,
+    1.49517,
+    0.15742
+   ],
+   [
+    -0.0139,
+    1.48773,
+    0.15584
+   ],
+   [
+    -0.01365,
+    1.48796,
+    0.15452
+   ],
+   [
+    -0.0134,
+    1.4882,
+    0.1532
+   ]
+  ],
+  "semilunar_hiatus_right": [
+   [
+    -0.0104,
+    1.5054,
+    0.1652
+   ],
+   [
+    -0.0115,
+    1.50454,
+    0.16477
+   ],
+   [
+    -0.01261,
+    1.50368,
+    0.16434
+   ],
+   [
+    -0.01371,
+    1.50282,
+    0.16391
+   ],
+   [
+    -0.01488,
+    1.50215,
+    0.16336
+   ],
+   [
+    -0.01607,
+    1.50155,
+    0.16276
+   ],
+   [
+    -0.01725,
+    1.50107,
+    0.16206
+   ],
+   [
+    -0.0184,
+    1.5008,
+    0.1612
+   ]
+  ]
+ },
+ "paths_note_ko": {
+  "maxillary_sinus_to_middle_meatus_left": "곁코굴 -> 콧길 배출 길",
+  "frontal_sinus_to_middle_meatus_left": "곁코굴 -> 콧길 배출 길",
+  "anterior_ethmoidal_cells_to_middle_meatus_left": "곁코굴 -> 콧길 배출 길",
+  "middle_ethmoidal_cells_to_middle_meatus_left": "곁코굴 -> 콧길 배출 길",
+  "posterior_ethmoidal_cells_to_superior_meatus_left": "곁코굴 -> 콧길 배출 길",
+  "sphenoidal_sinus_to_sphenoethmoidal_recess_left": "곁코굴 -> 콧길 배출 길",
+  "nasolacrimal_duct_to_inferior_meatus_left": "눈물: 눈물주머니 -> 코눈물관 -> 아래콧길",
+  "semilunar_hiatus_left": "반달틈새 홈 따라",
+  "maxillary_sinus_to_middle_meatus_right": "곁코굴 -> 콧길 배출 길",
+  "frontal_sinus_to_middle_meatus_right": "곁코굴 -> 콧길 배출 길",
+  "anterior_ethmoidal_cells_to_middle_meatus_right": "곁코굴 -> 콧길 배출 길",
+  "middle_ethmoidal_cells_to_middle_meatus_right": "곁코굴 -> 콧길 배출 길",
+  "posterior_ethmoidal_cells_to_superior_meatus_right": "곁코굴 -> 콧길 배출 길",
+  "sphenoidal_sinus_to_sphenoethmoidal_recess_right": "곁코굴 -> 콧길 배출 길",
+  "nasolacrimal_duct_to_inferior_meatus_right": "눈물: 눈물주머니 -> 코눈물관 -> 아래콧길",
+  "semilunar_hiatus_right": "반달틈새 홈 따라"
+ }
+}

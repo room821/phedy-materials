@@ -1,0 +1,602 @@
+{
+ "id": "micro-seminiferous-3d",
+ "version": 1,
+ "title_ko": "굽슬세정관 단면(버팀세포·생식세포 층·혈액고환장벽·사이질세포)",
+ "file": "micro-seminiferous.glb",
+ "units": "m",
+ "axes": "자기 좌표(몸 좌표 아님, 현미경 묶음). Y=위, 덩이 밑면 y=0. +Z=앞, 앞면 z=0 이 자른 면(조직 슬라이드 면), 덩이는 z<=0. 덩이 가로 x -0.050~+0.050 m, 높이 y 0~0.080 m, 깊이 z -0.0128~0 m. 세정관 축이 Z 라 앞면이 모든 관을 가로로 한가운데에서 자른다.",
+ "source": "조직학 교과서(Ross & Pawlina, Junqueira) 표준 치수로 만든 모형. 비교 그림: Wikimedia Commons 고환 조직 사진(Nephron, CC BY-SA 3.0), Zivkovic 외 고환 그림 B(CC BY 4.0)",
+ "license": "CC BY 4.0",
+ "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
+ "parts": [
+  {
+   "name_ko": "세정관 사이 결합조직",
+   "name_en": "Interstitial connective tissue between tubules",
+   "group": "interstitium",
+   "nodes": [
+    "interstitial_ct"
+   ],
+   "aliases_ko": [
+    "사이질",
+    "간질 결합조직",
+    "사이 결합조직"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "사이질세포",
+   "name_en": "Leydig cells (interstitial endocrine cells) in clusters",
+   "group": "interstitium",
+   "nodes": [
+    "leydig_cells"
+   ],
+   "aliases_ko": [
+    "라이디히세포",
+    "레이디히세포",
+    "간질세포",
+    "고환사이질세포"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "사이질세포 핵",
+   "name_en": "Leydig cell nucleus",
+   "group": "interstitium",
+   "nodes": [
+    "leydig_nucleus"
+   ],
+   "aliases_ko": [
+    "라이디히세포 핵"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "사이질 모세혈관",
+   "name_en": "Interstitial capillaries between tubules",
+   "group": "interstitium",
+   "nodes": [
+    "interstitial_capillaries"
+   ],
+   "aliases_ko": [
+    "모세혈관",
+    "세정관 사이 모세혈관"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "근육모양세포층",
+   "name_en": "Peritubular myoid cells (smooth muscle-like layer of tubule wall)",
+   "group": "tubule_wall",
+   "nodes": [
+    "myoid_layer"
+   ],
+   "aliases_ko": [
+    "근양세포",
+    "근육모양세포",
+    "세정관 둘레 근양세포",
+    "고유층"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "근육모양세포 핵",
+   "name_en": "Myoid cell nucleus (flattened)",
+   "group": "tubule_wall",
+   "nodes": [
+    "myoid_nucleus"
+   ],
+   "aliases_ko": [
+    "근양세포 핵"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "바닥막",
+   "name_en": "Basement membrane of seminiferous tubule",
+   "group": "tubule_wall",
+   "nodes": [
+    "basement_membrane"
+   ],
+   "aliases_ko": [
+    "기저막",
+    "세정관 바닥막"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "버팀세포",
+   "name_en": "Sertoli cell cytoplasm (supporting cells spanning basement membrane to lumen)",
+   "group": "epithelium",
+   "nodes": [
+    "sertoli_cytoplasm"
+   ],
+   "aliases_ko": [
+    "세르톨리세포",
+    "지지세포",
+    "버팀세포 세포질",
+    "서톨리세포"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "버팀세포 핵",
+   "name_en": "Sertoli cell nucleus",
+   "group": "epithelium",
+   "nodes": [
+    "sertoli_nucleus"
+   ],
+   "aliases_ko": [
+    "세르톨리세포 핵"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "버팀세포 치밀이음",
+   "name_en": "Sertoli-Sertoli tight junction level (blood-testis barrier)",
+   "group": "epithelium",
+   "nodes": [
+    "tight_junction_level"
+   ],
+   "aliases_ko": [
+    "혈액고환장벽",
+    "혈액-고환 장벽",
+    "치밀이음",
+    "밀착연접"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "정조세포",
+   "name_en": "Spermatogonia (basal compartment germ cells)",
+   "group": "germ",
+   "nodes": [
+    "spermatogonia"
+   ],
+   "aliases_ko": [
+    "정원세포",
+    "정조세포"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "정조세포 핵",
+   "name_en": "Spermatogonium nucleus",
+   "group": "germ",
+   "nodes": [
+    "spermatogonium_nucleus"
+   ],
+   "aliases_ko": [
+    "정원세포 핵"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "일차정모세포",
+   "name_en": "Primary spermatocytes",
+   "group": "germ",
+   "nodes": [
+    "primary_spermatocytes"
+   ],
+   "aliases_ko": [
+    "제1정모세포",
+    "1차 정모세포",
+    "정모세포"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "일차정모세포 핵",
+   "name_en": "Primary spermatocyte nucleus",
+   "group": "germ",
+   "nodes": [
+    "spermatocyte_nucleus"
+   ],
+   "aliases_ko": [
+    "정모세포 핵"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "둥근 정자세포",
+   "name_en": "Round (early) spermatids",
+   "group": "germ",
+   "nodes": [
+    "round_spermatids"
+   ],
+   "aliases_ko": [
+    "정자세포",
+    "정세포",
+    "초기 정자세포"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "둥근 정자세포 핵",
+   "name_en": "Round spermatid nucleus",
+   "group": "germ",
+   "nodes": [
+    "spermatid_nucleus"
+   ],
+   "aliases_ko": [
+    "정자세포 핵"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "긴 정자세포 머리",
+   "name_en": "Elongated spermatid heads (condensed nucleus)",
+   "group": "germ",
+   "nodes": [
+    "elongated_spermatid_heads"
+   ],
+   "aliases_ko": [
+    "후기 정자세포",
+    "정자 머리",
+    "늘어난 정자세포"
+   ],
+   "made": true
+  },
+  {
+   "name_ko": "정자 꼬리",
+   "name_en": "Spermatozoa tails (flagella) in lumen",
+   "group": "germ",
+   "nodes": [
+    "sperm_tails"
+   ],
+   "aliases_ko": [
+    "편모",
+    "정자 편모",
+    "꼬리"
+   ],
+   "made": true
+  }
+ ],
+ "coords": "own",
+ "scale": "1 m = 5 mm, 1 µm = 0.0002 m(micro-glands·간소엽·콩팥단위 묶음과 같은 배율). 덩이 500 x 400 x 64 µm. 세정관 바깥 지름 약 196~209 µm(이웃과 약 18 µm 틈), 근육모양세포층 4 µm, 바닥막 1.6 µm(실제 약 0.5~1 µm, 보이게 두껍게), 상피 높이 약 60~70 µm, 속공간 지름 약 65~80 µm. 정조세포 약 10 x 12 µm, 버팀세포 핵 약 12 x 7 µm, 일차정모세포 지름 약 16 µm(핵 10 µm), 둥근 정자세포 지름 약 8.4 µm(핵 6 µm), 긴 정자세포 머리 약 4.8 x 2.6 µm, 정자 꼬리 굵기 약 1.3 µm(실제 약 0.5~1 µm, 보이게 굵게). 치밀이음 높이: 바닥막 안쪽에서 13.5 µm. 사이질세포 지름 약 15~17 µm(핵 7.7 µm), 모세혈관 지름 10 µm.",
+ "notes": "굽슬세정관 여러 개를 가로로 자른 덩이(앞면 z=0 이 조직 슬라이드 면). 세정관 벽은 바깥에서부터 근육모양세포층(납작한 핵) -> 바닥막 -> 상피. 상피는 버팀세포 세포질이 바닥막에서 속공간까지 이어진 매끈한 덩이이고(세포 경계는 광학현미경에서 잘 안 보여 홈을 파지 않음), 생식세포가 그 사이에 층으로 박혀 있음: 바닥에 정조세포와 버팀세포 핵, 그 위 치밀이음 높이(혈액고환장벽: 아래는 바닥 칸, 위는 속공간 쪽 칸), 가운데 일차정모세포, 그 위 둥근 정자세포, 속공간 가장자리에 긴 정자세포 머리(버팀세포 오목에 박힘)와 속공간으로 뻗은 정자 꼬리. 앞면·뒷면·옆면·윗면·밑면에 보이는 세포는 모두 가운데가 그 면 위에 있어 한가운데가 잘려 보인다(세포 몸·핵 단면). 덩이 안쪽(보이지 않는 곳)에는 생식세포를 두지 않았다(속공간 가장자리 긴 정자세포 머리와 꼬리만 덩이 안에 온전히). 세정관 사이(특히 세 관이 만나는 세모꼴 자리)에 사이질세포 무리와 모세혈관, 남는 곳은 결합조직. 이차정모세포·림프관·대식세포·적혈구는 없음. 관마다 정자 발생 단계 차이는 속공간 머리·꼬리 수로만 조금 다르게 했다.",
+ "regions": {
+  "tubule_wall": "세정관 벽(근육모양세포층·바닥막)",
+  "epithelium": "버팀세포와 치밀이음",
+  "germ": "생식세포 층",
+  "interstitium": "세정관 사이(사이질세포·모세혈관·결합조직)"
+ },
+ "paths": {
+  "정자 발생 길": [
+   [
+    0.00783,
+    0.03627,
+    0.0
+   ],
+   [
+    0.00745,
+    0.03562,
+    0.0
+   ],
+   [
+    0.00708,
+    0.03497,
+    0.0
+   ],
+   [
+    0.00672,
+    0.03435,
+    0.0
+   ],
+   [
+    0.00635,
+    0.03372,
+    0.0
+   ],
+   [
+    0.00599,
+    0.03309,
+    0.0
+   ],
+   [
+    0.00563,
+    0.03246,
+    0.0
+   ],
+   [
+    0.00528,
+    0.03186,
+    0.0
+   ],
+   [
+    0.00493,
+    0.03125,
+    0.0
+   ],
+   [
+    0.00458,
+    0.03064,
+    0.0
+   ],
+   [
+    0.00423,
+    0.03004,
+    0.0
+   ],
+   [
+    0.0039,
+    0.02946,
+    0.0
+   ],
+   [
+    0.00356,
+    0.02888,
+    0.0
+   ],
+   [
+    0.00323,
+    0.02831,
+    0.0
+   ],
+   [
+    0.00293,
+    0.02778,
+    0.0
+   ],
+   [
+    0.00262,
+    0.02726,
+    0.0
+   ],
+   [
+    0.00232,
+    0.02673,
+    0.0
+   ],
+   [
+    0.00202,
+    0.0262,
+    0.0
+   ],
+   [
+    0.00171,
+    0.02568,
+    0.0
+   ],
+   [
+    0.00139,
+    0.02512,
+    0.0
+   ],
+   [
+    0.00107,
+    0.02457,
+    0.0
+   ],
+   [
+    0.00075,
+    0.02401,
+    0.0
+   ],
+   [
+    0.00043,
+    0.02346,
+    0.0
+   ],
+   [
+    0.00011,
+    0.0229,
+    0.0
+   ],
+   [
+    -0.00021,
+    0.02235,
+    0.0
+   ]
+  ],
+  "테스토스테론 길(세정관 쪽)": [
+   [
+    0.00983,
+    0.03913,
+    0.0
+   ],
+   [
+    0.01029,
+    0.03987,
+    0.0
+   ],
+   [
+    0.01063,
+    0.0404,
+    0.0
+   ],
+   [
+    0.01096,
+    0.04094,
+    0.0
+   ],
+   [
+    0.01137,
+    0.0416,
+    0.0
+   ],
+   [
+    0.01178,
+    0.04225,
+    0.0
+   ],
+   [
+    0.01219,
+    0.04291,
+    0.0
+   ],
+   [
+    0.01257,
+    0.0435,
+    0.0
+   ],
+   [
+    0.01294,
+    0.04409,
+    0.0
+   ],
+   [
+    0.01331,
+    0.04469,
+    0.0
+   ],
+   [
+    0.01368,
+    0.04528,
+    0.0
+   ]
+  ],
+  "테스토스테론 길(모세혈관 쪽)": [
+   [
+    0.00983,
+    0.03913,
+    0.0
+   ],
+   [
+    0.00892,
+    0.03944,
+    0.0
+   ],
+   [
+    0.008,
+    0.03974,
+    -0.0004
+   ]
+  ]
+ },
+ "stats": {
+  "tubules_in_block": 10,
+  "tubule_diam_um": [
+   196,
+   209
+  ],
+  "cells": {
+   "sertoli_nucleus": 210,
+   "spermatogonia": 227,
+   "spermatocytes": 292,
+   "spermatids": 429,
+   "heads_plane": 449,
+   "myoid_nucleus": 134
+  },
+  "lumen_heads": 388,
+  "tails": 269,
+  "leydig_cells": 514,
+  "leydig_front_nuclei": 94,
+  "capillaries": 16
+ },
+ "check": {
+  "sertoli cytoplasm": {
+   "bodies": 33,
+   "watertight": 33,
+   "inverted": 0,
+   "faces": 59116
+  },
+  "tight junction level": {
+   "bodies": 13,
+   "watertight": 13,
+   "inverted": 0,
+   "faces": 8958
+  },
+  "myoid layer": {
+   "bodies": 58,
+   "watertight": 58,
+   "inverted": 0,
+   "faces": 11026
+  },
+  "basement membrane": {
+   "bodies": 54,
+   "watertight": 54,
+   "inverted": 0,
+   "faces": 7624
+  },
+  "leydig cells": {
+   "bodies": 514,
+   "watertight": 514,
+   "inverted": 0,
+   "faces": 40000
+  },
+  "capillaries": {
+   "bodies": 16,
+   "watertight": 16,
+   "inverted": 0,
+   "faces": 4998
+  },
+  "interstitial CT": {
+   "bodies": 132,
+   "watertight": 132,
+   "inverted": 0,
+   "faces": 8728
+  },
+  "spermatogonia body": {
+   "bodies": 227,
+   "watertight": 227,
+   "inverted": 0,
+   "faces": 25424
+  },
+  "spermatogonia nucleus": {
+   "bodies": 227,
+   "watertight": 227,
+   "inverted": 0,
+   "faces": 12712
+  },
+  "spermatocytes body": {
+   "bodies": 292,
+   "watertight": 292,
+   "inverted": 0,
+   "faces": 56064
+  },
+  "spermatocytes nucleus": {
+   "bodies": 292,
+   "watertight": 292,
+   "inverted": 0,
+   "faces": 28032
+  },
+  "spermatids body": {
+   "bodies": 429,
+   "watertight": 429,
+   "inverted": 0,
+   "faces": 34320
+  },
+  "spermatids nucleus": {
+   "bodies": 429,
+   "watertight": 429,
+   "inverted": 0,
+   "faces": 17160
+  },
+  "sertoli_nucleus": {
+   "bodies": 210,
+   "watertight": 210,
+   "inverted": 0,
+   "faces": 17640
+  },
+  "heads_plane": {
+   "bodies": 449,
+   "watertight": 449,
+   "inverted": 0,
+   "faces": 14368
+  },
+  "myoid_nucleus": {
+   "bodies": 134,
+   "watertight": 134,
+   "inverted": 0,
+   "faces": 6432
+  },
+  "lumen heads": {
+   "bodies": 388,
+   "watertight": 388,
+   "inverted": 0,
+   "faces": 31040
+  },
+  "leydig nuclei": {
+   "bodies": 94,
+   "watertight": 94,
+   "inverted": 0,
+   "faces": 7896
+  },
+  "tails": {
+   "bodies": 269,
+   "watertight": 269,
+   "inverted": 0,
+   "faces": 34432
+  }
+ }
+}
