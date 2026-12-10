@@ -1,0 +1,84 @@
+{
+  "id": "chem-ladder",
+  "kind": "dataset",
+  "version": 1,
+  "name_ko": "화학 크기 사다리·연결 기준판",
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "rows": 553,
+  "primary_key": "id",
+  "data_key": "nodes",
+  "license": {
+    "curation_and_translations": "CC-BY-4.0",
+    "ontology": "CC-BY-4.0, ChEBI team, EMBL-EBI",
+    "pubchem": "NCBI data usage policy; computed records and factual properties only; no third-party prose/images",
+    "share_alike_sources_used": false
+  },
+  "sources": [
+    {
+      "id": "chebi",
+      "url": "https://www.ebi.ac.uk/chebi/downloadsForward.do",
+      "input_path": "/private/tmp/claude-501/-Users-sarimyun-coding-phedy/60ce8d71-6c9d-473a-8c88-4da45541c93b/scratchpad/dl/chem/chebi_lite.obo",
+      "data_version": "chebi/258",
+      "release_date": "2026-12-04",
+      "terms_parsed": 219229,
+      "sha256": "9781e4b1df7139a43a8a7cafacc4432361eec70514aa48594150ad762a6e5408",
+      "license": "CC-BY-4.0",
+      "attribution": "ChEBI team, EMBL-EBI; Chemical Entities of Biological Interest; selected and Korean-translated"
+    },
+    {
+      "id": "derived",
+      "datasets": [
+        "chem-elements",
+        "chem-groups",
+        "chem-molecules",
+        "chem-crystals"
+      ]
+    }
+  ],
+  "fields": {
+    "nodes": {
+      "description_ko": "중복 없는 전체 ID 색인; 부모·자식은 zoom 연결",
+      "source": "derived from the four datasets",
+      "unit": null,
+      "missing": null
+    },
+    "edges": {
+      "description_ko": "source/target/relation/zoom; 화학 분류·조성·물리 반복 관계 구별",
+      "source": "derived; is_a paths from ChEBI; composition from SMILES",
+      "unit": null,
+      "missing": null
+    },
+    "nodes[].level": {
+      "description_ko": "element, functional_group, molecule, unit_cell, lattice",
+      "source": "curated pedagogical ladder",
+      "unit": null,
+      "missing": null
+    },
+    "nodes[].parent_ids": {
+      "description_ko": "사다리 앞 단계로 가는 탐색 링크. 화학적 포함의 보편 부모를 뜻하지 않음",
+      "source": "edges with zoom=true",
+      "unit": null,
+      "missing": null
+    },
+    "nodes[].child_ids": {
+      "description_ko": "사다리 뒤 단계로 가는 탐색 링크",
+      "source": "edges with zoom=true",
+      "unit": null,
+      "missing": null
+    },
+    "edges[].repeat": {
+      "description_ko": "격자 반복 n×n×n, 각 축 1~5. 좌표 복제 대신 셀 참조",
+      "source": "algebraic lattice translations",
+      "unit": null,
+      "missing": null
+    }
+  },
+  "notes_ko": [
+    "원소→작용기→분자→단위세포→격자는 교육용 탐색 순서다. 작용기·분류는 단일 크기를 갖지 않는다.",
+    "element→group 연결은 예시 분자의 원소이며 해당 분류의 필수 원소라는 주장이 아니다.",
+    "금속·공유결합·이온 결정은 분자 없이 원소→결정으로 이동한다."
+  ],
+  "data_sha256": "44f6fa08402815c54165c9f4f7bcfe0688cba71340b71b35e530ef155fef991c",
+  "edge_count": 3791
+}

@@ -1,0 +1,677 @@
+{
+  "id": "lung-structures",
+  "version": 1,
+  "levels": [
+    "허파 전체",
+    "허파소엽",
+    "허파꽈리 단위",
+    "허파꽈리 사이막"
+  ],
+  "structures": [
+    {
+      "id": "lung.organ",
+      "name_ko": "허파",
+      "name_en": "Lung",
+      "uberon": "UBERON:0002048",
+      "fma": "FMA:7195",
+      "levels": [
+        "허파 전체"
+      ],
+      "level": "허파 전체",
+      "color": "#D69AA5",
+      "color_rgb": [
+        214,
+        154,
+        165
+      ],
+      "parent_id": null,
+      "parent_relation": "display_part_of",
+      "ontology_status": "known_id_cross_checked",
+      "ontology_source": "https://www.ebi.ac.uk/ols4/ontologies/uberon",
+      "ontology_sources": [
+        "https://www.ebi.ac.uk/ols4/search?q=UBERON_0002048",
+        "https://dicom.nema.org/medical/dicom/CP/cp1691_lb_morebodypartexaminedvalues.pdf"
+      ],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.lobe",
+      "name_ko": "허파엽",
+      "name_en": "Lobe of lung",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파 전체"
+      ],
+      "level": "허파 전체",
+      "color": "#BA799C",
+      "color_rgb": [
+        186,
+        121,
+        156
+      ],
+      "parent_id": "lung.organ",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.bronchus",
+      "name_ko": "기관지",
+      "name_en": "Bronchus",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파 전체"
+      ],
+      "level": "허파 전체",
+      "color": "#E6AB41",
+      "color_rgb": [
+        230,
+        171,
+        65
+      ],
+      "parent_id": "lung.organ",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.bronchiole",
+      "name_ko": "세기관지",
+      "name_en": "Bronchiole",
+      "uberon": "UBERON:0002186",
+      "fma": null,
+      "levels": [
+        "허파소엽"
+      ],
+      "level": "허파소엽",
+      "color": "#F2C46D",
+      "color_rgb": [
+        242,
+        196,
+        109
+      ],
+      "parent_id": "lung.lobule",
+      "parent_relation": "display_part_of",
+      "ontology_status": "known_id_cross_checked",
+      "ontology_source": "https://www.ebi.ac.uk/ols4/ontologies/uberon",
+      "ontology_sources": [
+        "https://amigo.geneontology.org/amigo/term/UBERON%3A0002186"
+      ],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.terminal_bronchiole",
+      "name_ko": "종말세기관지",
+      "name_en": "Terminal bronchiole",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파소엽",
+        "허파꽈리 단위"
+      ],
+      "level": "허파소엽",
+      "color": "#E39A38",
+      "color_rgb": [
+        227,
+        154,
+        56
+      ],
+      "parent_id": "lung.acinus",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.respiratory_bronchiole",
+      "name_ko": "호흡세기관지",
+      "name_en": "Respiratory bronchiole",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파소엽",
+        "허파꽈리 단위"
+      ],
+      "level": "허파소엽",
+      "color": "#E77441",
+      "color_rgb": [
+        231,
+        116,
+        65
+      ],
+      "parent_id": "lung.acinus",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.alveolar_duct",
+      "name_ko": "허파꽈리관",
+      "name_en": "Pulmonary alveolar duct",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파꽈리 단위"
+      ],
+      "level": "허파꽈리 단위",
+      "color": "#249FAD",
+      "color_rgb": [
+        36,
+        159,
+        173
+      ],
+      "parent_id": "lung.acinus",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.alveolar_sac",
+      "name_ko": "허파꽈리주머니",
+      "name_en": "Alveolar sac",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파꽈리 단위"
+      ],
+      "level": "허파꽈리 단위",
+      "color": "#9772CB",
+      "color_rgb": [
+        151,
+        114,
+        203
+      ],
+      "parent_id": "lung.acinus",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.alveolus",
+      "name_ko": "허파꽈리",
+      "name_en": "Alveolus of lung",
+      "uberon": "UBERON:0002299",
+      "fma": null,
+      "levels": [
+        "허파꽈리 단위",
+        "허파꽈리 사이막"
+      ],
+      "level": "허파꽈리 단위",
+      "color": "#E4B83E",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "parent_id": "lung.alveolar_sac",
+      "parent_relation": "display_part_of",
+      "ontology_status": "known_id_cross_checked",
+      "ontology_source": "https://www.ebi.ac.uk/ols4/ontologies/uberon",
+      "ontology_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11814273/"
+      ],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": [
+        "폐포"
+      ]
+    },
+    {
+      "id": "lung.pore_of_kohn",
+      "name_ko": "콘공(허파꽈리 구멍)",
+      "name_en": "Pore of Kohn",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파꽈리 사이막"
+      ],
+      "level": "허파꽈리 사이막",
+      "color": "#39BBA7",
+      "color_rgb": [
+        57,
+        187,
+        167
+      ],
+      "parent_id": "lung.alveolar_septum",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.pulmonary_artery",
+      "name_ko": "허파동맥 가지",
+      "name_en": "Pulmonary artery branch",
+      "uberon": "UBERON:0002012",
+      "fma": null,
+      "levels": [
+        "허파 전체",
+        "허파소엽",
+        "허파꽈리 단위"
+      ],
+      "level": "허파 전체",
+      "color": "#477ED0",
+      "color_rgb": [
+        71,
+        126,
+        208
+      ],
+      "parent_id": "lung.organ",
+      "parent_relation": "display_part_of",
+      "ontology_status": "known_id_cross_checked",
+      "ontology_source": "https://www.ebi.ac.uk/ols4/ontologies/uberon",
+      "ontology_sources": [
+        "https://amigo.geneontology.org/amigo/term/UBERON%3A0002012"
+      ],
+      "ontology_mapping_scope": "broader_class",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.pulmonary_vein",
+      "name_ko": "허파정맥 가지",
+      "name_en": "Pulmonary vein branch",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파 전체",
+        "허파소엽",
+        "허파꽈리 단위"
+      ],
+      "level": "허파 전체",
+      "color": "#D75172",
+      "color_rgb": [
+        215,
+        81,
+        114
+      ],
+      "parent_id": "lung.organ",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.blood_vessel",
+      "name_ko": "혈관",
+      "name_en": "Blood vessel",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파 전체",
+        "허파소엽",
+        "허파꽈리 단위",
+        "허파꽈리 사이막"
+      ],
+      "level": "허파 전체",
+      "color": "#C54A68",
+      "color_rgb": [
+        197,
+        74,
+        104
+      ],
+      "parent_id": "lung.organ",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.bronchiolar_wall",
+      "name_ko": "세기관지 벽",
+      "name_en": "Bronchiolar wall",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파꽈리 단위"
+      ],
+      "level": "허파꽈리 단위",
+      "color": "#D39A51",
+      "color_rgb": [
+        211,
+        154,
+        81
+      ],
+      "parent_id": "lung.bronchiole",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.capillary",
+      "name_ko": "모세혈관",
+      "name_en": "Pulmonary capillary",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파꽈리 사이막"
+      ],
+      "level": "허파꽈리 사이막",
+      "color": "#D95C76",
+      "color_rgb": [
+        217,
+        92,
+        118
+      ],
+      "parent_id": "lung.alveolar_septum",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.interlobular_septum",
+      "name_ko": "소엽사이막",
+      "name_en": "Interlobular septum",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파소엽"
+      ],
+      "level": "허파소엽",
+      "color": "#B4AA95",
+      "color_rgb": [
+        180,
+        170,
+        149
+      ],
+      "parent_id": "lung.lobule",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.pleura",
+      "name_ko": "가슴막",
+      "name_en": "Pleura",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파 전체",
+        "허파소엽"
+      ],
+      "level": "허파 전체",
+      "color": "#A3B5D1",
+      "color_rgb": [
+        163,
+        181,
+        209
+      ],
+      "parent_id": "lung.organ",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.lobule",
+      "name_ko": "허파소엽",
+      "name_en": "Secondary pulmonary lobule",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파소엽"
+      ],
+      "level": "허파소엽",
+      "color": "#C99599",
+      "color_rgb": [
+        201,
+        149,
+        153
+      ],
+      "parent_id": "lung.organ",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.acinus",
+      "name_ko": "허파세엽",
+      "name_en": "Pulmonary acinus",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파소엽",
+        "허파꽈리 단위"
+      ],
+      "level": "허파소엽",
+      "color": "#DFA491",
+      "color_rgb": [
+        223,
+        164,
+        145
+      ],
+      "parent_id": "lung.lobule",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.alveolar_septum",
+      "name_ko": "허파꽈리 사이막",
+      "name_en": "Interalveolar septum",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파꽈리 단위",
+        "허파꽈리 사이막"
+      ],
+      "level": "허파꽈리 단위",
+      "color": "#D9A9A0",
+      "color_rgb": [
+        217,
+        169,
+        160
+      ],
+      "parent_id": "lung.alveolus",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.type_i_pneumocyte",
+      "name_ko": "1형 허파꽈리세포",
+      "name_en": "Type I pneumocyte",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파꽈리 사이막"
+      ],
+      "level": "허파꽈리 사이막",
+      "color": "#76B8C5",
+      "color_rgb": [
+        118,
+        184,
+        197
+      ],
+      "parent_id": "lung.alveolar_septum",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": [
+        "1형 폐포세포",
+        "제1형 허파꽈리세포"
+      ]
+    },
+    {
+      "id": "lung.type_ii_pneumocyte",
+      "name_ko": "2형 허파꽈리세포",
+      "name_en": "Type II pneumocyte",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파꽈리 사이막"
+      ],
+      "level": "허파꽈리 사이막",
+      "color": "#AD78BB",
+      "color_rgb": [
+        173,
+        120,
+        187
+      ],
+      "parent_id": "lung.alveolar_septum",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": [
+        "2형 폐포세포",
+        "제2형 허파꽈리세포"
+      ]
+    },
+    {
+      "id": "lung.smooth_muscle",
+      "name_ko": "민무늬근",
+      "name_en": "Smooth muscle",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파소엽",
+        "허파꽈리 단위"
+      ],
+      "level": "허파소엽",
+      "color": "#9B8D78",
+      "color_rgb": [
+        155,
+        141,
+        120
+      ],
+      "parent_id": "lung.bronchiole",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.lymphatic",
+      "name_ko": "림프관",
+      "name_en": "Lymphatic vessel",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파소엽"
+      ],
+      "level": "허파소엽",
+      "color": "#65A86B",
+      "color_rgb": [
+        101,
+        168,
+        107
+      ],
+      "parent_id": "lung.interlobular_septum",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.hilum",
+      "name_ko": "허파문",
+      "name_en": "Hilum of lung",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파 전체"
+      ],
+      "level": "허파 전체",
+      "color": "#8F9EAE",
+      "color_rgb": [
+        143,
+        158,
+        174
+      ],
+      "parent_id": "lung.organ",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    },
+    {
+      "id": "lung.lower_lobe_basal",
+      "name_ko": "아래엽 기저부",
+      "name_en": "Lower-lobe basal region",
+      "uberon": null,
+      "fma": null,
+      "levels": [
+        "허파 전체"
+      ],
+      "level": "허파 전체",
+      "color": "#51B6EF",
+      "color_rgb": [
+        81,
+        182,
+        239
+      ],
+      "parent_id": "lung.lobe",
+      "parent_relation": "display_part_of",
+      "ontology_status": "not_assigned",
+      "ontology_source": null,
+      "ontology_sources": [],
+      "ontology_mapping_scope": "exact_label",
+      "aliases_ko": []
+    }
+  ],
+  "parent_semantics_ko": "부모는 화면 탐색의 포함관계이다. 꽈리–주머니의 조직학적 엄밀한 part_of 온톨로지 단언이 아니며 기도 연결 방향은 별도 airway_sequence 참조.",
+  "airway_sequence": [
+    "lung.bronchus",
+    "lung.bronchiole",
+    "lung.terminal_bronchiole",
+    "lung.respiratory_bronchiole",
+    "lung.alveolar_duct",
+    "lung.alveolar_sac",
+    "lung.alveolus"
+  ]
+}

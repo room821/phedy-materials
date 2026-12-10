@@ -1,0 +1,1548 @@
+{
+  "id": "lung-real-3d",
+  "title_ko": "왼허파 일부 판 · 빈 기관지와 찬 혈관 후보",
+  "input_file": "lung/organ_400um.npy",
+  "input_shape_zyx": [
+    545,
+    374,
+    374
+  ],
+  "voxel_size_um": 401.0,
+  "working_stride": 2,
+  "working_voxel_um": 802,
+  "working_shape_zyx": [
+    273,
+    187,
+    187
+  ],
+  "limitations_ko": [
+    "이 입력 스캔·관찰 ROI는 왼허파 전체가 아니다. 네모난 경계는 표본·스캔·ROI 절단이며 허파의 정상 외곽이 아니다.",
+    "속이 빈 관벽/찬 고신호 관의 분리 후보이다. 위상차 신호·부분체적·불완전 링 때문에 오분류 가능.",
+    "허파동맥과 허파정맥은 못 가름. 엽간열도 안정적으로 못 가름.",
+    "하늘색 큐브는 아래엽 기저부의 추정 위치 표식이며 실제 미세 VOI 등록 영역이 아니다."
+  ],
+  "parameters": {
+    "working_voxel_um": 802,
+    "bright_min": 20360,
+    "lumen_min_cc": 40,
+    "wall_search_radius_vox": 2.5,
+    "solid_min": 20550,
+    "vessel_components": [
+      {
+        "source_component_id": 1,
+        "voxels": 48,
+        "elongation": 8.439157431259279
+      },
+      {
+        "source_component_id": 3,
+        "voxels": 234,
+        "elongation": 1.3210203454887763
+      },
+      {
+        "source_component_id": 6,
+        "voxels": 53,
+        "elongation": 4.928925841987946
+      },
+      {
+        "source_component_id": 8,
+        "voxels": 114,
+        "elongation": 1.3627899164120925
+      },
+      {
+        "source_component_id": 13,
+        "voxels": 2349,
+        "elongation": 2.2584138122894846
+      },
+      {
+        "source_component_id": 19,
+        "voxels": 47,
+        "elongation": 10.83401040812321
+      },
+      {
+        "source_component_id": 22,
+        "voxels": 59,
+        "elongation": 1.500045954561907
+      },
+      {
+        "source_component_id": 23,
+        "voxels": 123,
+        "elongation": 82.79552028586546
+      },
+      {
+        "source_component_id": 25,
+        "voxels": 51,
+        "elongation": 10.276573306931182
+      },
+      {
+        "source_component_id": 30,
+        "voxels": 48,
+        "elongation": 10.699899823461836
+      },
+      {
+        "source_component_id": 35,
+        "voxels": 126,
+        "elongation": 26.745175116606482
+      },
+      {
+        "source_component_id": 42,
+        "voxels": 77,
+        "elongation": 14.604678530030316
+      },
+      {
+        "source_component_id": 45,
+        "voxels": 346,
+        "elongation": 20.975070841619367
+      },
+      {
+        "source_component_id": 47,
+        "voxels": 134,
+        "elongation": 13.48841054607624
+      },
+      {
+        "source_component_id": 48,
+        "voxels": 60,
+        "elongation": 9.753129461671511
+      },
+      {
+        "source_component_id": 51,
+        "voxels": 69,
+        "elongation": 1.9611529466164648
+      },
+      {
+        "source_component_id": 61,
+        "voxels": 176,
+        "elongation": 16.57262865035225
+      },
+      {
+        "source_component_id": 63,
+        "voxels": 312,
+        "elongation": 6.595714501104908
+      },
+      {
+        "source_component_id": 73,
+        "voxels": 170,
+        "elongation": 46.76082038724582
+      },
+      {
+        "source_component_id": 81,
+        "voxels": 74,
+        "elongation": 34.445120700779434
+      },
+      {
+        "source_component_id": 91,
+        "voxels": 56,
+        "elongation": 7.352784599146107
+      },
+      {
+        "source_component_id": 93,
+        "voxels": 137,
+        "elongation": 38.93994340819026
+      },
+      {
+        "source_component_id": 94,
+        "voxels": 379,
+        "elongation": 1.8171987448386862
+      },
+      {
+        "source_component_id": 96,
+        "voxels": 125,
+        "elongation": 4.826254680257679
+      },
+      {
+        "source_component_id": 110,
+        "voxels": 51,
+        "elongation": 13.79153746154598
+      },
+      {
+        "source_component_id": 112,
+        "voxels": 134,
+        "elongation": 3.305495429866084
+      },
+      {
+        "source_component_id": 118,
+        "voxels": 53,
+        "elongation": 15.99354561894016
+      },
+      {
+        "source_component_id": 120,
+        "voxels": 50,
+        "elongation": 16.111962061766356
+      },
+      {
+        "source_component_id": 121,
+        "voxels": 80,
+        "elongation": 2.593636336346305
+      },
+      {
+        "source_component_id": 122,
+        "voxels": 395,
+        "elongation": 4.868892414173338
+      },
+      {
+        "source_component_id": 125,
+        "voxels": 3165,
+        "elongation": 1.7282127216078134
+      },
+      {
+        "source_component_id": 127,
+        "voxels": 108,
+        "elongation": 6.831507771866657
+      },
+      {
+        "source_component_id": 130,
+        "voxels": 888,
+        "elongation": 3.1445670437239133
+      },
+      {
+        "source_component_id": 135,
+        "voxels": 659,
+        "elongation": 8.12074618548188
+      },
+      {
+        "source_component_id": 136,
+        "voxels": 81,
+        "elongation": 2.2726231107786052
+      },
+      {
+        "source_component_id": 137,
+        "voxels": 45,
+        "elongation": 2.849250828976053
+      },
+      {
+        "source_component_id": 141,
+        "voxels": 45,
+        "elongation": 3.361249977990593
+      },
+      {
+        "source_component_id": 143,
+        "voxels": 71,
+        "elongation": 2.008232004620239
+      },
+      {
+        "source_component_id": 146,
+        "voxels": 77,
+        "elongation": 3.656090326850476
+      },
+      {
+        "source_component_id": 147,
+        "voxels": 121,
+        "elongation": 4.830845699240436
+      },
+      {
+        "source_component_id": 148,
+        "voxels": 57,
+        "elongation": 4.008205048339742
+      },
+      {
+        "source_component_id": 149,
+        "voxels": 329,
+        "elongation": 2.730508298181207
+      },
+      {
+        "source_component_id": 151,
+        "voxels": 169,
+        "elongation": 2.552892162348666
+      },
+      {
+        "source_component_id": 153,
+        "voxels": 77,
+        "elongation": 4.313786313559303
+      },
+      {
+        "source_component_id": 155,
+        "voxels": 59,
+        "elongation": 2.196169129259187
+      },
+      {
+        "source_component_id": 157,
+        "voxels": 212,
+        "elongation": 3.6783377525194463
+      },
+      {
+        "source_component_id": 166,
+        "voxels": 770,
+        "elongation": 3.7351446585534074
+      },
+      {
+        "source_component_id": 168,
+        "voxels": 189,
+        "elongation": 11.400811857261518
+      },
+      {
+        "source_component_id": 186,
+        "voxels": 47,
+        "elongation": 14.849511543093605
+      },
+      {
+        "source_component_id": 189,
+        "voxels": 64,
+        "elongation": 2.4571841236473784
+      },
+      {
+        "source_component_id": 191,
+        "voxels": 13292,
+        "elongation": 1.6892013824010605
+      },
+      {
+        "source_component_id": 206,
+        "voxels": 53,
+        "elongation": 2.176134094986149
+      },
+      {
+        "source_component_id": 212,
+        "voxels": 52,
+        "elongation": 2.4085875441347038
+      },
+      {
+        "source_component_id": 217,
+        "voxels": 217,
+        "elongation": 3.227144154048893
+      },
+      {
+        "source_component_id": 219,
+        "voxels": 1204,
+        "elongation": 31.654923565996246
+      },
+      {
+        "source_component_id": 222,
+        "voxels": 174,
+        "elongation": 3.862383101878973
+      },
+      {
+        "source_component_id": 230,
+        "voxels": 56,
+        "elongation": 8.26086285226517
+      },
+      {
+        "source_component_id": 248,
+        "voxels": 96,
+        "elongation": 5.748757833144977
+      },
+      {
+        "source_component_id": 249,
+        "voxels": 82,
+        "elongation": 10.1929307461608
+      },
+      {
+        "source_component_id": 256,
+        "voxels": 103,
+        "elongation": 16.43110778532706
+      },
+      {
+        "source_component_id": 261,
+        "voxels": 266,
+        "elongation": 16.765623795348095
+      },
+      {
+        "source_component_id": 263,
+        "voxels": 84,
+        "elongation": 1.817657953946302
+      },
+      {
+        "source_component_id": 277,
+        "voxels": 307,
+        "elongation": 21.16617801190193
+      },
+      {
+        "source_component_id": 278,
+        "voxels": 59,
+        "elongation": 1.6238092490266998
+      },
+      {
+        "source_component_id": 292,
+        "voxels": 48,
+        "elongation": 1.5341318223430402
+      },
+      {
+        "source_component_id": 295,
+        "voxels": 111,
+        "elongation": 32.74144360779455
+      },
+      {
+        "source_component_id": 305,
+        "voxels": 960,
+        "elongation": 4.698781369613117
+      },
+      {
+        "source_component_id": 306,
+        "voxels": 47,
+        "elongation": 17.774970652749715
+      },
+      {
+        "source_component_id": 310,
+        "voxels": 81,
+        "elongation": 31.31518195994236
+      },
+      {
+        "source_component_id": 316,
+        "voxels": 57,
+        "elongation": 1.350804958464335
+      }
+    ]
+  },
+  "dataset_path": "LADAF-2020-27/lung-left/25.08um_complete-organ_bm05",
+  "version": 5,
+  "file": "lung-real.glb",
+  "units": "m",
+  "axes": "own XYZ = source xyz, array [z,y,x]; not donor anatomical coordinates",
+  "origin": {
+    "source_voxel_center_zyx": [
+      0,
+      0,
+      0
+    ],
+    "position_xyz_m": [
+      0,
+      0,
+      0
+    ]
+  },
+  "license": "CC BY 4.0",
+  "credit": "Human Organ Atlas (HiP-CT, ESRF), donor LADAF-2020-27, CC BY 4.0, DOI: 10.15151/ESRF-DC-572196058",
+  "source": "Measured HiP-CT intensity; classical segmentation; no synthetic anatomy",
+  "scenes": [
+    "whole"
+  ],
+  "default_scene": "whole",
+  "geometry_provenance": {
+    "made": false,
+    "method": "source intensity masks; marching cubes and QEM",
+    "landmark_made": true,
+    "display_crop_closure_made": true
+  },
+  "review": {
+    "revision": "lung-pair-3",
+    "index": "../../codex/lung-pair/review3/index.html",
+    "directory": "../../codex/lung-pair/review3",
+    "viewer": "../../codex/lung-pair/review3/lung-real-3d-viewer.html"
+  },
+  "registration_ko": "아래엽 기저부(추정). 원본 정합 메타 미제공; 확대는 대표 자리만 연결.",
+  "zoom": {
+    "child": "lung-alveoli-real-3d",
+    "anchor": [
+      0.046516,
+      0.071378,
+      0.166014
+    ],
+    "parent_nodes": [
+      "lung.lower_lobe_basal"
+    ],
+    "part": "아래엽 기저부(추정)",
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "basis_parent": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "local_origin": [
+      0.001176,
+      0.001225,
+      0.0012936
+    ],
+    "unit_um": 1000000,
+    "parent_unit_um": 1000000,
+    "role": "estimated_region_landmark",
+    "registration_verified": false
+  },
+  "children": [
+    "lung-alveoli-real-3d"
+  ],
+  "revision": "lung-pair-3",
+  "unit_um": 1000000,
+  "structure_registry": "../lung-structures/data.json",
+  "child_links": [
+    {
+      "child": "lung-alveoli-real-3d",
+      "anchor": [
+        0.046516,
+        0.071378,
+        0.166014
+      ],
+      "parent_nodes": [
+        "lung.lower_lobe_basal"
+      ],
+      "part": "아래엽 기저부(추정)",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "basis_parent": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_origin": [
+        0.001176,
+        0.001225,
+        0.0012936
+      ],
+      "unit_um": 1000000,
+      "parent_unit_um": 1000000,
+      "role": "estimated_region_landmark",
+      "registration_verified": false,
+      "parent": "lung-real-3d"
+    }
+  ],
+  "doi": "10.15151/ESRF-DC-572196058",
+  "credit_doi_source": "../../hoa-dois.json",
+  "views": {
+    "focus_organ": {
+      "structure_id": "lung.organ",
+      "name_ko": "허파",
+      "show": [
+        "lung.organ"
+      ],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [
+        {
+          "nodes": [
+            "lung.organ"
+          ],
+          "color": "#D69AA5"
+        }
+      ],
+      "camera_fit": "whole_plate",
+      "resolved": true,
+      "status_ko": "형태 후보",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_lobe": {
+      "structure_id": "lung.lobe",
+      "name_ko": "허파엽",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_bronchus": {
+      "structure_id": "lung.bronchus",
+      "name_ko": "기관지",
+      "show": [
+        "lung.bronchus"
+      ],
+      "ghost": [
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [
+        {
+          "nodes": [
+            "lung.bronchus"
+          ],
+          "color": "#E6AB41"
+        }
+      ],
+      "camera_fit": "whole_plate",
+      "resolved": true,
+      "status_ko": "형태 후보",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_bronchiole": {
+      "structure_id": "lung.bronchiole",
+      "name_ko": "세기관지",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_terminal_bronchiole": {
+      "structure_id": "lung.terminal_bronchiole",
+      "name_ko": "종말세기관지",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_respiratory_bronchiole": {
+      "structure_id": "lung.respiratory_bronchiole",
+      "name_ko": "호흡세기관지",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_alveolar_duct": {
+      "structure_id": "lung.alveolar_duct",
+      "name_ko": "허파꽈리관",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_alveolar_sac": {
+      "structure_id": "lung.alveolar_sac",
+      "name_ko": "허파꽈리주머니",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_alveolus": {
+      "structure_id": "lung.alveolus",
+      "name_ko": "허파꽈리",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_pore_of_kohn": {
+      "structure_id": "lung.pore_of_kohn",
+      "name_ko": "콘공(허파꽈리 구멍)",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_pulmonary_artery": {
+      "structure_id": "lung.pulmonary_artery",
+      "name_ko": "허파동맥 가지",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_pulmonary_vein": {
+      "structure_id": "lung.pulmonary_vein",
+      "name_ko": "허파정맥 가지",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_blood_vessel": {
+      "structure_id": "lung.blood_vessel",
+      "name_ko": "혈관",
+      "show": [
+        "lung.blood_vessel"
+      ],
+      "ghost": [
+        "lung.bronchus",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [
+        {
+          "nodes": [
+            "lung.blood_vessel"
+          ],
+          "color": "#C54A68"
+        }
+      ],
+      "camera_fit": "whole_plate",
+      "resolved": true,
+      "status_ko": "형태 후보",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_bronchiolar_wall": {
+      "structure_id": "lung.bronchiolar_wall",
+      "name_ko": "세기관지 벽",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_capillary": {
+      "structure_id": "lung.capillary",
+      "name_ko": "모세혈관",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_interlobular_septum": {
+      "structure_id": "lung.interlobular_septum",
+      "name_ko": "소엽사이막",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_pleura": {
+      "structure_id": "lung.pleura",
+      "name_ko": "가슴막",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_lobule": {
+      "structure_id": "lung.lobule",
+      "name_ko": "허파소엽",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_acinus": {
+      "structure_id": "lung.acinus",
+      "name_ko": "허파세엽",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_alveolar_septum": {
+      "structure_id": "lung.alveolar_septum",
+      "name_ko": "허파꽈리 사이막",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_type_i_pneumocyte": {
+      "structure_id": "lung.type_i_pneumocyte",
+      "name_ko": "1형 허파꽈리세포",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_type_ii_pneumocyte": {
+      "structure_id": "lung.type_ii_pneumocyte",
+      "name_ko": "2형 허파꽈리세포",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_smooth_muscle": {
+      "structure_id": "lung.smooth_muscle",
+      "name_ko": "민무늬근",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_lymphatic": {
+      "structure_id": "lung.lymphatic",
+      "name_ko": "림프관",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_hilum": {
+      "structure_id": "lung.hilum",
+      "name_ko": "허파문",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    },
+    "focus_lower_lobe_basal": {
+      "structure_id": "lung.lower_lobe_basal",
+      "name_ko": "아래엽 기저부",
+      "show": [],
+      "ghost": [
+        "lung.bronchus",
+        "lung.blood_vessel",
+        "lung.organ",
+        "lung.lower_lobe_basal",
+        "lung.organ__crop_closure"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": [
+        {
+          "nodes": [
+            "lung.organ__crop_closure"
+          ],
+          "color": "#DFD7CA",
+          "opacity": 0.28
+        }
+      ]
+    }
+  },
+  "default_view": "focus_bronchus",
+  "selection_behavior": {
+    "mode": "highlight_with_ghost_context",
+    "adapter": "../../codex/lung-pair/review3/context-view.js",
+    "viewer": "model-viewer/v7",
+    "on_pick": "structure group highlight; remaining same-plate geometry gray transparent; fit whole plate"
+  },
+  "specimen_scope": {
+    "whole_organ": false,
+    "side": "left",
+    "display_name_ko": "왼허파 일부 판",
+    "note_ko": "이 입력 스캔·관찰 ROI는 왼허파 전체가 아니다. 네모난 경계는 표본·스캔·ROI 절단이며 허파의 정상 외곽이 아니다.",
+    "closure_nodes": [
+      "lung.organ__crop_closure"
+    ],
+    "closure_is_anatomy": false
+  },
+  "crop_closure_round3": {
+    "method": "partition existing watertight ROI envelope; no replacement anatomy",
+    "planes": [
+      {
+        "axis_xyz": 0,
+        "side": "min",
+        "plane_m": 0.007501344196498394,
+        "triangles": 375,
+        "tolerance_m": 0.00321
+      },
+      {
+        "axis_xyz": 0,
+        "side": "max",
+        "plane_m": 0.14156369864940643,
+        "triangles": 223,
+        "tolerance_m": 0.00321
+      },
+      {
+        "axis_xyz": 1,
+        "side": "min",
+        "plane_m": 0.007684655021876097,
+        "triangles": 86,
+        "tolerance_m": 0.00321
+      },
+      {
+        "axis_xyz": 1,
+        "side": "max",
+        "plane_m": 0.14157073199748993,
+        "triangles": 65,
+        "tolerance_m": 0.00321
+      },
+      {
+        "axis_xyz": 2,
+        "side": "min",
+        "plane_m": 0.0076223937794566154,
+        "triangles": 139,
+        "tolerance_m": 0.00321
+      },
+      {
+        "axis_xyz": 2,
+        "side": "max",
+        "plane_m": 0.21051427721977234,
+        "triangles": 93,
+        "tolerance_m": 0.00321
+      }
+    ],
+    "triangles": 972,
+    "closed_union_before": false,
+    "original_union_sha256": "7c62e588a0a88b28a8035cc6dec9993bdc9fa16e51d568a52d2984c67b5a906f"
+  },
+  "parts": [
+    {
+      "structure_id": "lung.bronchus",
+      "node": "lung.bronchus",
+      "name_ko": "기관지(추정)",
+      "name_en": "Bronchus",
+      "color_rgb": [
+        230,
+        171,
+        65
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "evidence_ko": "3축 단면에서 밝은 벽에 둘러싸인 저신호 내강을 추적. 내강 CC>=40복셀, 실제 밝은 벽 2.5복셀 이내. 속이 찬 혈관 후보와 분리.",
+      "anatomical_identity": "tentative",
+      "source_mask": "cache/organ_airway_wall.npy",
+      "bounds": [
+        [
+          0.044916313141584396,
+          0.037457551807165146,
+          0.05822130665183067
+        ],
+        [
+          0.11167384684085846,
+          0.09576214104890823,
+          0.15034495294094086
+        ]
+      ],
+      "closed": false,
+      "group": "bronchus",
+      "kind": "bronchus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.bronchus"
+      ]
+    },
+    {
+      "structure_id": "lung.blood_vessel",
+      "node": "lung.blood_vessel",
+      "name_ko": "혈관(추정)",
+      "name_en": "Blood vessel",
+      "color_rgb": [
+        197,
+        74,
+        104
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "evidence_ko": "기관지의 저신호 내강에서 >2.5복셀 떨어진 고신호 솔리드 코어. opening1, CC>=45, 공분산 장축비>=1.25 후 원 신호 안으로 1복셀 확장. 동맥/정맥 구별 못 함.",
+      "anatomical_identity": "tentative",
+      "source_mask": "cache/organ_vessel.npy",
+      "bounds": [
+        [
+          0.022444434463977814,
+          0.02399538829922676,
+          0.009221257641911507
+        ],
+        [
+          0.11827400326728821,
+          0.10988118499517441,
+          0.18804843723773956
+        ]
+      ],
+      "closed": false,
+      "group": "blood_vessel",
+      "kind": "blood_vessel",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.blood_vessel"
+      ]
+    },
+    {
+      "structure_id": "lung.organ",
+      "node": "lung.organ",
+      "name_ko": "왼허파 일부 관찰 외피(추정)",
+      "name_en": "Lung",
+      "color_rgb": [
+        214,
+        154,
+        165
+      ],
+      "display_alpha": 0.09,
+      "made": false,
+      "evidence_ko": "스캔 일부의 질감 기반 ROI 외피. 해부학적 허파 전체나 가슴막 분할이 아니다. 계산상 잘린 경계 폐쇄면은 별도 옅은 단면 노드로 분리.",
+      "anatomical_identity": "tentative",
+      "bounds": [
+        [
+          0.007501344196498394,
+          0.007684655021876097,
+          0.0076227677054703236
+        ],
+        [
+          0.14154434204101562,
+          0.1415063887834549,
+          0.21051163971424103
+        ]
+      ],
+      "closed": false,
+      "group": "organ",
+      "kind": "organ",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.organ"
+      ]
+    },
+    {
+      "structure_id": "lung.lower_lobe_basal",
+      "node": "lung.lower_lobe_basal",
+      "name_ko": "아래엽 기저부(추정)",
+      "name_en": "Lower-lobe basal region",
+      "color_rgb": [
+        32,
+        150,
+        195
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "evidence_ko": "dataset 경로 VOI-02-lower-lobe-basal. 원본 정합 메타 없음. 스캔 장축 80백분위 단면 안의 중심점에 표시한 대표 위치이며 실제 VOI 좌표가 아니다.",
+      "anatomical_identity": "tentative",
+      "role": "landmark",
+      "zoom": {
+        "child": "lung-alveoli-real-3d"
+      },
+      "bounds": [
+        [
+          0.04437600076198578,
+          0.06923799961805344,
+          0.16387400031089783
+        ],
+        [
+          0.048656001687049866,
+          0.07351800054311752,
+          0.16815400123596191
+        ]
+      ],
+      "closed": false,
+      "group": "lower_lobe_basal",
+      "kind": "lower_lobe_basal",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.lower_lobe_basal"
+      ]
+    },
+    {
+      "structure_id": "lung.organ",
+      "node": "lung.organ__crop_closure",
+      "name_ko": "스캔·ROI 잘린 면(계산상 폐쇄)",
+      "name_en": "Lung",
+      "color_rgb": [
+        223,
+        215,
+        202
+      ],
+      "display_alpha": 0.28,
+      "made": true,
+      "evidence_ko": "원본 ROI 외피의 기존 폐쇄 삼각형 중 경계 3.21mm 이내·축 법선 성분>0.50인 면을 그대로 분리. 실제 가슴막이나 새로운 해부학 면이 아닌 계산상 절단 단면.",
+      "anatomical_identity": "display_crop_closure",
+      "role": "crop_closure",
+      "source_triangle_count": 972,
+      "display_label_ko": "옅은 면: 스캔·ROI 잘린 경계(계산상 폐쇄)",
+      "nodes": [
+        "lung.organ__crop_closure"
+      ],
+      "bounds": [
+        [
+          0.007501344196498394,
+          0.007684655021876097,
+          0.0076223937794566154
+        ],
+        [
+          0.14156369864940643,
+          0.14157073199748993,
+          0.21051427721977234
+        ]
+      ],
+      "closed": false,
+      "group": "organ",
+      "kind": "organ"
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "lung.bronchus",
+      "triangles": 55000,
+      "vertices": 27166,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.blood_vessel",
+      "triangles": 65000,
+      "vertices": 32552,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.organ",
+      "triangles": 21028,
+      "vertices": 10685,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.lower_lobe_basal",
+      "triangles": 192,
+      "vertices": 192,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.organ__crop_closure",
+      "triangles": 972,
+      "vertices": 649,
+      "watertight": false,
+      "winding_consistent": true
+    }
+  ],
+  "optimization3": {
+    "bytes": 1999924,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "meters_per_unit": 1.0,
+  "scale_bar": {
+    "coordinate_unit": "m",
+    "um_per_coordinate": 1000000,
+    "meters_per_coordinate": 1.0,
+    "display_units": [
+      "mm",
+      "µm",
+      "nm"
+    ],
+    "reference_plane": "camera target plane",
+    "schematic": false
+  }
+}

@@ -16,3 +16,11 @@ https://creativecommons.org/licenses/by/4.0/
 
 - 우리가 다듬은 부분(한국어 이름표, 줄인 메시, 묶음)도 CC BY 4.0 으로 냅니다.
 - 쓸 때는 위 원본 출처와 「다듬음: phedy」를 함께 표기해 주세요.
+
+## 3. 그 밖의 원자료 (항목마다 index.json 의 credit·license, 폴더의 meta.json 이 정본)
+- 3D 모형 일부: HuBMAP CCF 3D Reference Object Library (CC BY 4.0), Human Organ Atlas HiP-CT 스캔 (ESRF, CC BY 4.0, 모형 meta 의 DOI), Gray's Anatomy 1918 도판 (퍼블릭 도메인) 참고
+- 분자: RCSB PDB 좌표 (CC0), PubChem 계산값 (NCBI 이용 정책)
+- 화학 기준판(data/chem-*): ChEBI (CC BY 4.0, EMBL-EBI), PubChem
+- 지리 기준판(data/geo-*): Natural Earth (퍼블릭 도메인), geoBoundaries 대한민국 경계: 나라·시도 퍼블릭 도메인 / 시군구 CC BY 3.0 / 읍면동 공공누리 제1유형 (data/geo-korea/v1/licenses/ 에 출처 유형별로 나눠 둠)
+- 방사선 표(data/photon-*, xray-lines): NIST 표준 참조 자료 (미국 정부 저작물)
+- 우리가 정리·번역·계산한 부분은 CC BY 4.0 으로 냅니다. 같은 조건 공개(BY-SA) 원자료는 이 패키지에 넣지 않습니다.

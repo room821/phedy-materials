@@ -1,0 +1,1 @@
+export default {"label_ko":"연결 방법용 가상 점수 (통계 아님)","unit":"점","key_type":"ISO-alpha2","rows":[{"iso_alpha2":"KR","value":80},{"iso_alpha2":"JP","value":60},{"iso_alpha2":"US","value":40},{"iso_alpha2":"FR","value":20}]};

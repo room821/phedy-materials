@@ -27,6 +27,11 @@
 - parts/model-viewer/v2: 띄우기와 누른 부위 이름만(three.js 는 jsDelivr npm)
 - parts/model-viewer/v1: 옛 판(three.js 를 esm.sh 에서 받음, 게시형 아티팩트에서는 막힘)
 
+과목 기준판 (1.12.0)
+- 허파 도식·사실 짝: models/lung-*(도식 4, 사실 3), data/lung-structures 같은 구조 id·이름·색으로 이어짐
+- 화학: data/chem-elements·chem-groups·chem-molecules·chem-crystals·chem-ladder, 보기 parts/chem-viewer/v1
+- 지리: data/geo-world·geo-korea·geo-physical·geo-ladder, 보기 parts/map-viewer/v1
+
 npm 으로 낼 때: `npm publish` (prepack 이 scripts/build-npm.mjs 로 .glb.js·meta.js 를 만든다)
 
 라이선스는 LICENSE.md (코드: 비상업 사용만, 모형: CC BY 4.0).

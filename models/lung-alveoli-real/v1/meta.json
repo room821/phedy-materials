@@ -1,0 +1,2082 @@
+{
+  "id": "lung-alveoli-real-3d",
+  "title_ko": "허파꽈리 · 굵은 공기 축과 개별 방",
+  "input_file": "lung/voi02_4.9um.npy",
+  "input_shape_zyx": [
+    512,
+    512,
+    512
+  ],
+  "voxel_size_um": 4.9,
+  "working_stride": 1,
+  "working_voxel_um": 4.9,
+  "working_shape_zyx": [
+    250,
+    350,
+    360
+  ],
+  "limitations_ko": [
+    "허파꽈리관·개별 꽈리는 거리변환 골격과 watershed의 형태 후보이며 수동 정답 검증은 없다.",
+    "혈관/세기관지의 완전 구분 및 동맥/정맥 구별은 못 가름. 고신호 찬 관 후보만 혈관(추정)으로 표시.",
+    "색 덩이는 실제 저신호 공기 복셀의 경계이며 조직이 아니다. watershed 분할면은 계산 경계이다.",
+    "허파꽈리주머니는 못 가름. 전체 공기 골격 끝점 둘레의 완전 방 무리를 재검사했으나 공통 뜰과 진짜 말단을 검증하지 못해 확정 노드 없음.",
+    "하늘색 사이막 위치 틀은 대표 확대 자리(추정)이며 2.45µm 입력의 정합 경계가 아니다."
+  ],
+  "parameters": {
+    "tissue_threshold": 18500,
+    "sigma_native_vox": 0.65,
+    "air_edt_skeleton_min_radius_vox": 31,
+    "duct_display_radius": "min(.33*local_EDT_radius,11)",
+    "watershed_peak_min_distance_vox": 14,
+    "watershed_peak_min_radius_vox": 9,
+    "watershed_max_radius_vox": 45,
+    "selected_complete_chambers": 12,
+    "crop_offset_zyx": [
+      90,
+      80,
+      60
+    ],
+    "crop_stop_zyx": [
+      340,
+      430,
+      420
+    ],
+    "roi_caps": "wall context uncapped, selected air rooms closed along watershed boundaries"
+  },
+  "dataset_path": "LADAF-2020-27/lung-left/2.45um_VOI-02-lower-lobe-basal_bm05",
+  "version": 5,
+  "file": "lung-alveoli-real.glb",
+  "units": "m",
+  "axes": "own XYZ = source xyz, array [z,y,x]; not donor anatomical coordinates",
+  "origin": {
+    "source_voxel_center_zyx": [
+      0,
+      0,
+      0
+    ],
+    "position_xyz_m": [
+      0,
+      0,
+      0
+    ]
+  },
+  "license": "CC BY 4.0",
+  "credit": "Human Organ Atlas (HiP-CT, ESRF), donor LADAF-2020-27, CC BY 4.0, DOI: 10.15151/ESRF-DC-572191782",
+  "source": "Measured HiP-CT intensity; classical segmentation; no synthetic anatomy",
+  "scenes": [
+    "whole"
+  ],
+  "default_scene": "whole",
+  "geometry_provenance": {
+    "made": false,
+    "method": "EDT skeleton and watershed air segmentation; native signal MC and QEM; no fitted anatomical primitives"
+  },
+  "review": {
+    "revision": "lung-pair-3",
+    "index": "../../codex/lung-pair/review3/index.html",
+    "directory": "../../codex/lung-pair/review3",
+    "viewer": "../../codex/lung-pair/review3/lung-alveoli-real-3d-viewer.html"
+  },
+  "registration_ko": "해상도 단계 간 실제 위치변환 미제공; 임의 정합 안 함",
+  "crop_offset_zyx": [
+    90,
+    80,
+    60
+  ],
+  "crop_stop_zyx": [
+    340,
+    430,
+    420
+  ],
+  "chamber_selection": {
+    "offset_zyx": [
+      90,
+      80,
+      60
+    ],
+    "stop_zyx": [
+      340,
+      430,
+      420
+    ],
+    "records": [
+      {
+        "label": 42,
+        "voxel_count": 144781,
+        "center_zyx": [
+          171.60132199667083,
+          342.33921578107623,
+          315.24892769078815
+        ],
+        "axis_ratio": 3.9601378837741295,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 18,
+        "voxel_count": 112699,
+        "center_zyx": [
+          284.44150347385516,
+          143.5624450971171,
+          269.7628550386428
+        ],
+        "axis_ratio": 1.9953932223853357,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 56,
+        "voxel_count": 102313,
+        "center_zyx": [
+          229.08165140304752,
+          128.47022372523531,
+          337.8444967892643
+        ],
+        "axis_ratio": 2.6356353677977338,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 71,
+        "voxel_count": 98170,
+        "center_zyx": [
+          287.43731282469184,
+          336.8196292146277,
+          195.32884791687889
+        ],
+        "axis_ratio": 3.206371830013935,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 38,
+        "voxel_count": 96076,
+        "center_zyx": [
+          201.38221824389024,
+          332.4318039885091,
+          139.3175610974645
+        ],
+        "axis_ratio": 2.4186494646087495,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 32,
+        "voxel_count": 86389,
+        "center_zyx": [
+          188.63494194862773,
+          273.51088680271795,
+          174.72480292629848
+        ],
+        "axis_ratio": 2.520656418253223,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 61,
+        "voxel_count": 66918,
+        "center_zyx": [
+          152.15611644101736,
+          175.34817239008936,
+          296.2949878956334
+        ],
+        "axis_ratio": 2.885994341832837,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 77,
+        "voxel_count": 54660,
+        "center_zyx": [
+          253.6017197219173,
+          345.2022685693377,
+          148.50503110135384
+        ],
+        "axis_ratio": 4.78243837190602,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 89,
+        "voxel_count": 52333,
+        "center_zyx": [
+          266.56964057095905,
+          376.1840712361225,
+          206.5940420002675
+        ],
+        "axis_ratio": 4.199017529608829,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 66,
+        "voxel_count": 48838,
+        "center_zyx": [
+          292.3840861624145,
+          376.31328064212295,
+          244.96644006716082
+        ],
+        "axis_ratio": 3.049588530961756,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 86,
+        "voxel_count": 42631,
+        "center_zyx": [
+          125.29187680326524,
+          219.55898289976778,
+          165.3039337571251
+        ],
+        "axis_ratio": 2.8746146366440084,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 92,
+        "voxel_count": 40923,
+        "center_zyx": [
+          218.03904894558073,
+          179.91137013415437,
+          232.412237616988
+        ],
+        "axis_ratio": 4.624498835659993,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 85,
+        "voxel_count": 35443,
+        "center_zyx": [
+          251.59374206472364,
+          172.29791496205175,
+          248.8023587168129
+        ],
+        "axis_ratio": 3.0864683374115924,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 80,
+        "voxel_count": 33275,
+        "center_zyx": [
+          298.8392787377911,
+          283.91951915852746,
+          313.0519308790383
+        ],
+        "axis_ratio": 3.0658848764974347,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 74,
+        "voxel_count": 31483,
+        "center_zyx": [
+          242.91030079725567,
+          153.09528952132897,
+          279.0424673633389
+        ],
+        "axis_ratio": 2.146087544977025,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 98,
+        "voxel_count": 24111,
+        "center_zyx": [
+          190.92837294181078,
+          206.66272655634356,
+          306.72937663307204
+        ],
+        "axis_ratio": 3.3403271895520024,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 101,
+        "voxel_count": 19380,
+        "center_zyx": [
+          189.0191434468524,
+          330.95779153766773,
+          182.88348813209495
+        ],
+        "axis_ratio": 3.4494042114870016,
+        "adjacent_to_duct_watershed_region": true
+      },
+      {
+        "label": 87,
+        "voxel_count": 8975,
+        "center_zyx": [
+          164.96133704735377,
+          355.798217270195,
+          393.06618384401116
+        ],
+        "axis_ratio": 8.098626140595712,
+        "adjacent_to_duct_watershed_region": true
+      }
+    ],
+    "threshold": 18500,
+    "skeleton_radius_vox": 31,
+    "watershed_min_distance_vox": 14,
+    "selection_ko": "watertight watershed room: 5000–160000 native voxels, covariance axial ratio<=9, >2 vox from crop, adjacent to axial label1 region"
+  },
+  "unresolved_structure_ids": [
+    "lung.alveolar_sac",
+    "lung.bronchiolar_wall",
+    "lung.pulmonary_artery",
+    "lung.pulmonary_vein"
+  ],
+  "revision": "lung-pair-3",
+  "unit_um": 1000000,
+  "structure_registry": "../lung-structures/data.json",
+  "zoom": {
+    "anchor": [
+      0.046516,
+      0.071378,
+      0.166014
+    ],
+    "parent_nodes": [
+      "lung.lower_lobe_basal"
+    ],
+    "part": "아래엽 기저부(추정)",
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "basis_parent": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "local_origin": [
+      0.001176,
+      0.001225,
+      0.0012936
+    ],
+    "unit_um": 1000000,
+    "parent_unit_um": 1000000,
+    "role": "estimated_region_landmark",
+    "registration_verified": false,
+    "parent": "lung-real-3d"
+  },
+  "related_children": [
+    {
+      "child": "lung-septum-real-3d",
+      "anchor": [
+        0.001543377215663592,
+        0.0017811105741808813,
+        0.0008460660077010592
+      ],
+      "parent_nodes": [
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "role": "unregistered_representative_detail_landmark",
+      "registration_verified": false,
+      "note_ko": "선택 벽 위의 위치 설명용 틀. 두 입력 VOI의 실측 정합 아님."
+    }
+  ],
+  "working_origin_voxel_zyx": [
+    90,
+    80,
+    60
+  ],
+  "children": [
+    "lung-septum-real-3d"
+  ],
+  "sac_attempt_round2": "../../codex/lung-pair/sac-attempt2.json",
+  "parts": [
+    {
+      "structure_id": "lung.alveolar_duct",
+      "node": "lung.alveolar_duct",
+      "name_ko": "허파꽈리관(추정)",
+      "name_en": "Pulmonary alveolar duct",
+      "color_rgb": [
+        36,
+        159,
+        173
+      ],
+      "display_alpha": 0.72,
+      "made": false,
+      "evidence_ko": "공기 신호 Gaussian.65<18500의 3D 골격. 실제 EDT 반경>=31복셀(151.9µm)의 굵은 축을 선택하고 local clearance의 .33배(최대11복셀) 안 공기만 표시. 큰 3개 연결성분. 골격의 굵은 축 후보이지 조직 관벽의 확정 동정 아님.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_subvolume",
+      "source_mask": "cache/air_duct_selected.npy",
+      "bounds": [
+        [
+          0.00043862854363396764,
+          0.00043857176206074655,
+          0.00048249392420984805
+        ],
+        [
+          0.0019917418248951435,
+          0.0015984305646270514,
+          0.0015702502569183707
+        ]
+      ],
+      "closed": false,
+      "group": "alveolar_duct",
+      "kind": "alveolar_duct",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolar_duct"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_042",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.68,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 42. 크기 144781복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_042",
+      "source_watershed_label": 42,
+      "voxel_count": 144781,
+      "bounds": [
+        [
+          0.0013204424176365137,
+          0.0015110453823581338,
+          0.0006096480065025389
+        ],
+        [
+          0.001753319287672639,
+          0.0018396871164441109,
+          0.0010608671000227332
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_042"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_018",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.68,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 18. 크기 112699복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_018",
+      "source_watershed_label": 18,
+      "voxel_count": 112699,
+      "bounds": [
+        [
+          0.0011482624104246497,
+          0.0005211635725572705,
+          0.001242158585228026
+        ],
+        [
+          0.0014975665835663676,
+          0.0008725839434191585,
+          0.001623850897885859
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_018"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_056",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.68,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 56. 크기 102313복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_056",
+      "source_watershed_label": 56,
+      "voxel_count": 102313,
+      "bounds": [
+        [
+          0.0014524023281410336,
+          0.00045490177581086755,
+          0.0009704964468255639
+        ],
+        [
+          0.0018644080264493823,
+          0.0007672347710467875,
+          0.001281321165151894
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_056"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_071",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.68,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 71. 크기 98170복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_071",
+      "source_watershed_label": 71,
+      "voxel_count": 98170,
+      "bounds": [
+        [
+          0.0007473674486391246,
+          0.0014789936831220984,
+          0.0012575483415275812
+        ],
+        [
+          0.0012122734915465117,
+          0.0018200818449258804,
+          0.0015690411673858762
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_071"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_038",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.38,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 38. 크기 96076복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_038",
+      "source_watershed_label": 38,
+      "voxel_count": 96076,
+      "bounds": [
+        [
+          0.0005360018694773316,
+          0.0014381811488419771,
+          0.0008083850261755288
+        ],
+        [
+          0.0008207940845750272,
+          0.0017882991814985871,
+          0.001133273122832179
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_038"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_032",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.38,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 32. 크기 86389복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_032",
+      "source_watershed_label": 32,
+      "voxel_count": 86389,
+      "bounds": [
+        [
+          0.0007029135595075786,
+          0.001134184654802084,
+          0.000753855099901557
+        ],
+        [
+          0.0010022048372775316,
+          0.001557548064738512,
+          0.0010733372764661908
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_032"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_061",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.38,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 61. 크기 66918복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_061",
+      "source_watershed_label": 61,
+      "voxel_count": 66918,
+      "bounds": [
+        [
+          0.001320476527325809,
+          0.0007129870355129242,
+          0.0005809332942590117
+        ],
+        [
+          0.0015606102533638477,
+          0.0010408657835796475,
+          0.0008868735167197883
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_061"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_077",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.38,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 77. 크기 54660복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_077",
+      "source_watershed_label": 77,
+      "voxel_count": 54660,
+      "bounds": [
+        [
+          0.0005487540038302541,
+          0.0015482765156775713,
+          0.0011154783423990011
+        ],
+        [
+          0.000888111419044435,
+          0.0018382701091468334,
+          0.0013776419218629599
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_077"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_089",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.38,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 89. 크기 52333복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_089",
+      "source_watershed_label": 89,
+      "voxel_count": 52333,
+      "bounds": [
+        [
+          0.0008182666497305036,
+          0.001715641701593995,
+          0.00119299057405442
+        ],
+        [
+          0.0011670226231217384,
+          0.0019759214483201504,
+          0.001433126744814217
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_089"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_066",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.38,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 66. 크기 48838복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_066",
+      "source_watershed_label": 66,
+      "voxel_count": 48838,
+      "bounds": [
+        [
+          0.0010630334727466106,
+          0.0017033995827659965,
+          0.0013005392393097281
+        ],
+        [
+          0.001327309524640441,
+          0.0020020566880702972,
+          0.0015397544484585524
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_066"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_086",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.38,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 86. 크기 42631복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_086",
+      "source_watershed_label": 86,
+      "voxel_count": 42631,
+      "bounds": [
+        [
+          0.0006810216000303626,
+          0.0009238000493496656,
+          0.0004925992107018828
+        ],
+        [
+          0.0009278493234887719,
+          0.0012271268060430884,
+          0.0007260872516781092
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_086"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolus",
+      "node": "lung.alveolus__room_092",
+      "name_ko": "허파꽈리(추정)",
+      "name_en": "Alveolus of lung",
+      "color_rgb": [
+        228,
+        184,
+        62
+      ],
+      "display_alpha": 0.38,
+      "made": false,
+      "evidence_ko": "공기 공간 EDT watershed 구획 92. 크기 40923복셀, crop 안에 완전히 포함. 관 축의 watershed 구역에 인접한 방. 실제 해부학적 꽈리와 일대일 검증 안 됨.",
+      "anatomical_identity": "tentative",
+      "role": "measured_air_chamber",
+      "instance_id": "room_092",
+      "source_watershed_label": 92,
+      "voxel_count": 40923,
+      "bounds": [
+        [
+          0.0009890074143186212,
+          0.0007444434450007975,
+          0.0009452677913941443
+        ],
+        [
+          0.00130364834330976,
+          0.0010070641292259097,
+          0.0011637065326794982
+        ]
+      ],
+      "closed": false,
+      "group": "alveolus",
+      "kind": "alveolus",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolus__room_092"
+      ]
+    },
+    {
+      "structure_id": "lung.blood_vessel",
+      "node": "lung.blood_vessel",
+      "name_ko": "혈관(추정)",
+      "name_en": "Blood vessel",
+      "color_rgb": [
+        197,
+        74,
+        104
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "evidence_ko": "Gaussian.65>24500, opening2로 남는 찬 밝은 관 코어. CC>=120, 공분산 장축/중간축>2; 원 밝기>21500 안으로 1복셀 확장. 세기관지 벽이나 두꺼운 접합 조직 혼입 가능. 동·정맥 구별 못 함.",
+      "anatomical_identity": "tentative",
+      "role": "measured_solid_tube_candidate",
+      "bounds": [
+        [
+          0.0002888711169362068,
+          0.0003862188896164298,
+          0.0004373979172669351
+        ],
+        [
+          0.002058529295027256,
+          0.002106682164594531,
+          0.0016653331695124507
+        ]
+      ],
+      "closed": false,
+      "group": "blood_vessel",
+      "kind": "blood_vessel",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.blood_vessel"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolar_septum",
+      "node": "lung.alveolar_septum",
+      "name_ko": "허파꽈리 사이막",
+      "name_en": "Interalveolar septum",
+      "color_rgb": [
+        217,
+        169,
+        160
+      ],
+      "display_alpha": 0.1,
+      "made": false,
+      "evidence_ko": "원본 4.9µm, Gaussian.65>18500의 관찰 벽. 공기 공간 구획을 이해하는 반투명 문맥. 취득 crop 경계에 캡을 만들지 않음.",
+      "anatomical_identity": "scan_visible_structure",
+      "role": "measured_tissue_context",
+      "bounds": [
+        [
+          0.00029399999766610563,
+          0.000391999987186864,
+          0.00044100001105107367
+        ],
+        [
+          0.0020481999963521957,
+          0.0020971999038010836,
+          0.0016562000382691622
+        ]
+      ],
+      "closed": false,
+      "group": "alveolar_septum",
+      "kind": "alveolar_septum",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolar_septum"
+      ]
+    },
+    {
+      "structure_id": "lung.alveolar_duct",
+      "node": "lung.alveolar_duct__observed_wall",
+      "name_ko": "허파꽈리관(추정)",
+      "name_en": "Pulmonary alveolar duct",
+      "color_rgb": [
+        36,
+        159,
+        173
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "evidence_ko": "원본 밝은 사이막 메시에서 선택 공기축의 국소 EDT 반경 0.65–1.3배(+4복셀) 범위 표면을 분류. 벽은 원본 삼각형 그대로이며 별도 입구 고리 덩이를 만들지 않음. 관벽·꽈리 입구 둘레 형태 후보.",
+      "anatomical_identity": "tentative",
+      "role": "measured_duct_wall_candidate",
+      "source_wall_triangles": 18430,
+      "nodes": [
+        "lung.alveolar_duct__observed_wall"
+      ],
+      "bounds": [
+        [
+          0.00029399999766610563,
+          0.000391999987186864,
+          0.00044100001105107367
+        ],
+        [
+          0.0020481999963521957,
+          0.0017775724409148097,
+          0.0016562000382691622
+        ]
+      ],
+      "closed": false,
+      "group": "alveolar_duct",
+      "kind": "alveolar_duct"
+    },
+    {
+      "structure_id": "lung.alveolar_septum",
+      "node": "lung.alveolar_septum__detail_landmark",
+      "name_ko": "허파꽈리 사이막",
+      "name_en": "Interalveolar septum",
+      "color_rgb": [
+        32,
+        150,
+        195
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "evidence_ko": "선택 실제 방 인근 관찰 벽 위의 대표 사이막 확대 위치. 2.45µm 스캔의 정합 좌표가 아니며 틀 크기도 표본 범위가 아님.",
+      "anatomical_identity": "schematic",
+      "role": "landmark",
+      "zoom": {
+        "child": "lung-septum-real-3d"
+      },
+      "display_label_ko": "사이막 확대 위치(추정·미정합)",
+      "nodes": [
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "bounds": [
+        [
+          0.001409377215663592,
+          0.0016476464725657435,
+          0.0007120660077010592
+        ],
+        [
+          0.001677377215663592,
+          0.0019145746757960188,
+          0.0009800660077010591
+        ]
+      ],
+      "closed": true,
+      "group": "alveolar_septum",
+      "kind": "alveolar_septum"
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "lung.alveolar_duct",
+      "triangles": 24000,
+      "vertices": 11999,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_042",
+      "triangles": 4200,
+      "vertices": 2076,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_018",
+      "triangles": 4200,
+      "vertices": 2100,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_056",
+      "triangles": 4200,
+      "vertices": 2092,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_071",
+      "triangles": 4200,
+      "vertices": 2098,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_038",
+      "triangles": 4200,
+      "vertices": 2100,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_032",
+      "triangles": 4200,
+      "vertices": 2106,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_061",
+      "triangles": 4200,
+      "vertices": 2101,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_077",
+      "triangles": 4200,
+      "vertices": 2095,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_089",
+      "triangles": 4200,
+      "vertices": 2072,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_066",
+      "triangles": 4200,
+      "vertices": 2102,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_086",
+      "triangles": 4200,
+      "vertices": 2102,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolus__room_092",
+      "triangles": 4200,
+      "vertices": 2102,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.blood_vessel",
+      "triangles": 25000,
+      "vertices": 12294,
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "node": "lung.alveolar_septum",
+      "triangles": 86441,
+      "vertices": 35326,
+      "watertight": false,
+      "winding_consistent": false
+    },
+    {
+      "node": "lung.alveolar_duct__observed_wall",
+      "triangles": 18430,
+      "vertices": 8728,
+      "watertight": false,
+      "winding_consistent": false
+    },
+    {
+      "node": "lung.alveolar_septum__detail_landmark",
+      "triangles": 288,
+      "vertices": 168,
+      "watertight": true,
+      "winding_consistent": true
+    }
+  ],
+  "optimization3": {
+    "bytes": 2749204,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "doi": "10.15151/ESRF-DC-572191782",
+  "credit_doi_source": "../../hoa-dois.json",
+  "views": {
+    "focus_organ": {
+      "structure_id": "lung.organ",
+      "name_ko": "허파",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_lobe": {
+      "structure_id": "lung.lobe",
+      "name_ko": "허파엽",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_bronchus": {
+      "structure_id": "lung.bronchus",
+      "name_ko": "기관지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_bronchiole": {
+      "structure_id": "lung.bronchiole",
+      "name_ko": "세기관지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_terminal_bronchiole": {
+      "structure_id": "lung.terminal_bronchiole",
+      "name_ko": "종말세기관지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_respiratory_bronchiole": {
+      "structure_id": "lung.respiratory_bronchiole",
+      "name_ko": "호흡세기관지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_alveolar_duct": {
+      "structure_id": "lung.alveolar_duct",
+      "name_ko": "허파꽈리관",
+      "show": [
+        "lung.alveolar_duct",
+        "lung.alveolar_duct__observed_wall"
+      ],
+      "ghost": [
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [
+        {
+          "nodes": [
+            "lung.alveolar_duct"
+          ],
+          "color": "#249FAD"
+        },
+        {
+          "nodes": [
+            "lung.alveolar_duct__observed_wall"
+          ],
+          "color": "#249FAD"
+        }
+      ],
+      "camera_fit": "whole_plate",
+      "resolved": true,
+      "status_ko": "형태 후보",
+      "context_surfaces": []
+    },
+    "focus_alveolar_sac": {
+      "structure_id": "lung.alveolar_sac",
+      "name_ko": "허파꽈리주머니",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_alveolus": {
+      "structure_id": "lung.alveolus",
+      "name_ko": "허파꽈리",
+      "show": [
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092"
+      ],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [
+        {
+          "nodes": [
+            "lung.alveolus__room_042"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_018"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_056"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_071"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_038"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_032"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_061"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_077"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_089"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_066"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_086"
+          ],
+          "color": "#E4B83E"
+        },
+        {
+          "nodes": [
+            "lung.alveolus__room_092"
+          ],
+          "color": "#E4B83E"
+        }
+      ],
+      "camera_fit": "whole_plate",
+      "resolved": true,
+      "status_ko": "형태 후보",
+      "context_surfaces": []
+    },
+    "focus_pore_of_kohn": {
+      "structure_id": "lung.pore_of_kohn",
+      "name_ko": "콘공(허파꽈리 구멍)",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_pulmonary_artery": {
+      "structure_id": "lung.pulmonary_artery",
+      "name_ko": "허파동맥 가지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_pulmonary_vein": {
+      "structure_id": "lung.pulmonary_vein",
+      "name_ko": "허파정맥 가지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_blood_vessel": {
+      "structure_id": "lung.blood_vessel",
+      "name_ko": "혈관",
+      "show": [
+        "lung.blood_vessel"
+      ],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [
+        {
+          "nodes": [
+            "lung.blood_vessel"
+          ],
+          "color": "#C54A68"
+        }
+      ],
+      "camera_fit": "whole_plate",
+      "resolved": true,
+      "status_ko": "형태 후보",
+      "context_surfaces": []
+    },
+    "focus_bronchiolar_wall": {
+      "structure_id": "lung.bronchiolar_wall",
+      "name_ko": "세기관지 벽",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_capillary": {
+      "structure_id": "lung.capillary",
+      "name_ko": "모세혈관",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_interlobular_septum": {
+      "structure_id": "lung.interlobular_septum",
+      "name_ko": "소엽사이막",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_pleura": {
+      "structure_id": "lung.pleura",
+      "name_ko": "가슴막",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_lobule": {
+      "structure_id": "lung.lobule",
+      "name_ko": "허파소엽",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_acinus": {
+      "structure_id": "lung.acinus",
+      "name_ko": "허파세엽",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_alveolar_septum": {
+      "structure_id": "lung.alveolar_septum",
+      "name_ko": "허파꽈리 사이막",
+      "show": [
+        "lung.alveolar_septum"
+      ],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [
+        {
+          "nodes": [
+            "lung.alveolar_septum"
+          ],
+          "color": "#D9A9A0"
+        }
+      ],
+      "camera_fit": "whole_plate",
+      "resolved": true,
+      "status_ko": "형태 후보",
+      "context_surfaces": []
+    },
+    "focus_type_i_pneumocyte": {
+      "structure_id": "lung.type_i_pneumocyte",
+      "name_ko": "1형 허파꽈리세포",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_type_ii_pneumocyte": {
+      "structure_id": "lung.type_ii_pneumocyte",
+      "name_ko": "2형 허파꽈리세포",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_smooth_muscle": {
+      "structure_id": "lung.smooth_muscle",
+      "name_ko": "민무늬근",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_lymphatic": {
+      "structure_id": "lung.lymphatic",
+      "name_ko": "림프관",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_hilum": {
+      "structure_id": "lung.hilum",
+      "name_ko": "허파문",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_lower_lobe_basal": {
+      "structure_id": "lung.lower_lobe_basal",
+      "name_ko": "아래엽 기저부",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_duct",
+        "lung.alveolus__room_042",
+        "lung.alveolus__room_018",
+        "lung.alveolus__room_056",
+        "lung.alveolus__room_071",
+        "lung.alveolus__room_038",
+        "lung.alveolus__room_032",
+        "lung.alveolus__room_061",
+        "lung.alveolus__room_077",
+        "lung.alveolus__room_089",
+        "lung.alveolus__room_066",
+        "lung.alveolus__room_086",
+        "lung.alveolus__room_092",
+        "lung.blood_vessel",
+        "lung.alveolar_septum",
+        "lung.alveolar_duct__observed_wall",
+        "lung.alveolar_septum__detail_landmark"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    }
+  },
+  "default_view": "focus_alveolus",
+  "selection_behavior": {
+    "mode": "highlight_with_ghost_context",
+    "adapter": "../../codex/lung-pair/review3/context-view.js",
+    "viewer": "model-viewer/v7",
+    "on_pick": "structure group highlight; remaining same-plate geometry gray transparent; fit whole plate"
+  },
+  "meters_per_unit": 1.0,
+  "scale_bar": {
+    "coordinate_unit": "m",
+    "um_per_coordinate": 1000000,
+    "meters_per_coordinate": 1.0,
+    "display_units": [
+      "mm",
+      "µm",
+      "nm"
+    ],
+    "reference_plane": "camera target plane",
+    "schematic": false
+  }
+}

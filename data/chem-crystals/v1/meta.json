@@ -1,0 +1,205 @@
+{
+  "id": "chem-crystals",
+  "kind": "dataset",
+  "version": 1,
+  "name_ko": "교과 결정 단위세포",
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "rows": 20,
+  "primary_key": "id",
+  "data_key": "crystals",
+  "license": {
+    "curation_and_translations": "CC-BY-4.0",
+    "ontology": "CC-BY-4.0, ChEBI team, EMBL-EBI",
+    "pubchem": "NCBI data usage policy; computed records and factual properties only; no third-party prose/images",
+    "share_alike_sources_used": false
+  },
+  "sources": [
+    {
+      "id": "textbook-prototypes",
+      "url": "https://aflow.org/p/prototype_index.html",
+      "citation": "Hicks et al., Computational Materials Science 199 (2021) 110450; Eckert et al. 240 (2024) 112988",
+      "use": "Prototype identifiers and symmetry references; expanded algebraically, no images copied"
+    },
+    {
+      "id": "lattice-sources",
+      "urls": [
+        "https://journals.iucr.org/j/issues/2014/03/00/fs5069/",
+        "https://mrlweb.mrl.ucsb.edu/~seshadri/2016_286G/Charge-Ice.pdf",
+        "https://msaweb.org/AmMin/AM46/AM46_1399.pdf",
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v2.pdf",
+        "https://srdata.nist.gov/CeramicDataPortal/Scd/Z00498",
+        "https://www.crystallography.fr/mathcryst/pdf/sofia2017/Hadermann_Sofia_2017.pdf",
+        "https://www.webelements.com/aluminium/crystal_structure.html",
+        "https://www.webelements.com/carbon/crystal_structure.html",
+        "https://www.webelements.com/copper/crystal_structure.html",
+        "https://www.webelements.com/germanium/crystal_structure.html",
+        "https://www.webelements.com/gold/crystal_structure.html",
+        "https://www.webelements.com/iron/crystal_structure.html",
+        "https://www.webelements.com/lead/crystal_structure.html",
+        "https://www.webelements.com/magnesium/crystal_structure.html",
+        "https://www.webelements.com/nickel/crystal_structure.html",
+        "https://www.webelements.com/silicon/crystal_structure.html",
+        "https://www.webelements.com/silver/crystal_structure.html",
+        "https://www.webelements.com/titanium/crystal_structure.html",
+        "https://www.webelements.com/tungsten/crystal_structure.html",
+        "https://www.webelements.com/zinc/crystal_structure.html"
+      ],
+      "license": "Numerical facts and independent algebraic construction; original webpage prose and illustrations not included in out-data"
+    }
+  ],
+  "fields": {
+    "id": {
+      "description_ko": "조성·동소체·프로토타입으로 구별하는 안정 지역 ID",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "external_ids": {
+      "description_ko": "AFLOW 프로토타입과 공간군 번호. 개별 COD 측정 레코드 ID가 아님",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "name_ko": {
+      "description_ko": "교과 한국어 이름",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "name_en": {
+      "description_ko": "기준판 식별용 영문 이름",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "formula": {
+      "description_ko": "결정 조성식",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "cell": {
+      "description_ko": "관용 단위세포 a,b,c(Å), alpha,beta,gamma(도)",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "lattice_vectors_angstrom": {
+      "description_ko": "행 벡터 a,b,c. Cartesian=sum(f[i]*vector[i])",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "space_group": {
+      "description_ko": "국제 공간군 번호·Hermann–Mauguin 기호",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "sites": {
+      "description_ko": "관용 세포 안의 전체 기저, 분율좌표 [0,1), occupancy. 경계 중복 없음",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "chemical_entity_id": {
+      "description_ko": "동일 화학종 CID가 분자 기준판에 있을 때만 연결",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "element_ids": {
+      "description_ko": "조성 원소 ID",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "prototype_source_url": {
+      "description_ko": "구조 프로토타입 근거",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "field_sources": {
+      "description_ko": "격자상수/공간군/기저의 필드별 출처",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "conditions": {
+      "description_ko": "온도·압력. 확인 못한 조건은 null",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "notes_ko": {
+      "description_ko": "근사·설정·측정 조건·구조 해석",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "scale": {
+      "description_ko": "세포 길이 nm와 부피 Å³",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "parent_ids": {
+      "description_ko": "연결 화학종 또는 조성 원소",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "child_ids": {
+      "description_ko": "격자 반복의 참조 ID",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "ladder_level": {
+      "description_ko": "단위세포 단계",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "site_count": {
+      "description_ko": "기저 자리 수",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "effective_atom_count": {
+      "description_ko": "점유율 가중 원자 수",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "effective_composition": {
+      "description_ko": "점유율 가중 원소 조성",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "sites_model": {
+      "description_ko": "얼음의 양성자 무질서 평균모형 명시",
+      "source": "Per-record field_sources; algebraic prototype expansion in scripts/crystals.py",
+      "unit": null,
+      "missing": null
+    },
+    "zoom_parent_ids": {
+      "description_ko": "사다리 탐색의 이전 단계 ID; 분류 부모와 구별",
+      "source": "chem-ladder edges where zoom=true"
+    },
+    "zoom_child_ids": {
+      "description_ko": "사다리 탐색의 다음 단계 ID; 분류 자식과 구별",
+      "source": "chem-ladder edges where zoom=true"
+    }
+  },
+  "notes_ko": [
+    "COD 다운로드 없이 출처가 확인된 대표 격자상수와 대칭 프로토타입으로 구성했다.",
+    "각 결정의 conditions와 notes_ko를 읽는다. 온도 미상 값에 298 K를 임의 부여하지 않았다.",
+    "얼음은 H 점유율 0.5 평균구조이며 16 H 자리 중 실효 H 8개다."
+  ],
+  "data_sha256": "89e836b6269e0ea3ee4f97b9f970c02ac47b19ae2e9899dc8d7ac42a9da4ae4c"
+}

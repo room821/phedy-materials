@@ -136,7 +136,14 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
   const parts = [];
   for (const [m, g] of loaded) {
     const byName = new Map();
-    g.scene.traverse((o) => { if (o.name) byName.set(o.name, o); });
+    g.scene.traverse((o) => {
+      if (o.name) byName.set(o.name, o);
+      // GLTFLoader sanitizes dots/slashes in Object3D.name. meta uses the
+      // original glTF node name, so also index the parser's source identity.
+      const sourceIndex = g.parser?.associations?.get(o)?.nodes;
+      const sourceName = sourceIndex == null ? null : g.parser?.json?.nodes?.[sourceIndex]?.name;
+      if (sourceName) { byName.set(sourceName, o); o.userData._sourceNodeName = sourceName; }
+    });
     for (const p of ((m && Array.isArray(m.parts)) ? m.parts : [])) {
       parts.push({
         key: p.name_ko || p.name_en,

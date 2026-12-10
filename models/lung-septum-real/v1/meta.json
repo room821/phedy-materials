@@ -1,0 +1,558 @@
+{
+  "id": "lung-septum-real-3d",
+  "title_ko": "허파꽈리 사이막 · 관찰 벽 (콘공 못 가름)",
+  "input_file": "lung/voi02_2.45um.npy",
+  "input_shape_zyx": [
+    384,
+    384,
+    384
+  ],
+  "voxel_size_um": 2.45,
+  "working_stride": 1,
+  "working_voxel_um": 2.45,
+  "working_shape_zyx": [
+    384,
+    384,
+    384
+  ],
+  "limitations_ko": [
+    "콘공은 못 가름. 이전 고신호 테두리 덩어리 노드를 제거했다. 관찰 벽의 빈 공간을 콘공으로 확정하지 않는다.",
+    "사이막 안 모세혈관·1형·2형 허파꽈리세포는 못 가름. 실제 노드 없음."
+  ],
+  "parameters": {
+    "tissue_threshold": 19000,
+    "sigma_native": 0.75,
+    "sphere_radius_um": 400,
+    "center_zyx": [
+      191.5,
+      191.5,
+      191.5
+    ]
+  },
+  "dataset_path": "LADAF-2020-27/lung-left/2.45um_VOI-02-lower-lobe-basal_bm05",
+  "version": 5,
+  "file": "lung-septum-real.glb",
+  "units": "m",
+  "axes": "own XYZ = source xyz, array [z,y,x]; not donor anatomical coordinates",
+  "origin": {
+    "source_voxel_center_zyx": [
+      0,
+      0,
+      0
+    ],
+    "position_xyz_m": [
+      0,
+      0,
+      0
+    ]
+  },
+  "license": "CC BY 4.0",
+  "credit": "Human Organ Atlas (HiP-CT, ESRF), donor LADAF-2020-27, CC BY 4.0, DOI: 10.15151/ESRF-DC-572191782",
+  "source": "Measured HiP-CT intensity; classical segmentation; no synthetic anatomy",
+  "scenes": [
+    "whole"
+  ],
+  "default_scene": "whole",
+  "geometry_provenance": {
+    "made": false,
+    "method": "prior native observed wall triangles; pore solid candidates removed",
+    "no_capillary_inference": true
+  },
+  "review": {
+    "revision": "lung-pair-3",
+    "index": "../../codex/lung-pair/review3/index.html",
+    "directory": "../../codex/lung-pair/review3",
+    "viewer": "../../codex/lung-pair/review3/lung-septum-real-3d-viewer.html"
+  },
+  "registration_ko": "해상도 단계 간 실제 위치변환 미제공; 임의 정합 안 함",
+  "unresolved_structure_ids": [
+    "lung.capillary",
+    "lung.pore_of_kohn",
+    "lung.type_i_pneumocyte",
+    "lung.type_ii_pneumocyte"
+  ],
+  "pore_candidates_selected": [],
+  "revision": "lung-pair-3",
+  "unit_um": 1000000,
+  "structure_registry": "../lung-structures/data.json",
+  "pore_round2": {
+    "result": "unresolved",
+    "removed_nodes": [
+      "lung.pore_of_kohn__candidate_01",
+      "lung.pore_of_kohn__candidate_02"
+    ],
+    "reason_ko": "이전 구멍 테두리 복셀 메시가 덩어리로 읽혔고 콘공·혈관 단면·파열 구별 근거가 부족하다. 확정할 수 없어 콘공 메시를 제거하고 관찰 벽만 유지. 구멍은 벽의 빈 곳이며 별도 솔리드로 대체하지 않음."
+  },
+  "parts": [
+    {
+      "structure_id": "lung.alveolar_septum",
+      "node": "lung.alveolar_septum",
+      "name_ko": "허파꽈리 사이막",
+      "name_en": "Interalveolar septum",
+      "color_rgb": [
+        217,
+        169,
+        160
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "evidence_ko": "기존 2.45µm Gaussian.75>19000 사이막 마스크 표면 재사용. 원래 0.8mm 구형 ROI, 절단 캡 없음. 표시색과 이름을 공통 목록에 맞춤.",
+      "anatomical_identity": "scan_visible_structure",
+      "bounds": [
+        [
+          0.00011147499753860757,
+          7.349999941652641e-05,
+          8.207499922718853e-05
+        ],
+        [
+          0.0008623999892733991,
+          0.0008501500124111772,
+          0.0008673000265844166
+        ]
+      ],
+      "closed": false,
+      "group": "alveolar_septum",
+      "kind": "alveolar_septum",
+      "aliases_ko": [],
+      "nodes": [
+        "lung.alveolar_septum"
+      ]
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "lung.alveolar_septum",
+      "triangles": 269519,
+      "vertices": 132694,
+      "watertight": false,
+      "winding_consistent": false
+    }
+  ],
+  "optimization3": {
+    "bytes": 5359024,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "doi": "10.15151/ESRF-DC-572191782",
+  "credit_doi_source": "../../hoa-dois.json",
+  "views": {
+    "focus_organ": {
+      "structure_id": "lung.organ",
+      "name_ko": "허파",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_lobe": {
+      "structure_id": "lung.lobe",
+      "name_ko": "허파엽",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_bronchus": {
+      "structure_id": "lung.bronchus",
+      "name_ko": "기관지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_bronchiole": {
+      "structure_id": "lung.bronchiole",
+      "name_ko": "세기관지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_terminal_bronchiole": {
+      "structure_id": "lung.terminal_bronchiole",
+      "name_ko": "종말세기관지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_respiratory_bronchiole": {
+      "structure_id": "lung.respiratory_bronchiole",
+      "name_ko": "호흡세기관지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_alveolar_duct": {
+      "structure_id": "lung.alveolar_duct",
+      "name_ko": "허파꽈리관",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_alveolar_sac": {
+      "structure_id": "lung.alveolar_sac",
+      "name_ko": "허파꽈리주머니",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_alveolus": {
+      "structure_id": "lung.alveolus",
+      "name_ko": "허파꽈리",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_pore_of_kohn": {
+      "structure_id": "lung.pore_of_kohn",
+      "name_ko": "콘공(허파꽈리 구멍)",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_pulmonary_artery": {
+      "structure_id": "lung.pulmonary_artery",
+      "name_ko": "허파동맥 가지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_pulmonary_vein": {
+      "structure_id": "lung.pulmonary_vein",
+      "name_ko": "허파정맥 가지",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_blood_vessel": {
+      "structure_id": "lung.blood_vessel",
+      "name_ko": "혈관",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_bronchiolar_wall": {
+      "structure_id": "lung.bronchiolar_wall",
+      "name_ko": "세기관지 벽",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_capillary": {
+      "structure_id": "lung.capillary",
+      "name_ko": "모세혈관",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_interlobular_septum": {
+      "structure_id": "lung.interlobular_septum",
+      "name_ko": "소엽사이막",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_pleura": {
+      "structure_id": "lung.pleura",
+      "name_ko": "가슴막",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_lobule": {
+      "structure_id": "lung.lobule",
+      "name_ko": "허파소엽",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_acinus": {
+      "structure_id": "lung.acinus",
+      "name_ko": "허파세엽",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_alveolar_septum": {
+      "structure_id": "lung.alveolar_septum",
+      "name_ko": "허파꽈리 사이막",
+      "show": [
+        "lung.alveolar_septum"
+      ],
+      "ghost": [],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [
+        {
+          "nodes": [
+            "lung.alveolar_septum"
+          ],
+          "color": "#D9A9A0"
+        }
+      ],
+      "camera_fit": "whole_plate",
+      "resolved": true,
+      "status_ko": "형태 후보",
+      "context_surfaces": []
+    },
+    "focus_type_i_pneumocyte": {
+      "structure_id": "lung.type_i_pneumocyte",
+      "name_ko": "1형 허파꽈리세포",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_type_ii_pneumocyte": {
+      "structure_id": "lung.type_ii_pneumocyte",
+      "name_ko": "2형 허파꽈리세포",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_smooth_muscle": {
+      "structure_id": "lung.smooth_muscle",
+      "name_ko": "민무늬근",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_lymphatic": {
+      "structure_id": "lung.lymphatic",
+      "name_ko": "림프관",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_hilum": {
+      "structure_id": "lung.hilum",
+      "name_ko": "허파문",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    },
+    "focus_lower_lobe_basal": {
+      "structure_id": "lung.lower_lobe_basal",
+      "name_ko": "아래엽 기저부",
+      "show": [],
+      "ghost": [
+        "lung.alveolar_septum"
+      ],
+      "ghost_color": "#B4BBC3",
+      "ghost_opacity": 0.12,
+      "highlight": [],
+      "camera_fit": "whole_plate",
+      "resolved": false,
+      "status_ko": "못 가름",
+      "context_surfaces": []
+    }
+  },
+  "default_view": "focus_alveolar_septum",
+  "selection_behavior": {
+    "mode": "highlight_with_ghost_context",
+    "adapter": "../../codex/lung-pair/review3/context-view.js",
+    "viewer": "model-viewer/v7",
+    "on_pick": "structure group highlight; remaining same-plate geometry gray transparent; fit whole plate"
+  },
+  "meters_per_unit": 1.0,
+  "scale_bar": {
+    "coordinate_unit": "m",
+    "um_per_coordinate": 1000000,
+    "meters_per_coordinate": 1.0,
+    "display_units": [
+      "mm",
+      "µm",
+      "nm"
+    ],
+    "reference_plane": "camera target plane",
+    "schematic": false
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "lung-structures",
+  "file": "data.json",
+  "version": 1,
+  "title_ko": "허파 공통 구조 이름·색 목록",
+  "count": 26,
+  "ontology_policy_ko": "아는 UBERON 4개와 원문 표의 FMA:7195(허파)만 기입. 번호는 구조 클래스 대응이며 실제 스캔 동정 검증이 아니다. 나머지는 null.",
+  "sources": [
+    {
+      "title": "Uberon ontology primary repository",
+      "url": "https://github.com/obophenotype/uberon"
+    },
+    {
+      "title": "EBI OLS4 UBERON",
+      "url": "https://www.ebi.ac.uk/ols4/ontologies/uberon"
+    },
+    {
+      "title": "Gray 1918 figs 974–975",
+      "local": "../ladder-lung/ref/Gray974.png, Gray975.png"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://www.ebi.ac.uk/ols4/search?q=UBERON_0002048"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://dicom.nema.org/medical/dicom/CP/cp1691_lb_morebodypartexaminedvalues.pdf"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11814273/"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://amigo.geneontology.org/amigo/term/UBERON%3A0002186"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://amigo.geneontology.org/amigo/term/UBERON%3A0002012"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://www.ebi.ac.uk/ols4/search?q=UBERON_0002048"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://dicom.nema.org/medical/dicom/CP/cp1691_lb_morebodypartexaminedvalues.pdf"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11814273/"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://amigo.geneontology.org/amigo/term/UBERON%3A0002186"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://amigo.geneontology.org/amigo/term/UBERON%3A0002012"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://www.ebi.ac.uk/ols4/search?q=UBERON_0002048"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://dicom.nema.org/medical/dicom/CP/cp1691_lb_morebodypartexaminedvalues.pdf"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11814273/"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://amigo.geneontology.org/amigo/term/UBERON%3A0002186"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://amigo.geneontology.org/amigo/term/UBERON%3A0002012"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://www.ebi.ac.uk/ols4/search?q=UBERON_0002048"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://dicom.nema.org/medical/dicom/CP/cp1691_lb_morebodypartexaminedvalues.pdf"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11814273/"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://amigo.geneontology.org/amigo/term/UBERON%3A0002186"
+    },
+    {
+      "title": "Ontology/cross-reference verification",
+      "url": "https://amigo.geneontology.org/amigo/term/UBERON%3A0002012"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "chem-elements",
+  "kind": "dataset",
+  "version": 1,
+  "name_ko": "원소 118종",
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "rows": 118,
+  "primary_key": "id",
+  "data_key": "elements",
+  "license": {
+    "curation_and_translations": "CC-BY-4.0",
+    "ontology": "CC-BY-4.0, ChEBI team, EMBL-EBI",
+    "pubchem": "NCBI data usage policy; computed records and factual properties only; no third-party prose/images",
+    "share_alike_sources_used": false
+  },
+  "sources": [
+    {
+      "id": "pubchem-periodic",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+      "file": "sources/pubchem/periodictable.json",
+      "sha256": "6abc1932a117fccc4c61bf9cdbcf96a0355beac82cddba82bd436e6ce4aee72a",
+      "license": "NCBI data usage policy"
+    },
+    {
+      "id": "ciaaw-2024",
+      "url": "https://ciaaw.org/abridged-atomic-weights.htm",
+      "file": "sources/reference/ciaaw-abridged.html",
+      "sha256": "f9e9554471749c55a624aec55151922470a7f4104c62811eb194fed9731b907d"
+    },
+    {
+      "id": "kcs",
+      "url": "https://kchem.org/iupacname",
+      "poster_url": "https://kchem.org/media?key=kcs%2Fhomepage%2Fnaver_science_poster_0317.pdf",
+      "file": "sources/reference/kcs-iupacname.html"
+    }
+  ],
+  "fields": {
+    "external_ids": {
+      "description_ko": "공식 외부 ID 모음",
+      "source": "IUPAC atomic number",
+      "unit": null,
+      "missing": null
+    },
+    "id": {
+      "description_ko": "원자번호로 만든 안정 ID",
+      "source": "IUPAC atomic number",
+      "unit": null,
+      "missing": null
+    },
+    "external_ids.iupac_atomic_number": {
+      "description_ko": "공식 원자번호",
+      "source": "pubchem-periodic.AtomicNumber",
+      "unit": null,
+      "missing": null
+    },
+    "atomic_number": {
+      "description_ko": "원자번호",
+      "source": "pubchem-periodic.AtomicNumber",
+      "unit": null,
+      "missing": null
+    },
+    "symbol": {
+      "description_ko": "원소 기호",
+      "source": "pubchem-periodic.Symbol",
+      "unit": null,
+      "missing": null
+    },
+    "name_en": {
+      "description_ko": "영문 이름",
+      "source": "pubchem-periodic.Name",
+      "unit": null,
+      "missing": null
+    },
+    "name_ko": {
+      "description_ko": "대한화학회 우리말 이름. 113/115/117/118은 KCS 주기율표 포스터로 보완",
+      "source": "kcs",
+      "unit": null,
+      "missing": null
+    },
+    "aliases_ko": {
+      "description_ko": "대한화학회 병용·옛이름",
+      "source": "kcs",
+      "unit": null,
+      "missing": null
+    },
+    "group": {
+      "description_ko": "1~18족. 란타넘족·악티늄족은 분리 행 관례에 따라 null",
+      "source": "curation: conventional 18-column periodic layout",
+      "unit": null,
+      "missing": "f-block detached series has no unique group assignment"
+    },
+    "period": {
+      "description_ko": "주기",
+      "source": "curation: atomic-number row boundaries 2,10,18,36,54,86,118",
+      "unit": null,
+      "missing": null
+    },
+    "block": {
+      "description_ko": "표시용 블록. He=s; La–Lu와 Ac–Lr=f인 분리 행 관례",
+      "source": "curation: detached f-series convention; not inferred from final written orbital",
+      "unit": null,
+      "missing": null
+    },
+    "atomic_weight": {
+      "description_ko": "CIAAW 2024 약식 표준 상대원자량",
+      "source": "ciaaw-2024",
+      "unit": null,
+      "missing": "No standard atomic weight for this element; do not use PubChem isotope mass as a standard weight"
+    },
+    "atomic_weight_uncertainty": {
+      "description_ko": "CIAAW 약식 표준값의 ± 불확도",
+      "source": "ciaaw-2024",
+      "unit": null,
+      "missing": null
+    },
+    "atomic_weight_text": {
+      "description_ko": "CIAAW 표기 원문",
+      "source": "ciaaw-2024",
+      "unit": null,
+      "missing": null
+    },
+    "atomic_weight_status": {
+      "description_ko": "표준 원자량 유무",
+      "source": "derived: CIAAW table presence",
+      "unit": null,
+      "missing": null
+    },
+    "pubchem_atomic_weight_raw": {
+      "description_ko": "PubChem 원문 값. 방사성 원소의 값은 표준 원자량이 아니다",
+      "source": "pubchem-periodic.AtomicWeight",
+      "unit": null,
+      "missing": null
+    },
+    "electron_configuration": {
+      "description_ko": "바닥상태 전자배치; predicted 표시는 별도 상태 필드",
+      "source": "pubchem-periodic.ElectronConfiguration",
+      "unit": null,
+      "missing": null
+    },
+    "electron_configuration_status": {
+      "description_ko": "예측 여부(원문 predicted)",
+      "source": "derived: ElectronConfiguration",
+      "unit": null,
+      "missing": null
+    },
+    "electronegativity_pauling": {
+      "description_ko": "폴링 전기음성도",
+      "source": "pubchem-periodic.Electronegativity",
+      "unit": null,
+      "missing": "null when blank in source"
+    },
+    "standard_state": {
+      "description_ko": "상온 대표 상태. 원문 Expected 값은 null로 분리",
+      "source": "pubchem-periodic.StandardState",
+      "unit": null,
+      "missing": "predicted or unknown; see standard_state_prediction"
+    },
+    "standard_state_prediction": {
+      "description_ko": "실측과 구분한 예상 상태 원문",
+      "source": "pubchem-periodic.StandardState",
+      "unit": null,
+      "missing": null
+    },
+    "standard_state_source_text": {
+      "description_ko": "상태 원문",
+      "source": "pubchem-periodic.StandardState",
+      "unit": null,
+      "missing": null
+    },
+    "classification": {
+      "description_ko": "원소 분류",
+      "source": "pubchem-periodic.GroupBlock",
+      "unit": null,
+      "missing": null
+    },
+    "classification_ko": {
+      "description_ko": "분류 한국어",
+      "source": "curator translation of GroupBlock",
+      "unit": null,
+      "missing": null
+    },
+    "display_color": {
+      "description_ko": "CPK 표시색, 빈칸이면 회청색",
+      "source": "pubchem-periodic.CPKHexColor; fallback #8da2b8",
+      "unit": null,
+      "missing": null
+    },
+    "scale": {
+      "description_ko": "원자 반지름과 정의. 모든 단계는 고정된 실물 길이를 갖는 것이 아니다",
+      "source": "pubchem-periodic.AtomicRadius",
+      "unit": "pm",
+      "missing": null
+    },
+    "ladder_level": {
+      "description_ko": "사다리 단계",
+      "source": "curation",
+      "unit": null,
+      "missing": null
+    },
+    "parent_ids": {
+      "description_ko": "하위 단계 없음",
+      "source": "curation",
+      "unit": null,
+      "missing": null
+    },
+    "child_ids": {
+      "description_ko": "확대·축소 탐색 연결",
+      "source": "chem-ladder zoom graph",
+      "unit": null,
+      "missing": null
+    },
+    "molecule_ids": {
+      "description_ko": "원소가 조성에 포함된 CID 역색인",
+      "source": "derived from PubChem SMILES",
+      "unit": null,
+      "missing": null
+    },
+    "zoom_parent_ids": {
+      "description_ko": "사다리 탐색의 이전 단계 ID; 분류 부모와 구별",
+      "source": "chem-ladder edges where zoom=true"
+    },
+    "zoom_child_ids": {
+      "description_ko": "사다리 탐색의 다음 단계 ID; 분류 자식과 구별",
+      "source": "chem-ladder edges where zoom=true"
+    }
+  },
+  "notes_ko": [
+    "null을 0으로 바꾸지 않는다. 상대원자량은 무차원이다.",
+    "초중원소 예상 상태는 실측 상태로 표시하지 않는다.",
+    "족/블록은 표시 관례이며 3족 논쟁을 해결한다는 뜻이 아니다."
+  ],
+  "data_sha256": "288c4ef57a4ce831e12f9775cbd57c80779b32d49799171b8f68069eb94e4700"
+}

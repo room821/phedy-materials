@@ -1,0 +1,2824 @@
+{
+  "id": "chem-crystals",
+  "version": 1,
+  "schema_version": "1.0",
+  "created": "2026-12-10",
+  "crystals": [
+    {
+      "id": "crystal:NaCl-rocksalt",
+      "name_ko": "염화 소듐(암염형)",
+      "name_en": "NaCl-rocksalt",
+      "formula": "NaCl",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "AB_cF8_225_a_b-001",
+        "space_group_number": 225,
+        "iupac_atomic_numbers": [
+          11,
+          17
+        ],
+        "pubchem_cid": 5234
+      },
+      "cell": {
+        "a": 5.6402,
+        "b": 5.6402,
+        "c": 5.6402,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          5.6402,
+          0,
+          0
+        ],
+        [
+          0.0,
+          5.6402,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.6402
+        ]
+      ],
+      "space_group": {
+        "number": 225,
+        "symbol": "Fm-3m"
+      },
+      "sites": [
+        {
+          "element": "Cl",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Cl",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Cl",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Cl",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Na",
+          "fractional": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Na",
+          "fractional": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Na",
+          "fractional": [
+            0.0,
+            0.5,
+            0.0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Na",
+          "fractional": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": "pubchem:5234",
+      "element_ids": [
+        "element:11",
+        "element:17"
+      ],
+      "prototype_source_url": "https://aflow.org/p/AB_cF8_225_a_b-001/",
+      "field_sources": {
+        "cell": "https://journals.iucr.org/j/issues/2014/03/00/fs5069/",
+        "space_group": "https://aflow.org/p/AB_cF8_225_a_b-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "Cl: 4a, Na: 4b. 이온 결정이며 독립 NaCl 분자의 배열이 아니다.",
+      "scale": {
+        "cell_lengths_nm": [
+          0.56402,
+          0.56402,
+          0.56402
+        ],
+        "cell_volume_angstrom3": 179.42523043680802
+      },
+      "parent_ids": [
+        "pubchem:5234"
+      ],
+      "child_ids": [
+        "lattice:NaCl-rocksalt"
+      ],
+      "site_count": 8,
+      "effective_atom_count": 8,
+      "effective_composition": {
+        "Cl": 4,
+        "Na": 4
+      },
+      "zoom_parent_ids": [
+        "element:11",
+        "element:17",
+        "pubchem:5234"
+      ],
+      "zoom_child_ids": [
+        "lattice:NaCl-rocksalt"
+      ]
+    },
+    {
+      "id": "crystal:CsCl",
+      "name_ko": "염화 세슘",
+      "name_en": "CsCl",
+      "formula": "CsCl",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "AB_cP2_221_a_b-002",
+        "space_group_number": 221,
+        "iupac_atomic_numbers": [
+          17,
+          55
+        ]
+      },
+      "cell": {
+        "a": 4.123,
+        "b": 4.123,
+        "c": 4.123,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          4.123,
+          0,
+          0
+        ],
+        [
+          0.0,
+          4.123,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          4.123
+        ]
+      ],
+      "space_group": {
+        "number": 221,
+        "symbol": "Pm-3m"
+      },
+      "sites": [
+        {
+          "element": "Cl",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Cs",
+          "fractional": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:17",
+        "element:55"
+      ],
+      "prototype_source_url": "https://aflow.org/p/AB_cP2_221_a_b-002/",
+      "field_sources": {
+        "cell": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v2.pdf",
+        "space_group": "https://aflow.org/p/AB_cP2_221_a_b-002/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "pressure_Pa": null,
+        "note_ko": "NBS Circular 539 vol.2, CsCl 25 °C 대표값."
+      },
+      "notes_ko": "대표 교과 근삿값 a=4.123 Å. 서로 다른 이온이므로 bcc 브라베 격자가 아니라 단순 입방 격자+2원자 기저.",
+      "scale": {
+        "cell_lengths_nm": [
+          0.4123,
+          0.4123,
+          0.4123
+        ],
+        "cell_volume_angstrom3": 70.08740886700002
+      },
+      "parent_ids": [
+        "element:17",
+        "element:55"
+      ],
+      "child_ids": [
+        "lattice:CsCl"
+      ],
+      "site_count": 2,
+      "effective_atom_count": 2,
+      "effective_composition": {
+        "Cl": 1,
+        "Cs": 1
+      },
+      "zoom_parent_ids": [
+        "element:17",
+        "element:55"
+      ],
+      "zoom_child_ids": [
+        "lattice:CsCl"
+      ]
+    },
+    {
+      "id": "crystal:C-diamond",
+      "name_ko": "다이아몬드",
+      "name_en": "C-diamond",
+      "formula": "C",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF8_227_a-001",
+        "space_group_number": 227,
+        "iupac_atomic_numbers": [
+          6
+        ]
+      },
+      "cell": {
+        "a": 3.567,
+        "b": 3.567,
+        "c": 3.567,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          3.567,
+          0,
+          0
+        ],
+        [
+          0.0,
+          3.567,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          3.567
+        ]
+      ],
+      "space_group": {
+        "number": 227,
+        "symbol": "Fd-3m"
+      },
+      "sites": [
+        {
+          "element": "C",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0.25,
+            0.75,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0.75,
+            0.25,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0.75,
+            0.75,
+            0.25
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:6"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF8_227_a-001/",
+      "field_sources": {
+        "cell": "https://srdata.nist.gov/CeramicDataPortal/Scd/Z00498",
+        "space_group": "https://aflow.org/p/A_cF8_227_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "원점은 원자 자리(1/8,1/8,1/8만큼 이동한 다른 설정과 동등). NIST의 대표값은 0.1 GPa 표에 있다.",
+      "scale": {
+        "cell_lengths_nm": [
+          0.3567,
+          0.3567,
+          0.3567
+        ],
+        "cell_volume_angstrom3": 45.384685263
+      },
+      "parent_ids": [
+        "element:6"
+      ],
+      "child_ids": [
+        "lattice:C-diamond"
+      ],
+      "site_count": 8,
+      "effective_atom_count": 8,
+      "effective_composition": {
+        "C": 8
+      },
+      "zoom_parent_ids": [
+        "element:6"
+      ],
+      "zoom_child_ids": [
+        "lattice:C-diamond"
+      ]
+    },
+    {
+      "id": "crystal:C-graphite",
+      "name_ko": "흑연(육방정 AB 적층)",
+      "name_en": "C-graphite",
+      "formula": "C",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_hP4_194_bc-001",
+        "space_group_number": 194,
+        "iupac_atomic_numbers": [
+          6
+        ]
+      },
+      "cell": {
+        "a": 2.464,
+        "b": 2.464,
+        "c": 6.711,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 120,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          2.464,
+          0,
+          0
+        ],
+        [
+          -1.232,
+          2.133886595,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          6.711
+        ]
+      ],
+      "space_group": {
+        "number": 194,
+        "symbol": "P63/mmc"
+      },
+      "sites": [
+        {
+          "element": "C",
+          "fractional": [
+            0,
+            0,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0,
+            0,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0.333333333,
+            0.666666667,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "C",
+          "fractional": [
+            0.666666667,
+            0.333333333,
+            0.75
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:6"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_hP4_194_bc-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/carbon/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_hP4_194_bc-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "흑연의 벌집 층 4개 기저 원자. hcp 금속 기저와 다르다.",
+      "scale": {
+        "cell_lengths_nm": [
+          0.2464,
+          0.2464,
+          0.6711
+        ],
+        "cell_volume_angstrom3": 35.28574388180688
+      },
+      "parent_ids": [
+        "element:6"
+      ],
+      "child_ids": [
+        "lattice:C-graphite"
+      ],
+      "site_count": 4,
+      "effective_atom_count": 4,
+      "effective_composition": {
+        "C": 4
+      },
+      "zoom_parent_ids": [
+        "element:6"
+      ],
+      "zoom_child_ids": [
+        "lattice:C-graphite"
+      ]
+    },
+    {
+      "id": "crystal:H2O-ice-Ih",
+      "name_ko": "얼음 Ih(양성자 무질서 평균구조)",
+      "name_en": "H2O-ice-Ih",
+      "formula": "H2O",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": null,
+        "space_group_number": 194,
+        "iupac_atomic_numbers": [
+          1,
+          8
+        ],
+        "pubchem_cid": 962
+      },
+      "cell": {
+        "a": 4.511,
+        "b": 4.511,
+        "c": 7.346,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 120,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          4.511,
+          0,
+          0
+        ],
+        [
+          -2.2555,
+          3.906640596,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          7.346
+        ]
+      ],
+      "space_group": {
+        "number": 194,
+        "symbol": "P63/mmc"
+      },
+      "sites": [
+        {
+          "element": "O",
+          "fractional": [
+            0.333333333,
+            0.666666667,
+            0.06226
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "O",
+          "fractional": [
+            0.666666667,
+            0.333333333,
+            0.93774
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "O",
+          "fractional": [
+            0.666666667,
+            0.333333333,
+            0.56226
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "O",
+          "fractional": [
+            0.333333333,
+            0.666666667,
+            0.43774
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.333333333,
+            0.666666667,
+            0.178
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.666666667,
+            0.333333333,
+            0.822
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.666666667,
+            0.333333333,
+            0.678
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.333333333,
+            0.666666667,
+            0.322
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.439,
+            0.878,
+            0.02
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.561,
+            0.122,
+            0.98
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.561,
+            0.439,
+            0.52
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.439,
+            0.561,
+            0.48
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.122,
+            0.561,
+            0.02
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.878,
+            0.439,
+            0.98
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.561,
+            0.122,
+            0.52
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.439,
+            0.878,
+            0.48
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.439,
+            0.561,
+            0.02
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.561,
+            0.439,
+            0.98
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.878,
+            0.439,
+            0.52
+          ],
+          "occupancy": 0.5
+        },
+        {
+          "element": "H",
+          "fractional": [
+            0.122,
+            0.561,
+            0.48
+          ],
+          "occupancy": 0.5
+        }
+      ],
+      "chemical_entity_id": "pubchem:962",
+      "element_ids": [
+        "element:1",
+        "element:8"
+      ],
+      "prototype_source_url": null,
+      "field_sources": {
+        "cell": "https://mrlweb.mrl.ucsb.edu/~seshadri/2016_286G/Charge-Ice.pdf",
+        "space_group": "https://mrlweb.mrl.ucsb.edu/~seshadri/2016_286G/Charge-Ice.pdf",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "Goto et al., J. Chem. Phys. 93 (1990) 1412의 교과용 반올림값. H 점유율 0.5. 가능한 H 자리를 모두 동시에 점유하는 물 분자가 아니다. 무질서 평균구조이며 특정 양성자 배열을 뜻하지 않는다.",
+      "scale": {
+        "cell_lengths_nm": [
+          0.4511,
+          0.4511,
+          0.7346
+        ],
+        "cell_volume_angstrom3": 129.45749818197237
+      },
+      "sites_model": "proton_disordered_average",
+      "parent_ids": [
+        "pubchem:962"
+      ],
+      "child_ids": [
+        "lattice:H2O-ice-Ih"
+      ],
+      "site_count": 20,
+      "effective_atom_count": 12.0,
+      "effective_composition": {
+        "O": 4,
+        "H": 8.0
+      },
+      "zoom_parent_ids": [
+        "element:1",
+        "element:8",
+        "pubchem:962"
+      ],
+      "zoom_child_ids": [
+        "lattice:H2O-ice-Ih"
+      ]
+    },
+    {
+      "id": "crystal:ZnS-zincblende",
+      "name_ko": "황화 아연(섬아연석형)",
+      "name_en": "ZnS-zincblende",
+      "formula": "ZnS",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "AB_cF8_216_a_c-001",
+        "space_group_number": 216,
+        "iupac_atomic_numbers": [
+          16,
+          30
+        ]
+      },
+      "cell": {
+        "a": 5.4093,
+        "b": 5.4093,
+        "c": 5.4093,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          5.4093,
+          0,
+          0
+        ],
+        [
+          0.0,
+          5.4093,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.4093
+        ]
+      ],
+      "space_group": {
+        "number": 216,
+        "symbol": "F-43m"
+      },
+      "sites": [
+        {
+          "element": "S",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "S",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "S",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "S",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Zn",
+          "fractional": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Zn",
+          "fractional": [
+            0.25,
+            0.75,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Zn",
+          "fractional": [
+            0.75,
+            0.25,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Zn",
+          "fractional": [
+            0.75,
+            0.75,
+            0.25
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:16",
+        "element:30"
+      ],
+      "prototype_source_url": "https://aflow.org/p/AB_cF8_216_a_c-001/",
+      "field_sources": {
+        "cell": "https://msaweb.org/AmMin/AM46/AM46_1399.pdf",
+        "space_group": "https://aflow.org/p/AB_cF8_216_a_c-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "S: 4a, Zn: 4c. a는 25 °C 값. 우르츠광형과 다르다.",
+      "scale": {
+        "cell_lengths_nm": [
+          0.54093,
+          0.54093,
+          0.54093
+        ],
+        "cell_volume_angstrom3": 158.278965942357
+      },
+      "parent_ids": [
+        "element:16",
+        "element:30"
+      ],
+      "child_ids": [
+        "lattice:ZnS-zincblende"
+      ],
+      "site_count": 8,
+      "effective_atom_count": 8,
+      "effective_composition": {
+        "S": 4,
+        "Zn": 4
+      },
+      "zoom_parent_ids": [
+        "element:16",
+        "element:30"
+      ],
+      "zoom_child_ids": [
+        "lattice:ZnS-zincblende"
+      ]
+    },
+    {
+      "id": "crystal:CaF2-fluorite",
+      "name_ko": "플루오린화 칼슘(형석형)",
+      "name_en": "CaF2-fluorite",
+      "formula": "CaF2",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "AB2_cF12_225_a_c-001",
+        "space_group_number": 225,
+        "iupac_atomic_numbers": [
+          9,
+          20
+        ]
+      },
+      "cell": {
+        "a": 5.462,
+        "b": 5.462,
+        "c": 5.462,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          5.462,
+          0,
+          0
+        ],
+        [
+          0.0,
+          5.462,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.462
+        ]
+      ],
+      "space_group": {
+        "number": 225,
+        "symbol": "Fm-3m"
+      },
+      "sites": [
+        {
+          "element": "Ca",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ca",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ca",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ca",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "F",
+          "fractional": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "F",
+          "fractional": [
+            0.25,
+            0.25,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "F",
+          "fractional": [
+            0.25,
+            0.75,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "F",
+          "fractional": [
+            0.25,
+            0.75,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "F",
+          "fractional": [
+            0.75,
+            0.25,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "F",
+          "fractional": [
+            0.75,
+            0.25,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "F",
+          "fractional": [
+            0.75,
+            0.75,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "F",
+          "fractional": [
+            0.75,
+            0.75,
+            0.75
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:20",
+        "element:9"
+      ],
+      "prototype_source_url": "https://aflow.org/p/AB2_cF12_225_a_c-001/",
+      "field_sources": {
+        "cell": "https://www.crystallography.fr/mathcryst/pdf/sofia2017/Hadermann_Sofia_2017.pdf",
+        "space_group": "https://aflow.org/p/AB2_cF12_225_a_c-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "Ca:4a, F:8c. 단위세포당 Ca 4, F 8.",
+      "scale": {
+        "cell_lengths_nm": [
+          0.5462,
+          0.5462,
+          0.5462
+        ],
+        "cell_volume_angstrom3": 162.95027112799997
+      },
+      "parent_ids": [
+        "element:20",
+        "element:9"
+      ],
+      "child_ids": [
+        "lattice:CaF2-fluorite"
+      ],
+      "site_count": 12,
+      "effective_atom_count": 12,
+      "effective_composition": {
+        "Ca": 4,
+        "F": 8
+      },
+      "zoom_parent_ids": [
+        "element:20",
+        "element:9"
+      ],
+      "zoom_child_ids": [
+        "lattice:CaF2-fluorite"
+      ]
+    },
+    {
+      "id": "crystal:Cu-fcc",
+      "name_ko": "구리",
+      "name_en": "Cu-fcc",
+      "formula": "Cu",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF4_225_a-001",
+        "space_group_number": 225,
+        "iupac_atomic_numbers": [
+          29
+        ]
+      },
+      "cell": {
+        "a": 3.6149,
+        "b": 3.6149,
+        "c": 3.6149,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          3.6149,
+          0,
+          0
+        ],
+        [
+          0.0,
+          3.6149,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          3.6149
+        ]
+      ],
+      "space_group": {
+        "number": 225,
+        "symbol": "Fm-3m"
+      },
+      "sites": [
+        {
+          "element": "Cu",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Cu",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Cu",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Cu",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:29"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF4_225_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/copper/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cF4_225_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.36149,
+          0.36149,
+          0.36149
+        ],
+        "cell_volume_angstrom3": 47.237713015949
+      },
+      "parent_ids": [
+        "element:29"
+      ],
+      "child_ids": [
+        "lattice:Cu-fcc"
+      ],
+      "site_count": 4,
+      "effective_atom_count": 4,
+      "effective_composition": {
+        "Cu": 4
+      },
+      "zoom_parent_ids": [
+        "element:29"
+      ],
+      "zoom_child_ids": [
+        "lattice:Cu-fcc"
+      ]
+    },
+    {
+      "id": "crystal:Fe-bcc",
+      "name_ko": "철(알파 철)",
+      "name_en": "Fe-bcc",
+      "formula": "Fe",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cI2_229_a-001",
+        "space_group_number": 229,
+        "iupac_atomic_numbers": [
+          26
+        ]
+      },
+      "cell": {
+        "a": 2.8665,
+        "b": 2.8665,
+        "c": 2.8665,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          2.8665,
+          0,
+          0
+        ],
+        [
+          0.0,
+          2.8665,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          2.8665
+        ]
+      ],
+      "space_group": {
+        "number": 229,
+        "symbol": "Im-3m"
+      },
+      "sites": [
+        {
+          "element": "Fe",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Fe",
+          "fractional": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:26"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cI2_229_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/iron/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cI2_229_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.28665,
+          0.28665,
+          0.28665
+        ],
+        "cell_volume_angstrom3": 23.553520979625
+      },
+      "parent_ids": [
+        "element:26"
+      ],
+      "child_ids": [
+        "lattice:Fe-bcc"
+      ],
+      "site_count": 2,
+      "effective_atom_count": 2,
+      "effective_composition": {
+        "Fe": 2
+      },
+      "zoom_parent_ids": [
+        "element:26"
+      ],
+      "zoom_child_ids": [
+        "lattice:Fe-bcc"
+      ]
+    },
+    {
+      "id": "crystal:Si-diamond",
+      "name_ko": "규소",
+      "name_en": "Si-diamond",
+      "formula": "Si",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF8_227_a-001",
+        "space_group_number": 227,
+        "iupac_atomic_numbers": [
+          14
+        ]
+      },
+      "cell": {
+        "a": 5.4309,
+        "b": 5.4309,
+        "c": 5.4309,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          5.4309,
+          0,
+          0
+        ],
+        [
+          0.0,
+          5.4309,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.4309
+        ]
+      ],
+      "space_group": {
+        "number": 227,
+        "symbol": "Fd-3m"
+      },
+      "sites": [
+        {
+          "element": "Si",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Si",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Si",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Si",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Si",
+          "fractional": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Si",
+          "fractional": [
+            0.25,
+            0.75,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Si",
+          "fractional": [
+            0.75,
+            0.25,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Si",
+          "fractional": [
+            0.75,
+            0.75,
+            0.25
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:14"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF8_227_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/silicon/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cF8_227_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.54309,
+          0.54309,
+          0.54309
+        ],
+        "cell_volume_angstrom3": 160.18262942562902
+      },
+      "parent_ids": [
+        "element:14"
+      ],
+      "child_ids": [
+        "lattice:Si-diamond"
+      ],
+      "site_count": 8,
+      "effective_atom_count": 8,
+      "effective_composition": {
+        "Si": 8
+      },
+      "zoom_parent_ids": [
+        "element:14"
+      ],
+      "zoom_child_ids": [
+        "lattice:Si-diamond"
+      ]
+    },
+    {
+      "id": "crystal:Ge-diamond",
+      "name_ko": "저마늄",
+      "name_en": "Ge-diamond",
+      "formula": "Ge",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF8_227_a-001",
+        "space_group_number": 227,
+        "iupac_atomic_numbers": [
+          32
+        ]
+      },
+      "cell": {
+        "a": 5.6575,
+        "b": 5.6575,
+        "c": 5.6575,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          5.6575,
+          0,
+          0
+        ],
+        [
+          0.0,
+          5.6575,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.6575
+        ]
+      ],
+      "space_group": {
+        "number": 227,
+        "symbol": "Fd-3m"
+      },
+      "sites": [
+        {
+          "element": "Ge",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ge",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ge",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ge",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ge",
+          "fractional": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ge",
+          "fractional": [
+            0.25,
+            0.75,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ge",
+          "fractional": [
+            0.75,
+            0.25,
+            0.75
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ge",
+          "fractional": [
+            0.75,
+            0.75,
+            0.25
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:32"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF8_227_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/germanium/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cF8_227_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "WebElements의 Ge 공간군 225 표기는 다이아몬드 기저와 불일치한다. 격자상수만 사용하고 공간군·기저는 AFLOW 다이아몬드형(227)을 따른다.",
+      "scale": {
+        "cell_lengths_nm": [
+          0.56575,
+          0.56575,
+          0.56575
+        ],
+        "cell_volume_angstrom3": 181.08133510937498
+      },
+      "parent_ids": [
+        "element:32"
+      ],
+      "child_ids": [
+        "lattice:Ge-diamond"
+      ],
+      "site_count": 8,
+      "effective_atom_count": 8,
+      "effective_composition": {
+        "Ge": 8
+      },
+      "zoom_parent_ids": [
+        "element:32"
+      ],
+      "zoom_child_ids": [
+        "lattice:Ge-diamond"
+      ]
+    },
+    {
+      "id": "crystal:Al-fcc",
+      "name_ko": "알루미늄",
+      "name_en": "Al-fcc",
+      "formula": "Al",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF4_225_a-001",
+        "space_group_number": 225,
+        "iupac_atomic_numbers": [
+          13
+        ]
+      },
+      "cell": {
+        "a": 4.0495,
+        "b": 4.0495,
+        "c": 4.0495,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          4.0495,
+          0,
+          0
+        ],
+        [
+          0.0,
+          4.0495,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0495
+        ]
+      ],
+      "space_group": {
+        "number": 225,
+        "symbol": "Fm-3m"
+      },
+      "sites": [
+        {
+          "element": "Al",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Al",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Al",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Al",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:13"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF4_225_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/aluminium/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cF4_225_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.40495,
+          0.40495,
+          0.40495
+        ],
+        "cell_volume_angstrom3": 66.405524287375
+      },
+      "parent_ids": [
+        "element:13"
+      ],
+      "child_ids": [
+        "lattice:Al-fcc"
+      ],
+      "site_count": 4,
+      "effective_atom_count": 4,
+      "effective_composition": {
+        "Al": 4
+      },
+      "zoom_parent_ids": [
+        "element:13"
+      ],
+      "zoom_child_ids": [
+        "lattice:Al-fcc"
+      ]
+    },
+    {
+      "id": "crystal:Ag-fcc",
+      "name_ko": "은",
+      "name_en": "Ag-fcc",
+      "formula": "Ag",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF4_225_a-001",
+        "space_group_number": 225,
+        "iupac_atomic_numbers": [
+          47
+        ]
+      },
+      "cell": {
+        "a": 4.0853,
+        "b": 4.0853,
+        "c": 4.0853,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          4.0853,
+          0,
+          0
+        ],
+        [
+          0.0,
+          4.0853,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0853
+        ]
+      ],
+      "space_group": {
+        "number": 225,
+        "symbol": "Fm-3m"
+      },
+      "sites": [
+        {
+          "element": "Ag",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ag",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ag",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ag",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:47"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF4_225_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/silver/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cF4_225_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.40853,
+          0.40853,
+          0.40853
+        ],
+        "cell_volume_angstrom3": 68.18233373047701
+      },
+      "parent_ids": [
+        "element:47"
+      ],
+      "child_ids": [
+        "lattice:Ag-fcc"
+      ],
+      "site_count": 4,
+      "effective_atom_count": 4,
+      "effective_composition": {
+        "Ag": 4
+      },
+      "zoom_parent_ids": [
+        "element:47"
+      ],
+      "zoom_child_ids": [
+        "lattice:Ag-fcc"
+      ]
+    },
+    {
+      "id": "crystal:Au-fcc",
+      "name_ko": "금",
+      "name_en": "Au-fcc",
+      "formula": "Au",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF4_225_a-001",
+        "space_group_number": 225,
+        "iupac_atomic_numbers": [
+          79
+        ]
+      },
+      "cell": {
+        "a": 4.0782,
+        "b": 4.0782,
+        "c": 4.0782,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          4.0782,
+          0,
+          0
+        ],
+        [
+          0.0,
+          4.0782,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0782
+        ]
+      ],
+      "space_group": {
+        "number": 225,
+        "symbol": "Fm-3m"
+      },
+      "sites": [
+        {
+          "element": "Au",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Au",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Au",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Au",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:79"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF4_225_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/gold/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cF4_225_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.40782,
+          0.40782,
+          0.40782
+        ],
+        "cell_volume_angstrom3": 67.82746109176799
+      },
+      "parent_ids": [
+        "element:79"
+      ],
+      "child_ids": [
+        "lattice:Au-fcc"
+      ],
+      "site_count": 4,
+      "effective_atom_count": 4,
+      "effective_composition": {
+        "Au": 4
+      },
+      "zoom_parent_ids": [
+        "element:79"
+      ],
+      "zoom_child_ids": [
+        "lattice:Au-fcc"
+      ]
+    },
+    {
+      "id": "crystal:Ni-fcc",
+      "name_ko": "니켈",
+      "name_en": "Ni-fcc",
+      "formula": "Ni",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF4_225_a-001",
+        "space_group_number": 225,
+        "iupac_atomic_numbers": [
+          28
+        ]
+      },
+      "cell": {
+        "a": 3.524,
+        "b": 3.524,
+        "c": 3.524,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          3.524,
+          0,
+          0
+        ],
+        [
+          0.0,
+          3.524,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          3.524
+        ]
+      ],
+      "space_group": {
+        "number": 225,
+        "symbol": "Fm-3m"
+      },
+      "sites": [
+        {
+          "element": "Ni",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ni",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ni",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ni",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:28"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF4_225_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/nickel/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cF4_225_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.3524,
+          0.3524,
+          0.3524
+        ],
+        "cell_volume_angstrom3": 43.763061824
+      },
+      "parent_ids": [
+        "element:28"
+      ],
+      "child_ids": [
+        "lattice:Ni-fcc"
+      ],
+      "site_count": 4,
+      "effective_atom_count": 4,
+      "effective_composition": {
+        "Ni": 4
+      },
+      "zoom_parent_ids": [
+        "element:28"
+      ],
+      "zoom_child_ids": [
+        "lattice:Ni-fcc"
+      ]
+    },
+    {
+      "id": "crystal:Pb-fcc",
+      "name_ko": "납",
+      "name_en": "Pb-fcc",
+      "formula": "Pb",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cF4_225_a-001",
+        "space_group_number": 225,
+        "iupac_atomic_numbers": [
+          82
+        ]
+      },
+      "cell": {
+        "a": 4.9508,
+        "b": 4.9508,
+        "c": 4.9508,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          4.9508,
+          0,
+          0
+        ],
+        [
+          0.0,
+          4.9508,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          4.9508
+        ]
+      ],
+      "space_group": {
+        "number": 225,
+        "symbol": "Fm-3m"
+      },
+      "sites": [
+        {
+          "element": "Pb",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Pb",
+          "fractional": [
+            0,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Pb",
+          "fractional": [
+            0.5,
+            0,
+            0.5
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Pb",
+          "fractional": [
+            0.5,
+            0.5,
+            0
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:82"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cF4_225_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/lead/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cF4_225_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.49508,
+          0.49508,
+          0.49508
+        ],
+        "cell_volume_angstrom3": 121.346190504512
+      },
+      "parent_ids": [
+        "element:82"
+      ],
+      "child_ids": [
+        "lattice:Pb-fcc"
+      ],
+      "site_count": 4,
+      "effective_atom_count": 4,
+      "effective_composition": {
+        "Pb": 4
+      },
+      "zoom_parent_ids": [
+        "element:82"
+      ],
+      "zoom_child_ids": [
+        "lattice:Pb-fcc"
+      ]
+    },
+    {
+      "id": "crystal:W-bcc",
+      "name_ko": "텅스텐",
+      "name_en": "W-bcc",
+      "formula": "W",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_cI2_229_a-001",
+        "space_group_number": 229,
+        "iupac_atomic_numbers": [
+          74
+        ]
+      },
+      "cell": {
+        "a": 3.1652,
+        "b": 3.1652,
+        "c": 3.1652,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 90,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          3.1652,
+          0,
+          0
+        ],
+        [
+          0.0,
+          3.1652,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          3.1652
+        ]
+      ],
+      "space_group": {
+        "number": 229,
+        "symbol": "Im-3m"
+      },
+      "sites": [
+        {
+          "element": "W",
+          "fractional": [
+            0,
+            0,
+            0
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "W",
+          "fractional": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:74"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_cI2_229_a-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/tungsten/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_cI2_229_a-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.31652,
+          0.31652,
+          0.31652
+        ],
+        "cell_volume_angstrom3": 31.710527839808
+      },
+      "parent_ids": [
+        "element:74"
+      ],
+      "child_ids": [
+        "lattice:W-bcc"
+      ],
+      "site_count": 2,
+      "effective_atom_count": 2,
+      "effective_composition": {
+        "W": 2
+      },
+      "zoom_parent_ids": [
+        "element:74"
+      ],
+      "zoom_child_ids": [
+        "lattice:W-bcc"
+      ]
+    },
+    {
+      "id": "crystal:Mg-hcp",
+      "name_ko": "마그네슘",
+      "name_en": "Mg-hcp",
+      "formula": "Mg",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_hP2_194_c-001",
+        "space_group_number": 194,
+        "iupac_atomic_numbers": [
+          12
+        ]
+      },
+      "cell": {
+        "a": 3.2094,
+        "b": 3.2094,
+        "c": 5.2108,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 120,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          3.2094,
+          0,
+          0
+        ],
+        [
+          -1.6047,
+          2.779421931,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.2108
+        ]
+      ],
+      "space_group": {
+        "number": 194,
+        "symbol": "P63/mmc"
+      },
+      "sites": [
+        {
+          "element": "Mg",
+          "fractional": [
+            0.333333333,
+            0.666666667,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Mg",
+          "fractional": [
+            0.666666667,
+            0.333333333,
+            0.75
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:12"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_hP2_194_c-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/magnesium/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_hP2_194_c-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.32094,
+          0.32094,
+          0.52108
+        ],
+        "cell_volume_angstrom3": 46.48177806467707
+      },
+      "parent_ids": [
+        "element:12"
+      ],
+      "child_ids": [
+        "lattice:Mg-hcp"
+      ],
+      "site_count": 2,
+      "effective_atom_count": 2,
+      "effective_composition": {
+        "Mg": 2
+      },
+      "zoom_parent_ids": [
+        "element:12"
+      ],
+      "zoom_child_ids": [
+        "lattice:Mg-hcp"
+      ]
+    },
+    {
+      "id": "crystal:Zn-hcp",
+      "name_ko": "아연",
+      "name_en": "Zn-hcp",
+      "formula": "Zn",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_hP2_194_c-001",
+        "space_group_number": 194,
+        "iupac_atomic_numbers": [
+          30
+        ]
+      },
+      "cell": {
+        "a": 2.6649,
+        "b": 2.6649,
+        "c": 4.9468,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 120,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          2.6649,
+          0,
+          0
+        ],
+        [
+          -1.33245,
+          2.307871099,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          4.9468
+        ]
+      ],
+      "space_group": {
+        "number": 194,
+        "symbol": "P63/mmc"
+      },
+      "sites": [
+        {
+          "element": "Zn",
+          "fractional": [
+            0.333333333,
+            0.666666667,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Zn",
+          "fractional": [
+            0.666666667,
+            0.333333333,
+            0.75
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:30"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_hP2_194_c-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/zinc/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_hP2_194_c-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.26649,
+          0.26649,
+          0.49468
+        ],
+        "cell_volume_angstrom3": 30.42403538782572
+      },
+      "parent_ids": [
+        "element:30"
+      ],
+      "child_ids": [
+        "lattice:Zn-hcp"
+      ],
+      "site_count": 2,
+      "effective_atom_count": 2,
+      "effective_composition": {
+        "Zn": 2
+      },
+      "zoom_parent_ids": [
+        "element:30"
+      ],
+      "zoom_child_ids": [
+        "lattice:Zn-hcp"
+      ]
+    },
+    {
+      "id": "crystal:Ti-hcp",
+      "name_ko": "타이타늄(알파 상)",
+      "name_en": "Ti-hcp",
+      "formula": "Ti",
+      "ladder_level": "unit_cell",
+      "external_ids": {
+        "aflow_prototype": "A_hP2_194_c-001",
+        "space_group_number": 194,
+        "iupac_atomic_numbers": [
+          22
+        ]
+      },
+      "cell": {
+        "a": 2.9508,
+        "b": 2.9508,
+        "c": 4.6855,
+        "alpha": 90,
+        "beta": 90,
+        "gamma": 120,
+        "length_unit": "angstrom",
+        "angle_unit": "degree",
+        "convention": "conventional"
+      },
+      "lattice_vectors_angstrom": [
+        [
+          2.9508,
+          0,
+          0
+        ],
+        [
+          -1.4754,
+          2.555467761,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          4.6855
+        ]
+      ],
+      "space_group": {
+        "number": 194,
+        "symbol": "P63/mmc"
+      },
+      "sites": [
+        {
+          "element": "Ti",
+          "fractional": [
+            0.333333333,
+            0.666666667,
+            0.25
+          ],
+          "occupancy": 1
+        },
+        {
+          "element": "Ti",
+          "fractional": [
+            0.666666667,
+            0.333333333,
+            0.75
+          ],
+          "occupancy": 1
+        }
+      ],
+      "chemical_entity_id": null,
+      "element_ids": [
+        "element:22"
+      ],
+      "prototype_source_url": "https://aflow.org/p/A_hP2_194_c-001/",
+      "field_sources": {
+        "cell": "https://www.webelements.com/titanium/crystal_structure.html",
+        "space_group": "https://aflow.org/p/A_hP2_194_c-001/",
+        "sites": "Textbook symmetry expansion of the cited prototype; see scripts/crystals.py"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "pressure_Pa": null,
+        "note_ko": "대표 교과값. 정밀 계산에는 원 논문의 온도·압력을 확인한다."
+      },
+      "notes_ko": "",
+      "scale": {
+        "cell_lengths_nm": [
+          0.29508,
+          0.29508,
+          0.46855
+        ],
+        "cell_volume_angstrom3": 35.33182928814357
+      },
+      "parent_ids": [
+        "element:22"
+      ],
+      "child_ids": [
+        "lattice:Ti-hcp"
+      ],
+      "site_count": 2,
+      "effective_atom_count": 2,
+      "effective_composition": {
+        "Ti": 2
+      },
+      "zoom_parent_ids": [
+        "element:22"
+      ],
+      "zoom_child_ids": [
+        "lattice:Ti-hcp"
+      ]
+    }
+  ]
+}

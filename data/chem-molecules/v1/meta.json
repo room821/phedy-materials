@@ -1,0 +1,336 @@
+{
+  "id": "chem-molecules",
+  "kind": "dataset",
+  "version": 1,
+  "name_ko": "교과 분자·화학 실체",
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "rows": 302,
+  "primary_key": "id",
+  "data_key": "molecules",
+  "license": {
+    "curation_and_translations": "CC-BY-4.0",
+    "ontology": "CC-BY-4.0, ChEBI team, EMBL-EBI",
+    "pubchem": "NCBI data usage policy; computed records and factual properties only; no third-party prose/images",
+    "share_alike_sources_used": false
+  },
+  "sources": [
+    {
+      "id": "chebi",
+      "url": "https://www.ebi.ac.uk/chebi/downloadsForward.do",
+      "input_path": "/private/tmp/claude-501/-Users-sarimyun-coding-phedy/60ce8d71-6c9d-473a-8c88-4da45541c93b/scratchpad/dl/chem/chebi_lite.obo",
+      "data_version": "chebi/258",
+      "release_date": "2026-12-04",
+      "terms_parsed": 219229,
+      "sha256": "9781e4b1df7139a43a8a7cafacc4432361eec70514aa48594150ad762a6e5408",
+      "license": "CC-BY-4.0",
+      "attribution": "ChEBI team, EMBL-EBI; Chemical Entities of Biological Interest; selected and Korean-translated"
+    },
+    {
+      "id": "pubchem-pug",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/",
+      "requests_log": "sources/pubchem/requests.jsonl",
+      "property_request": "MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,IsomericSMILES,Title",
+      "computed_3d": "https://pubchem.ncbi.nlm.nih.gov/docs/3d-conformer",
+      "policy": "https://www.ncbi.nlm.nih.gov/home/about/policies/"
+    },
+    {
+      "id": "textbook-membership-overrides",
+      "file": "scripts/membership-overrides.tsv",
+      "sha256": "6219df6b4eb58d967275022bb4db7f8b26b0fa4624bd3de883a02770fd3c67ac",
+      "use": "16 explicit textbook memberships where ChEBI is_a alone leaves only molecular entity; distinct relation, not invented ChEBI edges"
+    },
+    {
+      "id": "rdkit-recovery",
+      "file": "sources/generated-3d/recovery.json",
+      "sha256": "36a52e1985f724cc57b82f33d9dcbda9fff09d1ba4d5a4f70113ed01f0e58ba4",
+      "method": "ETKDGv3, seed 20261210; MMFF94/UFF optimization if supported"
+    },
+    {
+      "id": "legacy-pdb",
+      "input_path": "/Users/sarimyun/Library/Application Support/Claude/side-session-notes/local_c9394e67-5dfc-4080-83b3-b78a6f3addb5/materials/repo/mol",
+      "inventory": "sources/legacy-mol-inventory.json",
+      "license": "Existing material metadata; RCSB PDB CC0 references"
+    }
+  ],
+  "fields": {
+    "id": {
+      "description_ko": "pubchem:<CID> 공식 CID 기반 안정 ID",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "external_ids": {
+      "description_ko": "PubChem CID와 ChEBI 매핑",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "pubchem_cid": {
+      "description_ko": "PubChem CID",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "chebi_id": {
+      "description_ko": "입력 ChEBI의 공식 ID; 검증 불가 null",
+      "source": "ChEBI release 258 exact term lookup, curated aliases, PubChem CHEBI synonyms when present",
+      "unit": null,
+      "missing": null
+    },
+    "name_ko": {
+      "description_ko": "교과 한국어 이름(직접 큐레이션)",
+      "source": "scripts/catalog.tsv: curator terminology; KCS naming conventions",
+      "unit": null,
+      "missing": null
+    },
+    "name_en": {
+      "description_ko": "선정에 사용한 이름",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "pubchem_title": {
+      "description_ko": "PubChem Title",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "chebi_name": {
+      "description_ko": "연결된 ChEBI 원문 이름",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "formula": {
+      "description_ko": "PubChem 분자식; Hill 순서라 H3N 등으로 나올 수 있음",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "molecular_weight": {
+      "description_ko": "분자량에 대응하는 몰질량 수치",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": "g mol^-1",
+      "missing": null
+    },
+    "molecular_weight_unit": {
+      "description_ko": "g mol^-1",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "iupac_name": {
+      "description_ko": "PubChem 계산 IUPAC 이름",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "smiles": {
+      "description_ko": "PubChem 입체정보 포함 SMILES",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "connectivity_smiles": {
+      "description_ko": "입체정보 없는 연결 SMILES",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "smiles_source_field": {
+      "description_ko": "PUG 응답 필드 이름",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "formal_charge": {
+      "description_ko": "SMILES에서 얻은 총 형식전하",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "undefined_stereocenters": {
+      "description_ko": "정의되지 않은 사면체 입체중심 수; 이성질체를 임의 확정하지 않음",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "element_ids": {
+      "description_ko": "수소 포함 조성 원소 참조",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "classification_ids": {
+      "description_ko": "ChEBI is_a 자기 자신·조상 중 선정 분류; 근거 보존용",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "primary_group_ids": {
+      "description_ko": "93개 교과 분류 중 범용 루트(화학 실체·분자 실체·화학 물질)를 제외하고 더 구체적인 후보의 조상이 아닌 가장 가까운 갈래 전부",
+      "source": "ChEBI is_a DAG: remove candidates that are ancestors of another candidate; candidates include exact self, SMARTS motifs and documented textbook memberships",
+      "unit": null,
+      "missing": null
+    },
+    "ancestors": {
+      "description_ko": "분류·작용기 후보의 전체 ChEBI is_a 조상 ID. 93개 외 ID도 포함",
+      "source": "Full ChEBI is_a closure of all selected class and motif candidates",
+      "unit": null,
+      "missing": null
+    },
+    "group_ids": {
+      "description_ko": "primary_group_ids와 같은 호환 색인; 최상위 조상은 ancestors로 이동",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "group_memberships": {
+      "description_ko": "연결별 증거와 관계 종류",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "functional_group_matches": {
+      "description_ko": "SMARTS 부분구조와 해당 SDF 1기반 원자 번호",
+      "source": "scripts/build.py SMARTS with RDKit, 1-based SDF atom mapping",
+      "unit": null,
+      "missing": null
+    },
+    "structure_3d": {
+      "description_ko": "PubChem 또는 RDKit 계산 3D 단일 배좌; source와 coordinate_status로 구별. 없으면 null",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "structure_2d": {
+      "description_ko": "3D가 없을 때만 보존하는 평면 도식; 3D 대체값 아님",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "coordinate_status": {
+      "description_ko": "pubchem_3d / rdkit_3d / pubchem_3d_unavailable",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "coordinate_recovery": {
+      "description_ko": "원래 결측 30종의 RDKit 버전·seed·임베딩·최적화·PubChem 재시도와 결과",
+      "source": "sources/generated-3d/recovery.json",
+      "unit": null,
+      "missing": null
+    },
+    "coordinate_note_ko": {
+      "description_ko": "좌표 결측 사유",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "identity_note_ko": {
+      "description_ko": "CID 종의 해석 범위",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "chebi_mapping": {
+      "description_ko": "정확 매핑·상위 범위·미확인 근거",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "legacy_mol_links": {
+      "description_ko": "기존 33개 mol 재료 중 CID가 정확히 같은 항목과 경로",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "course_tags": {
+      "description_ko": "큐레이션한 교과 영역",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "entity_kind": {
+      "description_ko": "다성분 염·분리 이온과 단일 분자 실체 구분",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "source_url": {
+      "description_ko": "CID 페이지",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "ladder_level": {
+      "description_ko": "분자 단계",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "parent_ids": {
+      "description_ko": "연결된 분류 ID",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "child_ids": {
+      "description_ko": "연결된 결정 상의 ID",
+      "source": "PubChem PUG REST property / record SDF unless explicitly noted",
+      "unit": null,
+      "missing": null
+    },
+    "structure_3d.atoms[]": {
+      "description_ko": "id(1부터), element, x/y/z(Å), formal_charge, isotope. 원본 SDF 순서 보존",
+      "source": "PubChem or generated RDKit SDF atom block; see structure_3d.source",
+      "unit": "angstrom",
+      "missing": null
+    },
+    "structure_3d.bonds[]": {
+      "description_ko": "atom1/atom2=1기반 원자 ID, order=1/2/3, aromatic",
+      "source": "PubChem or generated RDKit SDF bond block",
+      "unit": null,
+      "missing": null
+    },
+    "zoom_parent_ids": {
+      "description_ko": "사다리 탐색의 이전 단계 ID; 분류 부모와 구별",
+      "source": "chem-ladder edges where zoom=true"
+    },
+    "zoom_child_ids": {
+      "description_ko": "사다리 탐색의 다음 단계 ID; 분류 자식과 구별",
+      "source": "chem-ladder edges where zoom=true"
+    },
+    "scale": {
+      "description_ko": "3D 원자 중심 경계상자의 축별 크기(Å)와 대각선(nm). 분류 또는 3D 결측은 null",
+      "source": "derived from PubChem 3D coordinates or conceptual null"
+    },
+    "legacy_pdb_materials": {
+      "description_ko": "별도 참조 배열: mol:<기존 id>, mol_id, name_ko/en, pdb_id, source_url, path, file, units, meta_sha256, glb_sha256, license, identity_note_ko. 없는 소분자 성질·조성·좌표는 추론하지 않음",
+      "source": "Existing repo/mol/*/v1/meta.json and GLB SHA-256",
+      "unit": null,
+      "missing": null
+    }
+  },
+  "notes_ko": [
+    "좌표는 Å, 기존 mol GLB는 nm: 1 Å=0.1 nm.",
+    "RDKit 생성 배좌는 PubChem·실험 구조와 구별하며 생성 로그·seed·버전·SDF를 보존한다. 분리 이온의 상대 배치는 생성하지 않는다.",
+    "비타민·약물 분류는 교육 태그다. 모든 비타민 동족체가 아니라 대표 화학종이다.",
+    "산·염기·당의 전하형, 고리형, 입체형은 CID에 따라 다르며 용액 조성을 뜻하지 않는다."
+  ],
+  "data_sha256": "6a9ea8555273874bd3b1cbfcdfb60cbe64ec492e715cbe9e630fecab194ddee7",
+  "schema_version": "1.1",
+  "legacy_pdb_material_count": 16,
+  "collections": {
+    "molecules": {
+      "rows": 302,
+      "primary_key": "id"
+    },
+    "legacy_pdb_materials": {
+      "rows": 16,
+      "primary_key": "id",
+      "description_ko": "기존 PDB 거대분자·복합체 16개. ID·PDB·GLB 경로·해시·단위·라이선스 참조. 소분자 CID와 별개이며 이 묶음에 GLB를 복제하지 않는다."
+    }
+  }
+}
