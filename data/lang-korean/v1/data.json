@@ -1,0 +1,3145 @@
+{
+  "id": "lang-korean",
+  "version": "1",
+  "records": [
+    {
+      "id": "korean:initial",
+      "name_ko": "초성 19자",
+      "kind": "category",
+      "parent_id": null,
+      "child_ids": [
+        "jamo:1100",
+        "jamo:1101",
+        "jamo:1102",
+        "jamo:1103",
+        "jamo:1104",
+        "jamo:1105",
+        "jamo:1106",
+        "jamo:1107",
+        "jamo:1108",
+        "jamo:1109",
+        "jamo:110A",
+        "jamo:110B",
+        "jamo:110C",
+        "jamo:110D",
+        "jamo:110E",
+        "jamo:110F",
+        "jamo:1110",
+        "jamo:1111",
+        "jamo:1112"
+      ],
+      "external_ids": {
+        "unicode": null
+      },
+      "source_ids": [
+        "nikl"
+      ]
+    },
+    {
+      "id": "korean:medial",
+      "name_ko": "중성 21자",
+      "kind": "category",
+      "parent_id": null,
+      "child_ids": [
+        "jamo:1161",
+        "jamo:1162",
+        "jamo:1163",
+        "jamo:1164",
+        "jamo:1165",
+        "jamo:1166",
+        "jamo:1167",
+        "jamo:1168",
+        "jamo:1169",
+        "jamo:116A",
+        "jamo:116B",
+        "jamo:116C",
+        "jamo:116D",
+        "jamo:116E",
+        "jamo:116F",
+        "jamo:1170",
+        "jamo:1171",
+        "jamo:1172",
+        "jamo:1173",
+        "jamo:1174",
+        "jamo:1175"
+      ],
+      "external_ids": {
+        "unicode": null
+      },
+      "source_ids": [
+        "nikl"
+      ]
+    },
+    {
+      "id": "korean:final",
+      "name_ko": "종성 27자",
+      "kind": "category",
+      "parent_id": null,
+      "child_ids": [
+        "jamo:11A8",
+        "jamo:11A9",
+        "jamo:11AA",
+        "jamo:11AB",
+        "jamo:11AC",
+        "jamo:11AD",
+        "jamo:11AE",
+        "jamo:11AF",
+        "jamo:11B0",
+        "jamo:11B1",
+        "jamo:11B2",
+        "jamo:11B3",
+        "jamo:11B4",
+        "jamo:11B5",
+        "jamo:11B6",
+        "jamo:11B7",
+        "jamo:11B8",
+        "jamo:11B9",
+        "jamo:11BA",
+        "jamo:11BB",
+        "jamo:11BC",
+        "jamo:11BD",
+        "jamo:11BE",
+        "jamo:11BF",
+        "jamo:11C0",
+        "jamo:11C1",
+        "jamo:11C2"
+      ],
+      "external_ids": {
+        "unicode": null
+      },
+      "source_ids": [
+        "nikl"
+      ]
+    },
+    {
+      "id": "korean:dialects",
+      "kind": "category",
+      "name_ko": "전통적 6방언 구획",
+      "parent_id": null,
+      "child_ids": [
+        "dialect-ko:northeast",
+        "dialect-ko:northwest",
+        "dialect-ko:central",
+        "dialect-ko:southwest",
+        "dialect-ko:southeast",
+        "dialect-ko:jeju"
+      ],
+      "external_ids": {},
+      "source_ids": [
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1100",
+      "symbol": "ㄱ",
+      "name_ko": "ㄱ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1100"
+        ],
+        "compatibility_unicode": [
+          "U+3131"
+        ],
+        "ipa": [
+          "k",
+          "ɡ"
+        ]
+      },
+      "conjoining": "ᄀ",
+      "ipa": [
+        "k",
+        "ɡ"
+      ],
+      "ipa_ids": [
+        "ipa:006B",
+        "ipa:0261"
+      ],
+      "principle": "상형",
+      "principle_detail": "혀뿌리가 목구멍을 막는 모양",
+      "components": [],
+      "romanization": [
+        "g"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1101",
+      "symbol": "ㄲ",
+      "name_ko": "ㄲ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1101"
+        ],
+        "compatibility_unicode": [
+          "U+3132"
+        ],
+        "ipa": [
+          "k͈"
+        ]
+      },
+      "conjoining": "ᄁ",
+      "ipa": [
+        "k͈"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": "같은 자음을 나란히 쓰는 각자 병서.",
+      "components": [
+        "ㄱ",
+        "ㄱ"
+      ],
+      "romanization": [
+        "kk"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1102",
+      "symbol": "ㄴ",
+      "name_ko": "ㄴ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1102"
+        ],
+        "compatibility_unicode": [
+          "U+3134"
+        ],
+        "ipa": [
+          "n"
+        ]
+      },
+      "conjoining": "ᄂ",
+      "ipa": [
+        "n"
+      ],
+      "ipa_ids": [
+        "ipa:006E"
+      ],
+      "principle": "상형",
+      "principle_detail": "혀가 윗잇몸에 닿는 모양",
+      "components": [],
+      "romanization": [
+        "n"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1103",
+      "symbol": "ㄷ",
+      "name_ko": "ㄷ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1103"
+        ],
+        "compatibility_unicode": [
+          "U+3137"
+        ],
+        "ipa": [
+          "t",
+          "d"
+        ]
+      },
+      "conjoining": "ᄃ",
+      "ipa": [
+        "t",
+        "d"
+      ],
+      "ipa_ids": [
+        "ipa:0074",
+        "ipa:0064"
+      ],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㄴ"
+      ],
+      "romanization": [
+        "d"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1104",
+      "symbol": "ㄸ",
+      "name_ko": "ㄸ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1104"
+        ],
+        "compatibility_unicode": [
+          "U+3138"
+        ],
+        "ipa": [
+          "t͈"
+        ]
+      },
+      "conjoining": "ᄄ",
+      "ipa": [
+        "t͈"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": "같은 자음을 나란히 쓰는 각자 병서.",
+      "components": [
+        "ㄷ",
+        "ㄷ"
+      ],
+      "romanization": [
+        "tt"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1105",
+      "symbol": "ㄹ",
+      "name_ko": "ㄹ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1105"
+        ],
+        "compatibility_unicode": [
+          "U+3139"
+        ],
+        "ipa": [
+          "ɾ",
+          "l"
+        ]
+      },
+      "conjoining": "ᄅ",
+      "ipa": [
+        "ɾ",
+        "l"
+      ],
+      "ipa_ids": [
+        "ipa:027E",
+        "ipa:006C"
+      ],
+      "principle": "이체",
+      "principle_detail": null,
+      "components": [],
+      "romanization": [
+        "r"
+      ],
+      "note": "ㄹ은 훈민정음 해례의 이체자이며 단순 가획자로 분류하지 않는다.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1106",
+      "symbol": "ㅁ",
+      "name_ko": "ㅁ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1106"
+        ],
+        "compatibility_unicode": [
+          "U+3141"
+        ],
+        "ipa": [
+          "m"
+        ]
+      },
+      "conjoining": "ᄆ",
+      "ipa": [
+        "m"
+      ],
+      "ipa_ids": [
+        "ipa:006D"
+      ],
+      "principle": "상형",
+      "principle_detail": "입의 모양",
+      "components": [],
+      "romanization": [
+        "m"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1107",
+      "symbol": "ㅂ",
+      "name_ko": "ㅂ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1107"
+        ],
+        "compatibility_unicode": [
+          "U+3142"
+        ],
+        "ipa": [
+          "p",
+          "b"
+        ]
+      },
+      "conjoining": "ᄇ",
+      "ipa": [
+        "p",
+        "b"
+      ],
+      "ipa_ids": [
+        "ipa:0070",
+        "ipa:0062"
+      ],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㅁ"
+      ],
+      "romanization": [
+        "b"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1108",
+      "symbol": "ㅃ",
+      "name_ko": "ㅃ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1108"
+        ],
+        "compatibility_unicode": [
+          "U+3143"
+        ],
+        "ipa": [
+          "p͈"
+        ]
+      },
+      "conjoining": "ᄈ",
+      "ipa": [
+        "p͈"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": "같은 자음을 나란히 쓰는 각자 병서.",
+      "components": [
+        "ㅂ",
+        "ㅂ"
+      ],
+      "romanization": [
+        "pp"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1109",
+      "symbol": "ㅅ",
+      "name_ko": "ㅅ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1109"
+        ],
+        "compatibility_unicode": [
+          "U+3145"
+        ],
+        "ipa": [
+          "s",
+          "ɕ"
+        ]
+      },
+      "conjoining": "ᄉ",
+      "ipa": [
+        "s",
+        "ɕ"
+      ],
+      "ipa_ids": [
+        "ipa:0073",
+        "ipa:0255"
+      ],
+      "principle": "상형",
+      "principle_detail": "이의 모양",
+      "components": [],
+      "romanization": [
+        "s"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:110A",
+      "symbol": "ㅆ",
+      "name_ko": "ㅆ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+110A"
+        ],
+        "compatibility_unicode": [
+          "U+3146"
+        ],
+        "ipa": [
+          "s͈",
+          "ɕ͈"
+        ]
+      },
+      "conjoining": "ᄊ",
+      "ipa": [
+        "s͈",
+        "ɕ͈"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": "같은 자음을 나란히 쓰는 각자 병서.",
+      "components": [
+        "ㅅ",
+        "ㅅ"
+      ],
+      "romanization": [
+        "ss"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:110B",
+      "symbol": "ㅇ",
+      "name_ko": "ㅇ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+110B"
+        ],
+        "compatibility_unicode": [
+          "U+3147"
+        ],
+        "ipa": [
+          ""
+        ]
+      },
+      "conjoining": "ᄋ",
+      "ipa": [
+        ""
+      ],
+      "ipa_ids": [],
+      "principle": "상형",
+      "principle_detail": "목구멍의 모양",
+      "components": [],
+      "romanization": [
+        ""
+      ],
+      "note": "초성 ㅇ은 음가 없는 자리표지. 종성 ㅇ은 /ŋ/.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:110C",
+      "symbol": "ㅈ",
+      "name_ko": "ㅈ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+110C"
+        ],
+        "compatibility_unicode": [
+          "U+3148"
+        ],
+        "ipa": [
+          "t͡ɕ",
+          "d͡ʑ"
+        ]
+      },
+      "conjoining": "ᄌ",
+      "ipa": [
+        "t͡ɕ",
+        "d͡ʑ"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㅅ"
+      ],
+      "romanization": [
+        "j"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:110D",
+      "symbol": "ㅉ",
+      "name_ko": "ㅉ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+110D"
+        ],
+        "compatibility_unicode": [
+          "U+3149"
+        ],
+        "ipa": [
+          "t͡ɕ͈"
+        ]
+      },
+      "conjoining": "ᄍ",
+      "ipa": [
+        "t͡ɕ͈"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": "같은 자음을 나란히 쓰는 각자 병서.",
+      "components": [
+        "ㅈ",
+        "ㅈ"
+      ],
+      "romanization": [
+        "jj"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:110E",
+      "symbol": "ㅊ",
+      "name_ko": "ㅊ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+110E"
+        ],
+        "compatibility_unicode": [
+          "U+314A"
+        ],
+        "ipa": [
+          "t͡ɕʰ"
+        ]
+      },
+      "conjoining": "ᄎ",
+      "ipa": [
+        "t͡ɕʰ"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㅈ"
+      ],
+      "romanization": [
+        "ch"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:110F",
+      "symbol": "ㅋ",
+      "name_ko": "ㅋ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+110F"
+        ],
+        "compatibility_unicode": [
+          "U+314B"
+        ],
+        "ipa": [
+          "kʰ"
+        ]
+      },
+      "conjoining": "ᄏ",
+      "ipa": [
+        "kʰ"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㄱ"
+      ],
+      "romanization": [
+        "k"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1110",
+      "symbol": "ㅌ",
+      "name_ko": "ㅌ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1110"
+        ],
+        "compatibility_unicode": [
+          "U+314C"
+        ],
+        "ipa": [
+          "tʰ"
+        ]
+      },
+      "conjoining": "ᄐ",
+      "ipa": [
+        "tʰ"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㄷ"
+      ],
+      "romanization": [
+        "t"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1111",
+      "symbol": "ㅍ",
+      "name_ko": "ㅍ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1111"
+        ],
+        "compatibility_unicode": [
+          "U+314D"
+        ],
+        "ipa": [
+          "pʰ"
+        ]
+      },
+      "conjoining": "ᄑ",
+      "ipa": [
+        "pʰ"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㅂ"
+      ],
+      "romanization": [
+        "p"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1112",
+      "symbol": "ㅎ",
+      "name_ko": "ㅎ",
+      "kind": "jamo",
+      "slot": "initial",
+      "parent_id": "korean:initial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1112"
+        ],
+        "compatibility_unicode": [
+          "U+314E"
+        ],
+        "ipa": [
+          "h",
+          "ɦ"
+        ]
+      },
+      "conjoining": "ᄒ",
+      "ipa": [
+        "h",
+        "ɦ"
+      ],
+      "ipa_ids": [
+        "ipa:0068",
+        "ipa:0266"
+      ],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㆆ"
+      ],
+      "romanization": [
+        "h"
+      ],
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1161",
+      "symbol": "ㅏ",
+      "name_ko": "ㅏ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1161"
+        ],
+        "compatibility_unicode": [
+          "U+314F"
+        ],
+        "ipa": [
+          "a"
+        ]
+      },
+      "conjoining": "ᅡ",
+      "ipa": [
+        "a"
+      ],
+      "ipa_ids": [
+        "ipa:0061"
+      ],
+      "principle": "합성",
+      "principle_detail": "기본 요소의 합성으로 만든 초출자.",
+      "components": [
+        "ㅣ",
+        "ㆍ"
+      ],
+      "romanization": "a",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1162",
+      "symbol": "ㅐ",
+      "name_ko": "ㅐ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1162"
+        ],
+        "compatibility_unicode": [
+          "U+3150"
+        ],
+        "ipa": [
+          "ɛ"
+        ]
+      },
+      "conjoining": "ᅢ",
+      "ipa": [
+        "ɛ"
+      ],
+      "ipa_ids": [
+        "ipa:025B"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅏ",
+        "ㅣ"
+      ],
+      "romanization": "ae",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1163",
+      "symbol": "ㅑ",
+      "name_ko": "ㅑ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1163"
+        ],
+        "compatibility_unicode": [
+          "U+3151"
+        ],
+        "ipa": [
+          "ja"
+        ]
+      },
+      "conjoining": "ᅣ",
+      "ipa": [
+        "ja"
+      ],
+      "ipa_ids": [],
+      "principle": "합성",
+      "principle_detail": "초출자에 요소를 더 결합한 재출자.",
+      "components": [
+        "ㅣ",
+        "ㆍ",
+        "ㆍ"
+      ],
+      "romanization": "ya",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1164",
+      "symbol": "ㅒ",
+      "name_ko": "ㅒ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1164"
+        ],
+        "compatibility_unicode": [
+          "U+3152"
+        ],
+        "ipa": [
+          "jɛ"
+        ]
+      },
+      "conjoining": "ᅤ",
+      "ipa": [
+        "jɛ"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅑ",
+        "ㅣ"
+      ],
+      "romanization": "yae",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1165",
+      "symbol": "ㅓ",
+      "name_ko": "ㅓ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1165"
+        ],
+        "compatibility_unicode": [
+          "U+3153"
+        ],
+        "ipa": [
+          "ʌ"
+        ]
+      },
+      "conjoining": "ᅥ",
+      "ipa": [
+        "ʌ"
+      ],
+      "ipa_ids": [
+        "ipa:028C"
+      ],
+      "principle": "합성",
+      "principle_detail": "기본 요소의 합성으로 만든 초출자.",
+      "components": [
+        "ㆍ",
+        "ㅣ"
+      ],
+      "romanization": "eo",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1166",
+      "symbol": "ㅔ",
+      "name_ko": "ㅔ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1166"
+        ],
+        "compatibility_unicode": [
+          "U+3154"
+        ],
+        "ipa": [
+          "e"
+        ]
+      },
+      "conjoining": "ᅦ",
+      "ipa": [
+        "e"
+      ],
+      "ipa_ids": [
+        "ipa:0065"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅓ",
+        "ㅣ"
+      ],
+      "romanization": "e",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1167",
+      "symbol": "ㅕ",
+      "name_ko": "ㅕ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1167"
+        ],
+        "compatibility_unicode": [
+          "U+3155"
+        ],
+        "ipa": [
+          "jʌ"
+        ]
+      },
+      "conjoining": "ᅧ",
+      "ipa": [
+        "jʌ"
+      ],
+      "ipa_ids": [],
+      "principle": "합성",
+      "principle_detail": "초출자에 요소를 더 결합한 재출자.",
+      "components": [
+        "ㆍ",
+        "ㆍ",
+        "ㅣ"
+      ],
+      "romanization": "yeo",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1168",
+      "symbol": "ㅖ",
+      "name_ko": "ㅖ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1168"
+        ],
+        "compatibility_unicode": [
+          "U+3156"
+        ],
+        "ipa": [
+          "je"
+        ]
+      },
+      "conjoining": "ᅨ",
+      "ipa": [
+        "je"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅕ",
+        "ㅣ"
+      ],
+      "romanization": "ye",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1169",
+      "symbol": "ㅗ",
+      "name_ko": "ㅗ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1169"
+        ],
+        "compatibility_unicode": [
+          "U+3157"
+        ],
+        "ipa": [
+          "o"
+        ]
+      },
+      "conjoining": "ᅩ",
+      "ipa": [
+        "o"
+      ],
+      "ipa_ids": [
+        "ipa:006F"
+      ],
+      "principle": "합성",
+      "principle_detail": "기본 요소의 합성으로 만든 초출자.",
+      "components": [
+        "ㆍ",
+        "ㅡ"
+      ],
+      "romanization": "o",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:116A",
+      "symbol": "ㅘ",
+      "name_ko": "ㅘ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+116A"
+        ],
+        "compatibility_unicode": [
+          "U+3158"
+        ],
+        "ipa": [
+          "wa"
+        ]
+      },
+      "conjoining": "ᅪ",
+      "ipa": [
+        "wa"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅗ",
+        "ㅏ"
+      ],
+      "romanization": "wa",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:116B",
+      "symbol": "ㅙ",
+      "name_ko": "ㅙ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+116B"
+        ],
+        "compatibility_unicode": [
+          "U+3159"
+        ],
+        "ipa": [
+          "wɛ"
+        ]
+      },
+      "conjoining": "ᅫ",
+      "ipa": [
+        "wɛ"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅗ",
+        "ㅐ"
+      ],
+      "romanization": "wae",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:116C",
+      "symbol": "ㅚ",
+      "name_ko": "ㅚ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+116C"
+        ],
+        "compatibility_unicode": [
+          "U+315A"
+        ],
+        "ipa": [
+          "ø",
+          "we"
+        ]
+      },
+      "conjoining": "ᅬ",
+      "ipa": [
+        "ø",
+        "we"
+      ],
+      "ipa_ids": [
+        "ipa:00F8"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅗ",
+        "ㅣ"
+      ],
+      "romanization": "oe",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:116D",
+      "symbol": "ㅛ",
+      "name_ko": "ㅛ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+116D"
+        ],
+        "compatibility_unicode": [
+          "U+315B"
+        ],
+        "ipa": [
+          "jo"
+        ]
+      },
+      "conjoining": "ᅭ",
+      "ipa": [
+        "jo"
+      ],
+      "ipa_ids": [],
+      "principle": "합성",
+      "principle_detail": "초출자에 요소를 더 결합한 재출자.",
+      "components": [
+        "ㆍ",
+        "ㆍ",
+        "ㅡ"
+      ],
+      "romanization": "yo",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:116E",
+      "symbol": "ㅜ",
+      "name_ko": "ㅜ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+116E"
+        ],
+        "compatibility_unicode": [
+          "U+315C"
+        ],
+        "ipa": [
+          "u"
+        ]
+      },
+      "conjoining": "ᅮ",
+      "ipa": [
+        "u"
+      ],
+      "ipa_ids": [
+        "ipa:0075"
+      ],
+      "principle": "합성",
+      "principle_detail": "기본 요소의 합성으로 만든 초출자.",
+      "components": [
+        "ㅡ",
+        "ㆍ"
+      ],
+      "romanization": "u",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:116F",
+      "symbol": "ㅝ",
+      "name_ko": "ㅝ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+116F"
+        ],
+        "compatibility_unicode": [
+          "U+315D"
+        ],
+        "ipa": [
+          "wʌ"
+        ]
+      },
+      "conjoining": "ᅯ",
+      "ipa": [
+        "wʌ"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅜ",
+        "ㅓ"
+      ],
+      "romanization": "wo",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1170",
+      "symbol": "ㅞ",
+      "name_ko": "ㅞ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1170"
+        ],
+        "compatibility_unicode": [
+          "U+315E"
+        ],
+        "ipa": [
+          "we"
+        ]
+      },
+      "conjoining": "ᅰ",
+      "ipa": [
+        "we"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅜ",
+        "ㅔ"
+      ],
+      "romanization": "we",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1171",
+      "symbol": "ㅟ",
+      "name_ko": "ㅟ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1171"
+        ],
+        "compatibility_unicode": [
+          "U+315F"
+        ],
+        "ipa": [
+          "y",
+          "wi"
+        ]
+      },
+      "conjoining": "ᅱ",
+      "ipa": [
+        "y",
+        "wi"
+      ],
+      "ipa_ids": [
+        "ipa:0079"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅜ",
+        "ㅣ"
+      ],
+      "romanization": "wi",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1172",
+      "symbol": "ㅠ",
+      "name_ko": "ㅠ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1172"
+        ],
+        "compatibility_unicode": [
+          "U+3160"
+        ],
+        "ipa": [
+          "ju"
+        ]
+      },
+      "conjoining": "ᅲ",
+      "ipa": [
+        "ju"
+      ],
+      "ipa_ids": [],
+      "principle": "합성",
+      "principle_detail": "초출자에 요소를 더 결합한 재출자.",
+      "components": [
+        "ㅡ",
+        "ㆍ",
+        "ㆍ"
+      ],
+      "romanization": "yu",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1173",
+      "symbol": "ㅡ",
+      "name_ko": "ㅡ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1173"
+        ],
+        "compatibility_unicode": [
+          "U+3161"
+        ],
+        "ipa": [
+          "ɯ"
+        ]
+      },
+      "conjoining": "ᅳ",
+      "ipa": [
+        "ɯ"
+      ],
+      "ipa_ids": [
+        "ipa:026F"
+      ],
+      "principle": "상형",
+      "principle_detail": "땅의 평평한 모양",
+      "components": [],
+      "romanization": "eu",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1174",
+      "symbol": "ㅢ",
+      "name_ko": "ㅢ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1174"
+        ],
+        "compatibility_unicode": [
+          "U+3162"
+        ],
+        "ipa": [
+          "ɰi"
+        ]
+      },
+      "conjoining": "ᅴ",
+      "ipa": [
+        "ɰi"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅡ",
+        "ㅣ"
+      ],
+      "romanization": "ui",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:1175",
+      "symbol": "ㅣ",
+      "name_ko": "ㅣ",
+      "kind": "jamo",
+      "slot": "medial",
+      "parent_id": "korean:medial",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+1175"
+        ],
+        "compatibility_unicode": [
+          "U+3163"
+        ],
+        "ipa": [
+          "i"
+        ]
+      },
+      "conjoining": "ᅵ",
+      "ipa": [
+        "i"
+      ],
+      "ipa_ids": [
+        "ipa:0069"
+      ],
+      "principle": "상형",
+      "principle_detail": "사람이 서 있는 모양",
+      "components": [],
+      "romanization": "i",
+      "note": null,
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11A8",
+      "symbol": "ㄱ",
+      "name_ko": "ㄱ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11A8"
+        ],
+        "compatibility_unicode": [
+          "U+3131"
+        ],
+        "ipa": [
+          "k̚"
+        ]
+      },
+      "conjoining": "ᆨ",
+      "ipa": [
+        "k̚"
+      ],
+      "ipa_ids": [],
+      "principle": "상형",
+      "principle_detail": "혀뿌리가 목구멍을 막는 모양",
+      "components": [],
+      "romanization": "k",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11A9",
+      "symbol": "ㄲ",
+      "name_ko": "ㄲ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11A9"
+        ],
+        "compatibility_unicode": [
+          "U+3132"
+        ],
+        "ipa": [
+          "k̚"
+        ]
+      },
+      "conjoining": "ᆩ",
+      "ipa": [
+        "k̚"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": "같은 자음을 나란히 쓰는 각자 병서.",
+      "components": [
+        "ㄱ",
+        "ㄱ"
+      ],
+      "romanization": "k",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11AA",
+      "symbol": "ㄳ",
+      "name_ko": "ㄳ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11AA"
+        ],
+        "compatibility_unicode": [
+          "U+3133"
+        ],
+        "ipa": [
+          "k̚"
+        ]
+      },
+      "conjoining": "ᆪ",
+      "ipa": [
+        "k̚"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄱ",
+        "ㅅ"
+      ],
+      "romanization": "k",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11AB",
+      "symbol": "ㄴ",
+      "name_ko": "ㄴ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11AB"
+        ],
+        "compatibility_unicode": [
+          "U+3134"
+        ],
+        "ipa": [
+          "n"
+        ]
+      },
+      "conjoining": "ᆫ",
+      "ipa": [
+        "n"
+      ],
+      "ipa_ids": [
+        "ipa:006E"
+      ],
+      "principle": "상형",
+      "principle_detail": "혀가 윗잇몸에 닿는 모양",
+      "components": [],
+      "romanization": "n",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11AC",
+      "symbol": "ㄵ",
+      "name_ko": "ㄵ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11AC"
+        ],
+        "compatibility_unicode": [
+          "U+3135"
+        ],
+        "ipa": [
+          "n"
+        ]
+      },
+      "conjoining": "ᆬ",
+      "ipa": [
+        "n"
+      ],
+      "ipa_ids": [
+        "ipa:006E"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄴ",
+        "ㅈ"
+      ],
+      "romanization": "n",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11AD",
+      "symbol": "ㄶ",
+      "name_ko": "ㄶ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11AD"
+        ],
+        "compatibility_unicode": [
+          "U+3136"
+        ],
+        "ipa": [
+          "n"
+        ]
+      },
+      "conjoining": "ᆭ",
+      "ipa": [
+        "n"
+      ],
+      "ipa_ids": [
+        "ipa:006E"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄴ",
+        "ㅎ"
+      ],
+      "romanization": "n",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11AE",
+      "symbol": "ㄷ",
+      "name_ko": "ㄷ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11AE"
+        ],
+        "compatibility_unicode": [
+          "U+3137"
+        ],
+        "ipa": [
+          "t̚"
+        ]
+      },
+      "conjoining": "ᆮ",
+      "ipa": [
+        "t̚"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㄴ"
+      ],
+      "romanization": "t",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11AF",
+      "symbol": "ㄹ",
+      "name_ko": "ㄹ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11AF"
+        ],
+        "compatibility_unicode": [
+          "U+3139"
+        ],
+        "ipa": [
+          "l"
+        ]
+      },
+      "conjoining": "ᆯ",
+      "ipa": [
+        "l"
+      ],
+      "ipa_ids": [
+        "ipa:006C"
+      ],
+      "principle": "이체",
+      "principle_detail": null,
+      "components": [],
+      "romanization": "l",
+      "note": "ㄹ은 훈민정음 해례의 이체자이며 단순 가획자로 분류하지 않는다. 휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B0",
+      "symbol": "ㄺ",
+      "name_ko": "ㄺ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B0"
+        ],
+        "compatibility_unicode": [
+          "U+313A"
+        ],
+        "ipa": [
+          "k̚"
+        ]
+      },
+      "conjoining": "ᆰ",
+      "ipa": [
+        "k̚"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄹ",
+        "ㄱ"
+      ],
+      "romanization": "k",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B1",
+      "symbol": "ㄻ",
+      "name_ko": "ㄻ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B1"
+        ],
+        "compatibility_unicode": [
+          "U+313B"
+        ],
+        "ipa": [
+          "m"
+        ]
+      },
+      "conjoining": "ᆱ",
+      "ipa": [
+        "m"
+      ],
+      "ipa_ids": [
+        "ipa:006D"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄹ",
+        "ㅁ"
+      ],
+      "romanization": "m",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B2",
+      "symbol": "ㄼ",
+      "name_ko": "ㄼ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B2"
+        ],
+        "compatibility_unicode": [
+          "U+313C"
+        ],
+        "ipa": [
+          "l"
+        ]
+      },
+      "conjoining": "ᆲ",
+      "ipa": [
+        "l"
+      ],
+      "ipa_ids": [
+        "ipa:006C"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄹ",
+        "ㅂ"
+      ],
+      "romanization": "l",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B3",
+      "symbol": "ㄽ",
+      "name_ko": "ㄽ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B3"
+        ],
+        "compatibility_unicode": [
+          "U+313D"
+        ],
+        "ipa": [
+          "l"
+        ]
+      },
+      "conjoining": "ᆳ",
+      "ipa": [
+        "l"
+      ],
+      "ipa_ids": [
+        "ipa:006C"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄹ",
+        "ㅅ"
+      ],
+      "romanization": "l",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B4",
+      "symbol": "ㄾ",
+      "name_ko": "ㄾ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B4"
+        ],
+        "compatibility_unicode": [
+          "U+313E"
+        ],
+        "ipa": [
+          "l"
+        ]
+      },
+      "conjoining": "ᆴ",
+      "ipa": [
+        "l"
+      ],
+      "ipa_ids": [
+        "ipa:006C"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄹ",
+        "ㅌ"
+      ],
+      "romanization": "l",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B5",
+      "symbol": "ㄿ",
+      "name_ko": "ㄿ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B5"
+        ],
+        "compatibility_unicode": [
+          "U+313F"
+        ],
+        "ipa": [
+          "p̚"
+        ]
+      },
+      "conjoining": "ᆵ",
+      "ipa": [
+        "p̚"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄹ",
+        "ㅍ"
+      ],
+      "romanization": "p",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B6",
+      "symbol": "ㅀ",
+      "name_ko": "ㅀ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B6"
+        ],
+        "compatibility_unicode": [
+          "U+3140"
+        ],
+        "ipa": [
+          "l"
+        ]
+      },
+      "conjoining": "ᆶ",
+      "ipa": [
+        "l"
+      ],
+      "ipa_ids": [
+        "ipa:006C"
+      ],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㄹ",
+        "ㅎ"
+      ],
+      "romanization": "l",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B7",
+      "symbol": "ㅁ",
+      "name_ko": "ㅁ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B7"
+        ],
+        "compatibility_unicode": [
+          "U+3141"
+        ],
+        "ipa": [
+          "m"
+        ]
+      },
+      "conjoining": "ᆷ",
+      "ipa": [
+        "m"
+      ],
+      "ipa_ids": [
+        "ipa:006D"
+      ],
+      "principle": "상형",
+      "principle_detail": "입의 모양",
+      "components": [],
+      "romanization": "m",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B8",
+      "symbol": "ㅂ",
+      "name_ko": "ㅂ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B8"
+        ],
+        "compatibility_unicode": [
+          "U+3142"
+        ],
+        "ipa": [
+          "p̚"
+        ]
+      },
+      "conjoining": "ᆸ",
+      "ipa": [
+        "p̚"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㅁ"
+      ],
+      "romanization": "p",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11B9",
+      "symbol": "ㅄ",
+      "name_ko": "ㅄ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11B9"
+        ],
+        "compatibility_unicode": [
+          "U+3144"
+        ],
+        "ipa": [
+          "p̚"
+        ]
+      },
+      "conjoining": "ᆹ",
+      "ipa": [
+        "p̚"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": null,
+      "components": [
+        "ㅂ",
+        "ㅅ"
+      ],
+      "romanization": "p",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11BA",
+      "symbol": "ㅅ",
+      "name_ko": "ㅅ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11BA"
+        ],
+        "compatibility_unicode": [
+          "U+3145"
+        ],
+        "ipa": [
+          "t̚"
+        ]
+      },
+      "conjoining": "ᆺ",
+      "ipa": [
+        "t̚"
+      ],
+      "ipa_ids": [],
+      "principle": "상형",
+      "principle_detail": "이의 모양",
+      "components": [],
+      "romanization": "t",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11BB",
+      "symbol": "ㅆ",
+      "name_ko": "ㅆ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11BB"
+        ],
+        "compatibility_unicode": [
+          "U+3146"
+        ],
+        "ipa": [
+          "t̚"
+        ]
+      },
+      "conjoining": "ᆻ",
+      "ipa": [
+        "t̚"
+      ],
+      "ipa_ids": [],
+      "principle": "합용",
+      "principle_detail": "같은 자음을 나란히 쓰는 각자 병서.",
+      "components": [
+        "ㅅ",
+        "ㅅ"
+      ],
+      "romanization": "t",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11BC",
+      "symbol": "ㅇ",
+      "name_ko": "ㅇ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11BC"
+        ],
+        "compatibility_unicode": [
+          "U+3147"
+        ],
+        "ipa": [
+          "ŋ"
+        ]
+      },
+      "conjoining": "ᆼ",
+      "ipa": [
+        "ŋ"
+      ],
+      "ipa_ids": [
+        "ipa:014B"
+      ],
+      "principle": "상형",
+      "principle_detail": "목구멍의 모양",
+      "components": [],
+      "romanization": "ng",
+      "note": "초성 ㅇ은 음가 없는 자리표지. 종성 ㅇ은 /ŋ/. 휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11BD",
+      "symbol": "ㅈ",
+      "name_ko": "ㅈ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11BD"
+        ],
+        "compatibility_unicode": [
+          "U+3148"
+        ],
+        "ipa": [
+          "t̚"
+        ]
+      },
+      "conjoining": "ᆽ",
+      "ipa": [
+        "t̚"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㅅ"
+      ],
+      "romanization": "t",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11BE",
+      "symbol": "ㅊ",
+      "name_ko": "ㅊ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11BE"
+        ],
+        "compatibility_unicode": [
+          "U+314A"
+        ],
+        "ipa": [
+          "t̚"
+        ]
+      },
+      "conjoining": "ᆾ",
+      "ipa": [
+        "t̚"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㅈ"
+      ],
+      "romanization": "t",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11BF",
+      "symbol": "ㅋ",
+      "name_ko": "ㅋ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11BF"
+        ],
+        "compatibility_unicode": [
+          "U+314B"
+        ],
+        "ipa": [
+          "k̚"
+        ]
+      },
+      "conjoining": "ᆿ",
+      "ipa": [
+        "k̚"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㄱ"
+      ],
+      "romanization": "k",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11C0",
+      "symbol": "ㅌ",
+      "name_ko": "ㅌ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11C0"
+        ],
+        "compatibility_unicode": [
+          "U+314C"
+        ],
+        "ipa": [
+          "t̚"
+        ]
+      },
+      "conjoining": "ᇀ",
+      "ipa": [
+        "t̚"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㄷ"
+      ],
+      "romanization": "t",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11C1",
+      "symbol": "ㅍ",
+      "name_ko": "ㅍ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11C1"
+        ],
+        "compatibility_unicode": [
+          "U+314D"
+        ],
+        "ipa": [
+          "p̚"
+        ]
+      },
+      "conjoining": "ᇁ",
+      "ipa": [
+        "p̚"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㅂ"
+      ],
+      "romanization": "p",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "jamo:11C2",
+      "symbol": "ㅎ",
+      "name_ko": "ㅎ",
+      "kind": "jamo",
+      "slot": "final",
+      "parent_id": "korean:final",
+      "child_ids": [],
+      "external_ids": {
+        "unicode": [
+          "U+11C2"
+        ],
+        "compatibility_unicode": [
+          "U+314E"
+        ],
+        "ipa": [
+          "t̚"
+        ]
+      },
+      "conjoining": "ᇂ",
+      "ipa": [
+        "t̚"
+      ],
+      "ipa_ids": [],
+      "principle": "가획",
+      "principle_detail": null,
+      "components": [
+        "ㆆ"
+      ],
+      "romanization": "t",
+      "note": "휴지·자음 앞의 대표 표면음. 겹받침은 환경·품사에 따라 달라짐. ㄼ은 밟-·넓- 일부에서 p̚, ㄺ은 용언 ㄱ 앞에서 l 등 예외가 있음.",
+      "source_ids": [
+        "nikl",
+        "editorial"
+      ]
+    },
+    {
+      "id": "dialect-ko:northeast",
+      "kind": "pedagogical_dialect_region",
+      "name_ko": "동북 방언",
+      "name_en": null,
+      "parent_id": "korean:dialects",
+      "child_ids": [],
+      "external_ids": {
+        "glottocode": "hamg1238",
+        "iso639_3": null,
+        "wikidata": "Q860702"
+      },
+      "glottolog_ref": "glotto:hamg1238",
+      "relation": "traditional_region_related_to_glottolog_node",
+      "coordinates": [
+        129.79,
+        41.784619
+      ],
+      "representative_place": {
+        "name_ko": "청진",
+        "geo_physical_id": "ne:1159146827",
+        "source_id": "natural-earth"
+      },
+      "geo_refs": [
+        "iso:PRK"
+      ],
+      "area_note": "함경도 일대",
+      "source_ids": [
+        "glottolog",
+        "nikl",
+        "natural-earth",
+        "editorial"
+      ],
+      "note": "전통적 6방언 구획의 학습용 점. 경계·독점적 분포를 뜻하지 않음."
+    },
+    {
+      "id": "dialect-ko:northwest",
+      "kind": "pedagogical_dialect_region",
+      "name_ko": "서북 방언",
+      "name_en": null,
+      "parent_id": "korean:dialects",
+      "child_ids": [],
+      "external_ids": {
+        "glottocode": "pyon1239",
+        "iso639_3": null,
+        "wikidata": "Q7263142"
+      },
+      "glottolog_ref": "glotto:pyon1239",
+      "relation": "traditional_region_related_to_glottolog_node",
+      "coordinates": [
+        125.752745,
+        39.021385
+      ],
+      "representative_place": {
+        "name_ko": "평양",
+        "geo_physical_id": "ne:1159151303",
+        "source_id": "natural-earth"
+      },
+      "geo_refs": [
+        "iso:PRK"
+      ],
+      "area_note": "평안도 일대",
+      "source_ids": [
+        "glottolog",
+        "nikl",
+        "natural-earth",
+        "editorial"
+      ],
+      "note": "전통적 6방언 구획의 학습용 점. 경계·독점적 분포를 뜻하지 않음."
+    },
+    {
+      "id": "dialect-ko:central",
+      "kind": "pedagogical_dialect_region",
+      "name_ko": "중부 방언",
+      "name_en": null,
+      "parent_id": "korean:dialects",
+      "child_ids": [],
+      "external_ids": {
+        "glottocode": "chun1248",
+        "iso639_3": null,
+        "wikidata": null
+      },
+      "glottolog_ref": "glotto:chun1248",
+      "relation": "traditional_region_related_to_glottolog_node",
+      "coordinates": [
+        126.997785,
+        37.568295
+      ],
+      "representative_place": {
+        "name_ko": "서울",
+        "geo_physical_id": "ne:1159151523",
+        "source_id": "natural-earth"
+      },
+      "geo_refs": [
+        "iso:KOR",
+        "gb:68945753B55100681051852"
+      ],
+      "area_note": "경기·강원·충청·황해 일대",
+      "source_ids": [
+        "glottolog",
+        "nikl",
+        "natural-earth",
+        "editorial"
+      ],
+      "note": "전통적 6방언 구획의 학습용 점. 경계·독점적 분포를 뜻하지 않음."
+    },
+    {
+      "id": "dialect-ko:southwest",
+      "kind": "pedagogical_dialect_region",
+      "name_ko": "서남 방언",
+      "name_en": null,
+      "parent_id": "korean:dialects",
+      "child_ids": [],
+      "external_ids": {
+        "glottocode": "chol1278",
+        "iso639_3": null,
+        "wikidata": "Q11250166"
+      },
+      "glottolog_ref": "glotto:chol1278",
+      "relation": "traditional_region_related_to_glottolog_node",
+      "coordinates": [
+        126.908488,
+        35.172911
+      ],
+      "representative_place": {
+        "name_ko": "광주",
+        "geo_physical_id": "ne:1159149597",
+        "source_id": "natural-earth"
+      },
+      "geo_refs": [
+        "iso:KOR",
+        "gb:68945753B46109248456415"
+      ],
+      "area_note": "전라도 일대",
+      "source_ids": [
+        "glottolog",
+        "nikl",
+        "natural-earth",
+        "editorial"
+      ],
+      "note": "전통적 6방언 구획의 학습용 점. 경계·독점적 분포를 뜻하지 않음."
+    },
+    {
+      "id": "dialect-ko:southeast",
+      "kind": "pedagogical_dialect_region",
+      "name_ko": "동남 방언",
+      "name_en": null,
+      "parent_id": "korean:dialects",
+      "child_ids": [],
+      "external_ids": {
+        "glottocode": "kyon1247",
+        "iso639_3": null,
+        "wikidata": "Q488002"
+      },
+      "glottolog_ref": "glotto:kyon1247",
+      "relation": "traditional_region_related_to_glottolog_node",
+      "coordinates": [
+        128.605026,
+        35.868735
+      ],
+      "representative_place": {
+        "name_ko": "대구",
+        "geo_physical_id": "ne:1159146599",
+        "source_id": "natural-earth"
+      },
+      "geo_refs": [
+        "iso:KOR",
+        "gb:68945753B94077674833362"
+      ],
+      "area_note": "경상도 일대",
+      "source_ids": [
+        "glottolog",
+        "nikl",
+        "natural-earth",
+        "editorial"
+      ],
+      "note": "전통적 6방언 구획의 학습용 점. 경계·독점적 분포를 뜻하지 않음."
+    },
+    {
+      "id": "dialect-ko:jeju",
+      "kind": "pedagogical_dialect_region",
+      "name_ko": "제주 방언",
+      "name_en": null,
+      "parent_id": "korean:dialects",
+      "child_ids": [],
+      "external_ids": {
+        "glottocode": "jeju1234",
+        "iso639_3": "jje",
+        "wikidata": "Q129648"
+      },
+      "glottolog_ref": "glotto:jeju1234",
+      "relation": "traditional_region_related_to_glottolog_node",
+      "coordinates": [
+        126.521931,
+        33.510137
+      ],
+      "representative_place": {
+        "name_ko": "제주",
+        "geo_physical_id": "ne:1159135293",
+        "source_id": "natural-earth"
+      },
+      "geo_refs": [
+        "iso:KOR",
+        "gb:68945753B53856725499604"
+      ],
+      "area_note": "제주도",
+      "source_ids": [
+        "glottolog",
+        "nikl",
+        "natural-earth",
+        "editorial"
+      ],
+      "note": "전통적 6방언 구획의 학습용 점. 경계·독점적 분포를 뜻하지 않음. Glottolog는 제주어를 한국어와 별개 language로 분류함."
+    }
+  ],
+  "vowel_systems": [
+    {
+      "id": "vowels-10",
+      "name_ko": "표준 발음법의 단모음 10개",
+      "symbols": [
+        "ㅏ",
+        "ㅐ",
+        "ㅓ",
+        "ㅔ",
+        "ㅗ",
+        "ㅚ",
+        "ㅜ",
+        "ㅟ",
+        "ㅡ",
+        "ㅣ"
+      ],
+      "note": "ㅚ·ㅟ는 이중 모음 발음도 허용."
+    },
+    {
+      "id": "vowels-7",
+      "name_ko": "현대 서울말의 7모음 분석",
+      "symbols": [
+        "ㅏ",
+        "ㅓ",
+        "ㅗ",
+        "ㅜ",
+        "ㅡ",
+        "ㅣ",
+        "ㅐ/ㅔ"
+      ],
+      "note": "ㅚ·ㅟ를 이중 모음으로, ㅐ·ㅔ를 합류한 체계로 분석. 규정의 10개를 대체하는 새 규정이 아니며 세대·화자에 따른 차이 존재."
+    }
+  ],
+  "consonant_system": [
+    {
+      "symbol": "ㄱ",
+      "ipa": [
+        "k",
+        "ɡ"
+      ],
+      "place": "velar",
+      "manner": "plosive",
+      "laryngeal": "예사소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㄲ",
+      "ipa": [
+        "k͈"
+      ],
+      "place": "velar",
+      "manner": "plosive",
+      "laryngeal": "된소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㄴ",
+      "ipa": [
+        "n"
+      ],
+      "place": "alveolar",
+      "manner": "nasal",
+      "laryngeal": null,
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㄷ",
+      "ipa": [
+        "t",
+        "d"
+      ],
+      "place": "alveolar",
+      "manner": "plosive",
+      "laryngeal": "예사소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㄸ",
+      "ipa": [
+        "t͈"
+      ],
+      "place": "alveolar",
+      "manner": "plosive",
+      "laryngeal": "된소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㄹ",
+      "ipa": [
+        "ɾ",
+        "l"
+      ],
+      "place": "alveolar",
+      "manner": "tap",
+      "laryngeal": null,
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅁ",
+      "ipa": [
+        "m"
+      ],
+      "place": "bilabial",
+      "manner": "nasal",
+      "laryngeal": null,
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅂ",
+      "ipa": [
+        "p",
+        "b"
+      ],
+      "place": "bilabial",
+      "manner": "plosive",
+      "laryngeal": "예사소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅃ",
+      "ipa": [
+        "p͈"
+      ],
+      "place": "bilabial",
+      "manner": "plosive",
+      "laryngeal": "된소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅅ",
+      "ipa": [
+        "s",
+        "ɕ"
+      ],
+      "place": "alveolar",
+      "manner": "fricative",
+      "laryngeal": "예사소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅆ",
+      "ipa": [
+        "s͈",
+        "ɕ͈"
+      ],
+      "place": "alveolar",
+      "manner": "fricative",
+      "laryngeal": "된소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅇ",
+      "ipa": [
+        "ŋ"
+      ],
+      "place": "velar",
+      "manner": "nasal",
+      "laryngeal": null,
+      "note": "ㅇ의 자음 음가는 종성 /ŋ/. 초성 ㅇ은 무음."
+    },
+    {
+      "symbol": "ㅈ",
+      "ipa": [
+        "t͡ɕ",
+        "d͡ʑ"
+      ],
+      "place": "alveolo_palatal",
+      "manner": "affricate",
+      "laryngeal": "예사소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅉ",
+      "ipa": [
+        "t͡ɕ͈"
+      ],
+      "place": "alveolo_palatal",
+      "manner": "affricate",
+      "laryngeal": "된소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅊ",
+      "ipa": [
+        "t͡ɕʰ"
+      ],
+      "place": "alveolo_palatal",
+      "manner": "affricate",
+      "laryngeal": "거센소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅋ",
+      "ipa": [
+        "kʰ"
+      ],
+      "place": "velar",
+      "manner": "plosive",
+      "laryngeal": "거센소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅌ",
+      "ipa": [
+        "tʰ"
+      ],
+      "place": "alveolar",
+      "manner": "plosive",
+      "laryngeal": "거센소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅍ",
+      "ipa": [
+        "pʰ"
+      ],
+      "place": "bilabial",
+      "manner": "plosive",
+      "laryngeal": "거센소리",
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    },
+    {
+      "symbol": "ㅎ",
+      "ipa": [
+        "h",
+        "ɦ"
+      ],
+      "place": "glottal",
+      "manner": "fricative",
+      "laryngeal": null,
+      "note": "IPA는 대표 넓은 전사. 환경에 따른 변이음 존재."
+    }
+  ],
+  "romanization_rules": [
+    {
+      "scope": "ㄱ·ㄷ·ㅂ",
+      "rule": "모음 앞 g·d·b, 자음 앞/어말 k·t·p"
+    },
+    {
+      "scope": "ㄹ",
+      "rule": "모음 앞 r, 자음 앞/어말 l; ㄹㄹ은 ll"
+    },
+    {
+      "scope": "초성 ㅇ·종성 ㅇ",
+      "rule": "초성은 적지 않고, 종성은 ng"
+    },
+    {
+      "scope": "단어 전체",
+      "rule": "표준 발음의 음운 변화와 표기 예외를 적용한다. 글자 대응표를 이어 붙이는 완전한 로마자 변환기가 아니다."
+    }
+  ]
+}

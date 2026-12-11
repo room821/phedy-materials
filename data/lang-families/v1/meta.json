@@ -1,0 +1,85 @@
+{
+  "id": "lang-families",
+  "kind": "dataset",
+  "version": "1",
+  "schema_version": "1.0.0",
+  "name_ko": "세계 어족·언어",
+  "created": "2026-12-12",
+  "license": "CC BY 4.0 (new curation); source licenses retained",
+  "attribution": "언어 기준판 / phedy, 2026",
+  "sources": [
+    {
+      "id": "glottolog",
+      "name": "Glottolog 5.4",
+      "url": "https://github.com/glottolog/glottolog-cldf/tree/84977fcab99ddca540550ba99984a32e908a7fcf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Hammarström, Forkel, Haspelmath & Bank (2026). Glottolog 5.4.",
+      "verified_on": "2026-12-12"
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata structured data (P1394, P220, Korean label)",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors; snapshot 2026-12-12.",
+      "verified_on": "2026-12-12"
+    }
+  ],
+  "fields": {
+    "id": "묶음 안의 고유 결합 키. 표준 코드와 로컬 키를 구분한다.",
+    "parent_id": "같은 records의 1차 탐색 부모. null은 루트이며 관계 종류는 kind/edge를 읽는다.",
+    "child_ids": "같은 records의 자식 역참조.",
+    "external_ids": "glottocode, iso639_3, wikidata, ipa, unicode 등. 확인되지 않거나 해당 없음은 null.",
+    "name_ko": "한국어 표시명. 미확인 null이면 name_en으로 표시.",
+    "source_ids": "meta.sources의 출처 ID.",
+    "coordinates": "[경도, 위도], WGS84 십진도. 분포 면적이나 현재 화자 거주지를 의미하지 않는다.",
+    "kind": "Glottolog family/language/dialect 원본 단계. family에는 중간 어파도 포함한다.",
+    "family_id": "최상위 분류 ID. 비계통 묶음은 유전적 공통 조상을 뜻하지 않는다.",
+    "glottolog_category": "Glottolog 원본 category. Pseudo_Family 등은 계통 외 묶음이며 공통 조상을 주장하지 않는다.",
+    "scale_step": "개념 사다리: 최상위 family=0, 중간 family=1, language=2, dialect=3. 고립어는 2에서 시작할 수 있음.",
+    "selection_reason": "주요 교과 후보·WALS 표본·한국어족 전체·필수 조상.",
+    "country_codes": "Glottolog 나라 코드. geo-world iso_index로 연결한다.",
+    "selection": "큐레이션 방법. 화자 수 통계/인구 순위는 제공하지 않는다.",
+    "macroarea": "Glottolog 광역 지리 구분."
+  },
+  "counts": {
+    "records": 1426
+  },
+  "caveats": [
+    "표본은 화자 수 순위가 아니다. 현재 인구 수·언어별 화자 수를 제공하지 않는다.",
+    "좌표는 Glottolog의 대표점이며 언어가 쓰이는 모든 영역을 뜻하지 않는다.",
+    "Wikidata P1394 매핑은 일대일이 아니다. 같은 Q를 공유하는 Glottolog 노드 8쌍을 합치지 않았다. 다중 Q 후보 7개는 Q 필드를 비웠다.",
+    "한국어족 전체는 이 스냅샷의 모든 노드라는 뜻이다. 실제 모든 지역어를 전수 수집했다는 뜻은 아니다.",
+    "중세국어도 Glottolog 원본의 dialect 분류를 보존한다. 계통 노드와 시대 구분을 동일시하지 않는다.",
+    "중간 family를 모두 어족으로 부르지 않는다. 한국어 미확인 이름은 원문을 사용한다."
+  ],
+  "field_paths": {
+    "id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "records": "항목 레코드 배열. 부모·자식은 이 배열 안에서 역참조한다.",
+    "records[].child_ids": "같은 records에서 parent_id를 역으로 모은 자식 ID 배열.",
+    "records[].coordinates": "[경도, 위도], WGS84 십진도 대표점. 분포 면적 아님.",
+    "records[].country_codes": "Glottolog Countries의 국가 코드 목록.",
+    "records[].external_ids": "표준 코드 객체. null은 미확인 또는 해당 없음.",
+    "records[].external_ids.glottocode": "실제로 원출처에서 확인한 8문자 Glottocode.",
+    "records[].external_ids.iso639_3": "ISO 639-3 세 문자 코드. 확인되지 않은 코드·매크로언어 코드를 임의 배정하지 않음.",
+    "records[].external_ids.wikidata": "Wikidata Q번호. P1394 연결 확인값이며 일대일 관계가 아님. 같은 Q를 가진 Glottolog 노드를 합치지 않는다.",
+    "records[].family_id": "최상위 계통·분류 단위 ID. 고립어는 자기 자신.",
+    "records[].glottolog_category": "Glottolog 원본 category. Pseudo_Family는 계통 외 묶음.",
+    "records[].id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "records[].kind": "항목 종류. Glottolog 원본 단계 또는 로컬 범주 종류.",
+    "records[].macroarea": "Glottolog의 광역 지리 범주.",
+    "records[].name_en": "원출처 이름. 반드시 영어인 것은 아니다.",
+    "records[].name_ko": "한국어 표시명. 미확인 null은 원문 이름으로 표시한다.",
+    "records[].parent_id": "같은 records의 1차 탐색 부모 ID. 루트는 null.",
+    "records[].scale_step": "개념 사다리 단계: 상위 어족 0, 중간 계통 1, 언어 2, 방언 3.",
+    "records[].selection_reason": "선정 경로: 주요 교과 언어 후보, WALS 표본/범위, 한국어족 전체, 필수 조상.",
+    "records[].source_ids": "meta.sources의 ID를 참조하는 출처 목록.",
+    "selection": "표본 선정 방법과 한계.",
+    "selection.method": "재현 가능한 표본 선정 방식.",
+    "selection.not_population_rank": "true: 화자 인구 순위 표가 아님.",
+    "selection.target_language_count": "일차 표본의 목표 개수. 조상·한국어족 포함 전의 서로 다른 languoid 수이므로 최종 language 개수와 다를 수 있음.",
+    "version": "이 묶음의 버전 문자열."
+  }
+}

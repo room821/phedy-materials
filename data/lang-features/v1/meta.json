@@ -1,0 +1,93 @@
+{
+  "id": "lang-features",
+  "kind": "dataset",
+  "version": "1",
+  "schema_version": "1.0.0",
+  "name_ko": "언어 유형론 핵심 특징",
+  "created": "2026-12-12",
+  "license": "CC BY 4.0 (new curation); source licenses retained",
+  "attribution": "언어 기준판 / phedy, 2026",
+  "sources": [
+    {
+      "id": "wals",
+      "name": "WALS Online 2013 / CLDF pinned snapshot",
+      "url": "https://github.com/cldf-datasets/wals/tree/81298aa26d01fdc11b769bcc7fa87ad9e43d7ccd",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Dryer & Haspelmath (eds.), WALS Online; chapter author and original bibliography retained per value.",
+      "verified_on": "2026-12-12"
+    },
+    {
+      "id": "grambank",
+      "name": "Grambank CLDF pinned snapshot",
+      "url": "https://github.com/grambank/grambank/tree/37f73da55cf8b426c82383f46a972bc59ce6cf76",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Grambank Consortium; Skirgård et al. (2023). Original source and coder retained.",
+      "verified_on": "2026-12-12"
+    }
+  ],
+  "fields": {
+    "id": "묶음 안의 고유 결합 키. 표준 코드와 로컬 키를 구분한다.",
+    "parent_id": "같은 records의 1차 탐색 부모. null은 루트이며 관계 종류는 kind/edge를 읽는다.",
+    "child_ids": "같은 records의 자식 역참조.",
+    "external_ids": "glottocode, iso639_3, wikidata, ipa, unicode 등. 확인되지 않거나 해당 없음은 null.",
+    "name_ko": "한국어 표시명. 미확인 null이면 name_en으로 표시.",
+    "source_ids": "meta.sources의 출처 ID.",
+    "coordinates": "[경도, 위도], WGS84 십진도. 분포 면적이나 현재 화자 거주지를 의미하지 않는다.",
+    "observations": "language_id가 lang-families ID를 참조. 관찰값은 출처별로 따로 보존.",
+    "feature_id": "WALS/Grambank 표준 특성 ID에 네임스페이스를 붙인 결합 키.",
+    "codes": "원출처의 범주 목록. 코드를 숫자 크기로 비교하지 않는다.",
+    "raw_value": "원본 ?를 보존하며 value=null로 결측 표시.",
+    "bibliography_keys": "원출처 CLDF Source. sources/<dataset>/cldf/sources.bib로 추적.",
+    "chapter_citation/contributors": "WALS 장별 저자와 인용문헌. 표를 재사용할 때 장별 크레딧을 함께 보존.",
+    "definition_url": "원저자의 상세 특성 정의.",
+    "value_label": "원본 범주 이름.",
+    "coders": "Grambank 원본 부호화자 코드."
+  },
+  "counts": {
+    "records": 27,
+    "observations": 7298
+  },
+  "caveats": [
+    "WALS의 융합·누적 표현·종합성은 형태 유형을 설명하는 별도 차원이다. 한 언어를 무조건 고립어/교착어/굴절어 하나로 단정하지 않는다.",
+    "Grambank의 동사 위치와 WALS SOV/SVO는 정의·표본이 다르므로 일대일 동의어로 합치지 않는다.",
+    "? 또는 미수록은 특성 없음(0)이 아니다. 해당 특성 문서를 읽고 비교한다.",
+    "유형론 관찰은 해당 출처의 언어 범위·문헌 시점에 한정된다."
+  ],
+  "field_paths": {
+    "id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "observations": "출처별 유형론 관찰 배열.",
+    "observations[].bibliography_keys": "원본 CLDF Source 필드. sources/<source>/cldf/sources.bib에서 추적.",
+    "observations[].code_id": "원출처의 범주 Code ID. 미확인은 null.",
+    "observations[].coders": "Grambank 원출처 부호화자 코드.",
+    "observations[].comment": "원출처 관찰의 주석.",
+    "observations[].feature_id": "lang-features records의 표준 유형론 특성 ID.",
+    "observations[].id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "observations[].language_id": "lang-families의 Glottolog 항목 ID.",
+    "observations[].raw_value": "원본 CSV Value 문자열. 결측 ?도 보존.",
+    "observations[].source_ids": "meta.sources의 ID를 참조하는 출처 목록.",
+    "observations[].source_language_id": "WALS/Grambank가 사용한 원래 Language_ID.",
+    "observations[].value": "분석용 원본 범주 값. ?는 null, 0은 유효한 값.",
+    "observations[].value_label": "원출처 범주 이름. 숫자의 크기를 양적 값으로 해석하면 안 됨.",
+    "records": "항목 레코드 배열. 부모·자식은 이 배열 안에서 역참조한다.",
+    "records[].chapter_citation": "WALS 장 저자의 전체 인용 정보. 재사용 시 보존.",
+    "records[].child_ids": "같은 records에서 parent_id를 역으로 모은 자식 ID 배열.",
+    "records[].codes": "특성의 가능한 범주 정의 배열.",
+    "records[].codes[].description": "원출처 범주 정의.",
+    "records[].codes[].id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "records[].codes[].name_en": "원출처 이름. 반드시 영어인 것은 아니다.",
+    "records[].contributors": "WALS 장 저자 또는 Grambank 연구진 크레딧.",
+    "records[].definition_url": "해당 특성의 상세 정의 URL.",
+    "records[].external_ids": "표준 코드 객체. null은 미확인 또는 해당 없음.",
+    "records[].external_ids.grambank": "Grambank 표준 특성 번호.",
+    "records[].external_ids.wals": "WALS 표준 특성 번호.",
+    "records[].id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "records[].kind": "항목 종류. Glottolog 원본 단계 또는 로컬 범주 종류.",
+    "records[].name_en": "원출처 이름. 반드시 영어인 것은 아니다.",
+    "records[].name_ko": "한국어 표시명. 미확인 null은 원문 이름으로 표시한다.",
+    "records[].parent_id": "같은 records의 1차 탐색 부모 ID. 루트는 null.",
+    "records[].source_ids": "meta.sources의 ID를 참조하는 출처 목록.",
+    "version": "이 묶음의 버전 문자열."
+  }
+}

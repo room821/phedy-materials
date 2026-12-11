@@ -1,0 +1,356 @@
+{
+  "id": "femoral-diaphysis-real-3d",
+  "version": 1,
+  "revision": 1,
+  "file": "model.glb",
+  "title_ko": "넙다리뼈 몸통 · 사람 CT 실측 반절개",
+  "units": "m",
+  "unit_um": 1000000,
+  "axes": "자체 좌표: X=원본 posterior, Y=원본 superior, Z=원본 left; native LPS 중심을 뺀 뒤 0.001배.",
+  "coordinate_system": "local",
+  "made": false,
+  "license": "CC BY 4.0",
+  "credit": "Aldieri, La Mattina, Szyszko, Baruffaldi & Viceconti (2025), HFValid collection v3, DOI 10.6092/unibo/amsacta/8431, CC BY 4.0. Modified: Pat001 ROI, classical CT thresholds, half-section, bounded surface smoothing, structure colours, QEM; femur-remake (2026).",
+  "source": "HFValid collection: Hip-Fracture validation collection, version 3",
+  "sources": [
+    {
+      "title": "HFValid collection: Hip-Fracture validation collection, version 3",
+      "creators": [
+        "Alessandra Aldieri",
+        "Antonino Amedeo La Mattina",
+        "Julia Aleksandra Szyszko",
+        "Fabio Baruffaldi",
+        "Marco Viceconti"
+      ],
+      "doi": "10.6092/unibo/amsacta/8431",
+      "url": "https://amsacta.unibo.it/id/eprint/8431/",
+      "file_url": "https://amsacta.unibo.it/id/eprint/8431/31/HFValid_Collection_v3.zip",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "specimen": "Pat001, right femur, female, 78 years; clinical scan, not a normative specimen",
+      "native_voxel_mm": [
+        0.703125,
+        0.703125,
+        2
+      ],
+      "native_slice_thickness_mm": 2.5,
+      "roi_native_zyx": [
+        [
+          135,
+          172
+        ],
+        [
+          136,
+          217
+        ],
+        [
+          81,
+          152
+        ]
+      ],
+      "sha256_nrrd": "9a5efcd007500c735c7bda88bcfd4ca1b26b17730982f4b00f628506494d5ec0",
+      "sha256_stl": "809747ed6f5c11436c9808edfe4beca9b2ad3f1c035df88d307c32b99ff4a93f"
+    }
+  ],
+  "literature": [
+    {
+      "title": "Periosteal thickness and cellularity in mid-diaphyseal cross-sections from human femora and tibiae of aged donors",
+      "doi": "10.1111/joa.12133",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3969058/",
+      "use": "approximately 100 micrometre femoral periosteum; numeric parameter only"
+    },
+    {
+      "title": "A Study of Morphological and Morphometric Variations in Sri Lankan Femoral Diaphysial Nutrient Foramina",
+      "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95022020000501311",
+      "use": "major foramina commonly 0.91–1.62 mm; 1.1mm teaching canal, proximal direction; no source coordinates copied"
+    },
+    {
+      "title": "Ostergaard et al., Correlative study of liquid in human bone by 3D neutron microscopy and lab-based X-ray microCT",
+      "doi": "10.5281/zenodo.7743859",
+      "url": "https://zenodo.org/records/7743859",
+      "license": "CC BY 4.0",
+      "use": "separate specimen numerical canal diameters p10/p50/p90 22.91/72.85/116.48 micrometres; longitudinal cut-face relief is synthetic, not Pat001 histology"
+    },
+    {
+      "title": "A Three-Dimensional Transport Model",
+      "url": "https://jnm.snmjournals.org/content/jnumed/40/12/2115.full.pdf",
+      "use": "10 micrometre endosteum numerical thickness only; no figures or meshes copied"
+    }
+  ],
+  "parts": [
+    {
+      "name_ko": "넙다리뼈 몸통 치밀뼈",
+      "name_en": "Femoral diaphyseal compact bone",
+      "group": "cortex",
+      "kind": "cortex",
+      "nodes": [
+        "cortical_bone"
+      ],
+      "aliases_ko": [],
+      "color": "#D9C29B",
+      "made": false
+    },
+    {
+      "name_ko": "뼈막",
+      "name_en": "Periosteum",
+      "group": "periosteum",
+      "kind": "periosteum",
+      "nodes": [
+        "periosteal_surface"
+      ],
+      "aliases_ko": [],
+      "color": "#A87463",
+      "made": false,
+      "evidence_ko": "실측 겉뼈 표면 패치. 뼈막 조직의 실측 두께/분할이 아니다."
+    },
+    {
+      "name_ko": "뼈속막",
+      "name_en": "Endosteum",
+      "group": "endosteum",
+      "kind": "endosteum",
+      "nodes": [
+        "endosteal_surface"
+      ],
+      "aliases_ko": [],
+      "color": "#67A39C",
+      "made": false,
+      "evidence_ko": "분할 골수 공간에 접한 실측 속면 표식. 속뼈막 세포층 자체는 못 구함."
+    },
+    {
+      "name_ko": "골수안과 황색골수",
+      "name_en": "Medullary cavity and yellow marrow",
+      "group": "marrow",
+      "kind": "marrow",
+      "nodes": [
+        "medullary_space"
+      ],
+      "aliases_ko": [
+        "황색골수",
+        "골수공간"
+      ],
+      "color": "#D6AC46",
+      "made": false,
+      "role": "space_marker",
+      "display_alpha": 0.1,
+      "evidence_ko": "실측 골수공간의 공간 표식. 황색/적색 성분은 CT에서 분할하지 못함."
+    },
+    {
+      "name_ko": "골수안 가장자리 해면뼈 잔기둥",
+      "name_en": "Sparse endosteal trabeculae",
+      "group": "trabecular",
+      "kind": "trabecular",
+      "nodes": [
+        "apparent_trabecular_ridges"
+      ],
+      "aliases_ko": [],
+      "color": "#B99565",
+      "made": false,
+      "evidence_ko": "실측 임상 CT에서 분할한 170 HU 이상 골수 내 신호 융선. 부분체적 영향이 크며 개별 잔기둥의 참 두께는 알 수 없음."
+    },
+    {
+      "name_ko": "영양동맥과 골수 가지",
+      "name_en": "Nutrient artery and medullary branches",
+      "group": "artery",
+      "kind": "artery",
+      "nodes": [],
+      "aliases_ko": [],
+      "color": "#C84D44",
+      "made": false,
+      "status": "unresolved",
+      "evidence_ko": "모양 없음(못 구함): 원본 CT에서 영양관·영양동맥을 확정할 수 없음. 같은 이름 유지, 빈 노드. 문헌 기반 형상은 도식판에만 있음."
+    },
+    {
+      "name_ko": "적색골수",
+      "name_en": "Red marrow",
+      "group": "marrow",
+      "kind": "marrow",
+      "nodes": [],
+      "aliases_ko": [],
+      "color": "#AA6065",
+      "made": false,
+      "status": "unresolved",
+      "evidence_ko": "모양 없음(못 구함): CT에서 적색골수 조직을 별도로 확정하지 못함."
+    }
+  ],
+  "view": {
+    "from": [
+      0.4,
+      0.5,
+      1.0
+    ],
+    "target": "all",
+    "fit": "tight",
+    "distance": 1.12,
+    "up": [
+      -0.27,
+      0.963,
+      0
+    ],
+    "hide": [
+      "골수안과 황색골수"
+    ]
+  },
+  "bounds": [
+    [
+      -0.023159731836649926,
+      -0.0370881172112901,
+      -0.02135778980312115
+    ],
+    [
+      0.023281937034704533,
+      0.03705034292276156,
+      -0.004904034604623519
+    ]
+  ],
+  "physical_extent_mm": [
+    46.44166887135446,
+    74.13846013405166,
+    16.453755198497632
+  ],
+  "geometry_provenance": {
+    "native_roi_file": "sources/shaft.npz",
+    "source_native_z_indices_inclusive": [
+      135,
+      171
+    ],
+    "crop_length_between_native_slice_centres_mm": 72,
+    "outer_envelope": "cross sections of supplied Pat001.stl",
+    "cortex": "largest low-density internal space excluded from supplied envelope; threshold350 HU; real cortex additionally requires actual >350 HU",
+    "trabecular": "smoothed >170 HU within filled medullary compartment, local indices19 onward, connected >=12 native voxels",
+    "smoothing": "Gaussian sigma .45 native voxel, Taubin 5–8 iterations, unit-normalized QEM",
+    "cut_native_x_mm": -106.559372,
+    "native_center_xyz_mm": [
+      -101.65533739537648,
+      15.143474295379834,
+      -133.25149201241285
+    ],
+    "source_xyz_to_display_xyz_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "vertex_units": "metres",
+    "surface_patches": "offset .07mm outer / -.06mm inner for visual separation; no membrane thickness measurement",
+    "statistics": [
+      {
+        "node": "cortical_bone",
+        "part_index": 0,
+        "triangles": 16696,
+        "vertices": 8348,
+        "bounds_m": [
+          [
+            -0.023159731836649926,
+            -0.03700932887319877,
+            -0.02135778980312115
+          ],
+          [
+            0.021072488621862305,
+            0.03701776933917344,
+            -0.004904034604623519
+          ]
+        ],
+        "watertight": true,
+        "surface_only": false
+      },
+      {
+        "node": "periosteal_surface",
+        "part_index": 1,
+        "triangles": 2981,
+        "vertices": 1572,
+        "bounds_m": [
+          [
+            0.003767367433806532,
+            -0.029874138005596934,
+            -0.021108049639687564
+          ],
+          [
+            0.023281937034704533,
+            0.03443438132653253,
+            -0.0057456263264204065
+          ]
+        ],
+        "watertight": false,
+        "surface_only": true
+      },
+      {
+        "node": "endosteal_surface",
+        "part_index": 2,
+        "triangles": 5972,
+        "vertices": 3176,
+        "bounds_m": [
+          [
+            -0.018286267055657158,
+            -0.03620893524427271,
+            -0.01910993228608014
+          ],
+          [
+            0.023152099078253045,
+            0.03619374835739471,
+            -0.004984073949805264
+          ]
+        ],
+        "watertight": false,
+        "surface_only": true
+      },
+      {
+        "node": "medullary_space",
+        "part_index": 3,
+        "triangles": 8396,
+        "vertices": 4745,
+        "bounds_m": [
+          [
+            -0.01834625900163499,
+            -0.0370881172112901,
+            -0.019164884614201527
+          ],
+          [
+            0.023212018327069168,
+            0.037048639109454766,
+            -0.005154034604623519
+          ]
+        ],
+        "watertight": false,
+        "surface_only": true
+      },
+      {
+        "node": "apparent_trabecular_ridges",
+        "part_index": 4,
+        "triangles": 7656,
+        "vertices": 3826,
+        "bounds_m": [
+          [
+            -0.012687122069627391,
+            0.0011771467478193358,
+            -0.019183151438168324
+          ],
+          [
+            0.023042503031940078,
+            0.03705034292276156,
+            -0.004904034604623519
+          ]
+        ],
+        "watertight": true,
+        "surface_only": false
+      }
+    ]
+  },
+  "limitations_ko": [
+    "임상 CT 0.703×0.703×2 mm, 절편 두께 2.5 mm. 개별 잔기둥의 참 두께·뼈단위·미세 혈관·막은 이 해상도로 확정할 수 없다.",
+    "원본 실측 37개 단면, 중심 좌표와 원래 곡률 보존. native X 평면으로 반절개. 상하 절단면은 표시용 인공 단면.",
+    "해면뼈는 170 HU 이상 골수 내 신호 융선의 표면이며, 개별 잔기둥 해상도/조직학적 정답 분할로 주장하지 않는다.",
+    "앞 묶음의 BodyParts3D 좌표·형상과 정합되지 않는다. 이전 확대 anchor와 child_links를 재사용하지 않았다.",
+    "영양관/동맥 분할 못 구함. 뼈막과 속뼈막은 해당 뼈 표면만 표시. 미세한 구멍이 영양관이라는 해부학 판정은 하지 않음."
+  ]
+}

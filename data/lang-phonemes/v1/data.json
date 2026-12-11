@@ -1,0 +1,2731 @@
+{
+  "id": "lang-phonemes",
+  "version": "1",
+  "records": [
+    {
+      "id": "ipa:consonants",
+      "kind": "category",
+      "name_ko": "자음",
+      "parent_id": null,
+      "child_ids": [
+        "ipa:0070",
+        "ipa:0062",
+        "ipa:0074",
+        "ipa:0064",
+        "ipa:0288",
+        "ipa:0256",
+        "ipa:0063",
+        "ipa:025F",
+        "ipa:006B",
+        "ipa:0261",
+        "ipa:0071",
+        "ipa:0262",
+        "ipa:0294",
+        "ipa:006D",
+        "ipa:0271",
+        "ipa:006E",
+        "ipa:0273",
+        "ipa:0272",
+        "ipa:014B",
+        "ipa:0274",
+        "ipa:0299",
+        "ipa:0072",
+        "ipa:0280",
+        "ipa:2C71",
+        "ipa:027E",
+        "ipa:027D",
+        "ipa:0278",
+        "ipa:03B2",
+        "ipa:0066",
+        "ipa:0076",
+        "ipa:03B8",
+        "ipa:00F0",
+        "ipa:0073",
+        "ipa:007A",
+        "ipa:0283",
+        "ipa:0292",
+        "ipa:0282",
+        "ipa:0290",
+        "ipa:00E7",
+        "ipa:029D",
+        "ipa:0078",
+        "ipa:0263",
+        "ipa:03C7",
+        "ipa:0281",
+        "ipa:0127",
+        "ipa:0295",
+        "ipa:0068",
+        "ipa:0266",
+        "ipa:026C",
+        "ipa:026E",
+        "ipa:028B",
+        "ipa:0279",
+        "ipa:027B",
+        "ipa:006A",
+        "ipa:0270",
+        "ipa:006C",
+        "ipa:026D",
+        "ipa:028E",
+        "ipa:029F",
+        "ipa:0298",
+        "ipa:01C0",
+        "ipa:01C3",
+        "ipa:01C2",
+        "ipa:01C1",
+        "ipa:0253",
+        "ipa:0257",
+        "ipa:0284",
+        "ipa:0260",
+        "ipa:029B",
+        "ipa:028D",
+        "ipa:0077",
+        "ipa:0265",
+        "ipa:029C",
+        "ipa:02A2",
+        "ipa:02A1",
+        "ipa:0255",
+        "ipa:0291",
+        "ipa:027A",
+        "ipa:0267"
+      ],
+      "external_ids": {
+        "ipa": null,
+        "unicode": null
+      },
+      "source_ids": [
+        "editorial"
+      ]
+    },
+    {
+      "id": "ipa:vowels",
+      "kind": "category",
+      "name_ko": "모음",
+      "parent_id": null,
+      "child_ids": [
+        "ipa:0069",
+        "ipa:0079",
+        "ipa:0268",
+        "ipa:0289",
+        "ipa:026F",
+        "ipa:0075",
+        "ipa:026A",
+        "ipa:028F",
+        "ipa:028A",
+        "ipa:0065",
+        "ipa:00F8",
+        "ipa:0258",
+        "ipa:0275",
+        "ipa:0264",
+        "ipa:006F",
+        "ipa:0259",
+        "ipa:025B",
+        "ipa:0153",
+        "ipa:025C",
+        "ipa:025E",
+        "ipa:028C",
+        "ipa:0254",
+        "ipa:00E6",
+        "ipa:0250",
+        "ipa:0061",
+        "ipa:0276",
+        "ipa:0251",
+        "ipa:0252"
+      ],
+      "external_ids": {
+        "ipa": null,
+        "unicode": null
+      },
+      "source_ids": [
+        "editorial"
+      ]
+    },
+    {
+      "id": "ipa:0070",
+      "symbol": "p",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "p",
+        "unicode": [
+          "U+0070"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "bilabial",
+      "manner": "plosive",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0062",
+      "symbol": "b",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "b",
+        "unicode": [
+          "U+0062"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "bilabial",
+      "manner": "plosive",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0074",
+      "symbol": "t",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "t",
+        "unicode": [
+          "U+0074"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "plosive",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0064",
+      "symbol": "d",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "d",
+        "unicode": [
+          "U+0064"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "plosive",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0288",
+      "symbol": "ʈ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʈ",
+        "unicode": [
+          "U+0288"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "retroflex",
+      "manner": "plosive",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0256",
+      "symbol": "ɖ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɖ",
+        "unicode": [
+          "U+0256"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "retroflex",
+      "manner": "plosive",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0063",
+      "symbol": "c",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "c",
+        "unicode": [
+          "U+0063"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "plosive",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:025F",
+      "symbol": "ɟ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɟ",
+        "unicode": [
+          "U+025F"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "plosive",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:006B",
+      "symbol": "k",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "k",
+        "unicode": [
+          "U+006B"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "velar",
+      "manner": "plosive",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0261",
+      "symbol": "ɡ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɡ",
+        "unicode": [
+          "U+0261"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "velar",
+      "manner": "plosive",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0071",
+      "symbol": "q",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "q",
+        "unicode": [
+          "U+0071"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "uvular",
+      "manner": "plosive",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0262",
+      "symbol": "ɢ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɢ",
+        "unicode": [
+          "U+0262"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "uvular",
+      "manner": "plosive",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0294",
+      "symbol": "ʔ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʔ",
+        "unicode": [
+          "U+0294"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "glottal",
+      "manner": "plosive",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:006D",
+      "symbol": "m",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "m",
+        "unicode": [
+          "U+006D"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "bilabial",
+      "manner": "nasal",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0271",
+      "symbol": "ɱ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɱ",
+        "unicode": [
+          "U+0271"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "labiodental",
+      "manner": "nasal",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:006E",
+      "symbol": "n",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "n",
+        "unicode": [
+          "U+006E"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "nasal",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0273",
+      "symbol": "ɳ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɳ",
+        "unicode": [
+          "U+0273"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "retroflex",
+      "manner": "nasal",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0272",
+      "symbol": "ɲ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɲ",
+        "unicode": [
+          "U+0272"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "nasal",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:014B",
+      "symbol": "ŋ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ŋ",
+        "unicode": [
+          "U+014B"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "velar",
+      "manner": "nasal",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0274",
+      "symbol": "ɴ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɴ",
+        "unicode": [
+          "U+0274"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "uvular",
+      "manner": "nasal",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0299",
+      "symbol": "ʙ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʙ",
+        "unicode": [
+          "U+0299"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "bilabial",
+      "manner": "trill",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0072",
+      "symbol": "r",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "r",
+        "unicode": [
+          "U+0072"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "trill",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0280",
+      "symbol": "ʀ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʀ",
+        "unicode": [
+          "U+0280"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "uvular",
+      "manner": "trill",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:2C71",
+      "symbol": "ⱱ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ⱱ",
+        "unicode": [
+          "U+2C71"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "labiodental",
+      "manner": "tap",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:027E",
+      "symbol": "ɾ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɾ",
+        "unicode": [
+          "U+027E"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "tap",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:027D",
+      "symbol": "ɽ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɽ",
+        "unicode": [
+          "U+027D"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "retroflex",
+      "manner": "tap",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0278",
+      "symbol": "ɸ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɸ",
+        "unicode": [
+          "U+0278"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "bilabial",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:03B2",
+      "symbol": "β",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "β",
+        "unicode": [
+          "U+03B2"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "bilabial",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0066",
+      "symbol": "f",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "f",
+        "unicode": [
+          "U+0066"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "labiodental",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0076",
+      "symbol": "v",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "v",
+        "unicode": [
+          "U+0076"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "labiodental",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:03B8",
+      "symbol": "θ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "θ",
+        "unicode": [
+          "U+03B8"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "dental",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:00F0",
+      "symbol": "ð",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ð",
+        "unicode": [
+          "U+00F0"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "dental",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0073",
+      "symbol": "s",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "s",
+        "unicode": [
+          "U+0073"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:007A",
+      "symbol": "z",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "z",
+        "unicode": [
+          "U+007A"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0283",
+      "symbol": "ʃ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʃ",
+        "unicode": [
+          "U+0283"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "postalveolar",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0292",
+      "symbol": "ʒ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʒ",
+        "unicode": [
+          "U+0292"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "postalveolar",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0282",
+      "symbol": "ʂ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʂ",
+        "unicode": [
+          "U+0282"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "retroflex",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0290",
+      "symbol": "ʐ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʐ",
+        "unicode": [
+          "U+0290"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "retroflex",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:00E7",
+      "symbol": "ç",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ç",
+        "unicode": [
+          "U+00E7"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:029D",
+      "symbol": "ʝ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʝ",
+        "unicode": [
+          "U+029D"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0078",
+      "symbol": "x",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "x",
+        "unicode": [
+          "U+0078"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "velar",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0263",
+      "symbol": "ɣ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɣ",
+        "unicode": [
+          "U+0263"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "velar",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:03C7",
+      "symbol": "χ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "χ",
+        "unicode": [
+          "U+03C7"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "uvular",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0281",
+      "symbol": "ʁ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʁ",
+        "unicode": [
+          "U+0281"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "uvular",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0127",
+      "symbol": "ħ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ħ",
+        "unicode": [
+          "U+0127"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "pharyngeal",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0295",
+      "symbol": "ʕ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʕ",
+        "unicode": [
+          "U+0295"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "pharyngeal",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0068",
+      "symbol": "h",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "h",
+        "unicode": [
+          "U+0068"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "glottal",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0266",
+      "symbol": "ɦ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɦ",
+        "unicode": [
+          "U+0266"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "glottal",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:026C",
+      "symbol": "ɬ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɬ",
+        "unicode": [
+          "U+026C"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "lateral_fricative",
+      "voiced": false,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:026E",
+      "symbol": "ɮ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɮ",
+        "unicode": [
+          "U+026E"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "lateral_fricative",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:028B",
+      "symbol": "ʋ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʋ",
+        "unicode": [
+          "U+028B"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "labiodental",
+      "manner": "approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0279",
+      "symbol": "ɹ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɹ",
+        "unicode": [
+          "U+0279"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:027B",
+      "symbol": "ɻ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɻ",
+        "unicode": [
+          "U+027B"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "retroflex",
+      "manner": "approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:006A",
+      "symbol": "j",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "j",
+        "unicode": [
+          "U+006A"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0270",
+      "symbol": "ɰ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɰ",
+        "unicode": [
+          "U+0270"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "velar",
+      "manner": "approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:006C",
+      "symbol": "l",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "l",
+        "unicode": [
+          "U+006C"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "lateral_approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:026D",
+      "symbol": "ɭ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɭ",
+        "unicode": [
+          "U+026D"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "retroflex",
+      "manner": "lateral_approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:028E",
+      "symbol": "ʎ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʎ",
+        "unicode": [
+          "U+028E"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "lateral_approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:029F",
+      "symbol": "ʟ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʟ",
+        "unicode": [
+          "U+029F"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "velar",
+      "manner": "lateral_approximant",
+      "voiced": true,
+      "airstream": "pulmonic"
+    },
+    {
+      "id": "ipa:0069",
+      "symbol": "i",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "i",
+        "unicode": [
+          "U+0069"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close",
+      "backness": "front",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0079",
+      "symbol": "y",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "y",
+        "unicode": [
+          "U+0079"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close",
+      "backness": "front",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0268",
+      "symbol": "ɨ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɨ",
+        "unicode": [
+          "U+0268"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close",
+      "backness": "central",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0289",
+      "symbol": "ʉ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʉ",
+        "unicode": [
+          "U+0289"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close",
+      "backness": "central",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:026F",
+      "symbol": "ɯ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɯ",
+        "unicode": [
+          "U+026F"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close",
+      "backness": "back",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0075",
+      "symbol": "u",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "u",
+        "unicode": [
+          "U+0075"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close",
+      "backness": "back",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:026A",
+      "symbol": "ɪ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɪ",
+        "unicode": [
+          "U+026A"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "near_close",
+      "backness": "near_front",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:028F",
+      "symbol": "ʏ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʏ",
+        "unicode": [
+          "U+028F"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "near_close",
+      "backness": "near_front",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:028A",
+      "symbol": "ʊ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʊ",
+        "unicode": [
+          "U+028A"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "near_close",
+      "backness": "near_back",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0065",
+      "symbol": "e",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "e",
+        "unicode": [
+          "U+0065"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close_mid",
+      "backness": "front",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:00F8",
+      "symbol": "ø",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ø",
+        "unicode": [
+          "U+00F8"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close_mid",
+      "backness": "front",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0258",
+      "symbol": "ɘ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɘ",
+        "unicode": [
+          "U+0258"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close_mid",
+      "backness": "central",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0275",
+      "symbol": "ɵ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɵ",
+        "unicode": [
+          "U+0275"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close_mid",
+      "backness": "central",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0264",
+      "symbol": "ɤ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɤ",
+        "unicode": [
+          "U+0264"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close_mid",
+      "backness": "back",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:006F",
+      "symbol": "o",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "o",
+        "unicode": [
+          "U+006F"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "close_mid",
+      "backness": "back",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0259",
+      "symbol": "ə",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ə",
+        "unicode": [
+          "U+0259"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "mid",
+      "backness": "central",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:025B",
+      "symbol": "ɛ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɛ",
+        "unicode": [
+          "U+025B"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open_mid",
+      "backness": "front",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0153",
+      "symbol": "œ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "œ",
+        "unicode": [
+          "U+0153"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open_mid",
+      "backness": "front",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:025C",
+      "symbol": "ɜ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɜ",
+        "unicode": [
+          "U+025C"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open_mid",
+      "backness": "central",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:025E",
+      "symbol": "ɞ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɞ",
+        "unicode": [
+          "U+025E"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open_mid",
+      "backness": "central",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:028C",
+      "symbol": "ʌ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʌ",
+        "unicode": [
+          "U+028C"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open_mid",
+      "backness": "back",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0254",
+      "symbol": "ɔ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɔ",
+        "unicode": [
+          "U+0254"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open_mid",
+      "backness": "back",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:00E6",
+      "symbol": "æ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "æ",
+        "unicode": [
+          "U+00E6"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "near_open",
+      "backness": "front",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0250",
+      "symbol": "ɐ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɐ",
+        "unicode": [
+          "U+0250"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "near_open",
+      "backness": "central",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0061",
+      "symbol": "a",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "a",
+        "unicode": [
+          "U+0061"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open",
+      "backness": "front",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0276",
+      "symbol": "ɶ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɶ",
+        "unicode": [
+          "U+0276"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open",
+      "backness": "front",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0251",
+      "symbol": "ɑ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɑ",
+        "unicode": [
+          "U+0251"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open",
+      "backness": "back",
+      "rounded": false,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0252",
+      "symbol": "ɒ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "vowel",
+      "parent_id": "ipa:vowels",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɒ",
+        "unicode": [
+          "U+0252"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "height": "open",
+      "backness": "back",
+      "rounded": true,
+      "voiced": null
+    },
+    {
+      "id": "ipa:0298",
+      "symbol": "ʘ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʘ",
+        "unicode": [
+          "U+0298"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "bilabial",
+      "manner": "click",
+      "voiced": null,
+      "airstream": "lingual_ingressive"
+    },
+    {
+      "id": "ipa:01C0",
+      "symbol": "ǀ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ǀ",
+        "unicode": [
+          "U+01C0"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "dental",
+      "manner": "click",
+      "voiced": null,
+      "airstream": "lingual_ingressive"
+    },
+    {
+      "id": "ipa:01C3",
+      "symbol": "ǃ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ǃ",
+        "unicode": [
+          "U+01C3"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "click",
+      "voiced": null,
+      "airstream": "lingual_ingressive"
+    },
+    {
+      "id": "ipa:01C2",
+      "symbol": "ǂ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ǂ",
+        "unicode": [
+          "U+01C2"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "click",
+      "voiced": null,
+      "airstream": "lingual_ingressive"
+    },
+    {
+      "id": "ipa:01C1",
+      "symbol": "ǁ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ǁ",
+        "unicode": [
+          "U+01C1"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "lateral_click",
+      "voiced": null,
+      "airstream": "lingual_ingressive"
+    },
+    {
+      "id": "ipa:0253",
+      "symbol": "ɓ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɓ",
+        "unicode": [
+          "U+0253"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "bilabial",
+      "manner": "implosive",
+      "voiced": true,
+      "airstream": "glottalic_ingressive"
+    },
+    {
+      "id": "ipa:0257",
+      "symbol": "ɗ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɗ",
+        "unicode": [
+          "U+0257"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "implosive",
+      "voiced": true,
+      "airstream": "glottalic_ingressive"
+    },
+    {
+      "id": "ipa:0284",
+      "symbol": "ʄ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʄ",
+        "unicode": [
+          "U+0284"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "palatal",
+      "manner": "implosive",
+      "voiced": true,
+      "airstream": "glottalic_ingressive"
+    },
+    {
+      "id": "ipa:0260",
+      "symbol": "ɠ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɠ",
+        "unicode": [
+          "U+0260"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "velar",
+      "manner": "implosive",
+      "voiced": true,
+      "airstream": "glottalic_ingressive"
+    },
+    {
+      "id": "ipa:029B",
+      "symbol": "ʛ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʛ",
+        "unicode": [
+          "U+029B"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "uvular",
+      "manner": "implosive",
+      "voiced": true,
+      "airstream": "glottalic_ingressive"
+    },
+    {
+      "id": "ipa:028D",
+      "symbol": "ʍ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʍ",
+        "unicode": [
+          "U+028D"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "labial_velar",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:0077",
+      "symbol": "w",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "w",
+        "unicode": [
+          "U+0077"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "labial_velar",
+      "manner": "approximant",
+      "voiced": true,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:0265",
+      "symbol": "ɥ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɥ",
+        "unicode": [
+          "U+0265"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "labial_palatal",
+      "manner": "approximant",
+      "voiced": true,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:029C",
+      "symbol": "ʜ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʜ",
+        "unicode": [
+          "U+029C"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "epiglottal",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:02A2",
+      "symbol": "ʢ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʢ",
+        "unicode": [
+          "U+02A2"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "epiglottal",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:02A1",
+      "symbol": "ʡ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʡ",
+        "unicode": [
+          "U+02A1"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "epiglottal",
+      "manner": "plosive",
+      "voiced": false,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:0255",
+      "symbol": "ɕ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɕ",
+        "unicode": [
+          "U+0255"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolo_palatal",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:0291",
+      "symbol": "ʑ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ʑ",
+        "unicode": [
+          "U+0291"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolo_palatal",
+      "manner": "fricative",
+      "voiced": true,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:027A",
+      "symbol": "ɺ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɺ",
+        "unicode": [
+          "U+027A"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "alveolar",
+      "manner": "lateral_tap",
+      "voiced": true,
+      "airstream": "pulmonic",
+      "note": null
+    },
+    {
+      "id": "ipa:0267",
+      "symbol": "ɧ",
+      "name_ko": null,
+      "name_en": null,
+      "kind": "consonant",
+      "parent_id": "ipa:consonants",
+      "child_ids": [],
+      "external_ids": {
+        "ipa": "ɧ",
+        "unicode": [
+          "U+0267"
+        ]
+      },
+      "source_ids": [
+        "editorial"
+      ],
+      "frequency": null,
+      "place": "multiple",
+      "manner": "fricative",
+      "voiced": false,
+      "airstream": "pulmonic",
+      "note": "ɧ는 ʃ와 x의 동시 조음으로 전통적으로 기술되나 실제 조음의 분석은 다양함."
+    }
+  ],
+  "places": [
+    {
+      "id": "bilabial",
+      "name_ko": "양순"
+    },
+    {
+      "id": "labiodental",
+      "name_ko": "순치"
+    },
+    {
+      "id": "dental",
+      "name_ko": "치"
+    },
+    {
+      "id": "alveolar",
+      "name_ko": "치경"
+    },
+    {
+      "id": "postalveolar",
+      "name_ko": "후치경"
+    },
+    {
+      "id": "retroflex",
+      "name_ko": "권설"
+    },
+    {
+      "id": "palatal",
+      "name_ko": "경구개"
+    },
+    {
+      "id": "velar",
+      "name_ko": "연구개"
+    },
+    {
+      "id": "uvular",
+      "name_ko": "구개수"
+    },
+    {
+      "id": "pharyngeal",
+      "name_ko": "인두"
+    },
+    {
+      "id": "glottal",
+      "name_ko": "성문"
+    }
+  ],
+  "manners": [
+    {
+      "id": "plosive",
+      "name_ko": "파열음"
+    },
+    {
+      "id": "nasal",
+      "name_ko": "비음"
+    },
+    {
+      "id": "trill",
+      "name_ko": "전동음"
+    },
+    {
+      "id": "tap",
+      "name_ko": "탄설음"
+    },
+    {
+      "id": "fricative",
+      "name_ko": "마찰음"
+    },
+    {
+      "id": "lateral_fricative",
+      "name_ko": "설측 마찰음"
+    },
+    {
+      "id": "approximant",
+      "name_ko": "접근음"
+    },
+    {
+      "id": "lateral_approximant",
+      "name_ko": "설측 접근음"
+    }
+  ],
+  "modifiers": [
+    {
+      "symbol": "ʼ",
+      "unicode": [
+        "U+02BC"
+      ],
+      "function": "방출음 표지. pʼ·tʼ·kʼ처럼 기본 기호 뒤에 붙인다."
+    },
+    {
+      "symbol": "ʰ",
+      "unicode": [
+        "U+02B0"
+      ],
+      "function": "유기음 표지"
+    },
+    {
+      "symbol": "͈",
+      "unicode": [
+        "U+0348"
+      ],
+      "function": "경음 표기에 쓰이는 보조 기호"
+    },
+    {
+      "symbol": "͡",
+      "unicode": [
+        "U+0361"
+      ],
+      "function": "파찰음 등 복합 조음 연결"
+    },
+    {
+      "symbol": "̚",
+      "unicode": [
+        "U+031A"
+      ],
+      "function": "불파 표지"
+    }
+  ]
+}

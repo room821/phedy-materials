@@ -1,0 +1,83 @@
+{
+  "id": "lang-phonemes",
+  "kind": "dataset",
+  "version": "1",
+  "schema_version": "1.0.0",
+  "name_ko": "IPA 자음·모음 사실표",
+  "created": "2026-12-12",
+  "license": "CC BY 4.0 (new curation); source licenses retained",
+  "attribution": "언어 기준판 / phedy, 2026",
+  "sources": [
+    {
+      "id": "editorial",
+      "name": "언어 기준판 자체 정리",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "언어 기준판 / phedy, 2026. IPA factual descriptors independently transcribed; official chart artwork not used.",
+      "verified_on": "2026-12-12"
+    }
+  ],
+  "fields": {
+    "id": "묶음 안의 고유 결합 키. 표준 코드와 로컬 키를 구분한다.",
+    "parent_id": "같은 records의 1차 탐색 부모. null은 루트이며 관계 종류는 kind/edge를 읽는다.",
+    "child_ids": "같은 records의 자식 역참조.",
+    "external_ids": "glottocode, iso639_3, wikidata, ipa, unicode 등. 확인되지 않거나 해당 없음은 null.",
+    "name_ko": "한국어 표시명. 미확인 null이면 name_en으로 표시.",
+    "source_ids": "meta.sources의 출처 ID.",
+    "coordinates": "[경도, 위도], WGS84 십진도. 분포 면적이나 현재 화자 거주지를 의미하지 않는다.",
+    "symbol": "유니코드 IPA 기호. ɡ(U+0261)와 라틴 g를 구별.",
+    "place/manner/voiced": "조음 위치·방법·유성성. 기본 기호의 대표 기술이며 개별 언어의 구체 실현은 다를 수 있다.",
+    "height/backness/rounded": "모음의 혀 높이·전후·입술 둥글기. 연속적 음성 공간의 범주.",
+    "airstream": "기류 기제. 클릭은 기호만으로 유성성을 정하지 않는다.",
+    "frequency": "모두 null. 허용된 라이선스로 기호별 세계 분포 빈도를 검증하지 못함.",
+    "modifiers": "보조 기호 예시. 완전한 운율·보조 기호 표가 아니다."
+  },
+  "counts": {
+    "records": 109,
+    "places": 11,
+    "manners": 8,
+    "modifiers": 5
+  },
+  "caveats": [
+    "IPA 공식 도표 이미지·배치 디자인과 PHOIBLE 데이터를 복제하지 않았다. 조음 사실과 기호를 자체 표로 정리했다.",
+    "음성 기호의 목록은 개별 언어의 음소 목록이 아니다. 모든 언어에 이 소리가 있다는 뜻이 아니다.",
+    "세계 분포 빈도 없음. 모음은 혀 위치 범주이며 실제 성도 단면을 추정하는 좌표가 아니다.",
+    "기본 기호 107개 (자음 79·모음 28). 방출음은 기본 자음+ʼ로 기술한다."
+  ],
+  "field_paths": {
+    "id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "manners": "폐 기류 자음표의 조음 방법 축.",
+    "manners[].id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "manners[].name_ko": "한국어 표시명. 미확인 null은 원문 이름으로 표시한다.",
+    "modifiers": "대표 보조 기호 예시. 완전한 보조 기호/운율 표가 아님.",
+    "modifiers[].function": "보조 기호의 음성학적 기능.",
+    "modifiers[].symbol": "표시할 IPA 기호 또는 호환 한글 자모 문자.",
+    "modifiers[].unicode": "실제 문자 코드 포인트 배열. U+XXXX 형태.",
+    "places": "폐 기류 자음표의 조음 위치 축.",
+    "places[].id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "places[].name_ko": "한국어 표시명. 미확인 null은 원문 이름으로 표시한다.",
+    "records": "항목 레코드 배열. 부모·자식은 이 배열 안에서 역참조한다.",
+    "records[].airstream": "폐 기류/혀 기류 내향/성문 기류 내향 기제.",
+    "records[].backness": "모음 혀의 전후 범주.",
+    "records[].child_ids": "같은 records에서 parent_id를 역으로 모은 자식 ID 배열.",
+    "records[].external_ids": "표준 코드 객체. null은 미확인 또는 해당 없음.",
+    "records[].external_ids.ipa": "IPA 기호 또는 한국어 대표 전사 후보. 개별 언어의 전체 음소 목록 아님.",
+    "records[].external_ids.unicode": "실제 문자 코드 포인트 배열. U+XXXX 형태.",
+    "records[].frequency": "분포 빈도 미확인으로 null.",
+    "records[].height": "모음 혀 높이 범주.",
+    "records[].id": "묶음·항목·범주의 고유 결합 키. 외부 표준 코드와 구별한다.",
+    "records[].kind": "항목 종류. Glottolog 원본 단계 또는 로컬 범주 종류.",
+    "records[].manner": "조음 방법 범주.",
+    "records[].name_en": "원출처 이름. 반드시 영어인 것은 아니다.",
+    "records[].name_ko": "한국어 표시명. 미확인 null은 원문 이름으로 표시한다.",
+    "records[].note": "해석·예외·적용 범위 안내.",
+    "records[].parent_id": "같은 records의 1차 탐색 부모 ID. 루트는 null.",
+    "records[].place": "조음 위치 범주.",
+    "records[].rounded": "원순 true/평순 false.",
+    "records[].source_ids": "meta.sources의 ID를 참조하는 출처 목록.",
+    "records[].symbol": "표시할 IPA 기호 또는 호환 한글 자모 문자.",
+    "records[].voiced": "유성 true/무성 false. 기호만으로 정하지 못하면 null.",
+    "version": "이 묶음의 버전 문자열."
+  }
+}
