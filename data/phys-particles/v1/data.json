@@ -1,0 +1,796 @@
+{
+  "id": "phys-particles",
+  "version": 1,
+  "schema_version": "1.0",
+  "created": "2026-12-10",
+  "families": [
+    {
+      "id": "particle-family:quark",
+      "name_ko": "쿼크",
+      "parent_ids": [],
+      "child_ids": [
+        "pdg:2",
+        "pdg:1",
+        "pdg:3",
+        "pdg:4",
+        "pdg:5",
+        "pdg:6"
+      ],
+      "ladder_level": "particle-family"
+    },
+    {
+      "id": "particle-family:lepton",
+      "name_ko": "렙톤",
+      "parent_ids": [],
+      "child_ids": [
+        "pdg:11",
+        "pdg:13",
+        "pdg:15",
+        "pdg:12",
+        "pdg:14",
+        "pdg:16"
+      ],
+      "ladder_level": "particle-family"
+    },
+    {
+      "id": "particle-family:gauge",
+      "name_ko": "게이지 보손",
+      "parent_ids": [],
+      "child_ids": [
+        "pdg:22",
+        "pdg:21",
+        "pdg:24",
+        "pdg:23"
+      ],
+      "ladder_level": "particle-family"
+    },
+    {
+      "id": "particle-family:scalar",
+      "name_ko": "스칼라 보손",
+      "parent_ids": [],
+      "child_ids": [
+        "pdg:25"
+      ],
+      "ladder_level": "particle-family"
+    },
+    {
+      "id": "particle-family:baryon",
+      "name_ko": "바리온",
+      "parent_ids": [],
+      "child_ids": [
+        "pdg:2212",
+        "pdg:2112"
+      ],
+      "ladder_level": "particle-family"
+    },
+    {
+      "id": "particle-family:nucleus",
+      "name_ko": "원자핵",
+      "parent_ids": [],
+      "child_ids": [
+        "pdg:1000020040",
+        "pdg:1000010020"
+      ],
+      "ladder_level": "particle-family"
+    },
+    {
+      "id": "particle-family:antilepton",
+      "name_ko": "반렙톤",
+      "parent_ids": [],
+      "child_ids": [
+        "pdg:-11"
+      ],
+      "ladder_level": "particle-family"
+    }
+  ],
+  "particles": [
+    {
+      "id": "pdg:2",
+      "external_ids": {
+        "pdg_monte_carlo": 2,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "위 쿼크",
+      "symbol": "u",
+      "family": "quark",
+      "standard_model_species": true,
+      "mass_MeV_c2": 2.16,
+      "mass_uncertainty_MeV_c2": 0.07,
+      "mass_status": "recommended",
+      "charge_e": 0.6666666666666666,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:quark"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "u,d,s: MSbar, μ=2 GeV; c,b: MSbar, μ=m; t: 직접 재구성 질량. 자유 입자의 정지 질량처럼 비교하지 않는다. 쿼크 5종 불확도 CL=90%, t는 표의 직접 측정값.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-2",
+      "mass_scheme": "MSbar at 2 GeV",
+      "uncertainty_kind": "90% CL"
+    },
+    {
+      "id": "pdg:1",
+      "external_ids": {
+        "pdg_monte_carlo": 1,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "아래 쿼크",
+      "symbol": "d",
+      "family": "quark",
+      "standard_model_species": true,
+      "mass_MeV_c2": 4.7,
+      "mass_uncertainty_MeV_c2": 0.07,
+      "mass_status": "recommended",
+      "charge_e": -0.3333333333333333,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:quark"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "u,d,s: MSbar, μ=2 GeV; c,b: MSbar, μ=m; t: 직접 재구성 질량. 자유 입자의 정지 질량처럼 비교하지 않는다. 쿼크 5종 불확도 CL=90%, t는 표의 직접 측정값.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-1",
+      "mass_scheme": "MSbar at 2 GeV",
+      "uncertainty_kind": "90% CL"
+    },
+    {
+      "id": "pdg:3",
+      "external_ids": {
+        "pdg_monte_carlo": 3,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "기묘 쿼크",
+      "symbol": "s",
+      "family": "quark",
+      "standard_model_species": true,
+      "mass_MeV_c2": 93.5,
+      "mass_uncertainty_MeV_c2": 0.8,
+      "mass_status": "recommended",
+      "charge_e": -0.3333333333333333,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:quark"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "u,d,s: MSbar, μ=2 GeV; c,b: MSbar, μ=m; t: 직접 재구성 질량. 자유 입자의 정지 질량처럼 비교하지 않는다. 쿼크 5종 불확도 CL=90%, t는 표의 직접 측정값.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-3",
+      "mass_scheme": "MSbar at 2 GeV",
+      "uncertainty_kind": "90% CL"
+    },
+    {
+      "id": "pdg:4",
+      "external_ids": {
+        "pdg_monte_carlo": 4,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "맵시 쿼크",
+      "symbol": "c",
+      "family": "quark",
+      "standard_model_species": true,
+      "mass_MeV_c2": 1273,
+      "mass_uncertainty_MeV_c2": 4.6,
+      "mass_status": "recommended",
+      "charge_e": 0.6666666666666666,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:quark"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "u,d,s: MSbar, μ=2 GeV; c,b: MSbar, μ=m; t: 직접 재구성 질량. 자유 입자의 정지 질량처럼 비교하지 않는다. 쿼크 5종 불확도 CL=90%, t는 표의 직접 측정값.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-4",
+      "mass_scheme": "MSbar at its own mass",
+      "uncertainty_kind": "90% CL"
+    },
+    {
+      "id": "pdg:5",
+      "external_ids": {
+        "pdg_monte_carlo": 5,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "바닥 쿼크",
+      "symbol": "b",
+      "family": "quark",
+      "standard_model_species": true,
+      "mass_MeV_c2": 4183,
+      "mass_uncertainty_MeV_c2": 7,
+      "mass_status": "recommended",
+      "charge_e": -0.3333333333333333,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:quark"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "u,d,s: MSbar, μ=2 GeV; c,b: MSbar, μ=m; t: 직접 재구성 질량. 자유 입자의 정지 질량처럼 비교하지 않는다. 쿼크 5종 불확도 CL=90%, t는 표의 직접 측정값.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-5",
+      "mass_scheme": "MSbar at its own mass",
+      "uncertainty_kind": "90% CL"
+    },
+    {
+      "id": "pdg:6",
+      "external_ids": {
+        "pdg_monte_carlo": 6,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "꼭대기 쿼크",
+      "symbol": "t",
+      "family": "quark",
+      "standard_model_species": true,
+      "mass_MeV_c2": 172560,
+      "mass_uncertainty_MeV_c2": 310,
+      "mass_status": "recommended",
+      "charge_e": 0.6666666666666666,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:quark"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "u,d,s: MSbar, μ=2 GeV; c,b: MSbar, μ=m; t: 직접 재구성 질량. 자유 입자의 정지 질량처럼 비교하지 않는다. 쿼크 5종 불확도 CL=90%, t는 표의 직접 측정값.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf#page=1",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-quarks.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-6",
+      "mass_scheme": "direct reconstruction",
+      "uncertainty_kind": "PDG quoted direct-measurement uncertainty"
+    },
+    {
+      "id": "pdg:11",
+      "external_ids": {
+        "pdg_monte_carlo": 11,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "전자",
+      "symbol": "e⁻",
+      "family": "lepton",
+      "standard_model_species": true,
+      "mass_MeV_c2": 0.51099895069,
+      "mass_uncertainty_MeV_c2": 1.6e-10,
+      "mass_status": "recommended",
+      "charge_e": -1,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:lepton"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "",
+      "field_sources": {
+        "mass_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "electron mass energy equivalent in MeV"
+        },
+        "mass_uncertainty_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "electron mass energy equivalent in MeV"
+        },
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-11",
+      "uncertainty_kind": "standard uncertainty"
+    },
+    {
+      "id": "pdg:13",
+      "external_ids": {
+        "pdg_monte_carlo": 13,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "뮤온",
+      "symbol": "μ⁻",
+      "family": "lepton",
+      "standard_model_species": true,
+      "mass_MeV_c2": 105.6583755,
+      "mass_uncertainty_MeV_c2": 2.3e-06,
+      "mass_status": "recommended",
+      "charge_e": -1,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:lepton"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "",
+      "field_sources": {
+        "mass_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "muon mass energy equivalent in MeV"
+        },
+        "mass_uncertainty_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "muon mass energy equivalent in MeV"
+        },
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-13",
+      "uncertainty_kind": "standard uncertainty"
+    },
+    {
+      "id": "pdg:15",
+      "external_ids": {
+        "pdg_monte_carlo": 15,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "타우",
+      "symbol": "τ⁻",
+      "family": "lepton",
+      "standard_model_species": true,
+      "mass_MeV_c2": 1776.93,
+      "mass_uncertainty_MeV_c2": 0.09,
+      "mass_status": "recommended",
+      "charge_e": -1,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:lepton"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf#page=2",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf#page=2",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-15",
+      "uncertainty_kind": "PDG quoted uncertainty"
+    },
+    {
+      "id": "pdg:12",
+      "external_ids": {
+        "pdg_monte_carlo": 12,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "전자 중성미자",
+      "symbol": "νₑ",
+      "family": "lepton",
+      "standard_model_species": true,
+      "mass_MeV_c2": null,
+      "mass_uncertainty_MeV_c2": null,
+      "mass_status": "flavor-state-not-single-mass",
+      "charge_e": 0,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:lepton"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "맛 고유상태는 질량 고유상태의 중첩이다. 단일 질량을 지정하지 않으며 0으로 채우지 않는다.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-12",
+      "uncertainty_kind": "not applicable"
+    },
+    {
+      "id": "pdg:14",
+      "external_ids": {
+        "pdg_monte_carlo": 14,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "뮤온 중성미자",
+      "symbol": "νμ",
+      "family": "lepton",
+      "standard_model_species": true,
+      "mass_MeV_c2": null,
+      "mass_uncertainty_MeV_c2": null,
+      "mass_status": "flavor-state-not-single-mass",
+      "charge_e": 0,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:lepton"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "맛 고유상태는 질량 고유상태의 중첩이다. 단일 질량을 지정하지 않으며 0으로 채우지 않는다.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-14",
+      "uncertainty_kind": "not applicable"
+    },
+    {
+      "id": "pdg:16",
+      "external_ids": {
+        "pdg_monte_carlo": 16,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "타우 중성미자",
+      "symbol": "ντ",
+      "family": "lepton",
+      "standard_model_species": true,
+      "mass_MeV_c2": null,
+      "mass_uncertainty_MeV_c2": null,
+      "mass_status": "flavor-state-not-single-mass",
+      "charge_e": 0,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:lepton"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "맛 고유상태는 질량 고유상태의 중첩이다. 단일 질량을 지정하지 않으며 0으로 채우지 않는다.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-16",
+      "uncertainty_kind": "not applicable"
+    },
+    {
+      "id": "pdg:22",
+      "external_ids": {
+        "pdg_monte_carlo": 22,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "광자",
+      "symbol": "γ",
+      "family": "gauge",
+      "standard_model_species": true,
+      "mass_MeV_c2": 0,
+      "mass_uncertainty_MeV_c2": 0,
+      "mass_status": "theory-zero",
+      "charge_e": 0,
+      "spin_hbar": 1,
+      "parent_ids": [
+        "particle-family:gauge"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "0은 표준 모형의 이론값이며 측정 상한과 구별한다.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:22",
+      "uncertainty_kind": "theory value, not measured uncertainty"
+    },
+    {
+      "id": "pdg:21",
+      "external_ids": {
+        "pdg_monte_carlo": 21,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "글루온",
+      "symbol": "g",
+      "family": "gauge",
+      "standard_model_species": true,
+      "mass_MeV_c2": 0,
+      "mass_uncertainty_MeV_c2": 0,
+      "mass_status": "theory-zero",
+      "charge_e": 0,
+      "spin_hbar": 1,
+      "parent_ids": [
+        "particle-family:gauge"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "8개 색 상태를 한 종으로 센다.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:21",
+      "uncertainty_kind": "theory value, not measured uncertainty"
+    },
+    {
+      "id": "pdg:24",
+      "external_ids": {
+        "pdg_monte_carlo": 24,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "W 보손",
+      "symbol": "W⁺",
+      "family": "gauge",
+      "standard_model_species": true,
+      "mass_MeV_c2": 80369.2,
+      "mass_uncertainty_MeV_c2": 13.3,
+      "mass_status": "recommended",
+      "charge_e": 1,
+      "spin_hbar": 1,
+      "parent_ids": [
+        "particle-family:gauge"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "W⁻는 반입자 ID -24. 종 수는 W±를 하나로 센다.",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf#page=1",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf#page=1",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-24",
+      "uncertainty_kind": "PDG quoted uncertainty"
+    },
+    {
+      "id": "pdg:23",
+      "external_ids": {
+        "pdg_monte_carlo": 23,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "Z 보손",
+      "symbol": "Z⁰",
+      "family": "gauge",
+      "standard_model_species": true,
+      "mass_MeV_c2": 91188.0,
+      "mass_uncertainty_MeV_c2": 2.0,
+      "mass_status": "recommended",
+      "charge_e": 0,
+      "spin_hbar": 1,
+      "parent_ids": [
+        "particle-family:gauge"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf#page=2",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf#page=2",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:23",
+      "uncertainty_kind": "PDG quoted uncertainty"
+    },
+    {
+      "id": "pdg:25",
+      "external_ids": {
+        "pdg_monte_carlo": 25,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "힉스 보손",
+      "symbol": "H⁰",
+      "family": "scalar",
+      "standard_model_species": true,
+      "mass_MeV_c2": 125200,
+      "mass_uncertainty_MeV_c2": 110,
+      "mass_status": "recommended",
+      "charge_e": 0,
+      "spin_hbar": 0,
+      "parent_ids": [
+        "particle-family:scalar"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "",
+      "field_sources": {
+        "mass_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "mass_uncertainty_MeV_c2": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:25",
+      "uncertainty_kind": "PDG quoted uncertainty"
+    },
+    {
+      "id": "pdg:2212",
+      "external_ids": {
+        "pdg_monte_carlo": 2212,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "양성자",
+      "symbol": "p",
+      "family": "baryon",
+      "standard_model_species": false,
+      "mass_MeV_c2": 938.27208943,
+      "mass_uncertainty_MeV_c2": 2.9e-07,
+      "mass_status": "recommended",
+      "charge_e": 1,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:baryon"
+      ],
+      "child_ids": [],
+      "ladder_level": "composite-particle",
+      "note_ko": "벌거벗은 핵; 중성 원자 질량이 아니다.",
+      "field_sources": {
+        "mass_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "proton mass energy equivalent in MeV"
+        },
+        "mass_uncertainty_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "proton mass energy equivalent in MeV"
+        },
+        "charge_e": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-2212",
+      "uncertainty_kind": "standard uncertainty"
+    },
+    {
+      "id": "pdg:2112",
+      "external_ids": {
+        "pdg_monte_carlo": 2112,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "중성자",
+      "symbol": "n",
+      "family": "baryon",
+      "standard_model_species": false,
+      "mass_MeV_c2": 939.56542194,
+      "mass_uncertainty_MeV_c2": 4.8e-07,
+      "mass_status": "recommended",
+      "charge_e": 0,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:baryon"
+      ],
+      "child_ids": [],
+      "ladder_level": "composite-particle",
+      "note_ko": "벌거벗은 핵; 중성 원자 질량이 아니다.",
+      "field_sources": {
+        "mass_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "neutron mass energy equivalent in MeV"
+        },
+        "mass_uncertainty_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "neutron mass energy equivalent in MeV"
+        },
+        "charge_e": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-2112",
+      "uncertainty_kind": "standard uncertainty"
+    },
+    {
+      "id": "pdg:1000020040",
+      "external_ids": {
+        "pdg_monte_carlo": 1000020040,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "알파 입자",
+      "symbol": "α",
+      "family": "nucleus",
+      "standard_model_species": false,
+      "mass_MeV_c2": 3727.3794118,
+      "mass_uncertainty_MeV_c2": 1.2e-06,
+      "mass_status": "recommended",
+      "charge_e": 2,
+      "spin_hbar": 0,
+      "parent_ids": [
+        "particle-family:nucleus"
+      ],
+      "child_ids": [],
+      "ladder_level": "composite-particle",
+      "note_ko": "벌거벗은 핵; 중성 원자 질량이 아니다.",
+      "field_sources": {
+        "mass_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "alpha particle mass energy equivalent in MeV"
+        },
+        "mass_uncertainty_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "alpha particle mass energy equivalent in MeV"
+        },
+        "charge_e": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-1000020040",
+      "uncertainty_kind": "standard uncertainty"
+    },
+    {
+      "id": "pdg:1000010020",
+      "external_ids": {
+        "pdg_monte_carlo": 1000010020,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "중양성자",
+      "symbol": "d",
+      "family": "nucleus",
+      "standard_model_species": false,
+      "mass_MeV_c2": 1875.612945,
+      "mass_uncertainty_MeV_c2": 5.8e-07,
+      "mass_status": "recommended",
+      "charge_e": 1,
+      "spin_hbar": 1,
+      "parent_ids": [
+        "particle-family:nucleus"
+      ],
+      "child_ids": [],
+      "ladder_level": "composite-particle",
+      "note_ko": "벌거벗은 핵; 중성 원자 질량이 아니다.",
+      "field_sources": {
+        "mass_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "deuteron mass energy equivalent in MeV"
+        },
+        "mass_uncertainty_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "deuteron mass energy equivalent in MeV"
+        },
+        "charge_e": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:-1000010020",
+      "uncertainty_kind": "standard uncertainty"
+    },
+    {
+      "id": "pdg:-11",
+      "external_ids": {
+        "pdg_monte_carlo": -11,
+        "pdg_review": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "name_ko": "양전자",
+      "symbol": "e⁺",
+      "family": "antilepton",
+      "standard_model_species": false,
+      "mass_MeV_c2": 0.51099895069,
+      "mass_uncertainty_MeV_c2": 1.6e-10,
+      "mass_status": "recommended",
+      "charge_e": 1,
+      "spin_hbar": 0.5,
+      "parent_ids": [
+        "particle-family:antilepton"
+      ],
+      "child_ids": [],
+      "ladder_level": "elementary-particle",
+      "note_ko": "전자 반입자. 표준 모형 17종 개수에는 중복 합산하지 않는다.",
+      "field_sources": {
+        "mass_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "electron mass energy equivalent in MeV"
+        },
+        "mass_uncertainty_MeV_c2": {
+          "source_id": "codata-2022",
+          "row": "electron mass energy equivalent in MeV"
+        },
+        "charge_e": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-gauge-higgs-bosons.pdf",
+        "spin_hbar": "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-monte-carlo-numbering.pdf"
+      },
+      "antiparticle_id": "pdg:11",
+      "uncertainty_kind": "standard uncertainty"
+    }
+  ]
+}

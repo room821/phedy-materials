@@ -1,0 +1,1560 @@
+{
+  "id": "bio-organelles",
+  "version": 1,
+  "organelles": [
+    {
+      "id": "GO:0005634",
+      "external_ids": {
+        "GO": "GO:0005634"
+      },
+      "name_ko": "핵",
+      "name_en": "nucleus",
+      "ladder_level": "organelle",
+      "color": "#8b6fc0",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 5,
+        "max": 5,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "approximate_mean",
+        "source_url": "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+        "context_ko": "일반화한 동물 세포 핵 평균; 통계적 범위가 아님",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "function_ko": "유전 정보를 보관하고 전사를 조절한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005634",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043231"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005730",
+      "external_ids": {
+        "GO": "GO:0005730"
+      },
+      "name_ko": "인",
+      "name_en": "nucleolus",
+      "ladder_level": "organelle",
+      "color": "#553582",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 1,
+        "max": 2,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://assets.cambridge.org/97813166/00467/excerpt/9781316600467_excerpt.pdf",
+        "context_ko": "교과 표 1.01의 인 지름. 세포 종류와 활동 상태에 따라 다름.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; nm values converted to um; no source prose/imagery copied"
+      },
+      "size_missing_reason": null,
+      "function_ko": "rRNA 생성과 리보솜 소단위체 조립이 일어난다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005730",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043232"
+      ],
+      "part_of_ids": [
+        "GO:0031981"
+      ],
+      "diagram_container_id": "GO:0005634"
+    },
+    {
+      "id": "GO:0005635",
+      "external_ids": {
+        "GO": "GO:0005635"
+      },
+      "name_ko": "핵막",
+      "name_en": "nuclear envelope",
+      "ladder_level": "organelle",
+      "color": "#b19bd8",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "핵과 세포질을 구획하는 이중막이다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005635",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0031967"
+      ],
+      "part_of_ids": [
+        "GO:0005634",
+        "GO:0012505"
+      ],
+      "diagram_container_id": "GO:0005634"
+    },
+    {
+      "id": "GO:0005643",
+      "external_ids": {
+        "GO": "GO:0005643"
+      },
+      "name_ko": "핵막 구멍",
+      "name_en": "nuclear pore",
+      "ladder_level": "organelle",
+      "color": "#e6b4e8",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.1,
+        "max": 0.12,
+        "unit": "um",
+        "dimension": "complex_outer_diameter",
+        "kind": "typical_range",
+        "source_url": "https://repub.eur.nl/pub/2941",
+        "context_ko": "배양 소 간 세포의 분리 핵에서 관찰한 핵막 구멍 복합체 테두리의 바깥지름. 수송 통로의 안지름과 다름.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; nm values converted to um; no source prose/imagery copied"
+      },
+      "size_missing_reason": null,
+      "function_ko": "핵과 세포질 사이의 선택적 수송 통로다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005643",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0140513"
+      ],
+      "part_of_ids": [
+        "GO:0005635"
+      ],
+      "diagram_container_id": "GO:0005635"
+    },
+    {
+      "id": "GO:0005783",
+      "external_ids": {
+        "GO": "GO:0005783"
+      },
+      "name_ko": "소포체",
+      "name_en": "endoplasmic reticulum",
+      "ladder_level": "organelle",
+      "color": "#518bc2",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "단백질·지질 합성과 세포 내 수송에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005783",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [
+        "GO:0005791",
+        "GO:0005790"
+      ],
+      "ontology_parent_ids": [
+        "GO:0043231"
+      ],
+      "part_of_ids": [
+        "GO:0005737",
+        "GO:0012505"
+      ],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005791",
+      "external_ids": {
+        "GO": "GO:0005791"
+      },
+      "name_ko": "조면 소포체",
+      "name_en": "rough endoplasmic reticulum",
+      "ladder_level": "organelle",
+      "color": "#4777b3",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.004,
+        "max": 0.004,
+        "unit": "um",
+        "dimension": "membrane_thickness",
+        "kind": "approximate_value",
+        "source_url": "https://assets.cambridge.org/97813166/00467/excerpt/9781316600467_excerpt.pdf",
+        "context_ko": "조면 소포체 막 두께 약 4 nm. 소포체 전체 크기·내강 폭이 아님.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; nm values converted to um; no source prose/imagery copied"
+      },
+      "size_missing_reason": null,
+      "function_ko": "부착 리보솜이 분비·막 단백질을 합성한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005791",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [
+        "GO:0005783"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0005783"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005790",
+      "external_ids": {
+        "GO": "GO:0005790"
+      },
+      "name_ko": "활면 소포체",
+      "name_en": "smooth endoplasmic reticulum",
+      "ladder_level": "organelle",
+      "color": "#78adc9",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.004,
+        "max": 0.004,
+        "unit": "um",
+        "dimension": "membrane_thickness",
+        "kind": "approximate_value",
+        "source_url": "https://assets.cambridge.org/97813166/00467/excerpt/9781316600467_excerpt.pdf",
+        "context_ko": "활면 소포체 막 두께 약 4 nm. 소포체 전체 크기·내강 폭이 아님.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; nm values converted to um; no source prose/imagery copied"
+      },
+      "size_missing_reason": null,
+      "function_ko": "지질 합성·칼슘 저장·해독에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005790",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [
+        "GO:0005783"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0005783"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005794",
+      "external_ids": {
+        "GO": "GO:0005794"
+      },
+      "name_ko": "골지체",
+      "name_en": "Golgi apparatus",
+      "ladder_level": "organelle",
+      "color": "#df9b4b",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "단백질·지질을 가공하고 분류하여 내보낸다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005794",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043231"
+      ],
+      "part_of_ids": [
+        "GO:0005737",
+        "GO:0012505"
+      ],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005739",
+      "external_ids": {
+        "GO": "GO:0005739"
+      },
+      "name_ko": "미토콘드리아",
+      "name_en": "mitochondrion",
+      "ladder_level": "organelle",
+      "color": "#e4755e",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 1,
+        "max": 2,
+        "unit": "um",
+        "dimension": "length",
+        "kind": "typical_range",
+        "source_url": "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+        "context_ko": "전형적인 길이; 원문에서 최대 7 μm도 언급",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "function_ko": "세포 호흡과 산화적 인산화에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005739",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043231"
+      ],
+      "part_of_ids": [
+        "GO:0005737"
+      ],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0030061",
+      "external_ids": {
+        "GO": "GO:0030061"
+      },
+      "name_ko": "크리스타",
+      "name_en": "mitochondrial crista",
+      "ladder_level": "organelle",
+      "color": "#b34132",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "미토콘드리아 속막의 주름으로 반응 면적을 넓힌다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0030061",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [
+        "GO:0005743"
+      ],
+      "diagram_container_id": "GO:0005739"
+    },
+    {
+      "id": "GO:0005764",
+      "external_ids": {
+        "GO": "GO:0005764"
+      },
+      "name_ko": "리소좀",
+      "name_en": "lysosome",
+      "ladder_level": "organelle",
+      "color": "#cc6b96",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "not_typical",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.05,
+        "max": 3,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+        "context_ko": "원문의 50–3000 nm를 μm로 환산",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "function_ko": "산성 가수 분해 효소로 물질을 분해한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005764",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0000323"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005777",
+      "external_ids": {
+        "GO": "GO:0005777"
+      },
+      "name_ko": "퍼옥시좀",
+      "name_en": "peroxisome",
+      "ladder_level": "organelle",
+      "color": "#b9a745",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.1,
+        "max": 1,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://pure.johnshopkins.edu/en/publications/peroxisomal-diseases-6/",
+        "context_ko": "퍼옥시좀; 세포·조직에 따라 다름",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "function_ko": "산화 반응과 과산화 수소 처리에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005777",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0042579"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005813",
+      "external_ids": {
+        "GO": "GO:0005813"
+      },
+      "name_ko": "중심체",
+      "name_en": "centrosome",
+      "ladder_level": "organelle",
+      "color": "#ce8e59",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "not_typical",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "미세 소관을 조직하며 동물 세포의 방추체 형성에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005813",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0005815"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005814",
+      "external_ids": {
+        "GO": "GO:0005814"
+      },
+      "name_ko": "중심립",
+      "name_en": "centriole",
+      "ladder_level": "organelle",
+      "color": "#ab713d",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "not_typical",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.5,
+        "max": 0.5,
+        "unit": "um",
+        "dimension": "length",
+        "kind": "approximate_value",
+        "source_url": "https://assets.cambridge.org/97813166/00467/excerpt/9781316600467_excerpt.pdf",
+        "context_ko": "동물 세포 중심립의 교과상 길이 약 0.5 μm. 지름과 구별.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; nm values converted to um; no source prose/imagery copied"
+      },
+      "size_missing_reason": null,
+      "function_ko": "미세 소관 배열로 이루어지며 중심체·기저체를 구성한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005814",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043232"
+      ],
+      "part_of_ids": [
+        "GO:0005815"
+      ],
+      "diagram_container_id": "GO:0005813"
+    },
+    {
+      "id": "GO:0005886",
+      "external_ids": {
+        "GO": "GO:0005886"
+      },
+      "name_ko": "세포막",
+      "name_en": "plasma membrane",
+      "ladder_level": "organelle",
+      "color": "#48a896",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.007,
+        "max": 0.007,
+        "unit": "um",
+        "dimension": "thickness",
+        "kind": "approximate_value",
+        "source_url": "https://assets.cambridge.org/97813166/00467/excerpt/9781316600467_excerpt.pdf",
+        "context_ko": "세포막 두께 약 7 nm. 세포의 지름이 아님.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; nm values converted to um; no source prose/imagery copied"
+      },
+      "size_missing_reason": null,
+      "function_ko": "세포 경계를 만들고 물질 출입과 신호를 조절한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005886",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0016020"
+      ],
+      "part_of_ids": [
+        "GO:0071944"
+      ],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0009507",
+      "external_ids": {
+        "GO": "GO:0009507"
+      },
+      "name_ko": "엽록체",
+      "name_en": "chloroplast",
+      "ladder_level": "organelle",
+      "color": "#479f59",
+      "occurrence": {
+        "animal": "not_typical",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 5,
+        "max": 10,
+        "unit": "um",
+        "dimension": "length",
+        "kind": "typical_range",
+        "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK9905/",
+        "context_ko": "식물 엽록체의 전형적 길이",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "function_ko": "광합성의 빛 반응과 탄소 고정이 일어난다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0009507",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0009536"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0009534",
+      "external_ids": {
+        "GO": "GO:0009534"
+      },
+      "name_ko": "엽록체 틸라코이드",
+      "name_en": "chloroplast thylakoid",
+      "ladder_level": "organelle",
+      "color": "#267b45",
+      "occurrence": {
+        "animal": "not_typical",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "엽록소와 전자 전달계를 지닌 막 구조다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0009534",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0031976"
+      ],
+      "part_of_ids": [
+        "GO:0009507"
+      ],
+      "diagram_container_id": "GO:0009507"
+    },
+    {
+      "id": "GO:0009542",
+      "external_ids": {
+        "GO": "GO:0009542"
+      },
+      "name_ko": "그라나",
+      "name_en": "granum",
+      "ladder_level": "organelle",
+      "color": "#155c35",
+      "occurrence": {
+        "animal": "not_typical",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "엽록체 안에서 틸라코이드가 쌓인 구조다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0009542",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [
+        "GO:0009507"
+      ],
+      "diagram_container_id": "GO:0009507"
+    },
+    {
+      "id": "GO:0000325",
+      "external_ids": {
+        "GO": "GO:0000325"
+      },
+      "name_ko": "식물형 액포",
+      "name_en": "plant-type vacuole",
+      "ladder_level": "organelle",
+      "color": "#79c8d6",
+      "occurrence": {
+        "animal": "not_typical",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "물질 저장·분해 및 팽압 유지에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0000325",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0005773"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005618",
+      "external_ids": {
+        "GO": "GO:0005618"
+      },
+      "name_ko": "세포벽",
+      "name_en": "cell wall",
+      "ladder_level": "organelle",
+      "color": "#b89a64",
+      "occurrence": {
+        "animal": "not_typical",
+        "plant": "typical_or_subset",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "세포 바깥에서 형태와 기계적 지지를 제공한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005618",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [
+        "GO:0009274"
+      ],
+      "ontology_parent_ids": [
+        "GO:0030312"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0009274",
+      "external_ids": {
+        "GO": "GO:0009274"
+      },
+      "name_ko": "펩티도글리칸 세포벽",
+      "name_en": "peptidoglycan-based cell wall",
+      "ladder_level": "organelle",
+      "color": "#91794b",
+      "occurrence": {
+        "animal": "not_typical",
+        "plant": "not_typical",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "많은 세균의 세포 형태와 삼투압 저항에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0009274",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [
+        "GO:0005618"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0005618"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005840",
+      "external_ids": {
+        "GO": "GO:0005840"
+      },
+      "name_ko": "리보솜",
+      "name_en": "ribosome",
+      "ladder_level": "organelle",
+      "color": "#72614c",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.02,
+        "max": 0.03,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+        "context_ko": "원문의 20–30 nm를 μm로 환산; 진핵 리보솜 설명",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "function_ko": "mRNA의 정보를 단백질로 번역한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005840",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043232"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005737",
+      "external_ids": {
+        "GO": "GO:0005737"
+      },
+      "name_ko": "세포질",
+      "name_en": "cytoplasm",
+      "ladder_level": "organelle",
+      "color": "#c5ded3",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "세포막 안에서 핵을 제외한 내부 영역이다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005737",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [
+        "GO:0005622"
+      ],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005829",
+      "external_ids": {
+        "GO": "GO:0005829"
+      },
+      "name_ko": "세포질액",
+      "name_en": "cytosol",
+      "ladder_level": "organelle",
+      "color": "#d9e8dd",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "세포질의 수용성 반응 매질이다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005829",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [
+        "GO:0005737"
+      ],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005856",
+      "external_ids": {
+        "GO": "GO:0005856"
+      },
+      "name_ko": "세포 골격",
+      "name_en": "cytoskeleton",
+      "ladder_level": "organelle",
+      "color": "#629aaf",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "형태 유지와 운동·세포 내 수송에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005856",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043232"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005874",
+      "external_ids": {
+        "GO": "GO:0005874"
+      },
+      "name_ko": "미세 소관",
+      "name_en": "microtubule",
+      "ladder_level": "organelle",
+      "color": "#48a1ad",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.025,
+        "max": 0.025,
+        "unit": "um",
+        "dimension": "outer_diameter",
+        "kind": "approximate_value",
+        "source_url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1004409",
+        "context_ko": "바깥지름 25 nm의 μm 환산; 길이와 다름",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "function_ko": "세포 내 수송·방추체·섬모의 골격을 이룬다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005874",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0099513"
+      ],
+      "part_of_ids": [
+        "GO:0015630"
+      ],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005884",
+      "external_ids": {
+        "GO": "GO:0005884"
+      },
+      "name_ko": "액틴 필라멘트",
+      "name_en": "actin filament",
+      "ladder_level": "organelle",
+      "color": "#c4856a",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": {
+        "min": 0.007,
+        "max": 0.007,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "approximate_value",
+        "source_url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1004409",
+        "context_ko": "액틴 필라멘트 약 7 nm를 μm 환산",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "function_ko": "세포 운동과 형태 변화에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005884",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0099513"
+      ],
+      "part_of_ids": [
+        "GO:0015629"
+      ],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005929",
+      "external_ids": {
+        "GO": "GO:0005929"
+      },
+      "name_ko": "섬모",
+      "name_en": "cilium",
+      "ladder_level": "organelle",
+      "color": "#b189a7",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "세포 운동·유체 이동·감각 기능에 관여한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005929",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043227",
+        "GO:0120025"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0009288",
+      "external_ids": {
+        "GO": "GO:0009288"
+      },
+      "name_ko": "세균 편모",
+      "name_en": "bacterial-type flagellum",
+      "ladder_level": "organelle",
+      "color": "#bda05a",
+      "occurrence": {
+        "animal": "not_typical",
+        "plant": "not_typical",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "회전 운동으로 세균의 이동을 돕는다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0009288",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0042995",
+        "GO:0043228"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0009295",
+      "external_ids": {
+        "GO": "GO:0009295"
+      },
+      "name_ko": "핵양체",
+      "name_en": "nucleoid",
+      "ladder_level": "organelle",
+      "color": "#9883bc",
+      "occurrence": {
+        "animal": "not_typical",
+        "plant": "not_typical",
+        "bacterium": "typical_or_subset"
+      },
+      "occurrence_note_ko": "교과상 전형 또는 일부 세포에서의 존재. 모든 동물·식물·세균 세포에 존재한다는 뜻이 아님. 세균 세포 골격은 진핵 미세 소관·액틴 필라멘트와 구별. 섬모는 일부 식물 계통의 운동성 세포에 존재.",
+      "size": null,
+      "size_missing_reason": "정의된 측정 축·종·조건과 함께 검증한 크기 출처가 없어 비움. 세포 전체에 걸친 구조의 크기를 한 숫자로 대체하지 않음.",
+      "function_ko": "원핵세포에서 주 염색체가 모인 비막성 영역이다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0009295",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "size.source_url; null if unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0000785",
+      "external_ids": {
+        "GO": "GO:0000785"
+      },
+      "name_ko": "염색질",
+      "name_en": "chromatin",
+      "ladder_level": "organelle",
+      "color": "#8060aa",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "진핵 세포의 일부 또는 전형적인 구조. 모든 세포에 존재한다는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "검증된 일반적 크기 범위 없음. 모델의 개별 크기는 meta를 참고.",
+      "function_ko": "DNA와 단백질이 이루는 핵 안의 복합체.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0000785",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "null: unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005768",
+      "external_ids": {
+        "GO": "GO:0005768"
+      },
+      "name_ko": "엔도솜",
+      "name_en": "endosome",
+      "ladder_level": "organelle",
+      "color": "#9e72ab",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "진핵 세포의 일부 또는 전형적인 구조. 모든 세포에 존재한다는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "검증된 일반적 크기 범위 없음. 모델의 개별 크기는 meta를 참고.",
+      "function_ko": "세포 안으로 받아들인 물질을 분류하고 운반한다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005768",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "null: unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0031410"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0031982",
+      "external_ids": {
+        "GO": "GO:0031982"
+      },
+      "name_ko": "소낭",
+      "name_en": "vesicle",
+      "ladder_level": "organelle",
+      "color": "#cfad79",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "진핵 세포의 일부 또는 전형적인 구조. 모든 세포에 존재한다는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "검증된 일반적 크기 범위 없음. 모델의 개별 크기는 meta를 참고.",
+      "function_ko": "막으로 둘러싸인 작은 운반·저장 공간.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0031982",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "null: unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043227"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0005811",
+      "external_ids": {
+        "GO": "GO:0005811"
+      },
+      "name_ko": "지방 방울",
+      "name_en": "lipid droplet",
+      "ladder_level": "organelle",
+      "color": "#dfc56d",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "진핵 세포의 일부 또는 전형적인 구조. 모든 세포에 존재한다는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "검증된 일반적 크기 범위 없음. 모델의 개별 크기는 meta를 참고.",
+      "function_ko": "중성 지방을 저장하는 구조.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0005811",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "null: unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0043232"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0070971",
+      "external_ids": {
+        "GO": "GO:0070971"
+      },
+      "name_ko": "소포체 출구",
+      "name_en": "endoplasmic reticulum exit site",
+      "ladder_level": "organelle",
+      "color": "#518bc2",
+      "occurrence": {
+        "animal": "typical_or_subset",
+        "plant": "typical_or_subset",
+        "bacterium": "not_typical"
+      },
+      "occurrence_note_ko": "진핵 세포의 일부 또는 전형적인 구조. 모든 세포에 존재한다는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "검증된 일반적 크기 범위 없음. 모델의 개별 크기는 meta를 참고.",
+      "function_ko": "소포체에서 운반 소낭이 나오는 영역.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0070971",
+      "field_sources": {
+        "id": "go",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "curation: textbook generalization",
+        "function_ko": "curation: paraphrase of GO concept",
+        "size": "null: unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0016020",
+      "external_ids": {
+        "GO": "GO:0016020"
+      },
+      "name_ko": "막(원 분류)",
+      "name_en": "membrane",
+      "ladder_level": "organelle",
+      "color": "#48a896",
+      "occurrence": {
+        "animal": "not_generalized",
+        "plant": "not_generalized",
+        "bacterium": "source_annotation_only"
+      },
+      "occurrence_note_ko": "POPSICLE 세균 표본의 원 주석을 연결한다. 다른 생물의 동명 구조와 동일 기능이라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "일반화한 크기 미확인",
+      "function_ko": "원 분할이 막으로 주석한 영역. 세포막·외막을 별도로 가르지 않는다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0016020",
+      "field_sources": {
+        "id": "go; POPSICLE annotation",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "source annotation only",
+        "function_ko": "curation: original annotation label, not inferred molecular identity",
+        "size": "null: unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0042597",
+      "external_ids": {
+        "GO": "GO:0042597"
+      },
+      "name_ko": "막 사이 공간",
+      "name_en": "periplasmic space",
+      "ladder_level": "organelle",
+      "color": "#a9d0bf",
+      "occurrence": {
+        "animal": "not_generalized",
+        "plant": "not_generalized",
+        "bacterium": "source_annotation_only"
+      },
+      "occurrence_note_ko": "POPSICLE 세균 표본의 원 주석을 연결한다. 다른 생물의 동명 구조와 동일 기능이라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "일반화한 크기 미확인",
+      "function_ko": "세균의 막 사이 공간. 원자료의 periplasmic space 분류.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0042597",
+      "field_sources": {
+        "id": "go; POPSICLE annotation",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "source annotation only",
+        "function_ko": "curation: original annotation label, not inferred molecular identity",
+        "size": "null: unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    },
+    {
+      "id": "GO:0097433",
+      "external_ids": {
+        "GO": "GO:0097433"
+      },
+      "name_ko": "고전자밀도 영역",
+      "name_en": "dense body",
+      "ladder_level": "organelle",
+      "color": "#9883bc",
+      "occurrence": {
+        "animal": "not_generalized",
+        "plant": "not_generalized",
+        "bacterium": "source_annotation_only"
+      },
+      "occurrence_note_ko": "POPSICLE 세균 표본의 원 주석을 연결한다. 다른 생물의 동명 구조와 동일 기능이라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "일반화한 크기 미확인",
+      "function_ko": "원자료 dense body 분류. 다른 세포 유형의 동명 구조와 기능이 같다고 해석하지 않는다.",
+      "source_url": "https://purl.obolibrary.org/obo/GO_0097433",
+      "field_sources": {
+        "id": "go; POPSICLE annotation",
+        "name_en": "go",
+        "name_ko": "curation",
+        "color": "curation: nonphysical display palette",
+        "occurrence": "source annotation only",
+        "function_ko": "curation: original annotation label, not inferred molecular identity",
+        "size": "null: unverified"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "GO:0110165"
+      ],
+      "part_of_ids": [],
+      "diagram_container_id": null
+    }
+  ]
+}

@@ -32,6 +32,12 @@
 - 화학: data/chem-elements·chem-groups·chem-molecules·chem-crystals·chem-ladder, 보기 parts/chem-viewer/v1
 - 지리: data/geo-world·geo-korea·geo-physical·geo-ladder, 보기 parts/map-viewer/v1
 
+과목 기준판 (1.13.0)
+- 콩팥 도식·사실 짝: models/kidney-*·renal-lobe*(도식 4, 사실 3), data/kidney-structures 같은 구조 id·이름·색
+- 생물: 실측 세포(Janelia COSEM FIB-SEM) models/cell-*·organelle-*, data/bio-levels·bio-organelles·bio-cells·bio-taxa, 보기 parts/bio-viewer/v1
+- 물리: data/phys-quantities·phys-constants·phys-phenomena·phys-particles·phys-scales(크기 사다리, 칸마다 도식·사실), 보기 parts/phys-viewer/v1
+- 화학·지리 표와 보기(chem-viewer·map-viewer)는 1.12.0 주소에 그대로 있다(index.json 의 ref)
+
 npm 으로 낼 때: `npm publish` (prepack 이 scripts/build-npm.mjs 로 .glb.js·meta.js 를 만든다)
 
 라이선스는 LICENSE.md (코드: 비상업 사용만, 모형: CC BY 4.0).

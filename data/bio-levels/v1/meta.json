@@ -1,0 +1,168 @@
+{
+  "id": "bio-levels",
+  "kind": "dataset",
+  "version": 1,
+  "schema_version": "1.0.0",
+  "name_ko": "생명의 조직 단계 사다리",
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "rows": 11,
+  "data_key": "levels",
+  "primary_key": "id",
+  "license": {
+    "curation": "CC-BY-4.0",
+    "sources": "per-source license; no share-alike or noncommercial data included"
+  },
+  "sources": [
+    {
+      "id": "go",
+      "url": "https://purl.obolibrary.org/obo/go/go-basic.obo",
+      "license": "CC-BY-4.0",
+      "license_url": "https://geneontology.org/docs/go-citation-policy/",
+      "attribution": "Gene Ontology Consortium",
+      "version": "releases/2026-07-26",
+      "file": "sources/go.obo",
+      "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc"
+    },
+    {
+      "id": "cl",
+      "url": "https://raw.githubusercontent.com/obophenotype/cell-ontology/master/cl.obo",
+      "license": "CC-BY-4.0",
+      "license_url": "https://github.com/obophenotype/cell-ontology/blob/master/LICENSE",
+      "attribution": "Cell Ontology Consortium",
+      "version": "releases/2026-11-13",
+      "file": "sources/cl.obo",
+      "sha256": "f6c5911182da822693ac55e5cc3ca240301ac93e9a0b2494e87909705c852941"
+    },
+    {
+      "id": "uberon",
+      "url": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "license": "CC-BY-3.0",
+      "license_url": "https://obofoundry.org/ontology/uberon.html",
+      "attribution": "Uberon ontology contributors",
+      "version": "releases/2026-10-01",
+      "file": "sources/uberon.obo",
+      "sha256": "d4751a15d7551a8414caee2628c62bf68301d567caf54ccfa3eef383ae7cbb61"
+    },
+    {
+      "id": "envo",
+      "url": "https://raw.githubusercontent.com/EnvironmentOntology/envo/master/envo.obo",
+      "license": "CC0-1.0",
+      "license_url": "https://obofoundry.org/ontology/envo.html",
+      "attribution": "Environment Ontology contributors",
+      "version": "releases/2026-10-23",
+      "file": "sources/envo.obo",
+      "sha256": "3b10403c67f51eac849623bc96de757744a3bf29815b3341d0cd1a0f547f4932"
+    },
+    {
+      "id": "pco",
+      "url": "https://raw.githubusercontent.com/PopulationAndCommunityOntology/pco/master/pco.obo",
+      "license": "CC0-1.0",
+      "attribution": "Population and Community Ontology contributors",
+      "version": "releases/2021-05-03",
+      "file": "sources/pco.obo",
+      "sha256": "fc79fe9390c78f6eca55270b104886c9e2dca730b78bc78cbc2a625b053afc02"
+    },
+    {
+      "id": "curation",
+      "url": null,
+      "license": "CC-BY-4.0",
+      "attribution": "Bio-base reference board curation, 2026",
+      "file": "scripts/",
+      "changes_ko": "한국어 용어 선정·짧은 기능 설명·교육 단계·연결·표시 색을 직접 큐레이션. 원본의 공식 한국어 번역이라고 주장하지 않음."
+    }
+  ],
+  "fields": {
+    "id": {
+      "description_ko": "안정 기준 ID. 표준 항목은 외부 CURIE, 교육 분류는 명시적 로컬 namespace.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "external_ids": {
+      "description_ko": "외부 표준 ID 매핑. 교과 묶음에 대응 표준이 없으면 빈 객체.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "name_ko": {
+      "description_ko": "직접 선정한 한국어 이름. 미확인 이름은 null.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "name_en": {
+      "description_ko": "온톨로지 원문 이름.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "order": {
+      "description_ko": "작은 조직 단계부터의 탐색 순서, 물리 크기 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "parent_id": {
+      "description_ko": "직접 부모. 생명 단계에서는 다음 큰 조직 단계, NCBI에서는 실제 분류 부모.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "child_ids": {
+      "description_ko": "현재 표에 포함된 부모 연결의 역방향. 전체 온톨로지의 자식 목록이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "ladder_level": {
+      "description_ko": "생명 조직 단계 키. 분류 계급이나 고정된 길이 구간이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "representative_ko": {
+      "description_ko": "대표 사례 이름.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "references": {
+      "description_ko": "다른 기준판의 실제 ID와 기존 재료 경로만 참조.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "description_ko": {
+      "description_ko": "단계 설명과 사례의 범위.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "size": {
+      "description_ko": "μm 수치/축/범위 종류/조건/원문 URL. null은 미검증.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "size_note_ko": {
+      "description_ko": "고정된 단계 크기를 제공하지 않는 이유.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "field_sources": {
+      "description_ko": "필드별 근거.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    }
+  },
+  "size_fields": {
+    "min/max": "μm로 정규화한 원문 수치. 범위 없는 단일값도 min=max로 제공하며 kind로 구분.",
+    "dimension": "diameter / length / soma_diameter / total_length 등.",
+    "source_url": "그 숫자를 실제로 확인한 원문.",
+    "context_ko": "종·조직·표본 처리·환산·일반화 범위.",
+    "kind": "typical_range / approximate_mean / approximate_value / upper_bound 등."
+  },
+  "notes_ko": [
+    "분자→생물권의 11단계는 학습 탐색 순서이며 모든 생물이 모든 중간 단계를 가진다는 뜻이 아니다. 단세포 생물은 조직·기관·기관계가 없다.",
+    "생명 단계의 부모는 다음 큰 조직 단계로 정의한다. 단계 사이 참조 사례는 실제 포함·계보·표본 정합을 주장하지 않는다.",
+    "CHEBI:25367과 COB:0000022 등은 개념 연결이다. 이 표에서 원자료 실체를 재복제하지 않는다.",
+    "개체군·군집·논 생태계 예시는 가상. geo-korea의 전라남도 ID와 geo-world의 iso:KOR은 위치 참조이며 생태계 경계나 개체 수 자료가 아니다."
+  ],
+  "data_sha256": "aa1618d7a548b2b92d94f76a059c144278571cf1115712aaa7df2126e07b6ec3",
+  "extra_collections": {
+    "direction": "별도 설명은 guide.md 참조",
+    "default_level": "별도 설명은 guide.md 참조",
+    "default_organelle": "별도 설명은 guide.md 참조",
+    "models": "별도 설명은 guide.md 참조",
+    "datasets": "별도 설명은 guide.md 참조"
+  }
+}

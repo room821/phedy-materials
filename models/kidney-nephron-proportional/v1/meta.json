@@ -1,0 +1,1742 @@
+{
+  "id": "kidney-nephron-proportional-3d",
+  "version": 1,
+  "revision": "kidney-pair-review3",
+  "title_ko": "콩팥단위 · 실제 굵기·길이 비율",
+  "file": "kidney-nephron-proportional.glb",
+  "units": "um",
+  "unit_um": 1,
+  "meters_per_unit": 1e-06,
+  "default_scene": "whole",
+  "parts": [
+    {
+      "structure_id": "kidney.proximal",
+      "node": "kidney.proximal",
+      "name_ko": "근위세관",
+      "name_en": "Proximal tubule",
+      "color": "#D99549",
+      "color_rgb": [
+        217,
+        149,
+        73
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Source urine centreline from reviewed nephron, expanded toward anatomical spatial proportions; diameters retained in μm. Reference is Gray1128/1129, not a donor-specific nephron.",
+      "source_nodes": [
+        "pct",
+        "pst"
+      ],
+      "nodes": [
+        "kidney.proximal"
+      ],
+      "group": "proximal",
+      "bounds": [
+        [
+          -1427.148836541797,
+          -3826.1166655438146,
+          -1169.7145029792487
+        ],
+        [
+          119.92759720044837,
+          3749.4733265571112,
+          751.6598911649265
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.henle",
+      "node": "kidney.henle",
+      "name_ko": "헨레고리",
+      "name_en": "Loop of Henle",
+      "color": "#53A6BB",
+      "color_rgb": [
+        83,
+        166,
+        187
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Source urine centreline from reviewed nephron, expanded toward anatomical spatial proportions; diameters retained in μm. Reference is Gray1128/1129, not a donor-specific nephron.",
+      "source_nodes": [
+        "thin_descending",
+        "thin_ascending",
+        "thick_ascending"
+      ],
+      "nodes": [
+        "kidney.henle"
+      ],
+      "group": "henle",
+      "bounds": [
+        [
+          -488.6,
+          -20278.299880055805,
+          -104.19992187601724
+        ],
+        [
+          398.28849200464924,
+          2603.3403290094884,
+          714.6207659162884
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.distal",
+      "node": "kidney.distal",
+      "name_ko": "원위세관",
+      "name_en": "Distal tubule",
+      "color": "#8DAC65",
+      "color_rgb": [
+        141,
+        172,
+        101
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Source urine centreline from reviewed nephron, expanded toward anatomical spatial proportions; diameters retained in μm. Reference is Gray1128/1129, not a donor-specific nephron.",
+      "source_nodes": [
+        "dct",
+        "cnt"
+      ],
+      "nodes": [
+        "kidney.distal"
+      ],
+      "group": "distal",
+      "bounds": [
+        [
+          87.6166892556055,
+          2566.3259834536943,
+          -1249.2445762285704
+        ],
+        [
+          3379.756413978931,
+          5795.787311683547,
+          83.26826784705372
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.collecting",
+      "node": "kidney.collecting",
+      "name_ko": "집합관",
+      "name_en": "Collecting duct",
+      "color": "#C3A243",
+      "color_rgb": [
+        195,
+        162,
+        67
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Source urine centreline from reviewed nephron, expanded toward anatomical spatial proportions; diameters retained in μm. Reference is Gray1128/1129, not a donor-specific nephron.",
+      "source_nodes": [
+        "collecting_duct"
+      ],
+      "nodes": [
+        "kidney.collecting"
+      ],
+      "group": "collecting",
+      "bounds": [
+        [
+          1785.8318016191033,
+          -22141.187532881584,
+          -371.58395311633257
+        ],
+        [
+          3443.9594855878636,
+          5376.0,
+          414.3740393366528
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.bowman",
+      "node": "kidney.bowman",
+      "name_ko": "보먼주머니",
+      "name_en": "Glomerular capsule",
+      "color": "#7AB3BF",
+      "color_rgb": [
+        122,
+        179,
+        191
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Source reviewed nephron corpuscle, physical diameter 200 μm, rigidly relocated without scaling.",
+      "source_nodes": [
+        "bowman_parietal"
+      ],
+      "nodes": [
+        "kidney.bowman"
+      ],
+      "group": "bowman",
+      "bounds": [
+        [
+          -100.5712803453207,
+          2458.0914767086506,
+          -97.57894091308117
+        ],
+        [
+          100.55774822831154,
+          2661.926863491535,
+          97.5726917386055
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.glomerulus",
+      "node": "kidney.glomerulus",
+      "name_ko": "토리",
+      "name_en": "Renal glomerulus",
+      "color": "#9B62B4",
+      "color_rgb": [
+        155,
+        98,
+        180
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Source reviewed nephron corpuscle, physical diameter 200 μm, rigidly relocated without scaling.",
+      "source_nodes": [
+        "glomerulus"
+      ],
+      "nodes": [
+        "kidney.glomerulus"
+      ],
+      "group": "glomerulus",
+      "bounds": [
+        [
+          -82.8309556587932,
+          2475.804595920299,
+          -82.04679686069963
+        ],
+        [
+          84.97304754739383,
+          2644.224903173075,
+          84.26238764919707
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.afferent",
+      "node": "kidney.afferent",
+      "name_ko": "들세동맥",
+      "name_en": "Afferent arteriole",
+      "color": "#C93F52",
+      "color_rgb": [
+        201,
+        63,
+        82
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Source reviewed nephron corpuscle, physical diameter 200 μm, rigidly relocated without scaling.",
+      "source_nodes": [
+        "afferent_arteriole"
+      ],
+      "nodes": [
+        "kidney.afferent"
+      ],
+      "group": "afferent",
+      "bounds": [
+        [
+          -120.96865102648735,
+          2557.3528239130974,
+          56.987316347658634
+        ],
+        [
+          76.53837092220783,
+          2783.1178212165833,
+          211.9896188378334
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.efferent",
+      "node": "kidney.efferent",
+      "name_ko": "날세동맥",
+      "name_en": "Efferent arteriole",
+      "color": "#8C536B",
+      "color_rgb": [
+        140,
+        83,
+        107
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Source reviewed nephron corpuscle, physical diameter 200 μm, rigidly relocated without scaling.",
+      "source_nodes": [
+        "efferent_arteriole"
+      ],
+      "nodes": [
+        "kidney.efferent"
+      ],
+      "group": "efferent",
+      "bounds": [
+        [
+          65.30349142849445,
+          2176.4258348941803,
+          -122.8668075054884
+        ],
+        [
+          165.7625287771225,
+          2562.202928364277,
+          64.35610819607973
+        ]
+      ],
+      "closed": true
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "kidney.proximal",
+      "vertices": 7552,
+      "triangles": 15104,
+      "watertight": true
+    },
+    {
+      "node": "kidney.henle",
+      "vertices": 13600,
+      "triangles": 27200,
+      "watertight": true
+    },
+    {
+      "node": "kidney.distal",
+      "vertices": 3424,
+      "triangles": 6848,
+      "watertight": true
+    },
+    {
+      "node": "kidney.collecting",
+      "vertices": 4465,
+      "triangles": 8956,
+      "watertight": false
+    },
+    {
+      "node": "kidney.bowman",
+      "vertices": 5760,
+      "triangles": 11520,
+      "watertight": true
+    },
+    {
+      "node": "kidney.glomerulus",
+      "vertices": 17500,
+      "triangles": 35000,
+      "watertight": false
+    },
+    {
+      "node": "kidney.afferent",
+      "vertices": 576,
+      "triangles": 1152,
+      "watertight": true
+    },
+    {
+      "node": "kidney.efferent",
+      "vertices": 588,
+      "triangles": 1176,
+      "watertight": true
+    }
+  ],
+  "structure_registry": "../../codex/kidney-pair/out-data/kidney-structures/data.json",
+  "license": "CC BY 4.0",
+  "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
+  "optimization3": {
+    "bytes": 1507100,
+    "triangles": 106956,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "review": {
+    "directory": "../../codex/kidney-pair/review3"
+  },
+  "source": "Gray1128/1129 + reviewed source nephron centreline; recovered spatial extent with unchanged physical tube radii",
+  "credit": "Gray Anatomy 1918, public domain; source nephron room821, CC BY 4.0; reference-based resweep.",
+  "route_dimensions": [
+    {
+      "node": "pct",
+      "length_um": 14158.388747747194,
+      "outer_radius_um": 30,
+      "source_path_range": [
+        0,
+        189
+      ]
+    },
+    {
+      "node": "pst",
+      "length_um": 4616.516850867993,
+      "outer_radius_um": 28,
+      "source_path_range": [
+        187,
+        234
+      ]
+    },
+    {
+      "node": "thin_descending",
+      "length_um": 16799.082801199744,
+      "outer_radius_um": 9,
+      "source_path_range": [
+        232,
+        408
+      ]
+    },
+    {
+      "node": "thin_ascending",
+      "length_um": 11711.456804084146,
+      "outer_radius_um": 9.5,
+      "source_path_range": [
+        406,
+        529
+      ]
+    },
+    {
+      "node": "thick_ascending",
+      "length_um": 11687.058427127977,
+      "outer_radius_um": 17,
+      "source_path_range": [
+        527,
+        653
+      ]
+    },
+    {
+      "node": "dct",
+      "length_um": 8841.158557463468,
+      "outer_radius_um": 20.5,
+      "source_path_range": [
+        651,
+        744
+      ]
+    },
+    {
+      "node": "cnt",
+      "length_um": 1330.5987582938074,
+      "outer_radius_um": 19,
+      "source_path_range": [
+        742,
+        756
+      ]
+    },
+    {
+      "node": "collecting_duct",
+      "length_um": 27601.200432384703,
+      "outer_radius_um": [
+        22.0,
+        22.52517985611511,
+        23.050359712230215,
+        23.575539568345324,
+        24.100719424460433,
+        24.62589928057554,
+        25.151079136690647,
+        25.676258992805757,
+        26.201438848920862,
+        26.72661870503597,
+        27.251798561151077,
+        27.776978417266186,
+        28.302158273381295,
+        28.827338129496404,
+        29.35251798561151,
+        29.87769784172662,
+        30.402877697841724,
+        30.928057553956833,
+        31.453237410071942,
+        31.97841726618705,
+        32.50359712230215,
+        33.02877697841727,
+        33.55395683453237,
+        34.07913669064748,
+        34.60431654676259,
+        35.1294964028777,
+        35.65467625899281,
+        36.17985611510791,
+        36.70503597122302,
+        37.23021582733813,
+        37.75539568345324,
+        38.280575539568346,
+        38.80575539568345,
+        39.330935251798564,
+        39.856115107913666,
+        40.381294964028775,
+        40.906474820143885,
+        41.43165467625899,
+        41.9568345323741,
+        42.482014388489205,
+        43.007194244604314,
+        43.53237410071942,
+        44.05755395683453,
+        44.58273381294964,
+        45.10791366906474,
+        45.63309352517986,
+        46.15827338129496,
+        46.68345323741007,
+        47.20863309352518,
+        47.73381294964028,
+        48.2589928057554,
+        48.7841726618705,
+        49.30935251798561,
+        49.83453237410072,
+        50.35971223021582,
+        50.884892086330936,
+        51.41007194244604,
+        51.93525179856115,
+        52.460431654676256,
+        52.985611510791365,
+        53.510791366906474,
+        54.03597122302158,
+        54.561151079136685,
+        55.086330935251794,
+        55.611510791366904,
+        56.13669064748201,
+        56.66187050359712,
+        57.187050359712224,
+        57.71223021582733,
+        58.23741007194244,
+        58.76258992805755,
+        59.28776978417266,
+        59.81294964028777,
+        60.33812949640287,
+        60.86330935251798,
+        61.38848920863309,
+        61.9136690647482,
+        62.43884892086331,
+        62.96402877697842,
+        63.48920863309352,
+        64.01438848920863,
+        64.53956834532374,
+        65.06474820143885,
+        65.58992805755395,
+        66.11510791366906,
+        66.64028776978417,
+        67.16546762589928,
+        67.69064748201438,
+        68.21582733812949,
+        68.7410071942446,
+        69.26618705035972,
+        69.79136690647482,
+        70.31654676258992,
+        70.84172661870502,
+        71.36690647482014,
+        71.89208633093526,
+        72.41726618705036,
+        72.94244604316546,
+        73.46762589928056,
+        73.99280575539568,
+        74.5179856115108,
+        75.0431654676259,
+        75.568345323741,
+        76.0935251798561,
+        76.61870503597122,
+        77.14388489208633,
+        77.66906474820144,
+        78.19424460431654,
+        78.71942446043164,
+        79.24460431654676,
+        79.76978417266187,
+        80.29496402877697,
+        80.82014388489208,
+        81.34532374100719,
+        81.8705035971223,
+        82.39568345323741,
+        82.92086330935251,
+        83.44604316546761,
+        83.97122302158273,
+        84.49640287769785,
+        85.02158273381295,
+        85.54676258992805,
+        86.07194244604317,
+        86.59712230215827,
+        87.12230215827337,
+        87.64748201438849,
+        88.17266187050359,
+        88.6978417266187,
+        89.22302158273381,
+        89.74820143884891,
+        90.27338129496403,
+        90.79856115107913,
+        91.32374100719424,
+        91.84892086330935,
+        92.37410071942445,
+        92.89928057553956,
+        93.42446043165467,
+        93.94964028776978,
+        94.47482014388488,
+        95.0
+      ],
+      "source_path_range": [
+        754,
+        894
+      ]
+    }
+  ],
+  "scale_policy_ko": "전부 μm 좌표. 소체 200μm·세관 외경18–60μm·집합관44–190μm. 기존 축약 경로를 소체 근처는 강체, 먼 곳은8배로 다시 배치한 뒤 원래 굵기로 관벽을 다시 씀. 한 사람의 실제 네프론 추적이 아니며 경로 길이는 표준화 근사.",
+  "limitations_ko": [
+    "전 경로와 직경은 같은 μm 축척. 경로는 Gray 도판의 관계와 기존 곡선을 바탕으로 한 교육용 근사이며 실측 재구성이 아니다.",
+    "전체를 맞추면 200μm 토리는 작게 보인다. 토리 단계에서 확대해 본다."
+  ],
+  "bounds": [
+    [
+      -1427.148836541797,
+      -22141.187532881584,
+      -1249.2445762285704
+    ],
+    [
+      3443.9594855878636,
+      5795.787311683547,
+      751.6598911649265
+    ]
+  ],
+  "dimensions_from_mesh": {
+    "extents_um": [
+      4871.10832212966,
+      27936.97484456513,
+      2000.9044673934968
+    ],
+    "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
+  },
+  "views": {
+    "focus_organ": {
+      "name_ko": "콩팥",
+      "structure_id": "kidney.organ",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_cortex": {
+      "name_ko": "겉질",
+      "structure_id": "kidney.cortex",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_medulla": {
+      "name_ko": "속질",
+      "structure_id": "kidney.medulla",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_pyramid": {
+      "name_ko": "콩팥피라미드",
+      "structure_id": "kidney.pyramid",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_papilla": {
+      "name_ko": "콩팥유두",
+      "structure_id": "kidney.papilla",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_minor_calyx": {
+      "name_ko": "작은콩팥잔",
+      "structure_id": "kidney.minor_calyx",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_major_calyx": {
+      "name_ko": "큰콩팥잔",
+      "structure_id": "kidney.major_calyx",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_pelvis": {
+      "name_ko": "콩팥깔때기",
+      "structure_id": "kidney.pelvis",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_column": {
+      "name_ko": "콩팥기둥",
+      "structure_id": "kidney.column",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_lobe": {
+      "name_ko": "콩팥엽",
+      "structure_id": "kidney.lobe",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.collecting"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.collecting"
+          ],
+          "color": "#C3A243",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_lobule": {
+      "name_ko": "콩팥소엽",
+      "structure_id": "kidney.lobule",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_medullary_ray": {
+      "name_ko": "속질살",
+      "structure_id": "kidney.medullary_ray",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_nephron": {
+      "name_ko": "콩팥단위",
+      "structure_id": "kidney.nephron",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.bowman",
+        "kidney.glomerulus"
+      ],
+      "ghost": [
+        "kidney.collecting",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.proximal"
+          ],
+          "color": "#D99549",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.henle"
+          ],
+          "color": "#53A6BB",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.distal"
+          ],
+          "color": "#8DAC65",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.bowman"
+          ],
+          "color": "#7AB3BF",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.glomerulus"
+          ],
+          "color": "#9B62B4",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_corpuscle": {
+      "name_ko": "콩팥소체",
+      "structure_id": "kidney.corpuscle",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.bowman"
+          ],
+          "color": "#7AB3BF",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.glomerulus"
+          ],
+          "color": "#9B62B4",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.afferent"
+          ],
+          "color": "#C93F52",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.efferent"
+          ],
+          "color": "#8C536B",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_glomerulus": {
+      "name_ko": "토리",
+      "structure_id": "kidney.glomerulus",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.glomerulus"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.glomerulus"
+          ],
+          "color": "#9B62B4",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false,
+      "focus_bounds": [
+        [
+          -298.9289540556997,
+          2260.014749546687,
+          -298.89220460575126
+        ],
+        [
+          301.0710459443003,
+          2860.014749546687,
+          301.10779539424874
+        ]
+      ]
+    },
+    "focus_bowman": {
+      "name_ko": "보먼주머니",
+      "structure_id": "kidney.bowman",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.bowman"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.bowman"
+          ],
+          "color": "#7AB3BF",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false,
+      "focus_bounds": [
+        [
+          -300.0067660585046,
+          2260.009170100093,
+          -300.00312458723783
+        ],
+        [
+          299.9932339414954,
+          2860.009170100093,
+          299.99687541276217
+        ]
+      ]
+    },
+    "focus_proximal": {
+      "name_ko": "근위세관",
+      "structure_id": "kidney.proximal",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.proximal"
+      ],
+      "ghost": [
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.proximal"
+          ],
+          "color": "#D99549",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false,
+      "focus_bounds": [
+        [
+          -1968.6255883515828,
+          -6477.573162779138,
+          -1842.19554092971
+        ],
+        [
+          661.4043490102343,
+          6400.929823792435,
+          1424.140929115388
+        ]
+      ]
+    },
+    "focus_henle": {
+      "name_ko": "헨레고리",
+      "structure_id": "kidney.henle",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.henle"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.henle"
+          ],
+          "color": "#53A6BB",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_distal": {
+      "name_ko": "원위세관",
+      "structure_id": "kidney.distal",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.distal"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.distal"
+          ],
+          "color": "#8DAC65",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false,
+      "focus_bounds": [
+        [
+          -1064.632214397558,
+          1436.0145185732463,
+          -1715.6240716550387
+        ],
+        [
+          4532.005317632094,
+          6926.098776563996,
+          549.6477632735222
+        ]
+      ]
+    },
+    "focus_collecting": {
+      "name_ko": "집합관",
+      "structure_id": "kidney.collecting",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.collecting"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.collecting"
+          ],
+          "color": "#C3A243",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_capillary": {
+      "name_ko": "토리 모세혈관",
+      "structure_id": "kidney.capillary",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_renal_artery": {
+      "name_ko": "콩팥동맥",
+      "structure_id": "kidney.renal_artery",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_interlobar": {
+      "name_ko": "엽사이동맥",
+      "structure_id": "kidney.interlobar",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_arcuate": {
+      "name_ko": "활꼴동맥",
+      "structure_id": "kidney.arcuate",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_interlobular": {
+      "name_ko": "소엽사이동맥",
+      "structure_id": "kidney.interlobular",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_afferent": {
+      "name_ko": "들세동맥",
+      "structure_id": "kidney.afferent",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.afferent"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.afferent"
+          ],
+          "color": "#C93F52",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false,
+      "focus_bounds": [
+        [
+          -322.21514005213976,
+          2370.2353225648403,
+          -165.51153240725398
+        ],
+        [
+          277.78485994786024,
+          2970.2353225648403,
+          434.488467592746
+        ]
+      ]
+    },
+    "focus_efferent": {
+      "name_ko": "날세동맥",
+      "structure_id": "kidney.efferent",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.efferent"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.efferent"
+          ],
+          "color": "#8C536B",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false,
+      "focus_bounds": [
+        [
+          -184.46698989719152,
+          2041.4038521796465,
+          -329.25534965470433
+        ],
+        [
+          415.5330101028085,
+          2697.2249110788107,
+          270.74465034529567
+        ]
+      ]
+    },
+    "focus_vessel": {
+      "name_ko": "혈관 후보",
+      "structure_id": "kidney.vessel",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.afferent"
+          ],
+          "color": "#C93F52",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.efferent"
+          ],
+          "color": "#8C536B",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_tubule": {
+      "name_ko": "세관",
+      "structure_id": "kidney.tubule",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting"
+      ],
+      "ghost": [
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.proximal"
+          ],
+          "color": "#D99549",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.henle"
+          ],
+          "color": "#53A6BB",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.distal"
+          ],
+          "color": "#8DAC65",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.collecting"
+          ],
+          "color": "#C3A243",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_lumen": {
+      "name_ko": "세관 내강",
+      "structure_id": "kidney.lumen",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_sinus": {
+      "name_ko": "콩팥굴 저신호 공간",
+      "structure_id": "kidney.sinus",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_podocyte": {
+      "name_ko": "발세포",
+      "structure_id": "kidney.podocyte",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_mesangium": {
+      "name_ko": "토리사이 조직",
+      "structure_id": "kidney.mesangium",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_context": {
+      "name_ko": "주변 관찰 조직",
+      "structure_id": "kidney.context",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_ureter": {
+      "name_ko": "요관",
+      "structure_id": "kidney.ureter",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_renal_vein": {
+      "name_ko": "콩팥정맥",
+      "structure_id": "kidney.renal_vein",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "all": {
+      "name_ko": "전체 구성",
+      "structure_id": null,
+      "resolved": true,
+      "status_ko": "공통 식별색 · 전체 구성",
+      "show": [
+        "kidney.proximal",
+        "kidney.henle",
+        "kidney.distal",
+        "kidney.collecting",
+        "kidney.bowman",
+        "kidney.glomerulus",
+        "kidney.afferent",
+        "kidney.efferent"
+      ],
+      "ghost": [],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.proximal"
+          ],
+          "color": "#D99549",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.henle"
+          ],
+          "color": "#53A6BB",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.distal"
+          ],
+          "color": "#8DAC65",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.collecting"
+          ],
+          "color": "#C3A243",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.bowman"
+          ],
+          "color": "#7AB3BF",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.glomerulus"
+          ],
+          "color": "#9B62B4",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.afferent"
+          ],
+          "color": "#C93F52",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.efferent"
+          ],
+          "color": "#8C536B",
+          "opacity": 1
+        }
+      ]
+    }
+  },
+  "default_view": "all",
+  "scale_bar": {
+    "coordinate_units": "um",
+    "um_per_coordinate": 1,
+    "reference_plane": "camera target",
+    "conversion": "native distance * unit_um -> μm -> mm/μm label"
+  },
+  "child_links": [],
+  "parent_links": [],
+  "camera": {
+    "direction": [
+      0.1,
+      -0.04,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ]
+  },
+  "variants": [
+    {
+      "id": "kidney-nephron-diagram-3d",
+      "label": "교과 배치 · 기본"
+    },
+    {
+      "id": "kidney-nephron-proportional-3d",
+      "label": "실제 비율"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "organelle-ld-real-3d",
+  "title_ko": "실측 지방 방울 · s1",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -1.4917884138222917,
+      -0.6603215704088434,
+      -0.7199347083344714
+    ],
+    [
+      1.4917884138222917,
+      0.6603215704088452,
+      0.7199347083344714
+    ]
+  ],
+  "dimensions_um": [
+    2.9835768276445833,
+    1.3206431408176886,
+    1.4398694166689427
+  ],
+  "origin_translation_display_um": [
+    29.457806056038926,
+    8.605067113163095,
+    -3.117991854928359
+  ],
+  "parts": [
+    {
+      "key": "GO:0005811",
+      "structure_id": "GO:0005811",
+      "name_ko": "지방 방울",
+      "name_en": "lipid droplet",
+      "color": "#dfc56d",
+      "nodes": [
+        "GO_0005811_0"
+      ],
+      "made": false,
+      "triangles": 50000,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "ld_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/ld_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3484,
+            3880
+          ],
+          [
+            288,
+            492
+          ],
+          [
+            1144,
+            1360
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "fine-ld-ld_seg-s1.npz",
+        "input_sha256": "f23121ec83cf73b090aa8e3d6aac87a194f29c543813a6e66bc55d05a1927e09",
+        "instance_id": 4189,
+        "positive_voxels": 226286,
+        "minimum_component_voxels": 1,
+        "components_before": 1,
+        "components_retained": 1,
+        "removed_voxels": 0,
+        "input_triangles": 181214,
+        "output_triangles": 50000,
+        "maximum_simplification_error_um": 0.006,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds"
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0005811"
+  ],
+  "compression": "none",
+  "size_bytes": 1201284,
+  "sha256": "b31feabf3a3728eb7bbe0d9264fc5e6cf6e843b244c8826056cfc82ad427f2ad",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "s1, 8×8×6.88 nm. 원본 인스턴스 라벨을 선택. 중심체 주변 분류는 같은 ROI의 분할이며 수작업 검수된 해부학적 개수를 뜻하지 않는다."
+  ],
+  "generation": {
+    "script": "scripts/build_brief3.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 600,
+    "bytes": 11804,
+    "sha256": "4a36ca1f46b8429220bccf773d1da66e3a0940506a55a84c85370342cf798c01",
+    "measurement_use": false
+  }
+}

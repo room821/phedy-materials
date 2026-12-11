@@ -22,5 +22,8 @@ https://creativecommons.org/licenses/by/4.0/
 - 분자: RCSB PDB 좌표 (CC0), PubChem 계산값 (NCBI 이용 정책)
 - 화학 기준판(data/chem-*): ChEBI (CC BY 4.0, EMBL-EBI), PubChem
 - 지리 기준판(data/geo-*): Natural Earth (퍼블릭 도메인), geoBoundaries 대한민국 경계: 나라·시도 퍼블릭 도메인 / 시군구 CC BY 3.0 / 읍면동 공공누리 제1유형 (data/geo-korea/v1/licenses/ 에 출처 유형별로 나눠 둠)
+- 세포 실측 모형(models/cell-*, organelle-*): Janelia COSEM / OpenOrganelle FIB-SEM 분할 (CC BY 4.0, Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3)
+- 생물 기준판(data/bio-*): Gene Ontology·Cell Ontology (CC BY 4.0), Uberon (CC BY 3.0), NCBI Taxonomy (NCBI 이용 정책)
+- 물리 기준판(data/phys-*): CODATA 2022 (NIST), QUDT (CC BY 4.0), PDG 수치; 크기 사다리 그림은 NASA·NOAA·USGS·CDC PHIL (미국 정부 저작물), ESO (CC BY 4.0), RCSB PDB (CC0), 칸마다 meta·data 의 출처가 정본
 - 방사선 표(data/photon-*, xray-lines): NIST 표준 참조 자료 (미국 정부 저작물)
 - 우리가 정리·번역·계산한 부분은 CC BY 4.0 으로 냅니다. 같은 조건 공개(BY-SA) 원자료는 이 패키지에 넣지 않습니다.

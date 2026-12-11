@@ -1,0 +1,1659 @@
+{
+  "id": "kidney-real-3d",
+  "version": 1,
+  "revision": "kidney-pair-review3",
+  "title_ko": "콩팥 반절단 · 원본 회색조 단면",
+  "file": "kidney-real.glb",
+  "units": "um",
+  "unit_um": 1,
+  "meters_per_unit": 1e-06,
+  "default_scene": "whole",
+  "parts": [
+    {
+      "structure_id": "kidney.organ",
+      "node": "kidney.organ__back_surface",
+      "name_ko": "콩팥(추정)",
+      "name_en": "Kidney",
+      "color": "#C99089",
+      "color_rgb": [
+        201,
+        144,
+        137
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Threshold surface of all connected high-signal tissue, including outer parenchyma and attached hilar walls. It is NOT a dedicated pelvis, vessel or fat segmentation. Pink in review2 was a display color for this mixed tissue surface.",
+      "nodes": [
+        "kidney.organ__back_surface"
+      ],
+      "group": "organ",
+      "bounds": [
+        [
+          1008.1836547851562,
+          8131.6088139582425,
+          3513.227783203125
+        ],
+        [
+          65030.57421875,
+          72051.4453125,
+          27487.679999999997
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.cortex",
+      "node": "kidney.cortex__native_section",
+      "name_ko": "겉질(추정)",
+      "name_en": "Renal cortex",
+      "color": "#AB685C",
+      "color_rgb": [
+        171,
+        104,
+        92
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Native grayscale section z1096 s0, 25.08µm. Texture is direct observation. Compartment boundary/vascular identity is tentative; bright patches are not proven vessels.",
+      "native_section_texture": true,
+      "nodes": [
+        "kidney.cortex__native_section"
+      ],
+      "group": "cortex",
+      "bounds": [
+        [
+          14847.359999999999,
+          8226.24,
+          27497.679999999997
+        ],
+        [
+          64806.719999999994,
+          67214.4,
+          27497.679999999997
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.pyramid",
+      "node": "kidney.pyramid__native_section",
+      "name_ko": "콩팥피라미드(추정)",
+      "name_en": "Renal pyramid",
+      "color": "#D39B96",
+      "color_rgb": [
+        211,
+        155,
+        150
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Native grayscale section z1096 s0, 25.08µm. Texture is direct observation. Compartment boundary/vascular identity is tentative; bright patches are not proven vessels.",
+      "native_section_texture": true,
+      "nodes": [
+        "kidney.pyramid__native_section"
+      ],
+      "group": "pyramid",
+      "bounds": [
+        [
+          15850.56,
+          9028.8,
+          27497.679999999997
+        ],
+        [
+          63803.52,
+          66411.84,
+          27497.679999999997
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.sinus",
+      "node": "kidney.sinus__native_section",
+      "name_ko": "콩팥굴 저신호 공간(추정)",
+      "name_en": "Renal sinus low signal space",
+      "color": "#B6B1A6",
+      "color_rgb": [
+        182,
+        177,
+        166
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Native grayscale section z1096 s0, 25.08µm. Texture is direct observation. Compartment boundary/vascular identity is tentative; bright patches are not proven vessels.",
+      "native_section_texture": true,
+      "nodes": [
+        "kidney.sinus__native_section"
+      ],
+      "group": "sinus",
+      "bounds": [
+        [
+          14847.359999999999,
+          9229.439999999999,
+          27497.679999999997
+        ],
+        [
+          64405.439999999995,
+          67013.76,
+          27497.679999999997
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.vessel",
+      "node": "kidney.vessel__native_section",
+      "name_ko": "혈관 후보(추정)",
+      "name_en": "Blood vessel candidate",
+      "color": "#C94749",
+      "color_rgb": [
+        201,
+        71,
+        73
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Native grayscale section z1096 s0, 25.08µm. Texture is direct observation. Compartment boundary/vascular identity is tentative; bright patches are not proven vessels.",
+      "native_section_texture": true,
+      "nodes": [
+        "kidney.vessel__native_section"
+      ],
+      "group": "vessel",
+      "bounds": [
+        [
+          19060.8,
+          11637.119999999999,
+          27497.679999999997
+        ],
+        [
+          60994.56,
+          61797.119999999995,
+          27497.679999999997
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.vessel",
+      "node": "kidney.vessel__hilar_lumen_candidate",
+      "name_ko": "혈관 후보(추정)",
+      "name_en": "Blood vessel candidate",
+      "color": "#C94749",
+      "color_rgb": [
+        201,
+        71,
+        73
+      ],
+      "display_alpha": 0.75,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Native25.08um s0 enclosed hilar lumen grown from source ZYX[576,1856,648], intensity threshold19900 and gap-closing12vox. Vascular-shaped lumen candidate, NOT a proven pelvis or vessel; no verified calyceal terminal cups. Original urinary seed designation withdrawn.",
+      "seeded_growth": {
+        "source_level": 0,
+        "voxel_um": 25.08,
+        "threshold": 19900,
+        "closing_vox": 12,
+        "seed_source_zyx": [
+          576,
+          1856,
+          648
+        ]
+      },
+      "nodes": [
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "group": "vessel",
+      "bounds": [
+        [
+          12475.64822265625,
+          44781.76331054687,
+          7895.51515625
+        ],
+        [
+          19287.09109375,
+          57852.579960937495,
+          20909.739765625
+        ]
+      ],
+      "closed": false
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "kidney.organ__back_surface",
+      "vertices": 9772,
+      "triangles": 17045,
+      "watertight": false
+    },
+    {
+      "node": "kidney.cortex__native_section",
+      "vertices": 16024,
+      "triangles": 25024,
+      "watertight": false
+    },
+    {
+      "node": "kidney.pyramid__native_section",
+      "vertices": 20466,
+      "triangles": 34574,
+      "watertight": false
+    },
+    {
+      "node": "kidney.sinus__native_section",
+      "vertices": 3246,
+      "triangles": 3855,
+      "watertight": false
+    },
+    {
+      "node": "kidney.vessel__native_section",
+      "vertices": 1238,
+      "triangles": 1086,
+      "watertight": false
+    },
+    {
+      "node": "kidney.vessel__hilar_lumen_candidate",
+      "vertices": 10998,
+      "triangles": 21990,
+      "watertight": false
+    }
+  ],
+  "structure_registry": "../../codex/kidney-pair/out-data/kidney-structures/data.json",
+  "license": "CC BY 4.0",
+  "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
+  "optimization3": {
+    "bytes": 3995888,
+    "triangles": 103574,
+    "glb_extensions": [
+      "KHR_mesh_quantization",
+      "KHR_materials_unlit"
+    ]
+  },
+  "review": {
+    "directory": "../../codex/kidney-pair/review3"
+  },
+  "source": "Human Organ Atlas HiP-CT LADAF2020-27 left kidney,25.08um complete organ native s0 section,100.32um s2 volume",
+  "credit": "Human Organ Atlas / HiP-CT / ESRF CC BY4.0; DOI 10.15151/ESRF-DC-572182553",
+  "doi": "10.15151/ESRF-DC-572182553",
+  "input_file": "/private/tmp/claude-501/-Users-sarimyun-coding-phedy/60ce8d71-6c9d-473a-8c88-4da45541c93b/scratchpad/dl/hoa/kidney/organ_100um.npy",
+  "voxel_size_um": 100.32,
+  "working_voxel_um": 200.64,
+  "cutaway": {
+    "axis": "source_z",
+    "native_s0_index": 1096,
+    "local_s2_index": 274,
+    "plane_um": 27487.679999999997,
+    "kept": "z<=plane",
+    "anatomical_coronal_qualification": "Central long-axis section in scan coordinates; donor anatomical axes not registered."
+  },
+  "texture_source": {
+    "url": "https://storage.googleapis.com/ucl-hip-ct-35a68e99feaae8932b1d44da0358940b/LADAF-2020-27/kidney-left/25.08um_complete-organ_bm05",
+    "level": 0,
+    "source_z": 1096,
+    "start_xy": [
+      0,
+      0
+    ],
+    "end_xy": [
+      2688,
+      3176
+    ],
+    "shape_yx": [
+      3176,
+      2688
+    ],
+    "voxel_um": 25.08,
+    "blocks": 525,
+    "missing_blocks": 0,
+    "sha256": "6d0c55cd8e5705e57926d200bb4a1871ebde045bcf69be6884c1493d6b0b433e",
+    "embedded_format": "JPEG",
+    "quality": 100,
+    "resolution_xy": [
+      2688,
+      3176
+    ],
+    "bytes": 2049647,
+    "intensity_window": [
+      20100,
+      22000
+    ],
+    "interpolated": false
+  },
+  "drainage_segmentation": {
+    "seed_experiment": {
+      "dataset_url": "https://storage.googleapis.com/ucl-hip-ct-35a68e99feaae8932b1d44da0358940b/LADAF-2020-27/kidney-left/25.08um_complete-organ_bm05",
+      "source_level": 0,
+      "voxel_um": 25.08,
+      "seed_source_zyx": [
+        576,
+        1856,
+        648
+      ],
+      "origin_zyx": [
+        256,
+        1664,
+        384
+      ],
+      "shape_zyx": [
+        768,
+        768,
+        640
+      ],
+      "trials": [
+        {
+          "threshold": 19900,
+          "gap_closing_vox": 1,
+          "voxels": 281075940,
+          "roi_boundary_axes": [
+            0,
+            1,
+            2
+          ],
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        },
+        {
+          "threshold": 20200,
+          "gap_closing_vox": 1,
+          "voxels": 299014492,
+          "roi_boundary_axes": [
+            0,
+            1,
+            2
+          ],
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        },
+        {
+          "threshold": 20500,
+          "gap_closing_vox": 1,
+          "voxels": 309327721,
+          "roi_boundary_axes": [
+            0,
+            1,
+            2
+          ],
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        },
+        {
+          "threshold": 20200,
+          "gap_closing_vox": 3,
+          "voxels": 293589164,
+          "roi_boundary_axes": [
+            0,
+            1,
+            2
+          ],
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        },
+        {
+          "threshold": 20500,
+          "gap_closing_vox": 3,
+          "voxels": 304851245,
+          "roi_boundary_axes": [
+            0,
+            1,
+            2
+          ],
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        },
+        {
+          "threshold": 20800,
+          "gap_closing_vox": 3,
+          "voxels": 314022056,
+          "roi_boundary_axes": [
+            0,
+            1,
+            2
+          ],
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        },
+        {
+          "threshold": 20500,
+          "gap_closing_vox": 6,
+          "voxels": 300251743,
+          "roi_boundary_axes": [
+            0,
+            1,
+            2
+          ],
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        }
+      ],
+      "seed_identity_ko": "2차의 요관 쪽 씨앗을 native s0에서 재사용. 3차 원본 대조에서 두꺼운 벽을 지닌 독립 관강이므로 요관 정체를 재검토.",
+      "status_ko": "원본 25.08µm 연속 관강 추적 실험. 표본 해부학 동정은 별도 검증 필요."
+    },
+    "refinement": {
+      "voxel_um": 25.08,
+      "source": "s0 native ROI",
+      "trials": [
+        {
+          "threshold": 19900,
+          "closing_vox": 12,
+          "voxels": 3337610,
+          "roi_boundary": false,
+          "seed_in_free": true,
+          "bbox_source_zyx": [
+            [
+              315,
+              835
+            ],
+            [
+              1786,
+              2308
+            ],
+            [
+              498,
+              770
+            ]
+          ]
+        },
+        {
+          "threshold": 20200,
+          "closing_vox": 16,
+          "voxels": 282132709,
+          "roi_boundary": true,
+          "seed_in_free": true,
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        },
+        {
+          "threshold": 20500,
+          "closing_vox": 20,
+          "voxels": 288712478,
+          "roi_boundary": true,
+          "seed_in_free": true,
+          "bbox_source_zyx": [
+            [
+              256,
+              1024
+            ],
+            [
+              1664,
+              2432
+            ],
+            [
+              384,
+              1024
+            ]
+          ]
+        }
+      ],
+      "warning_ko": "큰 closing은 실제 벽이나 통로를 바꾸므로 컵 연결의 해부학적 증거가 될 수 없음."
+    },
+    "calyx_experiment": {
+      "voxel_um": 25.08,
+      "origin_zyx": [
+        896,
+        1536,
+        1280
+      ],
+      "shape_zyx": [
+        384,
+        640,
+        512
+      ],
+      "seed_source_zyx": [
+        1096,
+        1840,
+        1540
+      ],
+      "seed_policy_ko": "원본 단면에서 유두 돌출처럼 보이는 조직 주위의 얇은 벽 공간. 작은잔이라는 정체는 후보.",
+      "trials": [
+        {
+          "threshold": 19600,
+          "closing_vox": 1,
+          "voxels": 1,
+          "roi_boundary": false,
+          "seed_is_low_signal": false,
+          "bbox_source_zyx": [
+            [
+              1096,
+              1097
+            ],
+            [
+              1840,
+              1841
+            ],
+            [
+              1540,
+              1541
+            ]
+          ]
+        },
+        {
+          "threshold": 19900,
+          "closing_vox": 1,
+          "voxels": 80506499,
+          "roi_boundary": true,
+          "seed_is_low_signal": true,
+          "bbox_source_zyx": [
+            [
+              896,
+              1280
+            ],
+            [
+              1536,
+              2176
+            ],
+            [
+              1280,
+              1792
+            ]
+          ]
+        },
+        {
+          "threshold": 20200,
+          "closing_vox": 1,
+          "voxels": 87185373,
+          "roi_boundary": true,
+          "seed_is_low_signal": true,
+          "bbox_source_zyx": [
+            [
+              896,
+              1280
+            ],
+            [
+              1536,
+              2176
+            ],
+            [
+              1280,
+              1792
+            ]
+          ]
+        },
+        {
+          "threshold": 19900,
+          "closing_vox": 3,
+          "voxels": 79004181,
+          "roi_boundary": true,
+          "seed_is_low_signal": true,
+          "bbox_source_zyx": [
+            [
+              896,
+              1280
+            ],
+            [
+              1536,
+              2176
+            ],
+            [
+              1280,
+              1792
+            ]
+          ]
+        },
+        {
+          "threshold": 20200,
+          "closing_vox": 6,
+          "voxels": 87251577,
+          "roi_boundary": true,
+          "seed_is_low_signal": true,
+          "bbox_source_zyx": [
+            [
+              896,
+              1280
+            ],
+            [
+              1536,
+              2176
+            ],
+            [
+              1280,
+              1792
+            ]
+          ]
+        },
+        {
+          "threshold": 20200,
+          "closing_vox": 12,
+          "voxels": 88212161,
+          "roi_boundary": true,
+          "seed_is_low_signal": true,
+          "bbox_source_zyx": [
+            [
+              896,
+              1280
+            ],
+            [
+              1536,
+              2176
+            ],
+            [
+              1280,
+              1792
+            ]
+          ]
+        }
+      ]
+    },
+    "status_ko": "Native25.08µm 연결 관강은 추출했으나 요로 정체와 잔·깔때기 연결 미확정. 기존 요관 지정을 철회."
+  },
+  "native25_experiments": {
+    "seed_roi": "cache/drain-native3.json",
+    "calyx_roi": "cache/calyx-native3.json",
+    "refinement": "cache/drain-native3-refine.json"
+  },
+  "hilar_surface_identity_ko": "뒤쪽 분홍/베이지 면은 전체 연결 고신호 조직의 임계값 표면이다. 별도 혈관·잔·지방 마스크가 아니며 여러 관벽과 실질을 함께 포함한다. 분홍색은 조직 정체가 아니라 표시 재질이었다.",
+  "limitations_ko": [
+    "단면 무늬·빈 곳·관벽은 원본 회색조. 색으로 선택하는 구획 경계와 혈관 정체는 추정.",
+    "25.08µm 원본 ROI에서 기존 씨앗과 유두 주위 후보를 다시 추적했으나 잔·깔때기 연결을 확정하지 못했다. 기존 씨앗의 요관 지정을 철회하고 혈관 형태의 관강 후보로만 남긴다.",
+    "스캔 축은 공여자 해부학 좌표로 정합되지 않아 관상면과 정확히 일치한다고 단언하지 않는다."
+  ],
+  "bounds": [
+    [
+      1008.1836547851562,
+      8131.6088139582425,
+      3513.227783203125
+    ],
+    [
+      65030.57421875,
+      72051.4453125,
+      27497.679999999997
+    ]
+  ],
+  "dimensions_from_mesh": {
+    "extents_um": [
+      64022.390563964844,
+      63919.83649854176,
+      23984.45221679687
+    ],
+    "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
+  },
+  "views": {
+    "focus_organ": {
+      "name_ko": "콩팥",
+      "structure_id": "kidney.organ",
+      "resolved": true,
+      "status_ko": "원본 25.08μm 단면 · 혼합 고신호 조직 표면 · 관강 후보",
+      "show": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost": [],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.organ__back_surface"
+          ],
+          "color": "#BAAAA3"
+        },
+        {
+          "nodes": [
+            "kidney.cortex__native_section"
+          ],
+          "color": "#FFFFFF"
+        },
+        {
+          "nodes": [
+            "kidney.pyramid__native_section"
+          ],
+          "color": "#FFFFFF"
+        },
+        {
+          "nodes": [
+            "kidney.sinus__native_section"
+          ],
+          "color": "#FFFFFF"
+        },
+        {
+          "nodes": [
+            "kidney.vessel__native_section"
+          ],
+          "color": "#FFFFFF"
+        },
+        {
+          "nodes": [
+            "kidney.vessel__hilar_lumen_candidate"
+          ],
+          "color": "#C99089"
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_cortex": {
+      "name_ko": "겉질",
+      "structure_id": "kidney.cortex",
+      "resolved": true,
+      "status_ko": "후보 분할 · 원본 단면에서 확인 필요",
+      "show": [
+        "kidney.cortex__native_section"
+      ],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.cortex__native_section"
+          ],
+          "color": "#AB685C"
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_medulla": {
+      "name_ko": "속질",
+      "structure_id": "kidney.medulla",
+      "resolved": true,
+      "status_ko": "후보 분할 · 원본 단면에서 확인 필요 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.pyramid__native_section"
+      ],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.pyramid__native_section"
+          ],
+          "color": "#B77481"
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_pyramid": {
+      "name_ko": "콩팥피라미드",
+      "structure_id": "kidney.pyramid",
+      "resolved": true,
+      "status_ko": "후보 분할 · 원본 단면에서 확인 필요",
+      "show": [
+        "kidney.pyramid__native_section"
+      ],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.pyramid__native_section"
+          ],
+          "color": "#D39B96"
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_papilla": {
+      "name_ko": "콩팥유두",
+      "structure_id": "kidney.papilla",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_minor_calyx": {
+      "name_ko": "작은콩팥잔",
+      "structure_id": "kidney.minor_calyx",
+      "resolved": false,
+      "status_ko": "25.08μm 원본 씨앗 추적 시행 · 요로 연결 동정 못 함",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_major_calyx": {
+      "name_ko": "큰콩팥잔",
+      "structure_id": "kidney.major_calyx",
+      "resolved": false,
+      "status_ko": "25.08μm 원본 씨앗 추적 시행 · 요로 연결 동정 못 함",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_pelvis": {
+      "name_ko": "콩팥깔때기",
+      "structure_id": "kidney.pelvis",
+      "resolved": false,
+      "status_ko": "25.08μm 원본 씨앗 추적 시행 · 요로 연결 동정 못 함",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_column": {
+      "name_ko": "콩팥기둥",
+      "structure_id": "kidney.column",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_lobe": {
+      "name_ko": "콩팥엽",
+      "structure_id": "kidney.lobe",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_lobule": {
+      "name_ko": "콩팥소엽",
+      "structure_id": "kidney.lobule",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_medullary_ray": {
+      "name_ko": "속질살",
+      "structure_id": "kidney.medullary_ray",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_nephron": {
+      "name_ko": "콩팥단위",
+      "structure_id": "kidney.nephron",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_corpuscle": {
+      "name_ko": "콩팥소체",
+      "structure_id": "kidney.corpuscle",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_glomerulus": {
+      "name_ko": "토리",
+      "structure_id": "kidney.glomerulus",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_bowman": {
+      "name_ko": "보먼주머니",
+      "structure_id": "kidney.bowman",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_proximal": {
+      "name_ko": "근위세관",
+      "structure_id": "kidney.proximal",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_henle": {
+      "name_ko": "헨레고리",
+      "structure_id": "kidney.henle",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_distal": {
+      "name_ko": "원위세관",
+      "structure_id": "kidney.distal",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_collecting": {
+      "name_ko": "집합관",
+      "structure_id": "kidney.collecting",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_capillary": {
+      "name_ko": "토리 모세혈관",
+      "structure_id": "kidney.capillary",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_renal_artery": {
+      "name_ko": "콩팥동맥",
+      "structure_id": "kidney.renal_artery",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_interlobar": {
+      "name_ko": "엽사이동맥",
+      "structure_id": "kidney.interlobar",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_arcuate": {
+      "name_ko": "활꼴동맥",
+      "structure_id": "kidney.arcuate",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_interlobular": {
+      "name_ko": "소엽사이동맥",
+      "structure_id": "kidney.interlobular",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_afferent": {
+      "name_ko": "들세동맥",
+      "structure_id": "kidney.afferent",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_efferent": {
+      "name_ko": "날세동맥",
+      "structure_id": "kidney.efferent",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_vessel": {
+      "name_ko": "혈관 후보",
+      "structure_id": "kidney.vessel",
+      "resolved": true,
+      "status_ko": "후보 분할 · 원본 단면에서 확인 필요",
+      "show": [
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.vessel__native_section"
+          ],
+          "color": "#C94749"
+        },
+        {
+          "nodes": [
+            "kidney.vessel__hilar_lumen_candidate"
+          ],
+          "color": "#C94749"
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_tubule": {
+      "name_ko": "세관",
+      "structure_id": "kidney.tubule",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_lumen": {
+      "name_ko": "세관 내강",
+      "structure_id": "kidney.lumen",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_sinus": {
+      "name_ko": "콩팥굴 저신호 공간",
+      "structure_id": "kidney.sinus",
+      "resolved": true,
+      "status_ko": "후보 분할 · 원본 단면에서 확인 필요",
+      "show": [
+        "kidney.sinus__native_section"
+      ],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.sinus__native_section"
+          ],
+          "color": "#B6B1A6"
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_podocyte": {
+      "name_ko": "발세포",
+      "structure_id": "kidney.podocyte",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_mesangium": {
+      "name_ko": "토리사이 조직",
+      "structure_id": "kidney.mesangium",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_context": {
+      "name_ko": "주변 관찰 조직",
+      "structure_id": "kidney.context",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_ureter": {
+      "name_ko": "요관",
+      "structure_id": "kidney.ureter",
+      "resolved": false,
+      "status_ko": "25.08μm 원본 씨앗 추적 시행 · 요로 연결 동정 못 함",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_renal_vein": {
+      "name_ko": "콩팥정맥",
+      "structure_id": "kidney.renal_vein",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [],
+      "aggregate": false
+    },
+    "all": {
+      "name_ko": "전체 구성",
+      "structure_id": null,
+      "resolved": true,
+      "status_ko": "원본 25.08μm 단면 · 혼합 고신호 조직 표면 · 관강 후보",
+      "show": [
+        "kidney.organ__back_surface",
+        "kidney.cortex__native_section",
+        "kidney.pyramid__native_section",
+        "kidney.sinus__native_section",
+        "kidney.vessel__native_section",
+        "kidney.vessel__hilar_lumen_candidate"
+      ],
+      "ghost": [],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.2,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.organ__back_surface"
+          ],
+          "color": "#BAAAA3",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.cortex__native_section"
+          ],
+          "color": "#FFFFFF",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid__native_section"
+          ],
+          "color": "#FFFFFF",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.sinus__native_section"
+          ],
+          "color": "#FFFFFF",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.vessel__native_section"
+          ],
+          "color": "#FFFFFF",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.vessel__hilar_lumen_candidate"
+          ],
+          "color": "#C94749",
+          "opacity": 0.75
+        }
+      ]
+    }
+  },
+  "default_view": "all",
+  "scale_bar": {
+    "coordinate_units": "um",
+    "um_per_coordinate": 1,
+    "reference_plane": "camera target",
+    "conversion": "native distance * unit_um -> μm -> mm/μm label"
+  },
+  "child_links": [
+    {
+      "parent": "kidney-real-3d",
+      "child": "renal-lobe-real-3d",
+      "structure_id": "kidney.cortex",
+      "anchor": [
+        39827.03999999999,
+        37720.32,
+        27497.679999999997
+      ],
+      "parent_units": "um",
+      "child_units": "um",
+      "unit_um": 1,
+      "parent_unit_um": 1,
+      "local_origin": [
+        410.2200012207031,
+        410.2200012207031,
+        326.47781509399414
+      ],
+      "basis_parent": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "status": "unregistered",
+      "registered": false,
+      "semantics_ko": "같은 부위로 가는 확대 탐색 링크. 표본 간 정합·스캔 조각 실제 취득 위치를 단언하지 않음."
+    }
+  ],
+  "parent_links": [],
+  "camera": {
+    "direction": [
+      0.14,
+      0.06,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ]
+  }
+}

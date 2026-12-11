@@ -1,0 +1,293 @@
+{
+  "id": "organelle-nuclear-pore-real-3d",
+  "title_ko": "실측 핵막 · 둥근 곡면과 이중막 단면",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -1.4858549027363837,
+      -0.6476438732104133,
+      -0.1416097841538547
+    ],
+    [
+      1.4858549027363837,
+      0.6476438732104133,
+      0.1416097841538547
+    ]
+  ],
+  "dimensions_um": [
+    2.9717098054727673,
+    1.2952877464208266,
+    0.2832195683077094
+  ],
+  "origin_translation_display_um": [
+    -0.08607182289146964,
+    -0.0027425237656347745,
+    0.0053726082756661575
+  ],
+  "parts": [
+    {
+      "key": "GO:0005635",
+      "structure_id": "GO:0005635",
+      "name_ko": "핵막 · 바깥 곡면",
+      "name_en": "nuclear envelope",
+      "color": "#b19bd8",
+      "nodes": [
+        "GO_0005635_0"
+      ],
+      "made": false,
+      "triangles": 179990,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "ne_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/ne_seg/s0/",
+        "level": 0,
+        "roi_xyz": [
+          [
+            8164,
+            8614
+          ],
+          [
+            1298,
+            1748
+          ],
+          [
+            3458,
+            3982
+          ]
+        ],
+        "spacing_xyz_nm": [
+          4.0,
+          4.0,
+          3.44
+        ],
+        "cached_file": "pore4-ne_seg-s0.npz",
+        "input_sha256": "8c3bd104291f6a1c6b250625c34d273284a0d6c08449ee0c14b266294c22512d",
+        "positive_voxels": 1622543,
+        "minimum_component_voxels": 12,
+        "components_before": 43,
+        "components_retained": 1,
+        "removed_voxels": 53,
+        "input_triangles": 686964,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 179990,
+        "maximum_simplification_error_um": 0.003,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "geodesic_radius_um": 0.72,
+        "seed_local_xyz": [
+          227,
+          228,
+          204
+        ],
+        "roi_edge_voxels": 0,
+        "selection": "intrinsic NE distance patch minus measured NP annotation footprints; no geometric rings",
+        "channel_mask_source": {
+          "dataset": "jrc_jurkat-1",
+          "layer": "np_seg",
+          "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/np_seg/s0/",
+          "level": 0,
+          "roi_xyz": [
+            [
+              8164,
+              8614
+            ],
+            [
+              1298,
+              1748
+            ],
+            [
+              3458,
+              3982
+            ]
+          ],
+          "spacing_xyz_nm": [
+            4.0,
+            4.0,
+            3.44
+          ],
+          "cached_file": "pore4-np_seg-s0.npz",
+          "input_sha256": "1c1a9feda12a8313c3b50ce33414d8556f45d444966515f0307e515464706387"
+        },
+        "channel_interpretation": "annotation-defined opening, not a measured conducting lumen diameter"
+      }
+    },
+    {
+      "key": "GO:0005635/1",
+      "structure_id": "GO:0005635",
+      "name_ko": "핵막 · 구멍 단면 ×2.8",
+      "name_en": "nuclear envelope",
+      "color": "#b19bd8",
+      "nodes": [
+        "GO_0005635_1"
+      ],
+      "made": false,
+      "triangles": 2447,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "ne_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/ne_seg/s0/",
+        "level": 0,
+        "roi_xyz": [
+          [
+            8164,
+            8614
+          ],
+          [
+            1298,
+            1748
+          ],
+          [
+            3458,
+            3982
+          ]
+        ],
+        "spacing_xyz_nm": [
+          4.0,
+          4.0,
+          3.44
+        ],
+        "cached_file": "pore4-ne_seg-s0.npz",
+        "input_sha256": "8c3bd104291f6a1c6b250625c34d273284a0d6c08449ee0c14b266294c22512d",
+        "positive_voxels": 1622543,
+        "minimum_component_voxels": 12,
+        "components_before": 43,
+        "components_retained": 1,
+        "removed_voxels": 53,
+        "input_triangles": 686964,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 179990,
+        "maximum_simplification_error_um": 0.003,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "geodesic_radius_um": 0.72,
+        "seed_local_xyz": [
+          227,
+          228,
+          204
+        ],
+        "roi_edge_voxels": 0,
+        "selection": "intrinsic NE distance patch minus measured NP annotation footprints; no geometric rings",
+        "channel_mask_source": {
+          "dataset": "jrc_jurkat-1",
+          "layer": "np_seg",
+          "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/np_seg/s0/",
+          "level": 0,
+          "roi_xyz": [
+            [
+              8164,
+              8614
+            ],
+            [
+              1298,
+              1748
+            ],
+            [
+              3458,
+              3982
+            ]
+          ],
+          "spacing_xyz_nm": [
+            4.0,
+            4.0,
+            3.44
+          ],
+          "cached_file": "pore4-np_seg-s0.npz",
+          "input_sha256": "1c1a9feda12a8313c3b50ce33414d8556f45d444966515f0307e515464706387"
+        },
+        "channel_interpretation": "annotation-defined opening, not a measured conducting lumen diameter",
+        "section_plane": "-40nm < tangent Y < 0 through measured pore 1060",
+        "rotation_radians": 1.57079632679,
+        "uniform_magnification": 2.8,
+        "section_radius_um": 0.19
+      }
+    },
+    {
+      "key": "GO:0005643",
+      "structure_id": "GO:0005643",
+      "name_ko": "핵막 구멍 · 실측 라벨",
+      "name_en": "nuclear pore",
+      "color": "#e6b4e8",
+      "nodes": [
+        "GO_0005643_2"
+      ],
+      "made": false,
+      "triangles": 51322,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "np_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/np_seg/s0/",
+        "level": 0,
+        "roi_xyz": [
+          [
+            8164,
+            8614
+          ],
+          [
+            1298,
+            1748
+          ],
+          [
+            3458,
+            3982
+          ]
+        ],
+        "spacing_xyz_nm": [
+          4.0,
+          4.0,
+          3.44
+        ],
+        "cached_file": "pore4-np_seg-s0.npz",
+        "input_sha256": "1c1a9feda12a8313c3b50ce33414d8556f45d444966515f0307e515464706387",
+        "positive_voxels": 40164,
+        "minimum_component_voxels": 1,
+        "components_before": 10,
+        "components_retained": 10,
+        "removed_voxels": 0,
+        "input_triangles": 51322,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 51322,
+        "maximum_simplification_error_um": 0.003,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "native_segmentation": true
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0005635",
+    "GO:0005643"
+  ],
+  "compression": "Uncompressed float32 positions and indices; normals rebuilt by viewer; no Draco",
+  "size_bytes": 4208300,
+  "sha256": "0b56dfc70b01dcb3ee2a22f9aa42568dd9ab3218679611aeca1e6cd13ed13ecc",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "왼쪽: s0 핵막 곡면, 측지 반지름 0.72 μm(지름 약 1.44 μm). 오른쪽: 구멍 1060의 중심을 지나는 두께 40 nm 실측 단면. 오른쪽 단면은 2.8배 등방 확대했다.",
+    "표면은 핵막 사이 공간(ne)의 안팎 경계. ne가 np 라벨을 채워 포함하므로 실측 np 영역을 차집합으로 열었다. 개구는 실측 주석 영역이며 전도성 채널의 실제 직경 측정은 아니다. 지질 이중층 자체의 두께를 분해한 표면은 아니다. 원본 구멍 라벨은 불투명도 .06으로 별도 보존. 인공 고리·분자 대칭·새 천공을 추가하지 않았다."
+  ],
+  "generation": {
+    "script": "scripts/build4.py; scripts/diagram4.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals",
+    "smoothing_note": "explicit symmetric float adjacency, normalized row sums=1"
+  },
+  "default_view": {
+    "direction": [
+      0.08,
+      0.06,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 1322,
+    "bytes": 26376,
+    "sha256": "76235147ad9e726ba332c5f6816afe6f9b2bca2f4f6bfeab942d2e905d9bedfd",
+    "measurement_use": false
+  }
+}

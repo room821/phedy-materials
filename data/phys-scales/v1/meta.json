@@ -1,0 +1,118 @@
+{
+  "id": "phys-scales",
+  "kind": "dataset",
+  "version": 1,
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "license": {
+    "curation": "CC-BY-4.0",
+    "source_terms": "Each factual source cited in rows; no SA/NC/ODbL content exported",
+    "share_alike_sources_used": false
+  },
+  "primary_key": "id",
+  "collections": {
+    "axes": {
+      "rows": 4,
+      "primary_key": "id"
+    },
+    "scales": {
+      "rows": 82,
+      "primary_key": "id"
+    }
+  },
+  "sources": [
+    {
+      "id": "qudt-3.5.4",
+      "url": "https://github.com/qudt/qudt-public-repo/tree/v3.5.4",
+      "license": "CC-BY-4.0",
+      "attribution": "QUDT.org; release 3.5.4. Selected IRIs, dimension vectors and numeric conversions; Korean labels and navigation added. No UCUM fields exported."
+    },
+    {
+      "id": "codata-2022",
+      "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "license": "US-government-public-data",
+      "attribution": "NIST, 2022 CODATA adjustment",
+      "raw_file": "sources/codata-2022-allascii.txt",
+      "sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67"
+    },
+    {
+      "id": "bipm-si",
+      "url": "https://www.bipm.org/en/publications/si-brochure",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "editorial-physics",
+      "license": "CC-BY-4.0",
+      "description_ko": "독립 작성한 교과 법칙·식·성립조건·실험 제안. 공개된 수학·물리 사실; 외부 교재 문장·도표·문항을 옮기지 않음."
+    },
+    {
+      "id": "editorial-benchmark",
+      "license": "CC-BY-4.0",
+      "description_ko": "비교를 위해 명시적으로 정한 크기·질량·시간 시나리오. 실측값 아님."
+    },
+    {
+      "id": "editorial",
+      "license": "CC-BY-4.0",
+      "description_ko": "직접 선정한 한국어 이름·관계·표시 기호"
+    },
+    {
+      "id": "editorial-dependency",
+      "license": "CC-BY-4.0",
+      "description_ko": "교수 순서를 위한 의존 관계; QUDT 분류 간선이 아님"
+    },
+    {
+      "id": "repo-index",
+      "path": "../../../repo/index.json",
+      "sha256": "9df4c4dfc722f923be68bacced5dce86eb60e78aa4e0ce8d09bbe29defc49ac4",
+      "license": "reference-only; original material licenses apply"
+    },
+    {
+      "id": "pdg-2025",
+      "url": "https://pdg.lbl.gov/2025/tables/contents_tables.html",
+      "citation": "S. Navas et al. (Particle Data Group), Phys. Rev. D 110, 030001 (2024) and 2025 update",
+      "license": "factual-citations-only",
+      "description_ko": "선별한 질량·전하·스핀 사실만 인용. 표·서술·PDF·그림 재배포 없음."
+    },
+    {
+      "id": "nasa-jpl",
+      "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "license": "US-government-factual-data",
+      "description_ko": "숫자 사실만 인용. 사진·기관 로고 미포함."
+    },
+    {
+      "id": "nasa-epic",
+      "url": "https://www.nasa.gov/news-release/nasa-satellite-camera-provides-epic-view-of-earth/",
+      "license": "NASA media usage guidelines; factual educational use; no endorsement",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "attribution": "NASA / DSCOVR EPIC, observation 2015-07-06; downloaded 768px rendition unmodified"
+    }
+  ],
+  "fields": {
+    "id": "기준 ID. QUDT·PDG는 외부 ID, phys-*·codata2022는 로컬 안정 ID",
+    "external_ids": "확인한 외부 식별자; 없는 경우 {}이며 임의 번호를 발급하지 않는다",
+    "name_ko": "직접 큐레이션한 한국어 교과 용어",
+    "parent_ids": "위 항목 ID. 분류·의존·사다리의 관계 종류는 각 guide 참조",
+    "child_ids": "아래 항목 ID. 상수의 양방향 연결은 상수 표 밖 quantity 참조이므로 역간선을 삽입하지 않음",
+    "ladder_level": "분류/의존/사다리 탐색 단계. 개념에 특정 물리 크기를 주장하지 않음",
+    "field_sources": "숫자·식 필드의 출처 ID 또는 URL·행·계산식; 상속 가능한 출처도 행마다 명시",
+    "value_si": "SI 단위 대표값. 상태·정의·출처와 함께 읽는다",
+    "axis": "length/mass/time/energy",
+    "log10_value": "log10(value_si), 선형 거리로 오해 금지",
+    "value_status": "recommended/reference/nominal/approximate/derived/benchmark/exact-definition",
+    "entity_id": "그림·값·다른 축의 같은 대상이 공유하는 ID",
+    "model": "도식·사실 그림은 같은 entity_id. source_artifacts에 원자료 URL·SHA-256 보존. 세포 model_path·meta_path는 phys-viewer의 import.meta.url 기준.",
+    "composition": "수소: 1p·0n·1e; 헬륨-4 핵: 2p·2n; 양성자: uud. 원 위치는 설명용.",
+    "cross_links": "다른 기준판의 dataset_id/record_id/status/relation. null은 미배포/미확인",
+    "step": "축별 작은 값부터 0 시작 순번",
+    "definition_ko": "반지름·지름·거리·지정 시나리오의 의미",
+    "source_artifacts": "패키지에서 제외한 원자료와 원래 그림의 파일명·출처 URL·SHA-256. bundled는 원본 바이트 보존을 뜻하지 않음."
+  },
+  "data_sha256": "a46cc7eb2d741493f3abfc728e3be041153903080a0a2ceb3d95db8fa4798cf0",
+  "notes_ko": [
+    "길이 22단 중 21단에 사실 자료. 플랑크 길이만 사실 그림 없음.",
+    "사진·전자현미경·전하 밀도 적합·좌표 표면·분할·해부 모형·비율 계산을 구별한다.",
+    "기존 버스·운동장 길이 기준점은 허블·새턴 V로 교체. legacy_ids는 이전 주소 호환용이며 중복 행이 아니다.",
+    "08 세포: 생물 4차 Jurkat 실측 ¼ 절단과 실측 모양 정리판. bbox 최대 축 길이를 사다리에 적용.",
+    "6차: 화면용 assets만 평평하게 배치. 세포는 공용 models의 base64 GLB 모듈·meta.js 사용. 기존 렌더의 원본 모델 해시는 render_model_sha256에 보존."
+  ]
+}

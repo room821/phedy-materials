@@ -1,0 +1,4278 @@
+{
+  "id": "kidney-organ-diagram-3d",
+  "version": 1,
+  "revision": "kidney-pair-review3",
+  "title_ko": "콩팥 반절단 · 겉질·줄무늬 피라미드·잔·혈관",
+  "file": "kidney-organ-diagram.glb",
+  "units": "um",
+  "unit_um": 1,
+  "meters_per_unit": 1e-06,
+  "default_scene": "whole",
+  "parts": [
+    {
+      "structure_id": "kidney.column",
+      "node": "kidney.column",
+      "name_ko": "콩팥기둥",
+      "name_en": "Renal column",
+      "color": "#DAB19B",
+      "color_rgb": [
+        218,
+        177,
+        155
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "HuBMAP VH_M_Kidney_L reference surface; rigid PCA view transform and half-section. Native shape preserved; section closure is a display surface.",
+      "nodes": [
+        "kidney.column"
+      ],
+      "group": "column",
+      "bounds": [
+        [
+          -26900.482421875,
+          -50649.59375,
+          -10291.4599609375
+        ],
+        [
+          26165.67578125,
+          52209.73828125,
+          5350.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.cortex",
+      "node": "kidney.cortex",
+      "name_ko": "겉질",
+      "name_en": "Renal cortex",
+      "color": "#AB685C",
+      "color_rgb": [
+        171,
+        104,
+        92
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "HuBMAP VH_M_Kidney_L reference surface; rigid PCA view transform and half-section. Native shape preserved; section closure is a display surface.",
+      "nodes": [
+        "kidney.cortex"
+      ],
+      "group": "cortex",
+      "bounds": [
+        [
+          -38245.9921875,
+          -59642.96875,
+          -19626.26953125
+        ],
+        [
+          36452.9375,
+          62993.3984375,
+          6000.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.papilla",
+      "node": "kidney.papilla",
+      "name_ko": "콩팥유두",
+      "name_en": "Renal papilla",
+      "color": "#D27D55",
+      "color_rgb": [
+        210,
+        125,
+        85
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "HuBMAP VH_M_Kidney_L reference surface; rigid PCA view transform and half-section. Native shape preserved; section closure is a display surface.",
+      "nodes": [
+        "kidney.papilla"
+      ],
+      "group": "papilla",
+      "bounds": [
+        [
+          -7945.95556640625,
+          -31576.853515625,
+          -658.20361328125
+        ],
+        [
+          6631.54150390625,
+          31036.044921875,
+          6000.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.pyramid",
+      "node": "kidney.pyramid",
+      "name_ko": "콩팥피라미드",
+      "name_en": "Renal pyramid",
+      "color": "#D39B96",
+      "color_rgb": [
+        211,
+        155,
+        150
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "HuBMAP VH_M_Kidney_L reference surface; rigid PCA view transform and half-section. Native shape preserved; section closure is a display surface.",
+      "nodes": [
+        "kidney.pyramid"
+      ],
+      "group": "pyramid",
+      "bounds": [
+        [
+          -30289.845703125,
+          -51446.11328125,
+          -12444.21875
+        ],
+        [
+          26177.748046875,
+          55392.109375,
+          6000.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.pyramid",
+      "node": "kidney.pyramid__striations",
+      "name_ko": "콩팥피라미드",
+      "name_en": "Renal pyramid",
+      "color": "#9C605E",
+      "color_rgb": [
+        156,
+        96,
+        94
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Convergent Gray1127 medullary striations clipped to exact HuBMAP pyramid cut contours. Visual directions, not donor-specific collecting ducts.",
+      "preserve_detail_color": true,
+      "nodes": [
+        "kidney.pyramid__striations"
+      ],
+      "group": "pyramid",
+      "bounds": [
+        [
+          -23573.708023861687,
+          -44547.31240494336,
+          6009.966679003209
+        ],
+        [
+          26169.119810477256,
+          44430.437318439355,
+          6100.033320996791
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__0",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__0"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -7434.044144991936,
+          6655.7519466730455,
+          4706.060606060606
+        ],
+        [
+          -2099.371560353254,
+          28749.70748742712,
+          7003.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__1",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__1"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -7387.049688968927,
+          6430.654506613626,
+          4706.060606060606
+        ],
+        [
+          2938.14656174242,
+          29604.240285223135,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__2",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__2"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -7285.257985179144,
+          6209.6697520406715,
+          4706.060606060606
+        ],
+        [
+          6971.60232735303,
+          26724.31186024603,
+          7003.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__3",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__3"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -7335.176349760149,
+          6301.4827901305525,
+          4706.060606060606
+        ],
+        [
+          4009.7320974351032,
+          25212.294111983454,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.major_calyx",
+      "node": "kidney.major_calyx__0",
+      "name_ko": "큰콩팥잔",
+      "name_en": "Major calyx",
+      "color": "#D8AC32",
+      "color_rgb": [
+        216,
+        172,
+        50
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Three Gray1127 drainage groups; open half-wall, projected reference anchors.",
+      "nodes": [
+        "kidney.major_calyx__0"
+      ],
+      "group": "major_calyx",
+      "bounds": [
+        [
+          -13399.233580031914,
+          -7355.910952204112,
+          4700.0
+        ],
+        [
+          -5167.25106765622,
+          7201.022880061532,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__4",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__4"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -4835.04569757821,
+          -4585.543725265013,
+          4706.060606060606
+        ],
+        [
+          10627.820794150875,
+          6105.492607456943,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__5",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__5"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -4472.914547626466,
+          -4935.076861765634,
+          4706.060606060606
+        ],
+        [
+          4612.108552166842,
+          -203.7213466663511,
+          7003.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.major_calyx",
+      "node": "kidney.major_calyx__1",
+      "name_ko": "큰콩팥잔",
+      "name_en": "Major calyx",
+      "color": "#D8AC32",
+      "color_rgb": [
+        216,
+        172,
+        50
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Three Gray1127 drainage groups; open half-wall, projected reference anchors.",
+      "nodes": [
+        "kidney.major_calyx__1"
+      ],
+      "group": "major_calyx",
+      "bounds": [
+        [
+          -12125.974190566878,
+          -8691.067096900073,
+          4700.0
+        ],
+        [
+          -3814.8609336613454,
+          -2473.15605471473,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__6",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__6"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -7199.653790940123,
+          -23640.128823027273,
+          4706.060606060606
+        ],
+        [
+          4543.44873469356,
+          -13035.990478609601,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__7",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__7"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -7350.051399355707,
+          -24935.10822968688,
+          4706.060606060606
+        ],
+        [
+          2844.136069121394,
+          -13191.621633751134,
+          7003.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.minor_calyx",
+      "node": "kidney.minor_calyx__8",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 half cup around reference papilla in section projection; free lumen and open cut wall, representative diameters. Projection onto common explanatory section, not physical registration.",
+      "nodes": [
+        "kidney.minor_calyx__8"
+      ],
+      "group": "minor_calyx",
+      "bounds": [
+        [
+          -7524.233924428388,
+          -31062.01798661797,
+          4706.060606060606
+        ],
+        [
+          848.8485626137376,
+          -13520.705233131119,
+          7003.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.major_calyx",
+      "node": "kidney.major_calyx__2",
+      "name_ko": "큰콩팥잔",
+      "name_en": "Major calyx",
+      "color": "#D8AC32",
+      "color_rgb": [
+        216,
+        172,
+        50
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Three Gray1127 drainage groups; open half-wall, projected reference anchors.",
+      "nodes": [
+        "kidney.major_calyx__2"
+      ],
+      "group": "major_calyx",
+      "bounds": [
+        [
+          -13167.693230968463,
+          -14546.846584972522,
+          4700.0
+        ],
+        [
+          -5433.057310158601,
+          -5318.1254844158775,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.pelvis",
+      "node": "kidney.pelvis",
+      "name_ko": "콩팥깔때기",
+      "name_en": "Renal pelvis",
+      "color": "#E1BA51",
+      "color_rgb": [
+        225,
+        186,
+        81
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 open funnel tapers into ureter, educational dimensions.",
+      "nodes": [
+        "kidney.pelvis"
+      ],
+      "group": "pelvis",
+      "bounds": [
+        [
+          -17997.195258583215,
+          -18664.234035446294,
+          3311.014492753623
+        ],
+        [
+          -7324.431866297213,
+          -3995.877441803809,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.ureter",
+      "node": "kidney.ureter",
+      "name_ko": "요관",
+      "name_en": "Ureter",
+      "color": "#E4C569",
+      "color_rgb": [
+        228,
+        197,
+        105
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127 ureter continues inferiorly from renal pelvis; half wall keeps lumen visible.",
+      "nodes": [
+        "kidney.ureter"
+      ],
+      "group": "ureter",
+      "bounds": [
+        [
+          -18341.408206010947,
+          -39672.236853521725,
+          5800.0
+        ],
+        [
+          -15242.285501294273,
+          -18485.967173529454,
+          7003.0
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "kidney.renal_artery",
+      "node": "kidney.renal_artery",
+      "name_ko": "콩팥동맥",
+      "name_en": "Renal artery",
+      "color": "#C94749",
+      "color_rgb": [
+        201,
+        71,
+        73
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1127/1128 red hilar renal artery, route and caliber educational.",
+      "nodes": [
+        "kidney.renal_artery"
+      ],
+      "group": "renal_artery",
+      "bounds": [
+        [
+          -26856.35530439033,
+          -5565.932693136728,
+          4650.0
+        ],
+        [
+          -12561.812847212646,
+          -1539.368027701757,
+          8650.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.renal_vein",
+      "node": "kidney.renal_vein",
+      "name_ko": "콩팥정맥",
+      "name_en": "Renal vein",
+      "color": "#4E83BB",
+      "color_rgb": [
+        78,
+        131,
+        187
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Blue hilar renal vein separate from artery and ureter; educational route, not segmented vessel.",
+      "nodes": [
+        "kidney.renal_vein"
+      ],
+      "group": "renal_vein",
+      "bounds": [
+        [
+          -27825.14983479892,
+          -8917.890214701783,
+          4900.0
+        ],
+        [
+          -9943.17110862368,
+          -3595.184238283496,
+          9800.0
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.arcuate",
+      "node": "kidney.arcuate__a",
+      "name_ko": "활꼴동맥",
+      "name_en": "Arcuate artery",
+      "color": "#D05B60",
+      "color_rgb": [
+        208,
+        91,
+        96
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 arcuate artery follows the outer pyramid base at cortical-medullary junction. Educational vessel, native base anchors.",
+      "nodes": [
+        "kidney.arcuate__a"
+      ],
+      "group": "arcuate",
+      "bounds": [
+        [
+          -23543.47708922991,
+          28509.509593486404,
+          6166.852087718678
+        ],
+        [
+          -8676.951790218869,
+          43779.272737114385,
+          6433.147912281322
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.interlobar",
+      "node": "kidney.interlobar__a",
+      "name_ko": "엽사이동맥",
+      "name_en": "Interlobar artery",
+      "color": "#BE4C4D",
+      "color_rgb": [
+        190,
+        76,
+        77
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 column-side arterial branch reaches arcuate base; representative projected route.",
+      "nodes": [
+        "kidney.interlobar__a"
+      ],
+      "group": "interlobar",
+      "bounds": [
+        [
+          -15060.292088659848,
+          -4096.997012060349,
+          5918.8225628638975
+        ],
+        [
+          -8705.476319619193,
+          43831.58337169606,
+          7381.1774371361025
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.arcuate",
+      "node": "kidney.arcuate__b",
+      "name_ko": "활꼴동맥",
+      "name_en": "Arcuate artery",
+      "color": "#D05B60",
+      "color_rgb": [
+        208,
+        91,
+        96
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 arcuate artery follows the outer pyramid base at cortical-medullary junction. Educational vessel, native base anchors.",
+      "nodes": [
+        "kidney.arcuate__b"
+      ],
+      "group": "arcuate",
+      "bounds": [
+        [
+          -1150.4718176985948,
+          30025.25650436248,
+          6166.852087718678
+        ],
+        [
+          11429.482726980072,
+          42889.27068209388,
+          6433.147912281322
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.interlobar",
+      "node": "kidney.interlobar__b",
+      "name_ko": "엽사이동맥",
+      "name_en": "Interlobar artery",
+      "color": "#BE4C4D",
+      "color_rgb": [
+        190,
+        76,
+        77
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 column-side arterial branch reaches arcuate base; representative projected route.",
+      "nodes": [
+        "kidney.interlobar__b"
+      ],
+      "group": "interlobar",
+      "bounds": [
+        [
+          -13393.546421764528,
+          -4433.580843909365,
+          5918.830306638707
+        ],
+        [
+          11477.982264719512,
+          38888.97639511721,
+          7381.169693361293
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.arcuate",
+      "node": "kidney.arcuate__c",
+      "name_ko": "활꼴동맥",
+      "name_en": "Arcuate artery",
+      "color": "#D05B60",
+      "color_rgb": [
+        208,
+        91,
+        96
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 arcuate artery follows the outer pyramid base at cortical-medullary junction. Educational vessel, native base anchors.",
+      "nodes": [
+        "kidney.arcuate__c"
+      ],
+      "group": "arcuate",
+      "bounds": [
+        [
+          6795.394659848571,
+          23700.949246858316,
+          6166.852087718678
+        ],
+        [
+          24709.503260083035,
+          37112.70715256396,
+          6433.147912281322
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.interlobar",
+      "node": "kidney.interlobar__c",
+      "name_ko": "엽사이동맥",
+      "name_en": "Interlobar artery",
+      "color": "#BE4C4D",
+      "color_rgb": [
+        190,
+        76,
+        77
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 column-side arterial branch reaches arcuate base; representative projected route.",
+      "nodes": [
+        "kidney.interlobar__c"
+      ],
+      "group": "interlobar",
+      "bounds": [
+        [
+          -13246.807708739334,
+          -4620.3420308138075,
+          5918.834558102616
+        ],
+        [
+          21880.51395595207,
+          30647.815836566086,
+          7381.165441897384
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.arcuate",
+      "node": "kidney.arcuate__e",
+      "name_ko": "활꼴동맥",
+      "name_en": "Arcuate artery",
+      "color": "#D05B60",
+      "color_rgb": [
+        208,
+        91,
+        96
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 arcuate artery follows the outer pyramid base at cortical-medullary junction. Educational vessel, native base anchors.",
+      "nodes": [
+        "kidney.arcuate__e"
+      ],
+      "group": "arcuate",
+      "bounds": [
+        [
+          19079.879852177753,
+          7856.285096168404,
+          6166.852087718678
+        ],
+        [
+          26137.279675376987,
+          16393.38489149375,
+          6433.147912281322
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.interlobar",
+      "node": "kidney.interlobar__e",
+      "name_ko": "엽사이동맥",
+      "name_en": "Interlobar artery",
+      "color": "#BE4C4D",
+      "color_rgb": [
+        190,
+        76,
+        77
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 column-side arterial branch reaches arcuate base; representative projected route.",
+      "nodes": [
+        "kidney.interlobar__e"
+      ],
+      "group": "interlobar",
+      "bounds": [
+        [
+          -12942.770494947748,
+          -4790.914358238745,
+          5918.845209311354
+        ],
+        [
+          24922.53817626454,
+          11997.26291406778,
+          7381.154790688647
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.arcuate",
+      "node": "kidney.arcuate__f",
+      "name_ko": "활꼴동맥",
+      "name_en": "Arcuate artery",
+      "color": "#D05B60",
+      "color_rgb": [
+        208,
+        91,
+        96
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 arcuate artery follows the outer pyramid base at cortical-medullary junction. Educational vessel, native base anchors.",
+      "nodes": [
+        "kidney.arcuate__f"
+      ],
+      "group": "arcuate",
+      "bounds": [
+        [
+          9033.141579662934,
+          -10771.851097497718,
+          6166.852087718678
+        ],
+        [
+          20255.32359157078,
+          -2086.9886611771512,
+          6433.147912281322
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.interlobar",
+      "node": "kidney.interlobar__f",
+      "name_ko": "엽사이동맥",
+      "name_en": "Interlobar artery",
+      "color": "#BE4C4D",
+      "color_rgb": [
+        190,
+        76,
+        77
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 column-side arterial branch reaches arcuate base; representative projected route.",
+      "nodes": [
+        "kidney.interlobar__f"
+      ],
+      "group": "interlobar",
+      "bounds": [
+        [
+          -12993.951879427306,
+          -10751.905695741556,
+          5918.895545845458
+        ],
+        [
+          16359.248397626357,
+          -3364.5164264843165,
+          7381.1044541545425
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.arcuate",
+      "node": "kidney.arcuate__g",
+      "name_ko": "활꼴동맥",
+      "name_en": "Arcuate artery",
+      "color": "#D05B60",
+      "color_rgb": [
+        208,
+        91,
+        96
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 arcuate artery follows the outer pyramid base at cortical-medullary junction. Educational vessel, native base anchors.",
+      "nodes": [
+        "kidney.arcuate__g"
+      ],
+      "group": "arcuate",
+      "bounds": [
+        [
+          11182.595035584178,
+          -30831.00080184338,
+          6166.852087718678
+        ],
+        [
+          20504.764410812204,
+          -12843.91036192715,
+          6433.147912281322
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.interlobar",
+      "node": "kidney.interlobar__g",
+      "name_ko": "엽사이동맥",
+      "name_en": "Interlobar artery",
+      "color": "#BE4C4D",
+      "color_rgb": [
+        190,
+        76,
+        77
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 column-side arterial branch reaches arcuate base; representative projected route.",
+      "nodes": [
+        "kidney.interlobar__g"
+      ],
+      "group": "interlobar",
+      "bounds": [
+        [
+          -13342.126875136457,
+          -30910.123616041557,
+          5918.837251252729
+        ],
+        [
+          19280.916844861218,
+          -3625.171076986216,
+          7381.1627487472715
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.arcuate",
+      "node": "kidney.arcuate__i",
+      "name_ko": "활꼴동맥",
+      "name_en": "Arcuate artery",
+      "color": "#D05B60",
+      "color_rgb": [
+        208,
+        91,
+        96
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 arcuate artery follows the outer pyramid base at cortical-medullary junction. Educational vessel, native base anchors.",
+      "nodes": [
+        "kidney.arcuate__i"
+      ],
+      "group": "arcuate",
+      "bounds": [
+        [
+          -16722.980921807084,
+          -44697.84239093448,
+          6166.852087718678
+        ],
+        [
+          -121.02239209369532,
+          -35884.07202210264,
+          6433.147912281322
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.interlobar",
+      "node": "kidney.interlobar__i",
+      "name_ko": "엽사이동맥",
+      "name_en": "Interlobar artery",
+      "color": "#BE4C4D",
+      "color_rgb": [
+        190,
+        76,
+        77
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Gray1128 column-side arterial branch reaches arcuate base; representative projected route.",
+      "nodes": [
+        "kidney.interlobar__i"
+      ],
+      "group": "interlobar",
+      "bounds": [
+        [
+          -17171.461705760517,
+          -38711.024126743265,
+          5918.848371721402
+        ],
+        [
+          -12059.342286948502,
+          -3749.924336074804,
+          7381.151628278598
+        ]
+      ],
+      "closed": false
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "kidney.column",
+      "vertices": 9173,
+      "triangles": 18258,
+      "watertight": false
+    },
+    {
+      "node": "kidney.cortex",
+      "vertices": 5302,
+      "triangles": 10604,
+      "watertight": true
+    },
+    {
+      "node": "kidney.papilla",
+      "vertices": 647,
+      "triangles": 1160,
+      "watertight": false
+    },
+    {
+      "node": "kidney.pyramid",
+      "vertices": 7881,
+      "triangles": 15624,
+      "watertight": false
+    },
+    {
+      "node": "kidney.pyramid__striations",
+      "vertices": 1632,
+      "triangles": 1632,
+      "watertight": false
+    },
+    {
+      "node": "kidney.minor_calyx__0",
+      "vertices": 2750,
+      "triangles": 5495,
+      "watertight": false
+    },
+    {
+      "node": "kidney.minor_calyx__1",
+      "vertices": 2750,
+      "triangles": 5496,
+      "watertight": true
+    },
+    {
+      "node": "kidney.minor_calyx__2",
+      "vertices": 2750,
+      "triangles": 5494,
+      "watertight": false
+    },
+    {
+      "node": "kidney.minor_calyx__3",
+      "vertices": 2750,
+      "triangles": 5496,
+      "watertight": true
+    },
+    {
+      "node": "kidney.major_calyx__0",
+      "vertices": 2070,
+      "triangles": 4136,
+      "watertight": true
+    },
+    {
+      "node": "kidney.minor_calyx__4",
+      "vertices": 2750,
+      "triangles": 5496,
+      "watertight": true
+    },
+    {
+      "node": "kidney.minor_calyx__5",
+      "vertices": 2750,
+      "triangles": 5495,
+      "watertight": false
+    },
+    {
+      "node": "kidney.major_calyx__1",
+      "vertices": 2070,
+      "triangles": 4136,
+      "watertight": true
+    },
+    {
+      "node": "kidney.minor_calyx__6",
+      "vertices": 2750,
+      "triangles": 5496,
+      "watertight": true
+    },
+    {
+      "node": "kidney.minor_calyx__7",
+      "vertices": 2750,
+      "triangles": 5495,
+      "watertight": false
+    },
+    {
+      "node": "kidney.minor_calyx__8",
+      "vertices": 2750,
+      "triangles": 5495,
+      "watertight": false
+    },
+    {
+      "node": "kidney.major_calyx__2",
+      "vertices": 2070,
+      "triangles": 4136,
+      "watertight": true
+    },
+    {
+      "node": "kidney.pelvis",
+      "vertices": 4060,
+      "triangles": 8116,
+      "watertight": true
+    },
+    {
+      "node": "kidney.ureter",
+      "vertices": 2520,
+      "triangles": 5036,
+      "watertight": true
+    },
+    {
+      "node": "kidney.renal_artery",
+      "vertices": 1680,
+      "triangles": 3304,
+      "watertight": false
+    },
+    {
+      "node": "kidney.renal_vein",
+      "vertices": 1680,
+      "triangles": 3304,
+      "watertight": false
+    },
+    {
+      "node": "kidney.arcuate__a",
+      "vertices": 600,
+      "triangles": 1180,
+      "watertight": false
+    },
+    {
+      "node": "kidney.interlobar__a",
+      "vertices": 840,
+      "triangles": 1652,
+      "watertight": false
+    },
+    {
+      "node": "kidney.arcuate__b",
+      "vertices": 600,
+      "triangles": 1180,
+      "watertight": false
+    },
+    {
+      "node": "kidney.interlobar__b",
+      "vertices": 840,
+      "triangles": 1652,
+      "watertight": false
+    },
+    {
+      "node": "kidney.arcuate__c",
+      "vertices": 600,
+      "triangles": 1180,
+      "watertight": false
+    },
+    {
+      "node": "kidney.interlobar__c",
+      "vertices": 840,
+      "triangles": 1652,
+      "watertight": false
+    },
+    {
+      "node": "kidney.arcuate__e",
+      "vertices": 600,
+      "triangles": 1180,
+      "watertight": false
+    },
+    {
+      "node": "kidney.interlobar__e",
+      "vertices": 840,
+      "triangles": 1652,
+      "watertight": false
+    },
+    {
+      "node": "kidney.arcuate__f",
+      "vertices": 600,
+      "triangles": 1180,
+      "watertight": false
+    },
+    {
+      "node": "kidney.interlobar__f",
+      "vertices": 840,
+      "triangles": 1652,
+      "watertight": false
+    },
+    {
+      "node": "kidney.arcuate__g",
+      "vertices": 600,
+      "triangles": 1180,
+      "watertight": false
+    },
+    {
+      "node": "kidney.interlobar__g",
+      "vertices": 840,
+      "triangles": 1652,
+      "watertight": false
+    },
+    {
+      "node": "kidney.arcuate__i",
+      "vertices": 600,
+      "triangles": 1180,
+      "watertight": false
+    },
+    {
+      "node": "kidney.interlobar__i",
+      "vertices": 840,
+      "triangles": 1652,
+      "watertight": false
+    }
+  ],
+  "structure_registry": "../../codex/kidney-pair/out-data/kidney-structures/data.json",
+  "license": "CC BY 4.0",
+  "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
+  "optimization3": {
+    "bytes": 2144196,
+    "triangles": 148728,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "review": {
+    "directory": "../../codex/kidney-pair/review3"
+  },
+  "source": "HuBMAP native cortex/column/pyramid/papilla half surfaces + Gray1918 fig1127/1128 section relationships",
+  "credit": "HuBMAP CCF reference library CC BY4.0; Gray Anatomy1918 public domain",
+  "reference_geometry": {
+    "reference_file": "../ladder-kidney/ref/VH_M_Kidney_L.glb",
+    "source_origin_m": [
+      0.07158091850578785,
+      0.30310167372226715,
+      -0.027435027062892914
+    ],
+    "basis_parent": [
+      [
+        0.8187166049378976,
+        -0.21264751169007576,
+        0.5333705621526011
+      ],
+      [
+        -0.1403081587032488,
+        0.8266491448192266,
+        0.5449447788271262
+      ],
+      [
+        -0.5567914703012848,
+        -0.5209915806821265,
+        0.6469552005031516
+      ]
+    ],
+    "native_surface_units": "m",
+    "output_units": "um",
+    "cutaway_z_um": 6000,
+    "transform": "(source_m - origin_m) @ basis * 1e6",
+    "source_sha256": "733eef9ec169796196470e538dc248c4397bce0ff7ed679f7b7eb0bb9f185612"
+  },
+  "cutaway": {
+    "axis": "reference_z",
+    "plane_um": 6000.0,
+    "native_outer_surface_preserved": true,
+    "internal_route_projection_ko": "잔과 혈관은 가독성을 위해 공통 절단면에 투영한 교육용 경로"
+  },
+  "limitations_ko": [
+    "겉질·피라미드·기둥·유두의 참조 표면과 바깥 윤곽 유지. 참조 표본과 HOA 공여자는 다르다.",
+    "줄무늬·열린 잔·깔때기·요관·동맥·정맥·활꼴동맥은 Gray 관계를 따른 도식이며 공여자 실측 분할이 아니다."
+  ],
+  "bounds": [
+    [
+      -38245.9921875,
+      -59642.96875,
+      -19626.26953125
+    ],
+    [
+      36452.9375,
+      62993.3984375,
+      9800.0
+    ]
+  ],
+  "dimensions_from_mesh": {
+    "extents_um": [
+      74698.9296875,
+      122636.3671875,
+      29426.26953125
+    ],
+    "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
+  },
+  "views": {
+    "focus_organ": {
+      "name_ko": "콩팥",
+      "structure_id": "kidney.organ",
+      "resolved": true,
+      "status_ko": "실측 참조 겉모양 · 단면 구성은 구조별 색 유지",
+      "show": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost": [],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.column"
+          ],
+          "color": "#DAB19B",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.cortex"
+          ],
+          "color": "#AB685C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.papilla"
+          ],
+          "color": "#D27D55",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid"
+          ],
+          "color": "#D39B96",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid__striations"
+          ],
+          "color": "#9C605E",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__0"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__1"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__2"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__3"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.major_calyx__0"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__4"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__5"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.major_calyx__1"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__6"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__7"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__8"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.major_calyx__2"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pelvis"
+          ],
+          "color": "#E1BA51",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.ureter"
+          ],
+          "color": "#E4C569",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.renal_artery"
+          ],
+          "color": "#C94749",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.renal_vein"
+          ],
+          "color": "#4E83BB",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__a"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__a"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__b"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__b"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__c"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__c"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__e"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__e"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__f"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__f"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__g"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__g"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__i"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__i"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_cortex": {
+      "name_ko": "겉질",
+      "structure_id": "kidney.cortex",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.cortex"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.cortex"
+          ],
+          "color": "#AB685C",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_medulla": {
+      "name_ko": "속질",
+      "structure_id": "kidney.medulla",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.pyramid",
+        "kidney.pyramid__striations"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.pyramid"
+          ],
+          "color": "#D39B96",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid__striations"
+          ],
+          "color": "#9C605E",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_pyramid": {
+      "name_ko": "콩팥피라미드",
+      "structure_id": "kidney.pyramid",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.pyramid",
+        "kidney.pyramid__striations"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.pyramid"
+          ],
+          "color": "#D39B96",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid__striations"
+          ],
+          "color": "#9C605E",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_papilla": {
+      "name_ko": "콩팥유두",
+      "structure_id": "kidney.papilla",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.papilla"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.papilla"
+          ],
+          "color": "#D27D55",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_minor_calyx": {
+      "name_ko": "작은콩팥잔",
+      "structure_id": "kidney.minor_calyx",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.major_calyx__0",
+        "kidney.major_calyx__1",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.minor_calyx__0"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__1"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__2"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__3"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__4"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__5"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__6"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__7"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__8"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_major_calyx": {
+      "name_ko": "큰콩팥잔",
+      "structure_id": "kidney.major_calyx",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.major_calyx__0",
+        "kidney.major_calyx__1",
+        "kidney.major_calyx__2"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.major_calyx__0"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.major_calyx__1"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.major_calyx__2"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_pelvis": {
+      "name_ko": "콩팥깔때기",
+      "structure_id": "kidney.pelvis",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.pelvis"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.pelvis"
+          ],
+          "color": "#E1BA51",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_column": {
+      "name_ko": "콩팥기둥",
+      "structure_id": "kidney.column",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.column"
+      ],
+      "ghost": [
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.column"
+          ],
+          "color": "#DAB19B",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_lobe": {
+      "name_ko": "콩팥엽",
+      "structure_id": "kidney.lobe",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8"
+      ],
+      "ghost": [
+        "kidney.major_calyx__0",
+        "kidney.major_calyx__1",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.column"
+          ],
+          "color": "#DAB19B",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.cortex"
+          ],
+          "color": "#AB685C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.papilla"
+          ],
+          "color": "#D27D55",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid"
+          ],
+          "color": "#D39B96",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid__striations"
+          ],
+          "color": "#9C605E",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__0"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__1"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__2"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__3"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__4"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__5"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__6"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__7"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__8"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_lobule": {
+      "name_ko": "콩팥소엽",
+      "structure_id": "kidney.lobule",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_medullary_ray": {
+      "name_ko": "속질살",
+      "structure_id": "kidney.medullary_ray",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_nephron": {
+      "name_ko": "콩팥단위",
+      "structure_id": "kidney.nephron",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_corpuscle": {
+      "name_ko": "콩팥소체",
+      "structure_id": "kidney.corpuscle",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_glomerulus": {
+      "name_ko": "토리",
+      "structure_id": "kidney.glomerulus",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_bowman": {
+      "name_ko": "보먼주머니",
+      "structure_id": "kidney.bowman",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_proximal": {
+      "name_ko": "근위세관",
+      "structure_id": "kidney.proximal",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_henle": {
+      "name_ko": "헨레고리",
+      "structure_id": "kidney.henle",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_distal": {
+      "name_ko": "원위세관",
+      "structure_id": "kidney.distal",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_collecting": {
+      "name_ko": "집합관",
+      "structure_id": "kidney.collecting",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_capillary": {
+      "name_ko": "토리 모세혈관",
+      "structure_id": "kidney.capillary",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_renal_artery": {
+      "name_ko": "콩팥동맥",
+      "structure_id": "kidney.renal_artery",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.renal_artery"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.renal_artery"
+          ],
+          "color": "#C94749",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_interlobar": {
+      "name_ko": "엽사이동맥",
+      "structure_id": "kidney.interlobar",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.interlobar__a",
+        "kidney.interlobar__b",
+        "kidney.interlobar__c",
+        "kidney.interlobar__e",
+        "kidney.interlobar__f",
+        "kidney.interlobar__g",
+        "kidney.interlobar__i"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.arcuate__b",
+        "kidney.arcuate__c",
+        "kidney.arcuate__e",
+        "kidney.arcuate__f",
+        "kidney.arcuate__g",
+        "kidney.arcuate__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.interlobar__a"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__b"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__c"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__e"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__f"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__g"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__i"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_arcuate": {
+      "name_ko": "활꼴동맥",
+      "structure_id": "kidney.arcuate",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.arcuate__a",
+        "kidney.arcuate__b",
+        "kidney.arcuate__c",
+        "kidney.arcuate__e",
+        "kidney.arcuate__f",
+        "kidney.arcuate__g",
+        "kidney.arcuate__i"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.interlobar__a",
+        "kidney.interlobar__b",
+        "kidney.interlobar__c",
+        "kidney.interlobar__e",
+        "kidney.interlobar__f",
+        "kidney.interlobar__g",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.arcuate__a"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__b"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__c"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__e"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__f"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__g"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__i"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_interlobular": {
+      "name_ko": "소엽사이동맥",
+      "structure_id": "kidney.interlobular",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_afferent": {
+      "name_ko": "들세동맥",
+      "structure_id": "kidney.afferent",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_efferent": {
+      "name_ko": "날세동맥",
+      "structure_id": "kidney.efferent",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_vessel": {
+      "name_ko": "혈관 후보",
+      "structure_id": "kidney.vessel",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
+      "show": [
+        "kidney.renal_artery",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_vein"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.renal_artery"
+          ],
+          "color": "#C94749",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__a"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__a"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__b"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__b"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__c"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__c"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__e"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__e"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__f"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__f"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__g"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__g"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__i"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__i"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        }
+      ],
+      "aggregate": true
+    },
+    "focus_tubule": {
+      "name_ko": "세관",
+      "structure_id": "kidney.tubule",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_lumen": {
+      "name_ko": "세관 내강",
+      "structure_id": "kidney.lumen",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_sinus": {
+      "name_ko": "콩팥굴 저신호 공간",
+      "structure_id": "kidney.sinus",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_podocyte": {
+      "name_ko": "발세포",
+      "structure_id": "kidney.podocyte",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_mesangium": {
+      "name_ko": "토리사이 조직",
+      "structure_id": "kidney.mesangium",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_context": {
+      "name_ko": "주변 관찰 조직",
+      "structure_id": "kidney.context",
+      "resolved": false,
+      "status_ko": "이 단계에서 별도 표시하지 않음",
+      "show": [],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_ureter": {
+      "name_ko": "요관",
+      "structure_id": "kidney.ureter",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.ureter"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.ureter"
+          ],
+          "color": "#E4C569",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_renal_vein": {
+      "name_ko": "콩팥정맥",
+      "structure_id": "kidney.renal_vein",
+      "resolved": true,
+      "status_ko": "참조 표면·교과서 관계 기반 도식",
+      "show": [
+        "kidney.renal_vein"
+      ],
+      "ghost": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.renal_vein"
+          ],
+          "color": "#4E83BB",
+          "opacity": 1
+        }
+      ],
+      "aggregate": false
+    },
+    "all": {
+      "name_ko": "전체 구성",
+      "structure_id": null,
+      "resolved": true,
+      "status_ko": "공통 식별색 · 전체 구성",
+      "show": [
+        "kidney.column",
+        "kidney.cortex",
+        "kidney.papilla",
+        "kidney.pyramid",
+        "kidney.pyramid__striations",
+        "kidney.minor_calyx__0",
+        "kidney.minor_calyx__1",
+        "kidney.minor_calyx__2",
+        "kidney.minor_calyx__3",
+        "kidney.major_calyx__0",
+        "kidney.minor_calyx__4",
+        "kidney.minor_calyx__5",
+        "kidney.major_calyx__1",
+        "kidney.minor_calyx__6",
+        "kidney.minor_calyx__7",
+        "kidney.minor_calyx__8",
+        "kidney.major_calyx__2",
+        "kidney.pelvis",
+        "kidney.ureter",
+        "kidney.renal_artery",
+        "kidney.renal_vein",
+        "kidney.arcuate__a",
+        "kidney.interlobar__a",
+        "kidney.arcuate__b",
+        "kidney.interlobar__b",
+        "kidney.arcuate__c",
+        "kidney.interlobar__c",
+        "kidney.arcuate__e",
+        "kidney.interlobar__e",
+        "kidney.arcuate__f",
+        "kidney.interlobar__f",
+        "kidney.arcuate__g",
+        "kidney.interlobar__g",
+        "kidney.arcuate__i",
+        "kidney.interlobar__i"
+      ],
+      "ghost": [],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.column"
+          ],
+          "color": "#DAB19B",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.cortex"
+          ],
+          "color": "#AB685C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.papilla"
+          ],
+          "color": "#D27D55",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid"
+          ],
+          "color": "#D39B96",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pyramid__striations"
+          ],
+          "color": "#9C605E",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__0"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__1"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__2"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__3"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.major_calyx__0"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__4"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__5"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.major_calyx__1"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__6"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__7"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.minor_calyx__8"
+          ],
+          "color": "#E4BC4C",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.major_calyx__2"
+          ],
+          "color": "#D8AC32",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.pelvis"
+          ],
+          "color": "#E1BA51",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.ureter"
+          ],
+          "color": "#E4C569",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.renal_artery"
+          ],
+          "color": "#C94749",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.renal_vein"
+          ],
+          "color": "#4E83BB",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__a"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__a"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__b"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__b"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__c"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__c"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__e"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__e"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__f"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__f"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__g"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__g"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.arcuate__i"
+          ],
+          "color": "#D05B60",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.interlobar__i"
+          ],
+          "color": "#BE4C4D",
+          "opacity": 1
+        }
+      ]
+    }
+  },
+  "default_view": "all",
+  "scale_bar": {
+    "coordinate_units": "um",
+    "um_per_coordinate": 1,
+    "reference_plane": "camera target",
+    "conversion": "native distance * unit_um -> μm -> mm/μm label"
+  },
+  "child_links": [
+    {
+      "parent": "kidney-organ-diagram-3d",
+      "child": "renal-lobe",
+      "structure_id": "kidney.pyramid",
+      "anchor": [
+        -2056.048828125,
+        1972.998046875,
+        -3172.0927145016044
+      ],
+      "parent_units": "um",
+      "child_units": "um",
+      "unit_um": 1,
+      "parent_unit_um": 1,
+      "local_origin": [
+        0.0,
+        7150.0,
+        -4567.540707856479
+      ],
+      "basis_parent": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "status": "reference_location",
+      "registered": false,
+      "semantics_ko": "참조 모형 단계 연결. 확대 후 원래 크기를 유지하며 표본 간 실측 정합이 아님."
+    }
+  ],
+  "parent_links": [],
+  "camera": {
+    "direction": [
+      0.08,
+      0.04,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ]
+  }
+}

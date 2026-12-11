@@ -1,0 +1,4987 @@
+{
+ "id": "kidney-tubules-real-3d",
+ "version": 1,
+ "revision": "kidney-pair-review3",
+ "title_ko": "콩팥 세관 · 벽·내강 형태로 가른 후보",
+ "file": "kidney-tubules-real.glb",
+ "units": "um",
+ "unit_um": 1,
+ "meters_per_unit": 1e-06,
+ "default_scene": "whole",
+ "parts": [
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__01",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 1,
+    "source_lumen_label": 3,
+    "source_wall_label": 2,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 16.77,
+    "wall_signal_halfheight_um": 19.995,
+    "wall_to_lumen_radius_ratio": 2.2335664335664336,
+    "valid_sections": 26,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__01"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     321.19802199304104,
+     27.18214273045305,
+     336.4267176948488
+    ],
+    [
+     476.70252388343215,
+     255.12679712846875,
+     492.78000369668007
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__01",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 1,
+    "source_lumen_label": 3,
+    "source_wall_label": 2,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 16.77,
+    "wall_signal_halfheight_um": 19.995,
+    "wall_to_lumen_radius_ratio": 2.2335664335664336,
+    "valid_sections": 26,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__01"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     334.3691641930491,
+     37.377198168542236,
+     347.4614641163498
+    ],
+    [
+     463.9002727344632,
+     244.38797845505178,
+     492.78000369668007
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__02",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 2,
+    "source_lumen_label": 5,
+    "source_wall_label": 4,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 17.7375,
+    "wall_signal_halfheight_um": 20.559375000000003,
+    "wall_to_lumen_radius_ratio": 2.3167738164815894,
+    "valid_sections": 22,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__02"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     323.8874487578869,
+     0.0,
+     244.18736575171351
+    ],
+    [
+     448.52003338746727,
+     186.46303215064108,
+     412.7982538193464
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__02",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 2,
+    "source_lumen_label": 5,
+    "source_wall_label": 4,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 17.7375,
+    "wall_signal_halfheight_um": 20.559375000000003,
+    "wall_to_lumen_radius_ratio": 2.3167738164815894,
+    "valid_sections": 22,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__02"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     335.75293491594493,
+     0.0,
+     255.87278651073575
+    ],
+    [
+     437.64818110503256,
+     174.89872698206455,
+     401.4957812614739
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.tubule",
+   "node": "kidney.tubule__03",
+   "name_ko": "세관(추정)",
+   "name_en": "Renal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 유효 단면 수 부족; 종류 미분류; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 3,
+    "source_lumen_label": 7,
+    "source_wall_label": 6,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": 20.64,
+    "wall_signal_halfheight_um": 19.35,
+    "wall_to_lumen_radius_ratio": 2.09375,
+    "valid_sections": 9,
+    "sampled_sections": 60,
+    "reason_ko": "유효 단면 수 부족; 종류 미분류"
+   },
+   "nodes": [
+    "kidney.tubule__03"
+   ],
+   "group": "tubule",
+   "bounds": [
+    [
+     284.146168269217,
+     327.7127107139677,
+     83.96838529733941
+    ],
+    [
+     492.78000369668007,
+     421.6240195091814,
+     168.55780268087983
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__03",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 유효 단면 수 부족; 종류 미분류; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 3,
+    "source_lumen_label": 7,
+    "source_wall_label": 6,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": 20.64,
+    "wall_signal_halfheight_um": 19.35,
+    "wall_to_lumen_radius_ratio": 2.09375,
+    "valid_sections": 9,
+    "sampled_sections": 60,
+    "reason_ko": "유효 단면 수 부족; 종류 미분류"
+   },
+   "nodes": [
+    "kidney.lumen__03"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     295.4924711957574,
+     339.2094513401389,
+     95.49841342959553
+    ],
+    [
+     492.78000369668007,
+     409.2193557880819,
+     156.73763118684292
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.tubule",
+   "node": "kidney.tubule__04",
+   "name_ko": "세관(추정)",
+   "name_en": "Renal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 유효 단면 수 부족; 종류 미분류; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 4,
+    "source_lumen_label": 9,
+    "source_wall_label": 8,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": 14.190000000000001,
+    "wall_signal_halfheight_um": 16.286250000000003,
+    "wall_to_lumen_radius_ratio": 2.2444444444444445,
+    "valid_sections": 3,
+    "sampled_sections": 60,
+    "reason_ko": "유효 단면 수 부족; 종류 미분류"
+   },
+   "nodes": [
+    "kidney.tubule__04"
+   ],
+   "group": "tubule",
+   "bounds": [
+    [
+     28.389369617798366,
+     93.19524542661384,
+     48.90833224635571
+    ],
+    [
+     162.13054186664522,
+     250.1757990103215,
+     158.71887444518507
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__04",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 유효 단면 수 부족; 종류 미분류; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 4,
+    "source_lumen_label": 9,
+    "source_wall_label": 8,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": 14.190000000000001,
+    "wall_signal_halfheight_um": 16.286250000000003,
+    "wall_to_lumen_radius_ratio": 2.2444444444444445,
+    "valid_sections": 3,
+    "sampled_sections": 60,
+    "reason_ko": "유효 단면 수 부족; 종류 미분류"
+   },
+   "nodes": [
+    "kidney.lumen__04"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     39.92696656496264,
+     104.07833178760484,
+     60.11238292558119
+    ],
+    [
+     149.7122721048072,
+     238.7452550465241,
+     147.73521979805082
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__05",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 5,
+    "source_lumen_label": 11,
+    "source_wall_label": 10,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 15.157499999999999,
+    "wall_signal_halfheight_um": 17.415,
+    "wall_to_lumen_radius_ratio": 2.3846153846153846,
+    "valid_sections": 31,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__05"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     335.3716165293008,
+     166.54508362989873,
+     103.24038885300979
+    ],
+    [
+     492.78000369668007,
+     304.3744945898652,
+     216.11548436339945
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__05",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 5,
+    "source_lumen_label": 11,
+    "source_wall_label": 10,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 15.157499999999999,
+    "wall_signal_halfheight_um": 17.415,
+    "wall_to_lumen_radius_ratio": 2.3846153846153846,
+    "valid_sections": 31,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__05"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     346.1564192548394,
+     178.1670725904405,
+     115.24649016791955
+    ],
+    [
+     492.78000369668007,
+     291.91211797297,
+     204.30759468581527
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__06",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 6,
+    "source_lumen_label": 13,
+    "source_wall_label": 12,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 17.7375,
+    "wall_signal_halfheight_um": 17.656875,
+    "wall_to_lumen_radius_ratio": 2.0076648841354725,
+    "valid_sections": 22,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__06"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     312.616815790534,
+     -4.5830006461985854e-15,
+     104.69243716215715
+    ],
+    [
+     452.26069050841033,
+     66.86499546049163,
+     299.9250136781484
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__06",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 6,
+    "source_lumen_label": 13,
+    "source_wall_label": 12,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 17.7375,
+    "wall_signal_halfheight_um": 17.656875,
+    "wall_to_lumen_radius_ratio": 2.0076648841354725,
+    "valid_sections": 22,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__06"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     324.02013312093914,
+     -4.5830006461985854e-15,
+     116.59687152132392
+    ],
+    [
+     440.57724880985916,
+     54.98482641996816,
+     289.6049991250038
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__07",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 7,
+    "source_lumen_label": 15,
+    "source_wall_label": 14,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 20.64,
+    "wall_signal_halfheight_um": 18.543750000000003,
+    "wall_to_lumen_radius_ratio": 1.7941176470588236,
+    "valid_sections": 15,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__07"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     262.28989008814096,
+     354.81955274008214,
+     202.99288735259324
+    ],
+    [
+     488.55814384296536,
+     492.8869311697781,
+     329.7639195807278
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__07",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 7,
+    "source_lumen_label": 15,
+    "source_wall_label": 14,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 20.64,
+    "wall_signal_halfheight_um": 18.543750000000003,
+    "wall_to_lumen_radius_ratio": 1.7941176470588236,
+    "valid_sections": 15,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__07"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     272.95187464915216,
+     366.5776748675853,
+     214.07449094112962
+    ],
+    [
+     477.5113193318248,
+     492.96405632048845,
+     318.04482568986714
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__08",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 8,
+    "source_lumen_label": 17,
+    "source_wall_label": 16,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 11.77125,
+    "wall_signal_halfheight_um": 15.963750000000001,
+    "wall_to_lumen_radius_ratio": 2.6,
+    "valid_sections": 26,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__08"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     406.2895313836634,
+     262.0190498419106,
+     269.68703605234623
+    ],
+    [
+     492.78000369668007,
+     426.99859477579594,
+     410.10300628840923
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__08",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 8,
+    "source_lumen_label": 17,
+    "source_wall_label": 16,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 11.77125,
+    "wall_signal_halfheight_um": 15.963750000000001,
+    "wall_to_lumen_radius_ratio": 2.6,
+    "valid_sections": 26,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__08"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     416.9372550677508,
+     274.0643685683608,
+     281.0338046401739
+    ],
+    [
+     492.78000369668007,
+     415.13919131830335,
+     397.6289590355009
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.tubule",
+   "node": "kidney.tubule__09",
+   "name_ko": "세관(추정)",
+   "name_en": "Renal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 외벽 반치폭을 안정적으로 재지 못함; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 9,
+    "source_lumen_label": 19,
+    "source_wall_label": 18,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": null,
+    "wall_signal_halfheight_um": null,
+    "wall_to_lumen_radius_ratio": null,
+    "valid_sections": 0,
+    "sampled_sections": 3,
+    "reason_ko": "외벽 반치폭을 안정적으로 재지 못함"
+   },
+   "nodes": [
+    "kidney.tubule__09"
+   ],
+   "group": "tubule",
+   "bounds": [
+    [
+     55.77780757448636,
+     107.36305557657033,
+     0.0
+    ],
+    [
+     206.40000002458692,
+     206.308628548868,
+     60.30531585565768
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__09",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 외벽 반치폭을 안정적으로 재지 못함; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 9,
+    "source_lumen_label": 19,
+    "source_wall_label": 18,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": null,
+    "wall_signal_halfheight_um": null,
+    "wall_to_lumen_radius_ratio": null,
+    "valid_sections": 0,
+    "sampled_sections": 3,
+    "reason_ko": "외벽 반치폭을 안정적으로 재지 못함"
+   },
+   "nodes": [
+    "kidney.lumen__09"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     68.13658546889201,
+     119.25209400942549,
+     0.0
+    ],
+    [
+     195.43500093277544,
+     195.1225131051615,
+     48.76113234786317
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__10",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 10,
+    "source_lumen_label": 21,
+    "source_wall_label": 20,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 15.64125,
+    "wall_signal_halfheight_um": 17.979375,
+    "wall_to_lumen_radius_ratio": 2.3514492753623193,
+    "valid_sections": 28,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__10"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     161.6380177438259,
+     0.0,
+     298.2263104058802
+    ],
+    [
+     354.3338389135897,
+     169.76497136056423,
+     408.3302628714591
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__10",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 10,
+    "source_lumen_label": 21,
+    "source_wall_label": 20,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 15.64125,
+    "wall_signal_halfheight_um": 17.979375,
+    "wall_to_lumen_radius_ratio": 2.3514492753623193,
+    "valid_sections": 28,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__10"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     173.4063698677346,
+     0.0,
+     309.82200405560434
+    ],
+    [
+     342.7129704505205,
+     158.49208284635097,
+     397.9332686867565
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__11",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 11,
+    "source_lumen_label": 23,
+    "source_wall_label": 22,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 17.415,
+    "wall_signal_halfheight_um": 16.60875,
+    "wall_to_lumen_radius_ratio": 1.9200000000000002,
+    "valid_sections": 23,
+    "sampled_sections": 51,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__11"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     384.5621831715107,
+     0.0,
+     286.7025032173842
+    ],
+    [
+     490.20000733435154,
+     78.63013161113486,
+     398.42637488618493
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__11",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 11,
+    "source_lumen_label": 23,
+    "source_wall_label": 22,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 17.415,
+    "wall_signal_halfheight_um": 16.60875,
+    "wall_to_lumen_radius_ratio": 1.9200000000000002,
+    "valid_sections": 23,
+    "sampled_sections": 51,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__11"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     396.0932372137904,
+     0.0,
+     297.6810501422733
+    ],
+    [
+     478.5899946000427,
+     67.06548447255045,
+     386.3450838252902
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.tubule",
+   "node": "kidney.tubule__12",
+   "name_ko": "세관(추정)",
+   "name_en": "Renal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 유효 단면 수 부족; 종류 미분류; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 12,
+    "source_lumen_label": 25,
+    "source_wall_label": 24,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": 11.287500000000001,
+    "wall_signal_halfheight_um": 17.0925,
+    "wall_to_lumen_radius_ratio": 2.9428571428571426,
+    "valid_sections": 3,
+    "sampled_sections": 60,
+    "reason_ko": "유효 단면 수 부족; 종류 미분류"
+   },
+   "nodes": [
+    "kidney.tubule__12"
+   ],
+   "group": "tubule",
+   "bounds": [
+    [
+     295.6065582111478,
+     35.2999304595869,
+     174.68805890530348
+    ],
+    [
+     407.6105251442641,
+     177.98204498831183,
+     308.5180069319904
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__12",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 유효 단면 수 부족; 종류 미분류; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 12,
+    "source_lumen_label": 25,
+    "source_wall_label": 24,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": 11.287500000000001,
+    "wall_signal_halfheight_um": 17.0925,
+    "wall_to_lumen_radius_ratio": 2.9428571428571426,
+    "valid_sections": 3,
+    "sampled_sections": 60,
+    "reason_ko": "유효 단면 수 부족; 종류 미분류"
+   },
+   "nodes": [
+    "kidney.lumen__12"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     306.91828578710556,
+     45.665768993785605,
+     186.51786376722157
+    ],
+    [
+     395.54963586851954,
+     166.2746217334643,
+     298.82631497457623
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__13",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 13,
+    "source_lumen_label": 27,
+    "source_wall_label": 26,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 15.1575,
+    "wall_signal_halfheight_um": 19.35,
+    "wall_to_lumen_radius_ratio": 2.4253819036427733,
+    "valid_sections": 42,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__13"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     302.5050100404769,
+     93.52066263090819,
+     323.9425423089415
+    ],
+    [
+     492.78000369668007,
+     159.5862559042871,
+     426.7191106919199
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__13",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 13,
+    "source_lumen_label": 27,
+    "source_wall_label": 26,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 15.1575,
+    "wall_signal_halfheight_um": 19.35,
+    "wall_to_lumen_radius_ratio": 2.4253819036427733,
+    "valid_sections": 42,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__13"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     313.55826649814844,
+     105.43654934735969,
+     330.9827880002558
+    ],
+    [
+     492.78000369668007,
+     147.82199286855757,
+     415.46017746441066
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.tubule",
+   "node": "kidney.tubule__14",
+   "name_ko": "세관(추정)",
+   "name_en": "Renal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 유효 단면 수 부족; 종류 미분류; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 14,
+    "source_lumen_label": 29,
+    "source_wall_label": 28,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": 17.25375,
+    "wall_signal_halfheight_um": 20.9625,
+    "wall_to_lumen_radius_ratio": 2.4244755244755245,
+    "valid_sections": 2,
+    "sampled_sections": 60,
+    "reason_ko": "유효 단면 수 부족; 종류 미분류"
+   },
+   "nodes": [
+    "kidney.tubule__14"
+   ],
+   "group": "tubule",
+   "bounds": [
+    [
+     209.54228239133954,
+     373.45499731600285,
+     0.0
+    ],
+    [
+     366.0375077743083,
+     492.78000369668007,
+     87.52176654525101
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__14",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 유효 단면 수 부족; 종류 미분류; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 14,
+    "source_lumen_label": 29,
+    "source_wall_label": 28,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": 17.25375,
+    "wall_signal_halfheight_um": 20.9625,
+    "wall_to_lumen_radius_ratio": 2.4244755244755245,
+    "valid_sections": 2,
+    "sampled_sections": 60,
+    "reason_ko": "유효 단면 수 부족; 종류 미분류"
+   },
+   "nodes": [
+    "kidney.lumen__14"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     220.6650096923113,
+     385.0650100503117,
+     0.0
+    ],
+    [
+     354.74999458529055,
+     492.78000369668007,
+     75.70064190076664
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__15",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 15,
+    "source_lumen_label": 31,
+    "source_wall_label": 30,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 13.545,
+    "wall_signal_halfheight_um": 17.7375,
+    "wall_to_lumen_radius_ratio": 2.666666666666667,
+    "valid_sections": 37,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__15"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     286.6156864911318,
+     184.9248947110027,
+     362.6190882641822
+    ],
+    [
+     487.05004155635834,
+     296.2608414236456,
+     425.16968096606433
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__15",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 15,
+    "source_lumen_label": 31,
+    "source_wall_label": 30,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 13.545,
+    "wall_signal_halfheight_um": 17.7375,
+    "wall_to_lumen_radius_ratio": 2.666666666666667,
+    "valid_sections": 37,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__15"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     298.8404012285173,
+     196.57172379083931,
+     374.37494029290974
+    ],
+    [
+     475.87641165591776,
+     284.3875263351947,
+     413.5614144615829
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.tubule",
+   "node": "kidney.tubule__16",
+   "name_ko": "세관(추정)",
+   "name_en": "Renal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 외벽 반치폭을 안정적으로 재지 못함; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 16,
+    "source_lumen_label": 33,
+    "source_wall_label": 32,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": null,
+    "wall_signal_halfheight_um": null,
+    "wall_to_lumen_radius_ratio": null,
+    "valid_sections": 0,
+    "sampled_sections": 0,
+    "reason_ko": "외벽 반치폭을 안정적으로 재지 못함"
+   },
+   "nodes": [
+    "kidney.tubule__16"
+   ],
+   "group": "tubule",
+   "bounds": [
+    [
+     209.34324129484594,
+     0.0,
+     404.3951048515737
+    ],
+    [
+     374.099996406585,
+     55.21234925254248,
+     492.78000369668007
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__16",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 외벽 반치폭을 안정적으로 재지 못함; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 16,
+    "source_lumen_label": 33,
+    "source_wall_label": 32,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": null,
+    "wall_signal_halfheight_um": null,
+    "wall_to_lumen_radius_ratio": null,
+    "valid_sections": 0,
+    "sampled_sections": 0,
+    "reason_ko": "외벽 반치폭을 안정적으로 재지 못함"
+   },
+   "nodes": [
+    "kidney.lumen__16"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     221.29976423457265,
+     0.0,
+     414.52154982835054
+    ],
+    [
+     362.32874845154583,
+     44.89028287935071,
+     492.78000369668007
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__17",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 17,
+    "source_lumen_label": 35,
+    "source_wall_label": 34,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 12.9,
+    "wall_signal_halfheight_um": 18.3825,
+    "wall_to_lumen_radius_ratio": 2.6888888888888887,
+    "valid_sections": 35,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__17"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     309.9524474237114,
+     116.51973181869835,
+     377.2430354729295
+    ],
+    [
+     492.78000369668007,
+     210.2699945680797,
+     459.8849918693304
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__17",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 17,
+    "source_lumen_label": 35,
+    "source_wall_label": 34,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 12.9,
+    "wall_signal_halfheight_um": 18.3825,
+    "wall_to_lumen_radius_ratio": 2.6888888888888887,
+    "valid_sections": 35,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__17"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     321.2377487216145,
+     128.2409648410976,
+     388.7570055667311
+    ],
+    [
+     492.78000369668007,
+     199.30499547626823,
+     450.1858784351498
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__18",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 18,
+    "source_lumen_label": 37,
+    "source_wall_label": 36,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 12.9,
+    "wall_signal_halfheight_um": 20.398125,
+    "wall_to_lumen_radius_ratio": 2.6813501144164755,
+    "valid_sections": 18,
+    "sampled_sections": 29,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__18"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     425.0550118740648,
+     84.09792644670233,
+     229.65068637859076
+    ],
+    [
+     492.78000369668007,
+     166.25130956526846,
+     365.85915950126946
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__18",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 18,
+    "source_lumen_label": 37,
+    "source_wall_label": 36,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 12.9,
+    "wall_signal_halfheight_um": 20.398125,
+    "wall_to_lumen_radius_ratio": 2.6813501144164755,
+    "valid_sections": 18,
+    "sampled_sections": 29,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__18"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     434.6695204731077,
+     96.10500273993239,
+     241.48676311597228
+    ],
+    [
+     492.78000369668007,
+     154.73001985810697,
+     354.3282800819725
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__19",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 19,
+    "source_lumen_label": 39,
+    "source_wall_label": 38,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 17.415,
+    "wall_signal_halfheight_um": 20.3175,
+    "wall_to_lumen_radius_ratio": 2.3333333333333335,
+    "valid_sections": 15,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__19"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     250.2451534382999,
+     -0.03257011016444267,
+     202.95476133469492
+    ],
+    [
+     349.1219540592283,
+     132.35914229881018,
+     303.00483922474086
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__19",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 19,
+    "source_lumen_label": 39,
+    "source_wall_label": 38,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 17.415,
+    "wall_signal_halfheight_um": 20.3175,
+    "wall_to_lumen_radius_ratio": 2.3333333333333335,
+    "valid_sections": 15,
+    "sampled_sections": 60,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__19"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     262.5150082167238,
+     12.317598702793475,
+     215.70200624410063
+    ],
+    [
+     336.57814492471516,
+     121.633245726116,
+     291.3032367359847
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.proximal",
+   "node": "kidney.proximal__20",
+   "name_ko": "근위세관(추정)",
+   "name_en": "Proximal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 20,
+    "source_lumen_label": 41,
+    "source_wall_label": 40,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 13.70625,
+    "wall_signal_halfheight_um": 19.35,
+    "wall_to_lumen_radius_ratio": 2.6099290780141846,
+    "valid_sections": 12,
+    "sampled_sections": 50,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.proximal__20"
+   ],
+   "group": "proximal",
+   "bounds": [
+    [
+     237.83526557963341,
+     35.19226083881222,
+     385.82837441936135
+    ],
+    [
+     352.07532346248627,
+     145.2594151487574,
+     492.78000369668007
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__20",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 좁은 내강 + 상대적으로 두꺼운 고신호 벽; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 20,
+    "source_lumen_label": 41,
+    "source_wall_label": 40,
+    "structure_id": "kidney.proximal",
+    "candidate": true,
+    "lumen_diameter_um": 13.70625,
+    "wall_signal_halfheight_um": 19.35,
+    "wall_to_lumen_radius_ratio": 2.6099290780141846,
+    "valid_sections": 12,
+    "sampled_sections": 50,
+    "reason_ko": "좁은 내강 + 상대적으로 두꺼운 고신호 벽"
+   },
+   "nodes": [
+    "kidney.lumen__20"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     249.49625367298722,
+     47.37237759400159,
+     397.492665797472
+    ],
+    [
+     340.0042187422514,
+     133.61359015107155,
+     484.65089639648795
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.tubule",
+   "node": "kidney.tubule__21",
+   "name_ko": "세관(추정)",
+   "name_en": "Renal tubule",
+   "color": "#D99549",
+   "color_rgb": [
+    217,
+    149,
+    73
+   ],
+   "display_alpha": 1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 외벽 반치폭을 안정적으로 재지 못함; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 21,
+    "source_lumen_label": 43,
+    "source_wall_label": 42,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": null,
+    "wall_signal_halfheight_um": null,
+    "wall_to_lumen_radius_ratio": null,
+    "valid_sections": 0,
+    "sampled_sections": 60,
+    "reason_ko": "외벽 반치폭을 안정적으로 재지 못함"
+   },
+   "nodes": [
+    "kidney.tubule__21"
+   ],
+   "group": "tubule",
+   "bounds": [
+    [
+     40.220455169677734,
+     -1.1787257194519043,
+     74.344970703125
+    ],
+    [
+     241.38963317871094,
+     112.05233001708984,
+     329.5888366699219
+    ]
+   ],
+   "closed": false
+  },
+  {
+   "structure_id": "kidney.lumen",
+   "node": "kidney.lumen__21",
+   "name_ko": "세관 내강(추정)",
+   "name_en": "Tubular lumen",
+   "color": "#6CABC1",
+   "color_rgb": [
+    108,
+    171,
+    193
+   ],
+   "display_alpha": 0.1,
+   "made": false,
+   "anatomical_identity": "tentative",
+   "evidence_ko": "1.29µm 실제 관벽·내강 보존. 외벽 반치폭을 안정적으로 재지 못함; 모든 종류는 후보. 벽 신호 반치폭은 조직학적 상피 두께 확정값 아님.",
+   "morphometry": {
+    "index": 21,
+    "source_lumen_label": 43,
+    "source_wall_label": 42,
+    "structure_id": "kidney.tubule",
+    "candidate": true,
+    "lumen_diameter_um": null,
+    "wall_signal_halfheight_um": null,
+    "wall_to_lumen_radius_ratio": null,
+    "valid_sections": 0,
+    "sampled_sections": 60,
+    "reason_ko": "외벽 반치폭을 안정적으로 재지 못함"
+   },
+   "nodes": [
+    "kidney.lumen__21"
+   ],
+   "group": "lumen",
+   "bounds": [
+    [
+     52.263179779052734,
+     -1.2889608144760132,
+     85.334716796875
+    ],
+    [
+     230.46034240722656,
+     101.44308471679688,
+     318.3813171386719
+    ]
+   ],
+   "closed": false
+  }
+ ],
+ "mesh_statistics": [
+  {
+   "node": "kidney.proximal__01",
+   "vertices": 4954,
+   "triangles": 9954,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__01",
+   "vertices": 1459,
+   "triangles": 2990,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__02",
+   "vertices": 4947,
+   "triangles": 9979,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__02",
+   "vertices": 1417,
+   "triangles": 2984,
+   "watertight": false
+  },
+  {
+   "node": "kidney.tubule__03",
+   "vertices": 5005,
+   "triangles": 9969,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__03",
+   "vertices": 1498,
+   "triangles": 2986,
+   "watertight": false
+  },
+  {
+   "node": "kidney.tubule__04",
+   "vertices": 4819,
+   "triangles": 9942,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__04",
+   "vertices": 1401,
+   "triangles": 2973,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__05",
+   "vertices": 4983,
+   "triangles": 9977,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__05",
+   "vertices": 1472,
+   "triangles": 2986,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__06",
+   "vertices": 5032,
+   "triangles": 9981,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__06",
+   "vertices": 1503,
+   "triangles": 2997,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__07",
+   "vertices": 4983,
+   "triangles": 9965,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__07",
+   "vertices": 1442,
+   "triangles": 2992,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__08",
+   "vertices": 4845,
+   "triangles": 9943,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__08",
+   "vertices": 1422,
+   "triangles": 2986,
+   "watertight": false
+  },
+  {
+   "node": "kidney.tubule__09",
+   "vertices": 4975,
+   "triangles": 9954,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__09",
+   "vertices": 1414,
+   "triangles": 2971,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__10",
+   "vertices": 4969,
+   "triangles": 9981,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__10",
+   "vertices": 1451,
+   "triangles": 2984,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__11",
+   "vertices": 5042,
+   "triangles": 9981,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__11",
+   "vertices": 1509,
+   "triangles": 2996,
+   "watertight": false
+  },
+  {
+   "node": "kidney.tubule__12",
+   "vertices": 4911,
+   "triangles": 9982,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__12",
+   "vertices": 1431,
+   "triangles": 2985,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__13",
+   "vertices": 4988,
+   "triangles": 9984,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__13",
+   "vertices": 1505,
+   "triangles": 2997,
+   "watertight": false
+  },
+  {
+   "node": "kidney.tubule__14",
+   "vertices": 4987,
+   "triangles": 9978,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__14",
+   "vertices": 1472,
+   "triangles": 2989,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__15",
+   "vertices": 4978,
+   "triangles": 9977,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__15",
+   "vertices": 1489,
+   "triangles": 2993,
+   "watertight": false
+  },
+  {
+   "node": "kidney.tubule__16",
+   "vertices": 4959,
+   "triangles": 9971,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__16",
+   "vertices": 1492,
+   "triangles": 2992,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__17",
+   "vertices": 4968,
+   "triangles": 9976,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__17",
+   "vertices": 1484,
+   "triangles": 2995,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__18",
+   "vertices": 4991,
+   "triangles": 9970,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__18",
+   "vertices": 1480,
+   "triangles": 2987,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__19",
+   "vertices": 4912,
+   "triangles": 9953,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__19",
+   "vertices": 1471,
+   "triangles": 2995,
+   "watertight": false
+  },
+  {
+   "node": "kidney.proximal__20",
+   "vertices": 4988,
+   "triangles": 9982,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__20",
+   "vertices": 1460,
+   "triangles": 2992,
+   "watertight": false
+  },
+  {
+   "node": "kidney.tubule__21",
+   "vertices": 5300,
+   "triangles": 12000,
+   "watertight": false
+  },
+  {
+   "node": "kidney.lumen__21",
+   "vertices": 5626,
+   "triangles": 12000,
+   "watertight": false
+  }
+ ],
+ "structure_registry": "../../codex/kidney-pair/out-data/kidney-structures/data.json",
+ "license": "CC BY 4.0",
+ "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
+ "optimization3": {
+  "bytes": 3983396,
+  "triangles": 283169,
+  "glb_extensions": [
+   "KHR_mesh_quantization"
+  ]
+ },
+ "review": {
+  "directory": "../../codex/kidney-pair/review3"
+ },
+ "source": "Measured HiP-CT intensity; classical segmentation; no synthetic anatomy",
+ "credit": "Human Organ Atlas (HiP-CT, ESRF), donor LADAF-2020-27, CC BY 4.0, DOI: 10.15151/ESRF-DC-572174012",
+ "doi": "10.15151/ESRF-DC-572174012",
+ "input_file": "/private/tmp/claude-501/-Users-sarimyun-coding-phedy/60ce8d71-6c9d-473a-8c88-4da45541c93b/scratchpad/dl/hoa/kidney/column_1.3um.npy",
+ "voxel_size_um": 1.29,
+ "source_shape_zyx": [
+  384,
+  384,
+  384
+ ],
+ "source_dataset_crop_xyz": [
+  1731,
+  1731,
+  5313
+ ],
+ "morphometry_file": "../../codex/kidney-pair/cache/tubule-morphometry2.json",
+ "limitations_ko": [
+  "근위세관·집합관은 벽 신호 폭과 내강 지름의 형태 후보. 상피 세포 종류·솔가장자리로 동정하지 않았다.",
+  "원위세관·혈관이 섞일 수 있고 고정·위상차·경사 절단이 치수에 영향을 준다.",
+  "기존 9복셀 관벽 표시 반경을 벽 두께로 쓰지 않고 원본 신호에서 따로 반치폭을 측정했다."
+ ],
+ "bounds": [
+  [
+   28.389369617798366,
+   -1.2889608144760132,
+   0.0
+  ],
+  [
+   492.78000369668007,
+   492.96405632048845,
+   492.78000369668007
+  ]
+ ],
+ "dimensions_from_mesh": {
+  "extents_um": [
+   464.3906340788817,
+   494.25301713496447,
+   492.78000369668007
+  ],
+  "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
+ },
+ "views": {
+  "focus_organ": {
+   "name_ko": "콩팥",
+   "structure_id": "kidney.organ",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_cortex": {
+   "name_ko": "겉질",
+   "structure_id": "kidney.cortex",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_medulla": {
+   "name_ko": "속질",
+   "structure_id": "kidney.medulla",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_pyramid": {
+   "name_ko": "콩팥피라미드",
+   "structure_id": "kidney.pyramid",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_papilla": {
+   "name_ko": "콩팥유두",
+   "structure_id": "kidney.papilla",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_minor_calyx": {
+   "name_ko": "작은콩팥잔",
+   "structure_id": "kidney.minor_calyx",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_major_calyx": {
+   "name_ko": "큰콩팥잔",
+   "structure_id": "kidney.major_calyx",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_pelvis": {
+   "name_ko": "콩팥깔때기",
+   "structure_id": "kidney.pelvis",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_column": {
+   "name_ko": "콩팥기둥",
+   "structure_id": "kidney.column",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_lobe": {
+   "name_ko": "콩팥엽",
+   "structure_id": "kidney.lobe",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_lobule": {
+   "name_ko": "콩팥소엽",
+   "structure_id": "kidney.lobule",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_medullary_ray": {
+   "name_ko": "속질살",
+   "structure_id": "kidney.medullary_ray",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_nephron": {
+   "name_ko": "콩팥단위",
+   "structure_id": "kidney.nephron",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_corpuscle": {
+   "name_ko": "콩팥소체",
+   "structure_id": "kidney.corpuscle",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_glomerulus": {
+   "name_ko": "토리",
+   "structure_id": "kidney.glomerulus",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_bowman": {
+   "name_ko": "보먼주머니",
+   "structure_id": "kidney.bowman",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_proximal": {
+   "name_ko": "근위세관",
+   "structure_id": "kidney.proximal",
+   "resolved": true,
+   "status_ko": "벽 신호 폭·내강 지름에 따른 형태 후보 · 조직학적 동정 미확정",
+   "show": [
+    "kidney.proximal__01",
+    "kidney.proximal__02",
+    "kidney.proximal__05",
+    "kidney.proximal__06",
+    "kidney.proximal__07",
+    "kidney.proximal__08",
+    "kidney.proximal__10",
+    "kidney.proximal__11",
+    "kidney.proximal__13",
+    "kidney.proximal__15",
+    "kidney.proximal__17",
+    "kidney.proximal__18",
+    "kidney.proximal__19",
+    "kidney.proximal__20"
+   ],
+   "ghost": [
+    "kidney.lumen__01",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.lumen__05",
+    "kidney.lumen__06",
+    "kidney.lumen__07",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.lumen__10",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.lumen__17",
+    "kidney.lumen__18",
+    "kidney.lumen__19",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [
+    {
+     "nodes": [
+      "kidney.proximal__01"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__02"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__05"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__06"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__07"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__08"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__10"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__11"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__13"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__15"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__17"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__18"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__19"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__20"
+     ],
+     "color": "#D99549"
+    }
+   ],
+   "aggregate": false
+  },
+  "focus_henle": {
+   "name_ko": "헨레고리",
+   "structure_id": "kidney.henle",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_distal": {
+   "name_ko": "원위세관",
+   "structure_id": "kidney.distal",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_collecting": {
+   "name_ko": "집합관",
+   "structure_id": "kidney.collecting",
+   "resolved": false,
+   "status_ko": "이 ROI에서 충분한 형태 근거의 후보 없음",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_capillary": {
+   "name_ko": "토리 모세혈관",
+   "structure_id": "kidney.capillary",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_renal_artery": {
+   "name_ko": "콩팥동맥",
+   "structure_id": "kidney.renal_artery",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_interlobar": {
+   "name_ko": "엽사이동맥",
+   "structure_id": "kidney.interlobar",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_arcuate": {
+   "name_ko": "활꼴동맥",
+   "structure_id": "kidney.arcuate",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_interlobular": {
+   "name_ko": "소엽사이동맥",
+   "structure_id": "kidney.interlobular",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_afferent": {
+   "name_ko": "들세동맥",
+   "structure_id": "kidney.afferent",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_efferent": {
+   "name_ko": "날세동맥",
+   "structure_id": "kidney.efferent",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_vessel": {
+   "name_ko": "혈관 후보",
+   "structure_id": "kidney.vessel",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_tubule": {
+   "name_ko": "세관",
+   "structure_id": "kidney.tubule",
+   "resolved": true,
+   "status_ko": "후보 분할 · 원본 단면에서 확인 필요",
+   "show": [
+    "kidney.proximal__01",
+    "kidney.proximal__02",
+    "kidney.tubule__03",
+    "kidney.tubule__04",
+    "kidney.proximal__05",
+    "kidney.proximal__06",
+    "kidney.proximal__07",
+    "kidney.proximal__08",
+    "kidney.tubule__09",
+    "kidney.proximal__10",
+    "kidney.proximal__11",
+    "kidney.tubule__12",
+    "kidney.proximal__13",
+    "kidney.tubule__14",
+    "kidney.proximal__15",
+    "kidney.tubule__16",
+    "kidney.proximal__17",
+    "kidney.proximal__18",
+    "kidney.proximal__19",
+    "kidney.proximal__20",
+    "kidney.tubule__21"
+   ],
+   "ghost": [
+    "kidney.lumen__01",
+    "kidney.lumen__02",
+    "kidney.lumen__03",
+    "kidney.lumen__04",
+    "kidney.lumen__05",
+    "kidney.lumen__06",
+    "kidney.lumen__07",
+    "kidney.lumen__08",
+    "kidney.lumen__09",
+    "kidney.lumen__10",
+    "kidney.lumen__11",
+    "kidney.lumen__12",
+    "kidney.lumen__13",
+    "kidney.lumen__14",
+    "kidney.lumen__15",
+    "kidney.lumen__16",
+    "kidney.lumen__17",
+    "kidney.lumen__18",
+    "kidney.lumen__19",
+    "kidney.lumen__20",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [
+    {
+     "nodes": [
+      "kidney.proximal__01"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__02"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.tubule__03"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.tubule__04"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__05"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__06"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__07"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__08"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.tubule__09"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__10"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__11"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.tubule__12"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__13"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.tubule__14"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__15"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.tubule__16"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__17"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__18"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__19"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.proximal__20"
+     ],
+     "color": "#D99549"
+    },
+    {
+     "nodes": [
+      "kidney.tubule__21"
+     ],
+     "color": "#D99549"
+    }
+   ],
+   "aggregate": false
+  },
+  "focus_lumen": {
+   "name_ko": "세관 내강",
+   "structure_id": "kidney.lumen",
+   "resolved": true,
+   "status_ko": "후보 분할 · 원본 단면에서 확인 필요",
+   "show": [
+    "kidney.lumen__01",
+    "kidney.lumen__02",
+    "kidney.lumen__03",
+    "kidney.lumen__04",
+    "kidney.lumen__05",
+    "kidney.lumen__06",
+    "kidney.lumen__07",
+    "kidney.lumen__08",
+    "kidney.lumen__09",
+    "kidney.lumen__10",
+    "kidney.lumen__11",
+    "kidney.lumen__12",
+    "kidney.lumen__13",
+    "kidney.lumen__14",
+    "kidney.lumen__15",
+    "kidney.lumen__16",
+    "kidney.lumen__17",
+    "kidney.lumen__18",
+    "kidney.lumen__19",
+    "kidney.lumen__20",
+    "kidney.lumen__21"
+   ],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.proximal__02",
+    "kidney.tubule__03",
+    "kidney.tubule__04",
+    "kidney.proximal__05",
+    "kidney.proximal__06",
+    "kidney.proximal__07",
+    "kidney.proximal__08",
+    "kidney.tubule__09",
+    "kidney.proximal__10",
+    "kidney.proximal__11",
+    "kidney.tubule__12",
+    "kidney.proximal__13",
+    "kidney.tubule__14",
+    "kidney.proximal__15",
+    "kidney.tubule__16",
+    "kidney.proximal__17",
+    "kidney.proximal__18",
+    "kidney.proximal__19",
+    "kidney.proximal__20",
+    "kidney.tubule__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [
+    {
+     "nodes": [
+      "kidney.lumen__01"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__02"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__03"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__04"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__05"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__06"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__07"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__08"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__09"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__10"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__11"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__12"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__13"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__14"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__15"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__16"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__17"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__18"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__19"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__20"
+     ],
+     "color": "#6CABC1"
+    },
+    {
+     "nodes": [
+      "kidney.lumen__21"
+     ],
+     "color": "#6CABC1"
+    }
+   ],
+   "aggregate": false
+  },
+  "focus_sinus": {
+   "name_ko": "콩팥굴 저신호 공간",
+   "structure_id": "kidney.sinus",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_podocyte": {
+   "name_ko": "발세포",
+   "structure_id": "kidney.podocyte",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_mesangium": {
+   "name_ko": "토리사이 조직",
+   "structure_id": "kidney.mesangium",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_context": {
+   "name_ko": "주변 관찰 조직",
+   "structure_id": "kidney.context",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_ureter": {
+   "name_ko": "요관",
+   "structure_id": "kidney.ureter",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "focus_renal_vein": {
+   "name_ko": "콩팥정맥",
+   "structure_id": "kidney.renal_vein",
+   "resolved": false,
+   "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+   "show": [],
+   "ghost": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [],
+   "aggregate": false
+  },
+  "all": {
+   "name_ko": "전체 구성",
+   "structure_id": null,
+   "resolved": true,
+   "status_ko": "공통 식별색 · 전체 구성",
+   "show": [
+    "kidney.proximal__01",
+    "kidney.lumen__01",
+    "kidney.proximal__02",
+    "kidney.lumen__02",
+    "kidney.tubule__03",
+    "kidney.lumen__03",
+    "kidney.tubule__04",
+    "kidney.lumen__04",
+    "kidney.proximal__05",
+    "kidney.lumen__05",
+    "kidney.proximal__06",
+    "kidney.lumen__06",
+    "kidney.proximal__07",
+    "kidney.lumen__07",
+    "kidney.proximal__08",
+    "kidney.lumen__08",
+    "kidney.tubule__09",
+    "kidney.lumen__09",
+    "kidney.proximal__10",
+    "kidney.lumen__10",
+    "kidney.proximal__11",
+    "kidney.lumen__11",
+    "kidney.tubule__12",
+    "kidney.lumen__12",
+    "kidney.proximal__13",
+    "kidney.lumen__13",
+    "kidney.tubule__14",
+    "kidney.lumen__14",
+    "kidney.proximal__15",
+    "kidney.lumen__15",
+    "kidney.tubule__16",
+    "kidney.lumen__16",
+    "kidney.proximal__17",
+    "kidney.lumen__17",
+    "kidney.proximal__18",
+    "kidney.lumen__18",
+    "kidney.proximal__19",
+    "kidney.lumen__19",
+    "kidney.proximal__20",
+    "kidney.lumen__20",
+    "kidney.tubule__21",
+    "kidney.lumen__21"
+   ],
+   "ghost": [],
+   "ghost_color": "#B5BDC5",
+   "ghost_opacity": 0.13,
+   "highlight": [
+    {
+     "nodes": [
+      "kidney.proximal__01"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__01"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__02"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__02"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.tubule__03"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__03"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.tubule__04"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__04"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__05"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__05"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__06"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__06"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__07"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__07"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__08"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__08"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.tubule__09"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__09"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__10"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__10"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__11"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__11"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.tubule__12"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__12"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__13"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__13"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.tubule__14"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__14"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__15"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__15"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.tubule__16"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__16"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__17"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__17"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__18"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__18"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__19"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__19"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.proximal__20"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__20"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    },
+    {
+     "nodes": [
+      "kidney.tubule__21"
+     ],
+     "color": "#D99549",
+     "opacity": 1
+    },
+    {
+     "nodes": [
+      "kidney.lumen__21"
+     ],
+     "color": "#6CABC1",
+     "opacity": 0.1
+    }
+   ]
+  }
+ },
+ "default_view": "all",
+ "scale_bar": {
+  "coordinate_units": "um",
+  "um_per_coordinate": 1,
+  "reference_plane": "camera target",
+  "conversion": "native distance * unit_um -> μm -> mm/μm label"
+ },
+ "child_links": [],
+ "parent_links": [
+  {
+   "parent": "renal-lobe-real-3d",
+   "child": "kidney-tubules-real-3d",
+   "structure_id": "kidney.context",
+   "anchor": [
+    410.2200012207031,
+    410.2200012207031,
+    327.38600158691406
+   ],
+   "parent_units": "um",
+   "child_units": "um",
+   "unit_um": 1,
+   "parent_unit_um": 1,
+   "local_origin": [
+    260.5846866572392,
+    245.83754775300622,
+    246.39000184834003
+   ],
+   "basis_parent": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "status": "unregistered",
+   "registered": false,
+   "semantics_ko": "같은 부위로 가는 확대 탐색 링크. 표본 간 정합·스캔 조각 실제 취득 위치를 단언하지 않음."
+  }
+ ],
+ "camera": {
+  "direction": [
+   0.1,
+   -0.04,
+   1
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ]
+ }
+}

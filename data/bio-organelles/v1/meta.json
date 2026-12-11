@@ -1,0 +1,190 @@
+{
+  "id": "bio-organelles",
+  "kind": "dataset",
+  "version": 1,
+  "schema_version": "1.0.0",
+  "name_ko": "세포소기관·세포 구조",
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "rows": 38,
+  "data_key": "organelles",
+  "primary_key": "id",
+  "license": {
+    "curation": "CC-BY-4.0",
+    "sources": "per-source license; no share-alike or noncommercial data included"
+  },
+  "sources": [
+    {
+      "id": "go",
+      "url": "https://purl.obolibrary.org/obo/go/go-basic.obo",
+      "license": "CC-BY-4.0",
+      "license_url": "https://geneontology.org/docs/go-citation-policy/",
+      "attribution": "Gene Ontology Consortium",
+      "version": "releases/2026-07-26",
+      "file": "sources/go.obo",
+      "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc"
+    },
+    {
+      "id": "curation",
+      "url": null,
+      "license": "CC-BY-4.0",
+      "attribution": "Bio-base reference board curation, 2026",
+      "file": "scripts/",
+      "changes_ko": "한국어 용어 선정·짧은 기능 설명·교육 단계·연결·표시 색을 직접 큐레이션. 원본의 공식 한국어 번역이라고 주장하지 않음."
+    },
+    {
+      "id": "size-facts:1",
+      "url": "https://assets.cambridge.org/97813166/00467/excerpt/9781316600467_excerpt.pdf",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Factual numeric extract only; publisher retains rights to prose, layout and figures, none reproduced",
+      "attribution": "John Adds and Phil Bradfield, Cambridge International AS and A Level Biology Revision Guide, ISBN 9781316600467, Table 1.01; numerical facts only, unit-normalized.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:2",
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1004409",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "CC-BY-4.0",
+      "attribution": "Serge Mostowy (2014), Multiple Roles of the Cytoskeleton in Bacterial Autophagy, PLOS Pathogens 10(11):e1004409, DOI:10.1371/journal.ppat.1004409; numerical facts extracted and nm converted to um.",
+      "retrieved": "2026-12-10",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "size-facts:3",
+      "url": "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "US federal NIGMS factual numeric information; third-party imagery not included",
+      "attribution": "National Institute of General Medical Sciences, NIH, Take a Tour of Your Cells’ Organelles! (2021), size table; numbers only, unit-normalized.",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:4",
+      "url": "https://pure.johnshopkins.edu/en/publications/peroxisomal-diseases-6/",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:5",
+      "url": "https://repub.eur.nl/pub/2941",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:6",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK9905/",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "fields": {
+    "id": {
+      "description_ko": "안정 기준 ID. 표준 항목은 외부 CURIE, 교육 분류는 명시적 로컬 namespace.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "external_ids": {
+      "description_ko": "외부 표준 ID 매핑. 교과 묶음에 대응 표준이 없으면 빈 객체.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "name_ko": {
+      "description_ko": "직접 선정한 한국어 이름. 미확인 이름은 null.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "name_en": {
+      "description_ko": "온톨로지 원문 이름.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "ladder_level": {
+      "description_ko": "생명 조직 단계 키. 분류 계급이나 고정된 길이 구간이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "color": {
+      "description_ko": "일관된 소기관 표시색. 실제 색/측정값이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "occurrence": {
+      "description_ko": "animal/plant/bacterium: typical_or_subset 또는 not_typical.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "occurrence_note_ko": {
+      "description_ko": "모든 세포에 존재한다고 일반화하지 않기 위한 범위 설명.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "size": {
+      "description_ko": "μm 수치/축/범위 종류/조건/원문 URL. null은 미검증.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "size_missing_reason": {
+      "description_ko": "수치 결측 이유.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "function_ko": {
+      "description_ko": "해당 개념의 짧은 직접 작성 교육 설명.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "source_url": {
+      "description_ko": "항목의 원문 링크.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "field_sources": {
+      "description_ko": "필드별 근거.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "parent_ids": {
+      "description_ko": "선정 부분집합에서 가장 가까운 is_a 조상들.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "child_ids": {
+      "description_ko": "현재 표에 포함된 부모 연결의 역방향. 전체 온톨로지의 자식 목록이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "ontology_parent_ids": {
+      "description_ko": "원본에 명시된 직접 is_a 부모. 이 표 밖의 ID일 수 있음.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "part_of_ids": {
+      "description_ko": "원본에 직접 기재된 part_of만. is_a와 구분.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "diagram_container_id": {
+      "description_ko": "도식의 공간적 포함 관계. is_a와 다름.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    }
+  },
+  "size_fields": {
+    "min/max": "μm로 정규화한 원문 수치. 범위 없는 단일값도 min=max로 제공하며 kind로 구분.",
+    "dimension": "diameter / length / soma_diameter / total_length 등.",
+    "source_url": "그 숫자를 실제로 확인한 원문.",
+    "context_ko": "종·조직·표본 처리·환산·일반화 범위.",
+    "kind": "typical_range / approximate_mean / approximate_value / upper_bound 등."
+  },
+  "notes_ko": [
+    "30개 구조에는 세포소기관뿐 아니라 막·세포벽·세포질·리보솜·세포 골격이 포함된다. GO cellular_component임을 검사했다.",
+    "occurrence는 교과용 전형/일부 존재 표시. 식물 리소좀 기능은 주로 용해성 액포가 맡는다.",
+    "리보솜 크기는 NIH 진핵세포 예시. 세균 리보솜의 측정치로 자동 사용하지 않는다."
+  ],
+  "data_sha256": "e30d16b99fe6f58d1f947b20a4b8c5d20f6696111a2950aea41783a64862ba31"
+}

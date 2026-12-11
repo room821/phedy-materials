@@ -1,0 +1,792 @@
+{
+  "id": "kidney-structures",
+  "version": 1,
+  "levels": [
+    "콩팥 전체",
+    "콩팥엽",
+    "콩팥소엽",
+    "콩팥단위",
+    "콩팥소체·토리",
+    "토리 모세혈관"
+  ],
+  "structures": [
+    {
+      "id": "kidney.organ",
+      "name_ko": "콩팥",
+      "name_en": "Kidney",
+      "color": "#C99089",
+      "color_rgb": [
+        201,
+        144,
+        137
+      ],
+      "parent_id": null,
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0002113",
+      "fma": null,
+      "ontology_label": "kidney",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.cortex",
+      "name_ko": "겉질",
+      "name_en": "Renal cortex",
+      "color": "#AB685C",
+      "color_rgb": [
+        171,
+        104,
+        92
+      ],
+      "parent_id": "kidney.organ",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0001225",
+      "fma": "FMA:15581",
+      "ontology_label": "cortex of kidney",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.medulla",
+      "name_ko": "속질",
+      "name_en": "Renal medulla",
+      "color": "#B77481",
+      "color_rgb": [
+        183,
+        116,
+        129
+      ],
+      "parent_id": "kidney.organ",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0000362",
+      "fma": null,
+      "ontology_label": "renal medulla",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.pyramid",
+      "name_ko": "콩팥피라미드",
+      "name_en": "Renal pyramid",
+      "color": "#D39B96",
+      "color_rgb": [
+        211,
+        155,
+        150
+      ],
+      "parent_id": "kidney.medulla",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0004200",
+      "fma": "FMA:258870",
+      "ontology_label": "kidney pyramid",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.papilla",
+      "name_ko": "콩팥유두",
+      "name_en": "Renal papilla",
+      "color": "#D27D55",
+      "color_rgb": [
+        210,
+        125,
+        85
+      ],
+      "parent_id": "kidney.pyramid",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0001228",
+      "fma": "FMA:15622",
+      "ontology_label": "renal papilla",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.minor_calyx",
+      "name_ko": "작은콩팥잔",
+      "name_en": "Minor calyx",
+      "color": "#E4BC4C",
+      "color_rgb": [
+        228,
+        188,
+        76
+      ],
+      "parent_id": "kidney.pelvis",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0001227",
+      "fma": "FMA:15614",
+      "ontology_label": "minor calyx",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.major_calyx",
+      "name_ko": "큰콩팥잔",
+      "name_en": "Major calyx",
+      "color": "#D8AC32",
+      "color_rgb": [
+        216,
+        172,
+        50
+      ],
+      "parent_id": "kidney.pelvis",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0001226",
+      "fma": "FMA:15613",
+      "ontology_label": "major calyx",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.pelvis",
+      "name_ko": "콩팥깔때기",
+      "name_en": "Renal pelvis",
+      "color": "#E1BA51",
+      "color_rgb": [
+        225,
+        186,
+        81
+      ],
+      "parent_id": "kidney.organ",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0001224",
+      "fma": "FMA:15575",
+      "ontology_label": "renal pelvis",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.column",
+      "name_ko": "콩팥기둥",
+      "name_en": "Renal column",
+      "color": "#DAB19B",
+      "color_rgb": [
+        218,
+        177,
+        155
+      ],
+      "parent_id": "kidney.cortex",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0001284",
+      "fma": "FMA:17633",
+      "ontology_label": "renal column",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.lobe",
+      "name_ko": "콩팥엽",
+      "name_en": "Renal lobe",
+      "color": "#B58B78",
+      "color_rgb": [
+        181,
+        139,
+        120
+      ],
+      "parent_id": "kidney.organ",
+      "level": 1,
+      "levels": [
+        1
+      ],
+      "uberon": "UBERON:0009913",
+      "fma": "FMA:17881",
+      "ontology_label": "renal lobe",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.lobule",
+      "name_ko": "콩팥소엽",
+      "name_en": "Renal lobule",
+      "color": "#BCA477",
+      "color_rgb": [
+        188,
+        164,
+        119
+      ],
+      "parent_id": "kidney.cortex",
+      "level": 2,
+      "levels": [
+        2
+      ],
+      "uberon": "UBERON:0009914",
+      "fma": "FMA:17670",
+      "ontology_label": "renal lobule",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.medullary_ray",
+      "name_ko": "속질살",
+      "name_en": "Medullary ray",
+      "color": "#D0B176",
+      "color_rgb": [
+        208,
+        177,
+        118
+      ],
+      "parent_id": "kidney.lobule",
+      "level": 2,
+      "levels": [
+        2
+      ],
+      "uberon": "UBERON:0009883",
+      "fma": "FMA:74299",
+      "ontology_label": "medullary ray",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.nephron",
+      "name_ko": "콩팥단위",
+      "name_en": "Nephron",
+      "color": "#E0AF4D",
+      "color_rgb": [
+        224,
+        175,
+        77
+      ],
+      "parent_id": "kidney.lobule",
+      "level": 3,
+      "levels": [
+        3
+      ],
+      "uberon": "UBERON:0001285",
+      "fma": "FMA:17640",
+      "ontology_label": "nephron",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.corpuscle",
+      "name_ko": "콩팥소체",
+      "name_en": "Renal corpuscle",
+      "color": "#B17CB1",
+      "color_rgb": [
+        177,
+        124,
+        177
+      ],
+      "parent_id": "kidney.nephron",
+      "level": 4,
+      "levels": [
+        4
+      ],
+      "uberon": "UBERON:0001229",
+      "fma": "FMA:15625",
+      "ontology_label": "renal corpuscle",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.glomerulus",
+      "name_ko": "토리",
+      "name_en": "Renal glomerulus",
+      "color": "#9B62B4",
+      "color_rgb": [
+        155,
+        98,
+        180
+      ],
+      "parent_id": "kidney.corpuscle",
+      "level": 4,
+      "levels": [
+        4
+      ],
+      "uberon": "UBERON:0000074",
+      "fma": "FMA:15624",
+      "ontology_label": "renal glomerulus",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.bowman",
+      "name_ko": "보먼주머니",
+      "name_en": "Glomerular capsule",
+      "color": "#7AB3BF",
+      "color_rgb": [
+        122,
+        179,
+        191
+      ],
+      "parent_id": "kidney.corpuscle",
+      "level": 4,
+      "levels": [
+        4
+      ],
+      "uberon": "UBERON:0001230",
+      "fma": "FMA:15626",
+      "ontology_label": "glomerular capsule",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.proximal",
+      "name_ko": "근위세관",
+      "name_en": "Proximal tubule",
+      "color": "#D99549",
+      "color_rgb": [
+        217,
+        149,
+        73
+      ],
+      "parent_id": "kidney.nephron",
+      "level": 3,
+      "levels": [
+        3
+      ],
+      "uberon": "UBERON:0004134",
+      "fma": null,
+      "ontology_label": "proximal tubule",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.henle",
+      "name_ko": "헨레고리",
+      "name_en": "Loop of Henle",
+      "color": "#53A6BB",
+      "color_rgb": [
+        83,
+        166,
+        187
+      ],
+      "parent_id": "kidney.nephron",
+      "level": 3,
+      "levels": [
+        3
+      ],
+      "uberon": "UBERON:0001288",
+      "fma": "FMA:17698",
+      "ontology_label": "loop of Henle",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.distal",
+      "name_ko": "원위세관",
+      "name_en": "Distal tubule",
+      "color": "#8DAC65",
+      "color_rgb": [
+        141,
+        172,
+        101
+      ],
+      "parent_id": "kidney.nephron",
+      "level": 3,
+      "levels": [
+        3
+      ],
+      "uberon": "UBERON:0004135",
+      "fma": null,
+      "ontology_label": "distal tubule",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.collecting",
+      "name_ko": "집합관",
+      "name_en": "Collecting duct",
+      "color": "#C3A243",
+      "color_rgb": [
+        195,
+        162,
+        67
+      ],
+      "parent_id": "kidney.lobule",
+      "level": 3,
+      "levels": [
+        3
+      ],
+      "uberon": "UBERON:0001232",
+      "fma": "FMA:15628",
+      "ontology_label": "collecting duct of renal tubule",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.capillary",
+      "name_ko": "토리 모세혈관",
+      "name_en": "Glomerular capillary",
+      "color": "#D35475",
+      "color_rgb": [
+        211,
+        84,
+        117
+      ],
+      "parent_id": "kidney.glomerulus",
+      "level": 5,
+      "levels": [
+        5
+      ],
+      "uberon": "UBERON:0004212",
+      "fma": "FMA:274259",
+      "ontology_label": "glomerular capillary",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.renal_artery",
+      "name_ko": "콩팥동맥",
+      "name_en": "Renal artery",
+      "color": "#C94749",
+      "color_rgb": [
+        201,
+        71,
+        73
+      ],
+      "parent_id": "kidney.organ",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0001184",
+      "fma": "FMA:14751",
+      "ontology_label": "renal artery",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.interlobar",
+      "name_ko": "엽사이동맥",
+      "name_en": "Interlobar artery",
+      "color": "#BE4C4D",
+      "color_rgb": [
+        190,
+        76,
+        77
+      ],
+      "parent_id": "kidney.organ",
+      "level": 1,
+      "levels": [
+        1
+      ],
+      "uberon": "UBERON:0009885",
+      "fma": "FMA:71637",
+      "ontology_label": "interlobar artery",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.arcuate",
+      "name_ko": "활꼴동맥",
+      "name_en": "Arcuate artery",
+      "color": "#D05B60",
+      "color_rgb": [
+        208,
+        91,
+        96
+      ],
+      "parent_id": "kidney.lobe",
+      "level": 1,
+      "levels": [
+        1
+      ],
+      "uberon": "UBERON:0001552",
+      "fma": "FMA:70497",
+      "ontology_label": "kidney arcuate artery",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.interlobular",
+      "name_ko": "소엽사이동맥",
+      "name_en": "Cortical radiate artery",
+      "color": "#D76A72",
+      "color_rgb": [
+        215,
+        106,
+        114
+      ],
+      "parent_id": "kidney.lobule",
+      "level": 2,
+      "levels": [
+        2
+      ],
+      "uberon": "UBERON:0004723",
+      "fma": "FMA:70498",
+      "ontology_label": "interlobular artery",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.afferent",
+      "name_ko": "들세동맥",
+      "name_en": "Afferent arteriole",
+      "color": "#C93F52",
+      "color_rgb": [
+        201,
+        63,
+        82
+      ],
+      "parent_id": "kidney.glomerulus",
+      "level": 4,
+      "levels": [
+        4
+      ],
+      "uberon": "UBERON:0004639",
+      "fma": "FMA:77042",
+      "ontology_label": "renal afferent arteriole",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.efferent",
+      "name_ko": "날세동맥",
+      "name_en": "Efferent arteriole",
+      "color": "#8C536B",
+      "color_rgb": [
+        140,
+        83,
+        107
+      ],
+      "parent_id": "kidney.glomerulus",
+      "level": 4,
+      "levels": [
+        4
+      ],
+      "uberon": "UBERON:0004640",
+      "fma": "FMA:77043",
+      "ontology_label": "renal efferent arteriole",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.vessel",
+      "name_ko": "혈관 후보",
+      "name_en": "Blood vessel candidate",
+      "color": "#C94749",
+      "color_rgb": [
+        201,
+        71,
+        73
+      ],
+      "parent_id": "kidney.organ",
+      "level": 1,
+      "levels": [
+        1
+      ],
+      "uberon": "UBERON:0001981",
+      "fma": "FMA:50722",
+      "ontology_label": "blood vessel",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.tubule",
+      "name_ko": "세관",
+      "name_en": "Renal tubule",
+      "color": "#D99549",
+      "color_rgb": [
+        217,
+        149,
+        73
+      ],
+      "parent_id": "kidney.nephron",
+      "level": 3,
+      "levels": [
+        3
+      ],
+      "uberon": "UBERON:0009773",
+      "fma": null,
+      "ontology_label": "renal tubule",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.lumen",
+      "name_ko": "세관 내강",
+      "name_en": "Tubular lumen",
+      "color": "#6CABC1",
+      "color_rgb": [
+        108,
+        171,
+        193
+      ],
+      "parent_id": "kidney.tubule",
+      "level": 4,
+      "levels": [
+        4
+      ],
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_status": "not_assigned",
+      "ontology_source": null
+    },
+    {
+      "id": "kidney.sinus",
+      "name_ko": "콩팥굴 저신호 공간",
+      "name_en": "Renal sinus low signal space",
+      "color": "#B6B1A6",
+      "color_rgb": [
+        182,
+        177,
+        166
+      ],
+      "parent_id": "kidney.organ",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0006171",
+      "fma": "FMA:15611",
+      "ontology_label": "renal sinus",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.podocyte",
+      "name_ko": "발세포",
+      "name_en": "Podocyte",
+      "color": "#7BA995",
+      "color_rgb": [
+        123,
+        169,
+        149
+      ],
+      "parent_id": "kidney.glomerulus",
+      "level": 5,
+      "levels": [
+        5
+      ],
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_status": "not_assigned",
+      "ontology_source": null
+    },
+    {
+      "id": "kidney.mesangium",
+      "name_ko": "토리사이 조직",
+      "name_en": "Mesangium",
+      "color": "#A09E60",
+      "color_rgb": [
+        160,
+        158,
+        96
+      ],
+      "parent_id": "kidney.glomerulus",
+      "level": 5,
+      "levels": [
+        5
+      ],
+      "uberon": "UBERON:0002319",
+      "fma": "FMA:84139",
+      "ontology_label": "mesangium",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.context",
+      "name_ko": "주변 관찰 조직",
+      "name_en": "Observed tissue context",
+      "color": "#C4B9AE",
+      "color_rgb": [
+        196,
+        185,
+        174
+      ],
+      "parent_id": "kidney.organ",
+      "level": 1,
+      "levels": [
+        1
+      ],
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_status": "not_assigned",
+      "ontology_source": null
+    },
+    {
+      "id": "kidney.ureter",
+      "name_ko": "요관",
+      "name_en": "Ureter",
+      "color": "#E4C569",
+      "color_rgb": [
+        228,
+        197,
+        105
+      ],
+      "parent_id": "kidney.organ",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0000056",
+      "fma": "FMA:9704",
+      "ontology_label": "ureter",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    },
+    {
+      "id": "kidney.renal_vein",
+      "name_ko": "콩팥정맥",
+      "name_en": "Renal vein",
+      "color": "#4E83BB",
+      "color_rgb": [
+        78,
+        131,
+        187
+      ],
+      "parent_id": "kidney.organ",
+      "level": 0,
+      "levels": [
+        0
+      ],
+      "uberon": "UBERON:0001140",
+      "fma": "FMA:14334",
+      "ontology_label": "renal vein",
+      "ontology_status": "verified_primary_ontology",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo"
+    }
+  ],
+  "parent_semantics_ko": "화면 탐색 포함관계. 집합관은 여러 네프론에서 소변을 받아 배출하며 네프론 자체의 일부로 단언하지 않는다.",
+  "urine_sequence": [
+    "kidney.bowman",
+    "kidney.proximal",
+    "kidney.henle",
+    "kidney.distal",
+    "kidney.collecting",
+    "kidney.papilla",
+    "kidney.minor_calyx",
+    "kidney.major_calyx",
+    "kidney.pelvis",
+    "kidney.ureter"
+  ],
+  "blood_sequence": [
+    "kidney.renal_artery",
+    "kidney.interlobar",
+    "kidney.arcuate",
+    "kidney.interlobular",
+    "kidney.afferent",
+    "kidney.capillary",
+    "kidney.efferent"
+  ]
+}

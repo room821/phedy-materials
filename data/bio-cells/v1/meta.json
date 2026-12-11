@@ -1,0 +1,258 @@
+{
+  "id": "bio-cells",
+  "kind": "dataset",
+  "version": 1,
+  "schema_version": "1.0.0",
+  "name_ko": "교과 세포 60종",
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "rows": 60,
+  "data_key": "cells",
+  "primary_key": "id",
+  "license": {
+    "curation": "CC-BY-4.0",
+    "sources": "per-source license; no share-alike or noncommercial data included"
+  },
+  "sources": [
+    {
+      "id": "cl",
+      "url": "https://raw.githubusercontent.com/obophenotype/cell-ontology/master/cl.obo",
+      "license": "CC-BY-4.0",
+      "license_url": "https://github.com/obophenotype/cell-ontology/blob/master/LICENSE",
+      "attribution": "Cell Ontology Consortium",
+      "version": "releases/2026-11-13",
+      "file": "sources/cl.obo",
+      "sha256": "f6c5911182da822693ac55e5cc3ca240301ac93e9a0b2494e87909705c852941"
+    },
+    {
+      "id": "uberon",
+      "url": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "license": "CC-BY-3.0",
+      "license_url": "https://obofoundry.org/ontology/uberon.html",
+      "attribution": "Uberon ontology contributors",
+      "version": "releases/2026-10-01",
+      "file": "sources/uberon.obo",
+      "sha256": "d4751a15d7551a8414caee2628c62bf68301d567caf54ccfa3eef383ae7cbb61"
+    },
+    {
+      "id": "curation",
+      "url": null,
+      "license": "CC-BY-4.0",
+      "attribution": "Bio-base reference board curation, 2026",
+      "file": "scripts/",
+      "changes_ko": "한국어 용어 선정·짧은 기능 설명·교육 단계·연결·표시 색을 직접 큐레이션. 원본의 공식 한국어 번역이라고 주장하지 않음."
+    },
+    {
+      "id": "size-facts:1",
+      "url": "https://assets.cambridge.org/97805215/24179/excerpt/9780521524179_excerpt.pdf",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:2",
+      "url": "https://histology.leeds.ac.uk/home/blood/blood_wbc/",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:3",
+      "url": "https://histology.leeds.ac.uk/home/blood/platelets/",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:4",
+      "url": "https://histology.leeds.ac.uk/home/lymphoid/b_t_lymphocytes/",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:5",
+      "url": "https://histology.oit.duke.edu/MoleculesCells/Review/Tissues%20Distinguishing%20Features.pdf",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:6",
+      "url": "https://histology.siu.edu/ssb/muscle.htm",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:7",
+      "url": "https://istologia.unige.it/en/muscle_tissue",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8650533/",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "CC-BY-4.0; article data CC0 unless otherwise marked",
+      "attribution": "Single-cell RNA-sequencing reveals the dynamic process and novel markers in porcine spermatogenesis (2021), authors credited in article PMCID:PMC8650533; rounded spermatid factual diameter extracted.",
+      "retrieved": "2026-12-10",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "size-facts:9",
+      "url": "https://purl.obolibrary.org/obo/CL_0000556",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "CC-BY-4.0",
+      "attribution": "Cell Ontology Consortium, CL:0000556 megakaryocyte definition, release 2026-11-13; numeric range selected.",
+      "retrieved": "2026-12-10",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "size-facts:10",
+      "url": "https://www.cambridge.org/core/books/abs/biology-and-pathology-of-the-oocyte/morphology-and-pathology-of-the-human-oocyte/C07649F7230CF107F4C4323C7335ACA5",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:11",
+      "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2023.1121727/full",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "CC-BY-4.0",
+      "attribution": "The osteocyte and its osteoclastogenic potential (2023), Frontiers in Endocrinology, DOI:10.3389/fendo.2023.1121727; soma size numeric range extracted.",
+      "retrieved": "2026-12-10",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "size-facts:12",
+      "url": "https://www.jfmed.uniba.sk/fileadmin/jlf/Pracoviska/ustav-histologie-a-embryologie/VL-slov/Functional_Histology_3-komplet.pdf",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "size-facts:13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK263/",
+      "scope": "Numerical factual extract with per-row measurement context; source prose, figures and photographs NOT redistributed",
+      "license": "Underlying source retains its own terms; only factual numbers curated here, not a claim of CC BY on source content",
+      "attribution": "Source provider and authors at linked original; numerical extract by Bio-base, 2026",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "fields": {
+    "id": {
+      "description_ko": "안정 기준 ID. 표준 항목은 외부 CURIE, 교육 분류는 명시적 로컬 namespace.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "external_ids": {
+      "description_ko": "외부 표준 ID 매핑. 교과 묶음에 대응 표준이 없으면 빈 객체.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "name_ko": {
+      "description_ko": "직접 선정한 한국어 이름. 미확인 이름은 null.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "name_en": {
+      "description_ko": "온톨로지 원문 이름.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "ladder_level": {
+      "description_ko": "생명 조직 단계 키. 분류 계급이나 고정된 길이 구간이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "function_ko": {
+      "description_ko": "해당 개념의 짧은 직접 작성 교육 설명.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "location_examples": {
+      "description_ko": "대표 위치 UBERON ID·원문 이름·한국어 이름; 비보편적 위치 예시.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "anatomy_model_ids": {
+      "description_ko": "기존 index.json에 실제 존재하는 관련 해부 재료 ID.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "model_relation_ko": {
+      "description_ko": "연결된 해부 모형의 해석 범위.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "size": {
+      "description_ko": "μm 수치/축/범위 종류/조건/원문 URL. null은 미검증.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "size_missing_reason": {
+      "description_ko": "수치 결측 이유.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "source_url": {
+      "description_ko": "항목의 원문 링크.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "scope_ko": {
+      "description_ko": "종·계통에 대한 교육적 범위.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "field_sources": {
+      "description_ko": "필드별 근거.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "parent_ids": {
+      "description_ko": "선정 부분집합에서 가장 가까운 is_a 조상들.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "child_ids": {
+      "description_ko": "현재 표에 포함된 부모 연결의 역방향. 전체 온톨로지의 자식 목록이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "ontology_parent_ids": {
+      "description_ko": "원본에 명시된 직접 is_a 부모. 이 표 밖의 ID일 수 있음.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "part_of_ids": {
+      "description_ko": "원본에 직접 기재된 part_of만. is_a와 구분.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    }
+  },
+  "size_fields": {
+    "min/max": "μm로 정규화한 원문 수치. 범위 없는 단일값도 min=max로 제공하며 kind로 구분.",
+    "dimension": "diameter / length / soma_diameter / total_length 등.",
+    "source_url": "그 숫자를 실제로 확인한 원문.",
+    "context_ko": "종·조직·표본 처리·환산·일반화 범위.",
+    "kind": "typical_range / approximate_mean / approximate_value / upper_bound 등."
+  },
+  "notes_ko": [
+    "이번 판은 CL과 UBERON을 연결할 수 있는 동물 세포 60종에 집중한다. 식물 세포 종류는 PO 기반 추가 판이 필요하여 임의 CL ID를 부여하지 않았다.",
+    "혈소판은 포유류의 세포 조각이며 완전한 유핵 세포로 설명하지 않는다.",
+    "위치와 해부 모형은 대표 연결이며 보편적인 직접 part_of 관계나 일대일 실측 대응이 아니다."
+  ],
+  "data_sha256": "2a025922d052e7d1565a16877d5c2a29eb7e97f3b527ce6687079ab7e9c917d2"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "organelle-lyso-real-3d",
+  "title_ko": "실측 리소좀 · s1",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -0.10790864625143115,
+      -0.12713617691971013,
+      -0.15257191031759065
+    ],
+    [
+      0.10790864625143115,
+      0.12713617691971013,
+      0.15257191031759065
+    ]
+  ],
+  "dimensions_um": [
+    0.2158172925028623,
+    0.25427235383942026,
+    0.3051438206351813
+  ],
+  "origin_translation_display_um": [
+    32.20146769852896,
+    6.6404786779238245,
+    -3.238164039051965
+  ],
+  "parts": [
+    {
+      "key": "GO:0005764",
+      "structure_id": "GO:0005764",
+      "name_ko": "리소좀",
+      "name_en": "lysosome",
+      "color": "#cc6b96",
+      "nodes": [
+        "GO_0005764_0"
+      ],
+      "made": false,
+      "triangles": 9344,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "lyso_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/lyso_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            4000,
+            4052
+          ],
+          [
+            376,
+            436
+          ],
+          [
+            936,
+            996
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "fine-lyso-lyso_seg-s1.npz",
+        "input_sha256": "a7843ec5f7b4ff6691a607da995c20684dd4e01e68b9a713dfe6a7b668134d84",
+        "instance_id": 2033,
+        "positive_voxels": 13123,
+        "minimum_component_voxels": 1,
+        "components_before": 1,
+        "components_retained": 1,
+        "removed_voxels": 0,
+        "input_triangles": 9344,
+        "output_triangles": 9344,
+        "maximum_simplification_error_um": 0.006,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds"
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0005764"
+  ],
+  "compression": "none",
+  "size_bytes": 225608,
+  "sha256": "fe16cbec0029a39f75f00f322ee9f3fb6983c070f40ae359a98d5fcc9f5ce2d8",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "s1, 8×8×6.88 nm. 원본 인스턴스 라벨을 선택. 중심체 주변 분류는 같은 ROI의 분할이며 수작업 검수된 해부학적 개수를 뜻하지 않는다."
+  ],
+  "generation": {
+    "script": "scripts/build_brief3.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 466,
+    "bytes": 9380,
+    "sha256": "f7bc291c3abe5434ee2b5d2ddc7459ed8db04720f9e3b101ae1edc35f828ddf9",
+    "measurement_use": false
+  }
+}

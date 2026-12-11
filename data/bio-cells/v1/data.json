@@ -1,0 +1,2863 @@
+{
+  "id": "bio-cells",
+  "version": 1,
+  "cells": [
+    {
+      "id": "CL:0000232",
+      "external_ids": {
+        "CL": "CL:0000232"
+      },
+      "name_ko": "적혈구",
+      "name_en": "erythrocyte",
+      "ladder_level": "cell",
+      "function_ko": "헤모글로빈으로 산소를 운반한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000178",
+          "name_ko": "혈액",
+          "name_en": "blood",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000178",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "capillary-rbc-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 7.5,
+        "max": 7.5,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "approximate_mean",
+        "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK263/",
+        "context_ko": "정상 사람 적혈구 평균 지름",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000232",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000081",
+        "CL:0000329",
+        "CL:0000764"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000775",
+      "external_ids": {
+        "CL": "CL:0000775"
+      },
+      "name_ko": "호중구",
+      "name_en": "neutrophil",
+      "ladder_level": "cell",
+      "function_ko": "미생물을 포식하고 선천 면역에 참여한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000178",
+          "name_ko": "혈액",
+          "name_en": "blood",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000178",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 12,
+        "max": 14,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://histology.leeds.ac.uk/home/blood/blood_wbc/",
+        "context_ko": "사람 혈액 도말의 호중구",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000775",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000094"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000771",
+      "external_ids": {
+        "CL": "CL:0000771"
+      },
+      "name_ko": "호산구",
+      "name_en": "eosinophil",
+      "ladder_level": "cell",
+      "function_ko": "기생충 방어와 알레르기 반응에 참여한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000178",
+          "name_ko": "혈액",
+          "name_en": "blood",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000178",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 12,
+        "max": 17,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://histology.leeds.ac.uk/home/blood/blood_wbc/",
+        "context_ko": "사람 혈액 도말의 호산구",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000771",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000094"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000767",
+      "external_ids": {
+        "CL": "CL:0000767"
+      },
+      "name_ko": "호염기구",
+      "name_en": "basophil",
+      "ladder_level": "cell",
+      "function_ko": "염증 매개 물질을 방출한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000178",
+          "name_ko": "혈액",
+          "name_en": "blood",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000178",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 14,
+        "max": 16,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://histology.leeds.ac.uk/home/blood/blood_wbc/",
+        "context_ko": "사람 혈액 도말의 호염기구. 다른 문헌 범위와 합성하지 않음.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; no third-party prose or imagery copied"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000767",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000094"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000576",
+      "external_ids": {
+        "CL": "CL:0000576"
+      },
+      "name_ko": "단핵구",
+      "name_en": "monocyte",
+      "ladder_level": "cell",
+      "function_ko": "순환하며 조직 대식세포 등의 전구 역할을 한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000178",
+          "name_ko": "혈액",
+          "name_en": "blood",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000178",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000576",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000113",
+        "CL:0000766",
+        "CL:0011026"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000235",
+      "external_ids": {
+        "CL": "CL:0000235"
+      },
+      "name_ko": "대식세포",
+      "name_en": "macrophage",
+      "ladder_level": "cell",
+      "function_ko": "이물질과 세포 잔해를 포식한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002384",
+          "name_ko": "결합 조직",
+          "name_en": "connective tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002384",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000235",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [
+        "CL:0000129"
+      ],
+      "ontology_parent_ids": [
+        "CL:0000113",
+        "CL:0000145",
+        "CL:0000766"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000451",
+      "external_ids": {
+        "CL": "CL:0000451"
+      },
+      "name_ko": "수지상 세포",
+      "name_en": "dendritic cell",
+      "ladder_level": "cell",
+      "function_ko": "항원을 제시하여 T 세포 활성화를 돕는다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000029",
+          "name_ko": "림프절",
+          "name_en": "lymph node",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000029",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "lymph-node-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000451",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [
+        "CL:0000453"
+      ],
+      "ontology_parent_ids": [
+        "CL:0000113",
+        "CL:0000145"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000236",
+      "external_ids": {
+        "CL": "CL:0000236"
+      },
+      "name_ko": "B 림프구",
+      "name_en": "B cell",
+      "ladder_level": "cell",
+      "function_ko": "항체 매개 면역을 담당한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000029",
+          "name_ko": "림프절",
+          "name_en": "lymph node",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000029",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "lymph-node-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 6,
+        "max": 9,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://histology.leeds.ac.uk/home/lymphoid/b_t_lymphocytes/",
+        "context_ko": "주로 작은 비활성 B·T 림프구. 활성화·큰 림프구에 적용하지 않음.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; no third-party prose or imagery copied"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000236",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000945"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000084",
+      "external_ids": {
+        "CL": "CL:0000084"
+      },
+      "name_ko": "T 림프구",
+      "name_en": "T cell",
+      "ladder_level": "cell",
+      "function_ko": "세포성 면역 반응을 담당한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000029",
+          "name_ko": "림프절",
+          "name_en": "lymph node",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000029",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "lymph-node-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 6,
+        "max": 9,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://histology.leeds.ac.uk/home/lymphoid/b_t_lymphocytes/",
+        "context_ko": "주로 작은 비활성 B·T 림프구. 활성화·큰 림프구에 적용하지 않음.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; no third-party prose or imagery copied"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000084",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000542"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000623",
+      "external_ids": {
+        "CL": "CL:0000623"
+      },
+      "name_ko": "자연 살해 세포",
+      "name_en": "natural killer cell",
+      "ladder_level": "cell",
+      "function_ko": "표적 세포를 인식하여 제거한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000178",
+          "name_ko": "혈액",
+          "name_en": "blood",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000178",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000623",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0001067"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000786",
+      "external_ids": {
+        "CL": "CL:0000786"
+      },
+      "name_ko": "형질 세포",
+      "name_en": "plasma cell",
+      "ladder_level": "cell",
+      "function_ko": "항체를 대량 분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000029",
+          "name_ko": "림프절",
+          "name_en": "lymph node",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000029",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "lymph-node-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 20,
+        "max": 20,
+        "unit": "um",
+        "dimension": "size",
+        "kind": "approximate_value",
+        "source_url": "https://histology.oit.duke.edu/MoleculesCells/Review/Tissues%20Distinguishing%20Features.pdf",
+        "context_ko": "형질 세포의 대략적 크기 예시. 원문이 측정 축을 지정하지 않아 diameter로 바꾸지 않음.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; no third-party prose or imagery copied"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000786",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000946"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000097",
+      "external_ids": {
+        "CL": "CL:0000097"
+      },
+      "name_ko": "비만 세포",
+      "name_en": "mast cell",
+      "ladder_level": "cell",
+      "function_ko": "히스타민 등의 염증 매개 물질을 방출한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002384",
+          "name_ko": "결합 조직",
+          "name_en": "connective tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002384",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "skin-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000097",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000766",
+        "CL:0002274"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000556",
+      "external_ids": {
+        "CL": "CL:0000556"
+      },
+      "name_ko": "거대핵 세포",
+      "name_en": "megakaryocyte",
+      "ladder_level": "cell",
+      "function_ko": "혈소판을 형성한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002371",
+          "name_ko": "골수",
+          "name_en": "bone marrow",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002371",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 50,
+        "max": 100,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://purl.obolibrary.org/obo/CL_0000556",
+        "context_ko": "CL 정의의 거대핵 세포; CL 원문 포함",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000556",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000763"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000233",
+      "external_ids": {
+        "CL": "CL:0000233"
+      },
+      "name_ko": "혈소판",
+      "name_en": "platelet",
+      "ladder_level": "cell",
+      "function_ko": "응고와 지혈에 관여하는 세포 조각이다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000178",
+          "name_ko": "혈액",
+          "name_en": "blood",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000178",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 1.5,
+        "max": 4.5,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://histology.leeds.ac.uk/home/blood/platelets/",
+        "context_ko": "사람 혈액 도말의 혈소판 조각.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; no third-party prose or imagery copied"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000233",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000081",
+        "CL:0000225",
+        "CL:0000458",
+        "CL:0000763"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000037",
+      "external_ids": {
+        "CL": "CL:0000037"
+      },
+      "name_ko": "조혈 줄기세포",
+      "name_en": "hematopoietic stem cell",
+      "ladder_level": "cell",
+      "function_ko": "혈액·면역 세포 계열을 만든다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002371",
+          "name_ko": "골수",
+          "name_en": "bone marrow",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002371",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000037",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000255",
+        "CL:0000723",
+        "CL:0008001",
+        "CL:0011026"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000540",
+      "external_ids": {
+        "CL": "CL:0000540"
+      },
+      "name_ko": "신경 세포",
+      "name_en": "neuron",
+      "ladder_level": "cell",
+      "function_ko": "정보를 받아들이고 전기·화학 신호로 전달한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001017",
+          "name_ko": "중추 신경계",
+          "name_en": "central nervous system",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001017",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "neuron-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000540",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [
+        "CL:0000100",
+        "CL:0000101",
+        "CL:0000099"
+      ],
+      "ontology_parent_ids": [
+        "CL:0000393",
+        "CL:0000404",
+        "CL:0002319"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000100",
+      "external_ids": {
+        "CL": "CL:0000100"
+      },
+      "name_ko": "운동 신경 세포",
+      "name_en": "motor neuron",
+      "ladder_level": "cell",
+      "function_ko": "근육 등 효과기로 신호를 전달한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002240",
+          "name_ko": "척수",
+          "name_en": "spinal cord",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002240",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "neuron-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000100",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [
+        "CL:0000540"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000527"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000101",
+      "external_ids": {
+        "CL": "CL:0000101"
+      },
+      "name_ko": "감각 신경 세포",
+      "name_en": "sensory neuron",
+      "ladder_level": "cell",
+      "function_ko": "감각 정보를 전달한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000010",
+          "name_ko": "말초 신경계",
+          "name_en": "peripheral nervous system",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000010",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "neuron-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000101",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [
+        "CL:0000540"
+      ],
+      "child_ids": [
+        "CL:0000604",
+        "CL:0000573"
+      ],
+      "ontology_parent_ids": [
+        "CL:0000526"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000099",
+      "external_ids": {
+        "CL": "CL:0000099"
+      },
+      "name_ko": "연합 신경 세포",
+      "name_en": "interneuron (sensu lato)",
+      "ladder_level": "cell",
+      "function_ko": "신경 회로에서 신호를 통합·중계한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001017",
+          "name_ko": "중추 신경계",
+          "name_en": "central nervous system",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001017",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "neuron-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000099",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [
+        "CL:0000540"
+      ],
+      "child_ids": [
+        "CL:0000748"
+      ],
+      "ontology_parent_ids": [
+        "CL:0000540"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000127",
+      "external_ids": {
+        "CL": "CL:0000127"
+      },
+      "name_ko": "별 아교 세포",
+      "name_en": "astrocyte",
+      "ladder_level": "cell",
+      "function_ko": "신경 세포의 주변 환경을 조절한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001017",
+          "name_ko": "중추 신경계",
+          "name_en": "central nervous system",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001017",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "brain-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000127",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000126"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000128",
+      "external_ids": {
+        "CL": "CL:0000128"
+      },
+      "name_ko": "희소 돌기 아교 세포",
+      "name_en": "oligodendrocyte",
+      "ladder_level": "cell",
+      "function_ko": "중추 신경계 축삭에 말이집을 만든다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001017",
+          "name_ko": "중추 신경계",
+          "name_en": "central nervous system",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001017",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "neuron-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000128",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000126",
+        "CL:4023154"
+      ],
+      "part_of_ids": [
+        "UBERON:0001017"
+      ]
+    },
+    {
+      "id": "CL:0002573",
+      "external_ids": {
+        "CL": "CL:0002573"
+      },
+      "name_ko": "슈반 세포",
+      "name_en": "Schwann cell",
+      "ladder_level": "cell",
+      "function_ko": "말초 신경의 축삭을 감싸고 지지한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000010",
+          "name_ko": "말초 신경계",
+          "name_en": "peripheral nervous system",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000010",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "neuron-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0002573",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000125"
+      ],
+      "part_of_ids": [
+        "UBERON:0000010"
+      ]
+    },
+    {
+      "id": "CL:0000129",
+      "external_ids": {
+        "CL": "CL:0000129"
+      },
+      "name_ko": "미세 아교 세포",
+      "name_en": "microglial cell",
+      "ladder_level": "cell",
+      "function_ko": "중추 신경계의 면역 감시·포식을 맡는다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001017",
+          "name_ko": "중추 신경계",
+          "name_en": "central nervous system",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001017",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "brain-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000129",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [
+        "CL:0000235"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000125",
+        "CL:0000878"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000065",
+      "external_ids": {
+        "CL": "CL:0000065"
+      },
+      "name_ko": "뇌실막 세포",
+      "name_en": "ependymal cell",
+      "ladder_level": "cell",
+      "function_ko": "뇌실과 척수 중심관의 표면을 이룬다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001017",
+          "name_ko": "중추 신경계",
+          "name_en": "central nervous system",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001017",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "meninges-csf-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000065",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000067",
+        "CL:0000125",
+        "CL:0000710"
+      ],
+      "part_of_ids": [
+        "UBERON:0004670"
+      ]
+    },
+    {
+      "id": "CL:0000604",
+      "external_ids": {
+        "CL": "CL:0000604"
+      },
+      "name_ko": "막대 세포",
+      "name_en": "retinal rod cell",
+      "ladder_level": "cell",
+      "function_ko": "어두운 곳에서 빛을 감지한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000966",
+          "name_ko": "망막",
+          "name_en": "retina",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000966",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "eyeball-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000604",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [
+        "CL:0000101"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0010009"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000573",
+      "external_ids": {
+        "CL": "CL:0000573"
+      },
+      "name_ko": "원뿔 세포",
+      "name_en": "retinal cone cell",
+      "ladder_level": "cell",
+      "function_ko": "색과 밝은 곳의 시각에 관여한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000966",
+          "name_ko": "망막",
+          "name_en": "retina",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000966",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "eyeball-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000573",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [
+        "CL:0000101"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0010009"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000748",
+      "external_ids": {
+        "CL": "CL:0000748"
+      },
+      "name_ko": "망막 양극 세포",
+      "name_en": "retinal bipolar neuron",
+      "ladder_level": "cell",
+      "function_ko": "광수용 세포에서 망막 안쪽으로 신호를 중계한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000966",
+          "name_ko": "망막",
+          "name_en": "retina",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000966",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "eyeball-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000748",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [
+        "CL:0000099"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000679",
+        "CL:0004001",
+        "CL:0008028",
+        "CL:0009004"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000057",
+      "external_ids": {
+        "CL": "CL:0000057"
+      },
+      "name_ko": "섬유 모세포",
+      "name_en": "fibroblast",
+      "ladder_level": "cell",
+      "function_ko": "콜라겐 등 세포외 바탕질을 생성한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002384",
+          "name_ko": "결합 조직",
+          "name_en": "connective tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002384",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "basic-tissues-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000057",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000499"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000136",
+      "external_ids": {
+        "CL": "CL:0000136"
+      },
+      "name_ko": "지방 세포",
+      "name_en": "adipocyte",
+      "ladder_level": "cell",
+      "function_ko": "지질을 저장한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001013",
+          "name_ko": "지방 조직",
+          "name_en": "adipose tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001013",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "basic-tissues-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 20,
+        "max": 40,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://histology.oit.duke.edu/MoleculesCells/Review/Tissues%20Distinguishing%20Features.pdf",
+        "context_ko": "단방 지방 세포의 조직 표본 예시. 조직 처리로 지방이 빠진 상태를 설명하는 Duke 교육 자료이며 모든 지방 세포·생체 상태에 적용하지 않음.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; no third-party prose or imagery copied"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000136",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000325",
+        "CL:0002320"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000138",
+      "external_ids": {
+        "CL": "CL:0000138"
+      },
+      "name_ko": "연골 세포",
+      "name_en": "chondrocyte",
+      "ladder_level": "cell",
+      "function_ko": "연골 바탕질을 만들고 유지한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002418",
+          "name_ko": "연골 조직",
+          "name_en": "cartilage tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002418",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "basic-tissues-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000138",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000153",
+        "CL:0000667",
+        "CL:0007001"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000062",
+      "external_ids": {
+        "CL": "CL:0000062"
+      },
+      "name_ko": "뼈 모세포",
+      "name_en": "osteoblast",
+      "ladder_level": "cell",
+      "function_ko": "뼈 바탕질을 생성한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002481",
+          "name_ko": "뼈 조직",
+          "name_en": "bone tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002481",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "osteon-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000062",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0002320"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000137",
+      "external_ids": {
+        "CL": "CL:0000137"
+      },
+      "name_ko": "뼈 세포",
+      "name_en": "osteocyte",
+      "ladder_level": "cell",
+      "function_ko": "뼈 바탕질 안에서 뼈의 항상성을 유지한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002481",
+          "name_ko": "뼈 조직",
+          "name_en": "bone tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002481",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "osteon-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 5,
+        "max": 20,
+        "unit": "um",
+        "dimension": "soma_size",
+        "kind": "typical_range",
+        "source_url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2023.1121727/full",
+        "context_ko": "성숙도에 따른 뼈 세포 몸통 크기. 돌기 제외. 원문이 size로 보고하여 지름으로 단정하지 않음.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; no third-party prose or imagery copied"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000137",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0001035",
+        "CL:0002320"
+      ],
+      "part_of_ids": [
+        "UBERON:0002481"
+      ]
+    },
+    {
+      "id": "CL:0000092",
+      "external_ids": {
+        "CL": "CL:0000092"
+      },
+      "name_ko": "뼈 파괴 세포",
+      "name_en": "osteoclast",
+      "ladder_level": "cell",
+      "function_ko": "뼈 바탕질을 흡수·분해한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002481",
+          "name_ko": "뼈 조직",
+          "name_en": "bone tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002481",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "osteon-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000092",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000518",
+        "CL:0000766",
+        "CL:0001035"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0008002",
+      "external_ids": {
+        "CL": "CL:0008002"
+      },
+      "name_ko": "골격근 섬유",
+      "name_en": "skeletal muscle fiber",
+      "ladder_level": "cell",
+      "function_ko": "가로무늬 수축 단위로 힘을 낸다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002385",
+          "name_ko": "근육 조직",
+          "name_en": "muscle tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002385",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "sarcomere-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 50,
+        "max": 50,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "approximate_value",
+        "source_url": "https://histology.siu.edu/ssb/muscle.htm",
+        "context_ko": "골격근 섬유의 전형적 지름; 길이가 아님",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0008002",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000188",
+        "CL:0002372"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000746",
+      "external_ids": {
+        "CL": "CL:0000746"
+      },
+      "name_ko": "심장근 세포",
+      "name_en": "cardiac muscle cell",
+      "ladder_level": "cell",
+      "function_ko": "심장의 수축을 일으킨다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000948",
+          "name_ko": "심장",
+          "name_en": "heart",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000948",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "heart-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 85,
+        "max": 100,
+        "unit": "um",
+        "dimension": "length",
+        "kind": "typical_range",
+        "source_url": "https://istologia.unige.it/en/muscle_tissue",
+        "context_ko": "심장근 세포의 길이. 지름과 구별.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; no third-party prose or imagery copied"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000746",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000737",
+        "CL:0002494"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000192",
+      "external_ids": {
+        "CL": "CL:0000192"
+      },
+      "name_ko": "민무늬근 세포",
+      "name_en": "smooth muscle cell",
+      "ladder_level": "cell",
+      "function_ko": "내장·혈관 등의 수축을 담당한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002385",
+          "name_ko": "근육 조직",
+          "name_en": "muscle tissue",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002385",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "gut-wall-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 20,
+        "max": 500,
+        "unit": "um",
+        "dimension": "length",
+        "kind": "typical_range",
+        "source_url": "https://istologia.unige.it/en/muscle_tissue",
+        "context_ko": "민무늬근 세포; 원문의 0.5 mm를 500 μm로 환산",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000192",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0008000",
+        "CL:0008007"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000115",
+      "external_ids": {
+        "CL": "CL:0000115"
+      },
+      "name_ko": "내피 세포",
+      "name_en": "endothelial cell",
+      "ladder_level": "cell",
+      "function_ko": "혈관·림프관 등의 안쪽 면을 이룬다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001981",
+          "name_ko": "혈관",
+          "name_en": "blood vessel",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001981",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "capillary-rbc-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000115",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000255"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000669",
+      "external_ids": {
+        "CL": "CL:0000669"
+      },
+      "name_ko": "혈관 주위 세포",
+      "name_en": "pericyte",
+      "ladder_level": "cell",
+      "function_ko": "미세 혈관의 안정성과 수축을 돕는다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001981",
+          "name_ko": "혈관",
+          "name_en": "blood vessel",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001981",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "capillary-rbc-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000669",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000183",
+        "CL:0000630",
+        "CL:0002320",
+        "CL:0008034"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000312",
+      "external_ids": {
+        "CL": "CL:0000312"
+      },
+      "name_ko": "각질 형성 세포",
+      "name_en": "keratinocyte",
+      "ladder_level": "cell",
+      "function_ko": "각질 단백질을 만들어 상피 장벽을 형성한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002097",
+          "name_ko": "피부",
+          "name_en": "skin of body",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002097",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "skin-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000312",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000237"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000148",
+      "external_ids": {
+        "CL": "CL:0000148"
+      },
+      "name_ko": "멜라닌 세포",
+      "name_en": "melanocyte",
+      "ladder_level": "cell",
+      "function_ko": "멜라닌 색소를 생성한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002097",
+          "name_ko": "피부",
+          "name_en": "skin of body",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002097",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "skin-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000148",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000147",
+        "CL:0000255"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000453",
+      "external_ids": {
+        "CL": "CL:0000453"
+      },
+      "name_ko": "랑게르한스 세포",
+      "name_en": "Langerhans cell",
+      "ladder_level": "cell",
+      "function_ko": "표피 등에서 항원을 포착·제시한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002097",
+          "name_ko": "피부",
+          "name_en": "skin of body",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002097",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "skin-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000453",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [
+        "CL:0000451"
+      ],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000766",
+        "CL:0000990"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000160",
+      "external_ids": {
+        "CL": "CL:0000160"
+      },
+      "name_ko": "술잔 세포",
+      "name_en": "goblet cell",
+      "ladder_level": "cell",
+      "function_ko": "상피 표면을 보호하는 점액을 분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002108",
+          "name_ko": "작은창자",
+          "name_en": "small intestine",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002108",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "gut-wall-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000160",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000319"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0019033",
+      "external_ids": {
+        "CL": "CL:0019033"
+      },
+      "name_ko": "장 흡수 세포",
+      "name_en": "enterocyte",
+      "ladder_level": "cell",
+      "function_ko": "장 상피에서 영양분 흡수에 관여한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002108",
+          "name_ko": "작은창자",
+          "name_en": "small intestine",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002108",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "gut-wall-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0019033",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000677"
+      ],
+      "part_of_ids": [
+        "UBERON:0001277"
+      ]
+    },
+    {
+      "id": "CL:0000510",
+      "external_ids": {
+        "CL": "CL:0000510"
+      },
+      "name_ko": "파네트 세포",
+      "name_en": "paneth cell",
+      "ladder_level": "cell",
+      "function_ko": "장샘 바닥에서 항균 물질을 분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002108",
+          "name_ko": "작은창자",
+          "name_en": "small intestine",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002108",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "gut-wall-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000510",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000150",
+        "CL:0000323",
+        "CL:0002563"
+      ],
+      "part_of_ids": [
+        "UBERON:0011184"
+      ]
+    },
+    {
+      "id": "CL:0000182",
+      "external_ids": {
+        "CL": "CL:0000182"
+      },
+      "name_ko": "간세포",
+      "name_en": "hepatocyte",
+      "ladder_level": "cell",
+      "function_ko": "대사·해독·혈장 단백질 합성에 관여한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002107",
+          "name_ko": "간",
+          "name_en": "liver",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002107",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "liver-lobule-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000182",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000066",
+        "CL:0000417"
+      ],
+      "part_of_ids": [
+        "UBERON:0002107"
+      ]
+    },
+    {
+      "id": "CL:0000171",
+      "external_ids": {
+        "CL": "CL:0000171"
+      },
+      "name_ko": "이자 알파 세포",
+      "name_en": "pancreatic A cell",
+      "ladder_level": "cell",
+      "function_ko": "글루카곤을 분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001264",
+          "name_ko": "이자",
+          "name_en": "pancreas",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001264",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "gland-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000171",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0002067",
+        "CL:0008024"
+      ],
+      "part_of_ids": [
+        "UBERON:0000006"
+      ]
+    },
+    {
+      "id": "CL:0000169",
+      "external_ids": {
+        "CL": "CL:0000169"
+      },
+      "name_ko": "이자 베타 세포",
+      "name_en": "type B pancreatic cell",
+      "ladder_level": "cell",
+      "function_ko": "인슐린을 분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001264",
+          "name_ko": "이자",
+          "name_en": "pancreas",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001264",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "gland-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000169",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000168",
+        "CL:0008024"
+      ],
+      "part_of_ids": [
+        "UBERON:0000006"
+      ]
+    },
+    {
+      "id": "CL:0002064",
+      "external_ids": {
+        "CL": "CL:0002064"
+      },
+      "name_ko": "이자 샘꽈리 세포",
+      "name_en": "pancreatic acinar cell",
+      "ladder_level": "cell",
+      "function_ko": "소화 효소를 분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0001264",
+          "name_ko": "이자",
+          "name_en": "pancreas",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0001264",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "gland-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0002064",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000622",
+        "CL:1001599"
+      ],
+      "part_of_ids": [
+        "UBERON:0001263"
+      ]
+    },
+    {
+      "id": "CL:0002062",
+      "external_ids": {
+        "CL": "CL:0002062"
+      },
+      "name_ko": "제1형 허파꽈리 세포",
+      "name_en": "pulmonary alveolar type 1 cell",
+      "ladder_level": "cell",
+      "function_ko": "얇은 표면을 통해 기체 교환을 돕는다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002048",
+          "name_ko": "허파",
+          "name_en": "lung",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002048",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "alveoli-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0002062",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000076",
+        "CL:0000322"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0002063",
+      "external_ids": {
+        "CL": "CL:0002063"
+      },
+      "name_ko": "제2형 허파꽈리 세포",
+      "name_en": "pulmonary alveolar type 2 cell",
+      "ladder_level": "cell",
+      "function_ko": "허파꽈리 표면 활성 물질을 분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002048",
+          "name_ko": "허파",
+          "name_en": "lung",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002048",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "alveoli-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0002063",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000322",
+        "CL:0020029"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000653",
+      "external_ids": {
+        "CL": "CL:0000653"
+      },
+      "name_ko": "발세포",
+      "name_en": "podocyte",
+      "ladder_level": "cell",
+      "function_ko": "토리 여과 장벽의 일부를 이룬다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002113",
+          "name_ko": "콩팥",
+          "name_en": "kidney",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002113",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "nephron-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000653",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0002522",
+        "CL:1000450"
+      ],
+      "part_of_ids": [
+        "UBERON:0005751"
+      ]
+    },
+    {
+      "id": "CL:0002306",
+      "external_ids": {
+        "CL": "CL:0002306"
+      },
+      "name_ko": "근위 세뇨관 상피 세포",
+      "name_en": "epithelial cell of proximal tubule",
+      "ladder_level": "cell",
+      "function_ko": "여과액의 물·용질을 재흡수한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002113",
+          "name_ko": "콩팥",
+          "name_en": "kidney",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002113",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "nephron-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0002306",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0002078",
+        "CL:1000494",
+        "CL:1000615"
+      ],
+      "part_of_ids": [
+        "UBERON:0004134"
+      ]
+    },
+    {
+      "id": "CL:0000019",
+      "external_ids": {
+        "CL": "CL:0000019"
+      },
+      "name_ko": "정자",
+      "name_en": "sperm",
+      "ladder_level": "cell",
+      "function_ko": "수정 시 부계 유전 정보를 전달한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000473",
+          "name_ko": "고환",
+          "name_en": "testis",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000473",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "seminiferous-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 50,
+        "max": 60,
+        "unit": "um",
+        "dimension": "total_length",
+        "kind": "typical_range",
+        "source_url": "https://assets.cambridge.org/97805215/24179/excerpt/9780521524179_excerpt.pdf",
+        "context_ko": "사람 정자 전체 길이; 머리 지름과 구분",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts; unit conversion only where noted"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000019",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000255",
+        "CL:0000408"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000023",
+      "external_ids": {
+        "CL": "CL:0000023"
+      },
+      "name_ko": "난모세포",
+      "name_en": "oocyte",
+      "ladder_level": "cell",
+      "function_ko": "감수 분열에 들어간 여성 생식 세포다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000992",
+          "name_ko": "난소",
+          "name_en": "ovary",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000992",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "female-pelvis-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 100,
+        "max": 120,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "typical_range",
+        "source_url": "https://www.cambridge.org/core/books/abs/biology-and-pathology-of-the-oocyte/morphology-and-pathology-of-the-human-oocyte/C07649F7230CF107F4C4323C7335ACA5",
+        "context_ko": "성숙한 사람 난모세포. 투명대 두께와 주변 난구 세포를 제외. 모든 초기 난모세포에 적용하지 않음.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts only"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000023",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000021"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000020",
+      "external_ids": {
+        "CL": "CL:0000020"
+      },
+      "name_ko": "정조 세포",
+      "name_en": "spermatogonium",
+      "ladder_level": "cell",
+      "function_ko": "정자 형성 계열을 유지·공급한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000473",
+          "name_ko": "고환",
+          "name_en": "testis",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000473",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "seminiferous-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 12,
+        "max": 12,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "approximate_value",
+        "source_url": "https://www.jfmed.uniba.sk/fileadmin/jlf/Pracoviska/ustav-histologie-a-embryologie/VL-slov/Functional_Histology_3-komplet.pdf",
+        "context_ko": "정조 세포의 교과상 지름 약 12 μm.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts only"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000020",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000015"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000656",
+      "external_ids": {
+        "CL": "CL:0000656"
+      },
+      "name_ko": "제1정모세포",
+      "name_en": "primary spermatocyte",
+      "ladder_level": "cell",
+      "function_ko": "제1감수 분열을 진행한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000473",
+          "name_ko": "고환",
+          "name_en": "testis",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000473",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "seminiferous-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000656",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000017",
+        "CL:0000255"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000018",
+      "external_ids": {
+        "CL": "CL:0000018"
+      },
+      "name_ko": "정세포",
+      "name_en": "spermatid",
+      "ladder_level": "cell",
+      "function_ko": "형태가 바뀌어 정자가 된다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000473",
+          "name_ko": "고환",
+          "name_en": "testis",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000473",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "seminiferous-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": {
+        "min": 5,
+        "max": 5,
+        "unit": "um",
+        "dimension": "diameter",
+        "kind": "approximate_value",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8650533/",
+        "context_ko": "돼지 둥근 정세포의 연구 예시 약 5 μm. 사람·후기 신장 정세포에 적용하지 않음.",
+        "retrieved": "2026-12-10",
+        "value_source": "Source numeric facts only"
+      },
+      "size_missing_reason": null,
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000018",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000015",
+        "CL:0000255",
+        "CL:0000413"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000216",
+      "external_ids": {
+        "CL": "CL:0000216"
+      },
+      "name_ko": "세르톨리 세포",
+      "name_en": "Sertoli cell",
+      "ladder_level": "cell",
+      "function_ko": "발생 중인 생식 세포를 지지한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000473",
+          "name_ko": "고환",
+          "name_en": "testis",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000473",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "seminiferous-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000216",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000511",
+        "CL:0000630",
+        "CL:0002625",
+        "CL:1100001"
+      ],
+      "part_of_ids": []
+    },
+    {
+      "id": "CL:0000178",
+      "external_ids": {
+        "CL": "CL:0000178"
+      },
+      "name_ko": "라이디히 세포",
+      "name_en": "Leydig cell",
+      "ladder_level": "cell",
+      "function_ko": "테스토스테론을 분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0000473",
+          "name_ko": "고환",
+          "name_en": "testis",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0000473",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "seminiferous-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0000178",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000177",
+        "CL:4030031"
+      ],
+      "part_of_ids": [
+        "UBERON:0005212"
+      ]
+    },
+    {
+      "id": "CL:0002258",
+      "external_ids": {
+        "CL": "CL:0002258"
+      },
+      "name_ko": "갑상샘 소포 세포",
+      "name_en": "thyroid follicular cell",
+      "ladder_level": "cell",
+      "function_ko": "갑상샘 호르몬을 합성·분비한다.",
+      "location_examples": [
+        {
+          "id": "UBERON:0002046",
+          "name_ko": "갑상샘",
+          "name_en": "thyroid gland",
+          "source_url": "https://purl.obolibrary.org/obo/UBERON_0002046",
+          "relation": "example_location",
+          "evidence": "curation based on CL definition; not a universal part_of assertion"
+        }
+      ],
+      "anatomy_model_ids": [
+        "gland-micro-3d"
+      ],
+      "model_relation_ko": "관련 부위의 기존 모형. 이 세포의 독립 실측 메시라는 뜻이 아님.",
+      "size": null,
+      "size_missing_reason": "종·성숙도·측정 축을 함께 확인한 수치 출처 미확보. 상위 세포군의 수치를 일괄 적용하지 않음.",
+      "source_url": "https://purl.obolibrary.org/obo/CL_0002258",
+      "scope_ko": "대표 설명은 주로 사람·포유류; CL 개념은 종에 따라 더 넓을 수 있음.",
+      "field_sources": {
+        "id": "cl",
+        "name_en": "cl",
+        "name_ko": "curation",
+        "function_ko": "curation: CL concept paraphrase",
+        "location_examples": "curation + uberon exact term lookup",
+        "anatomy_model_ids": "existing repo/index.json; related material",
+        "size": "size.source_url"
+      },
+      "parent_ids": [],
+      "child_ids": [],
+      "ontology_parent_ids": [
+        "CL:0000163",
+        "CL:0000167",
+        "CL:0002257"
+      ],
+      "part_of_ids": [
+        "UBERON:0012363"
+      ]
+    }
+  ]
+}

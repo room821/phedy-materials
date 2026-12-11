@@ -1,0 +1,115 @@
+{
+  "id": "organelle-endo-real-3d",
+  "title_ko": "실측 엔도솜 · s1",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -1.0077829695391074,
+      -0.7943744513154982,
+      -1.0477221328088837
+    ],
+    [
+      1.0077829695391074,
+      0.7943744513154982,
+      1.0477221328088837
+    ]
+  ],
+  "dimensions_um": [
+    2.015565939078215,
+    1.5887489026309964,
+    2.0954442656177674
+  ],
+  "origin_translation_display_um": [
+    30.293842420295306,
+    18.22002128391584,
+    -2.230083459186816
+  ],
+  "parts": [
+    {
+      "key": "GO:0005768",
+      "structure_id": "GO:0005768",
+      "name_ko": "엔도솜",
+      "name_en": "endosome",
+      "color": "#9e72ab",
+      "nodes": [
+        "GO_0005768_0"
+      ],
+      "made": false,
+      "triangles": 49994,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "endo_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/endo_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3652,
+            3924
+          ],
+          [
+            136,
+            420
+          ],
+          [
+            2524,
+            2776
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "fine-endo-endo_seg-s1.npz",
+        "input_sha256": "78f0405ebd4b9d6b21b224ca5f05fbd72ab371ac938991e6cd7911cc0fb01483",
+        "instance_id": 10805,
+        "positive_voxels": 1259897,
+        "minimum_component_voxels": 1,
+        "components_before": 3,
+        "components_retained": 3,
+        "removed_voxels": 0,
+        "input_triangles": 691114,
+        "output_triangles": 49994,
+        "maximum_simplification_error_um": 0.006,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds"
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0005768"
+  ],
+  "compression": "none",
+  "size_bytes": 1199512,
+  "sha256": "2725f679eba5087922e3b21de4542f9c0e95d40367223265dfb10db4586b1f6c",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "s1, 8×8×6.88 nm. 원본 인스턴스 라벨을 선택. 중심체 주변 분류는 같은 ROI의 분할이며 수작업 검수된 해부학적 개수를 뜻하지 않는다."
+  ],
+  "generation": {
+    "script": "scripts/build_brief3.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 600,
+    "bytes": 11804,
+    "sha256": "4a9eddfa183928c92e2d872719e6d1971693ac72d43fad6a5f8ac2af9c02924b",
+    "measurement_use": false
+  }
+}

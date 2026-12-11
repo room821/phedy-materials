@@ -1,0 +1,4934 @@
+{
+  "id": "phys-quantities",
+  "version": 1,
+  "schema_version": "1.0",
+  "created": "2026-12-10",
+  "quantities": [
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Length",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Length"
+      },
+      "name_ko": "길이",
+      "name_en": "Length",
+      "symbol": "l",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/M",
+      "rank": "scalar",
+      "si_base": true,
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Speed",
+        "http://qudt.org/vocab/quantitykind/Area",
+        "http://qudt.org/vocab/quantitykind/Volume",
+        "http://qudt.org/vocab/quantitykind/Wavelength",
+        "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      ],
+      "parent_relation_ko": null,
+      "ladder_level": "quantity-base",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Mass",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Mass"
+      },
+      "name_ko": "질량",
+      "name_en": "Mass",
+      "symbol": "m",
+      "dimension": {
+        "L": 0,
+        "M": 1,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/KiloGM",
+      "rank": "scalar",
+      "si_base": true,
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Density",
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/MomentOfInertia"
+      ],
+      "parent_relation_ko": null,
+      "ladder_level": "quantity-base",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Time",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Time"
+      },
+      "name_ko": "시간",
+      "name_en": "Time",
+      "symbol": "t",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/SEC",
+      "rank": "scalar",
+      "si_base": true,
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Frequency",
+        "http://qudt.org/vocab/quantitykind/Period"
+      ],
+      "parent_relation_ko": null,
+      "ladder_level": "quantity-base",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/ElectricCurrent",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/ElectricCurrent"
+      },
+      "name_ko": "전류",
+      "name_en": "ElectricCurrent",
+      "symbol": "I",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/A",
+      "rank": "scalar",
+      "si_base": true,
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricCharge"
+      ],
+      "parent_relation_ko": null,
+      "ladder_level": "quantity-base",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      },
+      "name_ko": "열역학 온도",
+      "name_en": "ThermodynamicTemperature",
+      "symbol": "T",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 1,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/K",
+      "rank": "scalar",
+      "si_base": true,
+      "parent_ids": [],
+      "child_ids": [],
+      "parent_relation_ko": null,
+      "ladder_level": "quantity-base",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/AmountOfSubstance",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/AmountOfSubstance"
+      },
+      "name_ko": "물질량",
+      "name_en": "AmountOfSubstance",
+      "symbol": "n",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 1,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/MOL",
+      "rank": "scalar",
+      "si_base": true,
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/CatalyticActivity"
+      ],
+      "parent_relation_ko": null,
+      "ladder_level": "quantity-base",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/LuminousIntensity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/LuminousIntensity"
+      },
+      "name_ko": "광도",
+      "name_en": "LuminousIntensity",
+      "symbol": "I_v",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 1
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/CD",
+      "rank": "scalar",
+      "si_base": true,
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/LuminousFlux"
+      ],
+      "parent_relation_ko": null,
+      "ladder_level": "quantity-base",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Displacement",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Displacement"
+      },
+      "name_ko": "변위",
+      "name_en": "Displacement",
+      "symbol": "r",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/M",
+      "rank": "vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Velocity"
+      ],
+      "parent_relation_ko": "위치 변화",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Speed",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Speed"
+      },
+      "name_ko": "속력",
+      "name_en": "Speed",
+      "symbol": "v",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/M-PER-SEC",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/RefractiveIndex"
+      ],
+      "parent_relation_ko": "이동 거리의 시간 변화율",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Velocity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Velocity"
+      },
+      "name_ko": "속도",
+      "name_en": "Velocity",
+      "symbol": "v",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/M-PER-SEC",
+      "rank": "vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Displacement"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Acceleration",
+        "http://qudt.org/vocab/quantitykind/Momentum"
+      ],
+      "parent_relation_ko": "변위의 시간 변화율",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Acceleration",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Acceleration"
+      },
+      "name_ko": "가속도",
+      "name_en": "Acceleration",
+      "symbol": "a",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/M-PER-SEC2",
+      "rank": "vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Velocity"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Force"
+      ],
+      "parent_relation_ko": "속도의 시간 변화율",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Area",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Area"
+      },
+      "name_ko": "넓이",
+      "name_en": "Area",
+      "symbol": "A",
+      "dimension": {
+        "L": 2,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/M2",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "길이의 제곱 차원",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Volume",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Volume"
+      },
+      "name_ko": "부피",
+      "name_en": "Volume",
+      "symbol": "V",
+      "dimension": {
+        "L": 3,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/M3",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "길이의 세제곱 차원",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Density",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Density"
+      },
+      "name_ko": "밀도",
+      "name_en": "Density",
+      "symbol": "ρ",
+      "dimension": {
+        "L": -3,
+        "M": 1,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/KiloGM-PER-M3",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Mass"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "단위 부피당 질량",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Force",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Force"
+      },
+      "name_ko": "힘",
+      "name_en": "Force",
+      "symbol": "F",
+      "dimension": {
+        "L": 1,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/N",
+      "rank": "vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Acceleration"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Pressure",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/ElectricField",
+        "http://qudt.org/vocab/quantitykind/MagneticFluxDensity",
+        "http://qudt.org/vocab/quantitykind/SurfaceTension"
+      ],
+      "parent_relation_ko": "질량과 가속도의 곱",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Momentum",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Momentum"
+      },
+      "name_ko": "운동량",
+      "name_en": "Momentum",
+      "symbol": "p",
+      "dimension": {
+        "L": 1,
+        "M": 1,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/KiloGM-M-PER-SEC",
+      "rank": "vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Velocity"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/AngularMomentum"
+      ],
+      "parent_relation_ko": "질량과 속도의 곱",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Energy",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Energy"
+      },
+      "name_ko": "에너지",
+      "name_en": "Energy",
+      "symbol": "E",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Mass"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Power",
+        "http://qudt.org/vocab/quantitykind/ElectricPotential",
+        "http://qudt.org/vocab/quantitykind/Heat",
+        "http://qudt.org/vocab/quantitykind/AbsorbedDose"
+      ],
+      "parent_relation_ko": "에너지 계열의 기준",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Work",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Work"
+      },
+      "name_ko": "일",
+      "name_en": "Work",
+      "symbol": "W",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "힘과 변위의 내적 적분",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/KineticEnergy",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/KineticEnergy"
+      },
+      "name_ko": "운동 에너지",
+      "name_en": "KineticEnergy",
+      "symbol": "K",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "운동에 따른 에너지",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/PotentialEnergy"
+      },
+      "name_ko": "퍼텐셜 에너지",
+      "name_en": "PotentialEnergy",
+      "symbol": "U",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "배치에 따른 에너지",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Power",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Power"
+      },
+      "name_ko": "일률",
+      "name_en": "Power",
+      "symbol": "P",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -3,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/W",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "에너지의 시간 변화율",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Pressure",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Pressure"
+      },
+      "name_ko": "압력",
+      "name_en": "Pressure",
+      "symbol": "p",
+      "dimension": {
+        "L": -1,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/PA",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Force"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/DynamicViscosity"
+      ],
+      "parent_relation_ko": "단위 넓이당 수직 힘",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Torque",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Torque"
+      },
+      "name_ko": "돌림힘",
+      "name_en": "Torque",
+      "symbol": "τ",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/N-M",
+      "rank": "axial_vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Force"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "위치 벡터와 힘의 외적",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/AngularMomentum",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/AngularMomentum"
+      },
+      "name_ko": "각운동량",
+      "name_en": "AngularMomentum",
+      "symbol": "L",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J-SEC",
+      "rank": "axial_vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Momentum"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "위치 벡터와 운동량의 외적",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/MomentOfInertia",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/MomentOfInertia"
+      },
+      "name_ko": "관성 모멘트",
+      "name_en": "MomentOfInertia",
+      "symbol": "I",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/KiloGM-M2",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Mass"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "지정 축에 대한 질량의 거리제곱 가중합",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Frequency",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Frequency"
+      },
+      "name_ko": "진동수",
+      "name_en": "Frequency",
+      "symbol": "f",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/HZ",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Time"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Activity"
+      ],
+      "parent_relation_ko": "주기의 역수",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Period",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Period"
+      },
+      "name_ko": "주기",
+      "name_en": "Period",
+      "symbol": "T",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/SEC",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Time"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "한 번 반복하는 시간",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Wavelength",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Wavelength"
+      },
+      "name_ko": "파장",
+      "name_en": "Wavelength",
+      "symbol": "λ",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/M",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "공간 반복 거리",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/PlaneAngle",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      },
+      "name_ko": "평면각",
+      "name_en": "PlaneAngle",
+      "symbol": "θ",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/RAD",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/AngularVelocity",
+        "http://qudt.org/vocab/quantitykind/SolidAngle"
+      ],
+      "parent_relation_ko": "호 길이와 반지름의 비",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/AngularVelocity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/AngularVelocity"
+      },
+      "name_ko": "각속도",
+      "name_en": "AngularVelocity",
+      "symbol": "ω",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/RAD-PER-SEC",
+      "rank": "axial_vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "회전각의 시간 변화율",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/ElectricCharge",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/ElectricCharge"
+      },
+      "name_ko": "전하",
+      "name_en": "ElectricCharge",
+      "symbol": "q",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 1,
+        "I": 1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/C",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricCurrent"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Capacitance",
+        "http://qudt.org/vocab/quantitykind/ElectricDipoleMoment"
+      ],
+      "parent_relation_ko": "전류의 시간 적분",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/ElectricField",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/ElectricField"
+      },
+      "name_ko": "전기장",
+      "name_en": "ElectricField",
+      "symbol": "E",
+      "dimension": {
+        "L": 1,
+        "M": 1,
+        "T": -3,
+        "I": -1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/V-PER-M",
+      "rank": "vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Force"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "단위 전하당 힘",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/ElectricPotential",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      },
+      "name_ko": "전위",
+      "name_en": "ElectricPotential",
+      "symbol": "V",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -3,
+        "I": -1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/V",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Resistance"
+      ],
+      "parent_relation_ko": "단위 전하당 퍼텐셜 에너지",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Capacitance",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Capacitance"
+      },
+      "name_ko": "전기 용량",
+      "name_en": "Capacitance",
+      "symbol": "C",
+      "dimension": {
+        "L": -2,
+        "M": -1,
+        "T": 4,
+        "I": 2,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/FARAD",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricCharge"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "전하와 전위차의 비",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Resistance",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Resistance"
+      },
+      "name_ko": "전기 저항",
+      "name_en": "Resistance",
+      "symbol": "R",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -3,
+        "I": -2,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/OHM",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Conductance"
+      ],
+      "parent_relation_ko": "전위차와 전류의 비",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Conductance",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Conductance"
+      },
+      "name_ko": "전기 전도도",
+      "name_en": "Conductance",
+      "symbol": "G",
+      "dimension": {
+        "L": -2,
+        "M": -1,
+        "T": 3,
+        "I": 2,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/S",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Resistance"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "저항의 역수",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/MagneticFluxDensity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/MagneticFluxDensity"
+      },
+      "name_ko": "자속 밀도",
+      "name_en": "MagneticFluxDensity",
+      "symbol": "B",
+      "dimension": {
+        "L": 0,
+        "M": 1,
+        "T": -2,
+        "I": -1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/T",
+      "rank": "axial_vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Force"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/MagneticFlux"
+      ],
+      "parent_relation_ko": "움직이는 전하의 자기력 계수",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/MagneticFlux",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/MagneticFlux"
+      },
+      "name_ko": "자속",
+      "name_en": "MagneticFlux",
+      "symbol": "Φ",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": -1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/WB",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/MagneticFluxDensity"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Inductance"
+      ],
+      "parent_relation_ko": "자속 밀도의 면적분",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Inductance",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Inductance"
+      },
+      "name_ko": "인덕턴스",
+      "name_en": "Inductance",
+      "symbol": "L",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": -2,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/H",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/MagneticFlux"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "전류와 쇄교 자속의 비",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Heat",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Heat"
+      },
+      "name_ko": "열",
+      "name_en": "Heat",
+      "symbol": "Q",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Entropy",
+        "http://qudt.org/vocab/quantitykind/HeatCapacity"
+      ],
+      "parent_relation_ko": "온도차로 전달되는 에너지",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Entropy",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Entropy"
+      },
+      "name_ko": "엔트로피",
+      "name_en": "Entropy",
+      "symbol": "S",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": -1,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J-PER-K",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "가역 열 전달량을 절대온도로 나눈 적분",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/HeatCapacity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/HeatCapacity"
+      },
+      "name_ko": "열용량",
+      "name_en": "HeatCapacity",
+      "symbol": "C",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": -1,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J-PER-K",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/SpecificHeatCapacity"
+      ],
+      "parent_relation_ko": "온도 변화당 열",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/SpecificHeatCapacity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/SpecificHeatCapacity"
+      },
+      "name_ko": "비열",
+      "name_en": "SpecificHeatCapacity",
+      "symbol": "c",
+      "dimension": {
+        "L": 2,
+        "M": 0,
+        "T": -2,
+        "I": 0,
+        "Θ": -1,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/J-PER-KiloGM-K",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/HeatCapacity"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "단위 질량당 열용량",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Activity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Activity"
+      },
+      "name_ko": "방사능",
+      "name_en": "Activity",
+      "symbol": "A",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/BQ",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Frequency"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "단위 시간당 핵붕괴 수",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/AbsorbedDose",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/AbsorbedDose"
+      },
+      "name_ko": "흡수 선량",
+      "name_en": "AbsorbedDose",
+      "symbol": "D",
+      "dimension": {
+        "L": 2,
+        "M": 0,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/GRAY",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/DoseEquivalent"
+      ],
+      "parent_relation_ko": "단위 질량당 흡수 에너지",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/DoseEquivalent",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/DoseEquivalent"
+      },
+      "name_ko": "선량 당량",
+      "name_en": "DoseEquivalent",
+      "symbol": "H",
+      "dimension": {
+        "L": 2,
+        "M": 0,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/SV",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/AbsorbedDose"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "방사선 효과 가중량",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/RefractiveIndex",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/RefractiveIndex"
+      },
+      "name_ko": "굴절률",
+      "name_en": "RefractiveIndex",
+      "symbol": "n",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/UNITLESS",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Speed"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "진공 광속과 매질 위상속도의 비",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/DynamicViscosity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/DynamicViscosity"
+      },
+      "name_ko": "점성 계수",
+      "name_en": "DynamicViscosity",
+      "symbol": "η",
+      "dimension": {
+        "L": -1,
+        "M": 1,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/PA-SEC",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Pressure"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "전단응력과 속도 기울기의 비",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/SurfaceTension",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/SurfaceTension"
+      },
+      "name_ko": "표면 장력",
+      "name_en": "SurfaceTension",
+      "symbol": "γ",
+      "dimension": {
+        "L": 0,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/N-PER-M",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/Force"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "경계선 단위 길이당 힘",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/ElectricDipoleMoment",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/ElectricDipoleMoment"
+      },
+      "name_ko": "전기 쌍극자 모멘트",
+      "name_en": "ElectricDipoleMoment",
+      "symbol": "p",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 1,
+        "I": 1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/C-M",
+      "rank": "vector",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricCharge"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "전하와 분리 변위의 곱",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/SolidAngle",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/SolidAngle"
+      },
+      "name_ko": "입체각",
+      "name_en": "SolidAngle",
+      "symbol": "Ω",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/SR",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "넓이와 반지름 제곱의 비",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/LuminousFlux",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/LuminousFlux"
+      },
+      "name_ko": "광선속",
+      "name_en": "LuminousFlux",
+      "symbol": "Φ_v",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 1
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/LM",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/LuminousIntensity"
+      ],
+      "child_ids": [
+        "http://qudt.org/vocab/quantitykind/Illuminance"
+      ],
+      "parent_relation_ko": "광도의 입체각 적분",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/Illuminance",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/Illuminance"
+      },
+      "name_ko": "조도",
+      "name_en": "Illuminance",
+      "symbol": "E_v",
+      "dimension": {
+        "L": -2,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 1
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/LUX",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/LuminousFlux"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "단위 넓이당 입사 광선속",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    },
+    {
+      "id": "http://qudt.org/vocab/quantitykind/CatalyticActivity",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/quantitykind/CatalyticActivity"
+      },
+      "name_ko": "촉매 활성",
+      "name_en": "CatalyticActivity",
+      "symbol": "z",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 1,
+        "J": 0
+      },
+      "si_unit_id": "http://qudt.org/vocab/unit/KAT",
+      "rank": "scalar",
+      "si_base": false,
+      "parent_ids": [
+        "http://qudt.org/vocab/quantitykind/AmountOfSubstance"
+      ],
+      "child_ids": [],
+      "parent_relation_ko": "촉매 반응 속도의 물질량 표현",
+      "ladder_level": "quantity-derived",
+      "scale_applicability": "all",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "si_unit_id": "bipm-si",
+        "symbol": "editorial",
+        "rank": "editorial",
+        "parent_ids": "editorial-dependency"
+      }
+    }
+  ],
+  "units": [
+    {
+      "id": "http://qudt.org/vocab/unit/M",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/M"
+      },
+      "name_ko": "미터",
+      "symbol": "m",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/KiloM",
+        "http://qudt.org/vocab/unit/CentiM",
+        "http://qudt.org/vocab/unit/MilliM",
+        "http://qudt.org/vocab/unit/MicroM",
+        "http://qudt.org/vocab/unit/NanoM",
+        "http://qudt.org/vocab/unit/ANGSTROM",
+        "http://qudt.org/vocab/unit/LY",
+        "http://qudt.org/vocab/unit/AU",
+        "http://qudt.org/vocab/unit/PARSEC"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloGM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloGM"
+      },
+      "name_ko": "킬로그램",
+      "symbol": "kg",
+      "dimension": {
+        "L": 0,
+        "M": 1,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Mass"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/GM",
+        "http://qudt.org/vocab/unit/TONNE"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/SEC",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/SEC"
+      },
+      "name_ko": "초",
+      "symbol": "s",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Time",
+        "http://qudt.org/vocab/quantitykind/Period"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/MIN",
+        "http://qudt.org/vocab/unit/HR",
+        "http://qudt.org/vocab/unit/DAY"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/A",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/A"
+      },
+      "name_ko": "암페어",
+      "symbol": "A",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricCurrent"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/K",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/K"
+      },
+      "name_ko": "켈빈",
+      "symbol": "K",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 1,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/DEG_C",
+        "http://qudt.org/vocab/unit/DEG_F"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/MOL",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/MOL"
+      },
+      "name_ko": "몰",
+      "symbol": "mol",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 1,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/AmountOfSubstance"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/CD",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/CD"
+      },
+      "name_ko": "칸델라",
+      "symbol": "cd",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 1
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/LuminousIntensity",
+        "http://qudt.org/vocab/quantitykind/LuminousFlux"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/LM"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/M2",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/M2"
+      },
+      "name_ko": "제곱미터",
+      "symbol": "m²",
+      "dimension": {
+        "L": 2,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Area"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/M3",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/M3"
+      },
+      "name_ko": "세제곱미터",
+      "symbol": "m³",
+      "dimension": {
+        "L": 3,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Volume"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/L"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/M-PER-SEC",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/M-PER-SEC"
+      },
+      "name_ko": "미터 매 초",
+      "symbol": "m/s",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Speed",
+        "http://qudt.org/vocab/quantitykind/Velocity"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/KiloM-PER-HR"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/M-PER-SEC2",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/M-PER-SEC2"
+      },
+      "name_ko": "미터 매 초제곱",
+      "symbol": "m/s²",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Acceleration"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloGM-PER-M3",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloGM-PER-M3"
+      },
+      "name_ko": "킬로그램 매 세제곱미터",
+      "symbol": "kg/m³",
+      "dimension": {
+        "L": -3,
+        "M": 1,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Density"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/N",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/N"
+      },
+      "name_ko": "뉴턴",
+      "symbol": "N",
+      "dimension": {
+        "L": 1,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloGM-M-PER-SEC",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloGM-M-PER-SEC"
+      },
+      "name_ko": "킬로그램 미터 매 초",
+      "symbol": "kg·m/s",
+      "dimension": {
+        "L": 1,
+        "M": 1,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Momentum"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/J",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/J"
+      },
+      "name_ko": "줄",
+      "symbol": "J",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/N-M",
+        "http://qudt.org/vocab/unit/EV",
+        "http://qudt.org/vocab/unit/KiloEV",
+        "http://qudt.org/vocab/unit/MegaEV",
+        "http://qudt.org/vocab/unit/CAL_TH",
+        "http://qudt.org/vocab/unit/KiloCAL_TH",
+        "http://qudt.org/vocab/unit/KiloW-HR"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": "줄과 같은 차원이지만 다른 물리량을 나타낼 수 있다. 차원 일치는 물리적 동등성의 충분조건이 아니다."
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/W",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/W"
+      },
+      "name_ko": "와트",
+      "symbol": "W",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -3,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Power"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/PA",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/PA"
+      },
+      "name_ko": "파스칼",
+      "symbol": "Pa",
+      "dimension": {
+        "L": -1,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Pressure"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/ATM",
+        "http://qudt.org/vocab/unit/BAR",
+        "http://qudt.org/vocab/unit/TORR"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/N-M",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/N-M"
+      },
+      "name_ko": "뉴턴 미터",
+      "symbol": "N·m",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/J"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": "줄과 같은 차원이지만 다른 물리량을 나타낼 수 있다. 차원 일치는 물리적 동등성의 충분조건이 아니다."
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/J-SEC",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/J-SEC"
+      },
+      "name_ko": "줄 초",
+      "symbol": "J·s",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/AngularMomentum"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloGM-M2",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloGM-M2"
+      },
+      "name_ko": "킬로그램 제곱미터",
+      "symbol": "kg·m²",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/MomentOfInertia"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/HZ",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/HZ"
+      },
+      "name_ko": "헤르츠",
+      "symbol": "Hz",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Frequency",
+        "http://qudt.org/vocab/quantitykind/AngularVelocity",
+        "http://qudt.org/vocab/quantitykind/Activity"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/RAD-PER-SEC",
+        "http://qudt.org/vocab/unit/BQ"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": "줄과 같은 차원이지만 다른 물리량을 나타낼 수 있다. 차원 일치는 물리적 동등성의 충분조건이 아니다."
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/RAD",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/RAD"
+      },
+      "name_ko": "라디안",
+      "symbol": "rad",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle",
+        "http://qudt.org/vocab/quantitykind/RefractiveIndex",
+        "http://qudt.org/vocab/quantitykind/SolidAngle"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/UNITLESS",
+        "http://qudt.org/vocab/unit/DEG",
+        "http://qudt.org/vocab/unit/SR"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/RAD-PER-SEC",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/RAD-PER-SEC"
+      },
+      "name_ko": "라디안 매 초",
+      "symbol": "rad/s",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Frequency",
+        "http://qudt.org/vocab/quantitykind/AngularVelocity",
+        "http://qudt.org/vocab/quantitykind/Activity"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/HZ"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/C",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/C"
+      },
+      "name_ko": "쿨롬",
+      "symbol": "C",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 1,
+        "I": 1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricCharge"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/V-PER-M",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/V-PER-M"
+      },
+      "name_ko": "볼트 매 미터",
+      "symbol": "V/m",
+      "dimension": {
+        "L": 1,
+        "M": 1,
+        "T": -3,
+        "I": -1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricField"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/V",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/V"
+      },
+      "name_ko": "볼트",
+      "symbol": "V",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -3,
+        "I": -1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/FARAD",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/FARAD"
+      },
+      "name_ko": "패럿",
+      "symbol": "F",
+      "dimension": {
+        "L": -2,
+        "M": -1,
+        "T": 4,
+        "I": 2,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Capacitance"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/OHM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/OHM"
+      },
+      "name_ko": "옴",
+      "symbol": "Ω",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -3,
+        "I": -2,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Resistance"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/S",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/S"
+      },
+      "name_ko": "지멘스",
+      "symbol": "S",
+      "dimension": {
+        "L": -2,
+        "M": -1,
+        "T": 3,
+        "I": 2,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Conductance"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/T",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/T"
+      },
+      "name_ko": "테슬라",
+      "symbol": "T",
+      "dimension": {
+        "L": 0,
+        "M": 1,
+        "T": -2,
+        "I": -1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/MagneticFluxDensity"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/WB",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/WB"
+      },
+      "name_ko": "웨버",
+      "symbol": "Wb",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": -1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/MagneticFlux"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/H",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/H"
+      },
+      "name_ko": "헨리",
+      "symbol": "H",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": -2,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Inductance"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/J-PER-K",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/J-PER-K"
+      },
+      "name_ko": "줄 매 켈빈",
+      "symbol": "J/K",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": -1,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Entropy",
+        "http://qudt.org/vocab/quantitykind/HeatCapacity"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/J-PER-KiloGM-K",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/J-PER-KiloGM-K"
+      },
+      "name_ko": "줄 매 킬로그램 켈빈",
+      "symbol": "J/(kg·K)",
+      "dimension": {
+        "L": 2,
+        "M": 0,
+        "T": -2,
+        "I": 0,
+        "Θ": -1,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/SpecificHeatCapacity"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/BQ",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/BQ"
+      },
+      "name_ko": "베크렐",
+      "symbol": "Bq",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Frequency",
+        "http://qudt.org/vocab/quantitykind/AngularVelocity",
+        "http://qudt.org/vocab/quantitykind/Activity"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/HZ"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": "줄과 같은 차원이지만 다른 물리량을 나타낼 수 있다. 차원 일치는 물리적 동등성의 충분조건이 아니다."
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/GRAY",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/GRAY"
+      },
+      "name_ko": "그레이",
+      "symbol": "Gy",
+      "dimension": {
+        "L": 2,
+        "M": 0,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/AbsorbedDose",
+        "http://qudt.org/vocab/quantitykind/DoseEquivalent"
+      ],
+      "parent_ids": [],
+      "child_ids": [
+        "http://qudt.org/vocab/unit/SV"
+      ],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": "줄과 같은 차원이지만 다른 물리량을 나타낼 수 있다. 차원 일치는 물리적 동등성의 충분조건이 아니다."
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/SV",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/SV"
+      },
+      "name_ko": "시버트",
+      "symbol": "Sv",
+      "dimension": {
+        "L": 2,
+        "M": 0,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/AbsorbedDose",
+        "http://qudt.org/vocab/quantitykind/DoseEquivalent"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/GRAY"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": "줄과 같은 차원이지만 다른 물리량을 나타낼 수 있다. 차원 일치는 물리적 동등성의 충분조건이 아니다."
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/UNITLESS",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/UNITLESS"
+      },
+      "name_ko": "무차원 단위",
+      "symbol": "1",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle",
+        "http://qudt.org/vocab/quantitykind/RefractiveIndex",
+        "http://qudt.org/vocab/quantitykind/SolidAngle"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/RAD"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/PA-SEC",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/PA-SEC"
+      },
+      "name_ko": "파스칼 초",
+      "symbol": "Pa·s",
+      "dimension": {
+        "L": -1,
+        "M": 1,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/DynamicViscosity"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/N-PER-M",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/N-PER-M"
+      },
+      "name_ko": "뉴턴 매 미터",
+      "symbol": "N/m",
+      "dimension": {
+        "L": 0,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/SurfaceTension"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/C-M",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/C-M"
+      },
+      "name_ko": "쿨롬 미터",
+      "symbol": "C·m",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 1,
+        "I": 1,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricDipoleMoment"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloM"
+      },
+      "name_ko": "킬로미터",
+      "symbol": "km",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1000.0,
+      "multiplier_decimal": "1000.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/CentiM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/CentiM"
+      },
+      "name_ko": "센티미터",
+      "symbol": "cm",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 0.01,
+      "multiplier_decimal": "0.01",
+      "offset": 0.0,
+      "offset_decimal": "0.00",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/MilliM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/MilliM"
+      },
+      "name_ko": "밀리미터",
+      "symbol": "mm",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 0.001,
+      "multiplier_decimal": "0.001",
+      "offset": 0.0,
+      "offset_decimal": "0.000",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/MicroM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/MicroM"
+      },
+      "name_ko": "마이크로미터",
+      "symbol": "μm",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1e-06,
+      "multiplier_decimal": "0.000001",
+      "offset": 0.0,
+      "offset_decimal": "0.000000",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/NanoM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/NanoM"
+      },
+      "name_ko": "나노미터",
+      "symbol": "nm",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1e-09,
+      "multiplier_decimal": "0.000000001",
+      "offset": 0.0,
+      "offset_decimal": "0E-9",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/ANGSTROM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/ANGSTROM"
+      },
+      "name_ko": "옹스트롬",
+      "symbol": "Å",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1e-10,
+      "multiplier_decimal": "0.0000000001",
+      "offset": 0.0,
+      "offset_decimal": "0E-10",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/LY",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/LY"
+      },
+      "name_ko": "광년",
+      "symbol": "ly",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 9460730472580800.0,
+      "multiplier_decimal": "9460730472580800.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/AU",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/AU"
+      },
+      "name_ko": "천문단위",
+      "symbol": "AU",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 149597870691.6,
+      "multiplier_decimal": "149597870691.6",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/PARSEC",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/PARSEC"
+      },
+      "name_ko": "파섹",
+      "symbol": "pc",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 3.085678e+16,
+      "multiplier_decimal": "30856780000000000.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/GM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/GM"
+      },
+      "name_ko": "그램",
+      "symbol": "g",
+      "dimension": {
+        "L": 0,
+        "M": 1,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 0.001,
+      "multiplier_decimal": "0.001",
+      "offset": 0.0,
+      "offset_decimal": "0.000",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Mass"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/KiloGM"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/TONNE",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/TONNE"
+      },
+      "name_ko": "톤",
+      "symbol": "t",
+      "dimension": {
+        "L": 0,
+        "M": 1,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1000.0,
+      "multiplier_decimal": "1000.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Mass"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/KiloGM"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/MIN",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/MIN"
+      },
+      "name_ko": "분",
+      "symbol": "min",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 60.0,
+      "multiplier_decimal": "60.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Time",
+        "http://qudt.org/vocab/quantitykind/Period"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/SEC"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/HR",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/HR"
+      },
+      "name_ko": "시간",
+      "symbol": "h",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 3600.0,
+      "multiplier_decimal": "3600.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Time",
+        "http://qudt.org/vocab/quantitykind/Period"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/SEC"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/DAY",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/DAY"
+      },
+      "name_ko": "일",
+      "symbol": "d",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 86400.0,
+      "multiplier_decimal": "86400.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Time",
+        "http://qudt.org/vocab/quantitykind/Period"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/SEC"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/DEG_C",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/DEG_C"
+      },
+      "name_ko": "섭씨도",
+      "symbol": "°C",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 1,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 273.15,
+      "offset_decimal": "273.150",
+      "qudt_offset_decimal": "273.15",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/K"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": "온도차 환산은 offset을 사용하지 않는다."
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/DEG_F",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/DEG_F"
+      },
+      "name_ko": "화씨도",
+      "symbol": "°F",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 1,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 0.5555555555555556,
+      "multiplier_decimal": "0.5555555555555555555555555555555556",
+      "offset": 255.37222222222223,
+      "offset_decimal": "255.3722222222222222222222222",
+      "qudt_offset_decimal": "459.67",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/K"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": "온도차 환산은 offset을 사용하지 않는다."
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/EV",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/EV"
+      },
+      "name_ko": "전자볼트",
+      "symbol": "eV",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.602176634e-19,
+      "multiplier_decimal": "0.0000000000000000001602176634",
+      "offset": 0.0,
+      "offset_decimal": "0E-28",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/J"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloEV",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloEV"
+      },
+      "name_ko": "킬로전자볼트",
+      "symbol": "keV",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.602176634e-16,
+      "multiplier_decimal": "0.0000000000000001602176634",
+      "offset": 0.0,
+      "offset_decimal": "0E-25",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/J"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/MegaEV",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/MegaEV"
+      },
+      "name_ko": "메가전자볼트",
+      "symbol": "MeV",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.602176634e-13,
+      "multiplier_decimal": "0.0000000000001602176634",
+      "offset": 0.0,
+      "offset_decimal": "0E-22",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/J"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/CAL_TH",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/CAL_TH"
+      },
+      "name_ko": "열화학 칼로리",
+      "symbol": "cal",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 4.184,
+      "multiplier_decimal": "4.184",
+      "offset": 0.0,
+      "offset_decimal": "0.000",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/J"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloCAL_TH",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloCAL_TH"
+      },
+      "name_ko": "열화학 킬로칼로리",
+      "symbol": "kcal",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 4184.0,
+      "multiplier_decimal": "4184.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/J"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloW-HR",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloW-HR"
+      },
+      "name_ko": "킬로와트시",
+      "symbol": "kW·h",
+      "dimension": {
+        "L": 2,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 3600000.0,
+      "multiplier_decimal": "3600000.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy",
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/J"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/ATM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/ATM"
+      },
+      "name_ko": "표준 기압",
+      "symbol": "atm",
+      "dimension": {
+        "L": -1,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 101325.0,
+      "multiplier_decimal": "101325.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Pressure"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/PA"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/BAR",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/BAR"
+      },
+      "name_ko": "바",
+      "symbol": "bar",
+      "dimension": {
+        "L": -1,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 100000.0,
+      "multiplier_decimal": "100000.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Pressure"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/PA"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/TORR",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/TORR"
+      },
+      "name_ko": "토르",
+      "symbol": "Torr",
+      "dimension": {
+        "L": -1,
+        "M": 1,
+        "T": -2,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 133.32236842105263,
+      "multiplier_decimal": "133.322368421052631578947",
+      "offset": 0.0,
+      "offset_decimal": "0E-21",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Pressure"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/PA"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/L",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/L"
+      },
+      "name_ko": "리터",
+      "symbol": "L",
+      "dimension": {
+        "L": 3,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 0.001,
+      "multiplier_decimal": "0.001",
+      "offset": 0.0,
+      "offset_decimal": "0.000",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Volume"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M3"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/DEG",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/DEG"
+      },
+      "name_ko": "도",
+      "symbol": "°",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 0.017453292519943295,
+      "multiplier_decimal": "0.01745329251994329576923690768488613",
+      "offset": 0.0,
+      "offset_decimal": "0E-35",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle",
+        "http://qudt.org/vocab/quantitykind/RefractiveIndex",
+        "http://qudt.org/vocab/quantitykind/SolidAngle"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/RAD"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KiloM-PER-HR",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KiloM-PER-HR"
+      },
+      "name_ko": "킬로미터 매 시간",
+      "symbol": "km/h",
+      "dimension": {
+        "L": 1,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 0.2777777777777778,
+      "multiplier_decimal": "0.2777777777777777777777777777777778",
+      "offset": 0.0,
+      "offset_decimal": "0E-34",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Speed",
+        "http://qudt.org/vocab/quantitykind/Velocity"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/M-PER-SEC"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/SR",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/SR"
+      },
+      "name_ko": "스테라디안",
+      "symbol": "sr",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle",
+        "http://qudt.org/vocab/quantitykind/RefractiveIndex",
+        "http://qudt.org/vocab/quantitykind/SolidAngle"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/RAD"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/LM",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/LM"
+      },
+      "name_ko": "루멘",
+      "symbol": "lm",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 1
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/LuminousIntensity",
+        "http://qudt.org/vocab/quantitykind/LuminousFlux"
+      ],
+      "parent_ids": [
+        "http://qudt.org/vocab/unit/CD"
+      ],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/LUX",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/LUX"
+      },
+      "name_ko": "럭스",
+      "symbol": "lx",
+      "dimension": {
+        "L": -2,
+        "M": 0,
+        "T": 0,
+        "I": 0,
+        "Θ": 0,
+        "N": 0,
+        "J": 1
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Illuminance"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    },
+    {
+      "id": "http://qudt.org/vocab/unit/KAT",
+      "external_ids": {
+        "qudt": "http://qudt.org/vocab/unit/KAT"
+      },
+      "name_ko": "캐탈",
+      "symbol": "kat",
+      "dimension": {
+        "L": 0,
+        "M": 0,
+        "T": -1,
+        "I": 0,
+        "Θ": 0,
+        "N": 1,
+        "J": 0
+      },
+      "multiplier": 1.0,
+      "multiplier_decimal": "1.0",
+      "offset": 0.0,
+      "offset_decimal": "0.0",
+      "qudt_offset_decimal": "0",
+      "conversion": "SI = value * multiplier + offset",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/CatalyticActivity"
+      ],
+      "parent_ids": [],
+      "child_ids": [],
+      "ladder_level": "unit",
+      "field_sources": {
+        "dimension": "qudt-3.5.4",
+        "multiplier": "qudt-3.5.4",
+        "offset": {
+          "source_id": "qudt-3.5.4",
+          "method": "QUDT conversionOffset × conversionMultiplier; exported SI = x*m + b"
+        }
+      },
+      "note_ko": null
+    }
+  ]
+}

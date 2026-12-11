@@ -1,0 +1,127 @@
+{
+  "id": "organelle-er-real-3d",
+  "title_ko": "실측 소포체 · 핵막 접촉점의 둥근 연결망",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -0.8746021628962672,
+      -0.9788979664280706,
+      -0.25759671262566425
+    ],
+    [
+      0.8746021628962672,
+      0.9788979664280706,
+      0.25759671262566425
+    ]
+  ],
+  "dimensions_um": [
+    1.7492043257925345,
+    1.9577959328561412,
+    0.5151934252513285
+  ],
+  "origin_translation_display_um": [
+    -0.03688992264314289,
+    0.03594988082775541,
+    -0.1335749047276632
+  ],
+  "parts": [
+    {
+      "key": "GO:0005783",
+      "structure_id": "GO:0005783",
+      "name_ko": "소포체",
+      "name_en": "endoplasmic reticulum",
+      "color": "#518bc2",
+      "nodes": [
+        "GO_0005783_0"
+      ],
+      "made": false,
+      "triangles": 110000,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "er_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/er_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3180,
+            3620
+          ],
+          [
+            320,
+            760
+          ],
+          [
+            1350,
+            1790
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "er4-er_seg-s1.npz",
+        "input_sha256": "919952fcce69811223a7f4ef435bdca8e2014aeae9625ef5a1880bd1f778efc9",
+        "component_id": 1,
+        "component_voxels": 328760,
+        "components_before": 9,
+        "positive_voxels": 328760,
+        "minimum_component_voxels": 0,
+        "input_triangles": 345208,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 110000,
+        "maximum_simplification_error_um": 0.006,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "geodesic_seed_local_xyz": [
+          220,
+          220,
+          220
+        ],
+        "geodesic_radius_um": 1.05,
+        "geodesic_metric": "26-neighbor MCP_Geometric with physical anisotropic spacing inside measured ER",
+        "roi_edge_voxels": 0,
+        "nuclear_contact_voxels": 1,
+        "selection": "ER geodesic ball from measured NE contact; closed marching cubes and Taubin rim"
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0005783"
+  ],
+  "compression": "none",
+  "size_bytes": 2633912,
+  "sha256": "74d28035497ea054ad75a6664d672af610aa9c11230bf5cf219200710f7c27b9",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "핵막 분할에 16 nm 이내로 닿은 소포체 voxel에서 연결망 내부 측지 거리 1.05 μm로 선택. ROI 상자 절단 없음.",
+    "끝 가장자리는 원 voxel 선택을 마칭큐브와 Taubin으로 매끈하게 닫았다. 전체 세포의 소포체 한 개를 완전히 분리한 것은 아니다."
+  ],
+  "generation": {
+    "script": "scripts/build4.py; scripts/diagram4.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals",
+    "smoothing_note": "explicit symmetric float adjacency, normalized row sums=1"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 600,
+    "bytes": 11372,
+    "sha256": "e3f52f50a224547c1c1c2b7169cbc5f2c2aff30807bac14f343d408ed6ef929d",
+    "measurement_use": false
+  }
+}

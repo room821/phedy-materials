@@ -1,0 +1,143 @@
+{
+  "id": "organelle-golgi-real-3d",
+  "title_ko": "실측 골지 · HeLa 인스턴스 8 전체",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -0.8976788343399305,
+      -1.7000490243865964,
+      -0.44007211291492243
+    ],
+    [
+      0.8976788343399305,
+      1.7000490243865964,
+      0.44007211291492243
+    ]
+  ],
+  "dimensions_um": [
+    1.795357668679861,
+    3.400098048773193,
+    0.8801442258298449
+  ],
+  "origin_translation_display_um": [
+    0.13215633077760597,
+    -0.008367764549796153,
+    0.043558207899364626
+  ],
+  "parts": [
+    {
+      "key": "GO:0005794",
+      "structure_id": "GO:0005794",
+      "name_ko": "골지체",
+      "name_en": "Golgi apparatus",
+      "color": "#df9b4b",
+      "nodes": [
+        "GO_0005794_0"
+      ],
+      "made": false,
+      "triangles": 199994,
+      "source": {
+        "dataset": "jrc_hela-2",
+        "layer": "golgi_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_hela-2/jrc_hela-2.n5/labels/golgi_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            2724,
+            3348
+          ],
+          [
+            4,
+            268
+          ],
+          [
+            1732,
+            2096
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          10.48
+        ],
+        "cached_file": "hela8full-4-golgi_seg-s1.npz",
+        "input_sha256": "fc5d855128e93657d2e5a41e0da9939f815875d2616edfd053a95690685996c2",
+        "instance_id": 8,
+        "component_id": 1,
+        "component_voxels": 725089,
+        "components_before": 9,
+        "positive_voxels": 725089,
+        "minimum_component_voxels": 0,
+        "input_triangles": 704296,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 199994,
+        "maximum_simplification_error_um": 0.007859999999999999,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "roi_edge_voxels": 0,
+        "selection": "complete largest component of HeLa instance8; Gaussian sigma1voxel threshold.48; no ROI-plane cut",
+        "display_rotation": [
+          [
+            0.2982727039163935,
+            0.948973790862677,
+            -0.10238231465504201
+          ],
+          [
+            -0.9541747961614697,
+            0.29917222328676646,
+            -0.006814630134589534
+          ],
+          [
+            0.02416303930844573,
+            0.09972324237294829,
+            0.9947217814353946
+          ]
+        ],
+        "display_origin_um": [
+          24.47744655609131,
+          20.02475643157959,
+          -1.0780090689659119
+        ]
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0005794"
+  ],
+  "compression": "Uncompressed float32 positions and indices; normals rebuilt by viewer; no Draco",
+  "size_bytes": 3590744,
+  "sha256": "f0bb1f69cfe68c312bbb0e1bd91bf02d700bf3db1c7ae1c00e6ecb3dfe22dba1",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_hela-2, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "HeLa 골지 인스턴스 8의 가장 큰 연결 성분 전체. ROI 6면과 접촉 0 voxel. 납작한 낭과 관의 실측 연결을 보존했다. 주변의 작은 분리 파편은 제외했다.",
+    "s1, 8×8×10.48 nm. 경계 요철에 Gaussian σ=1 voxel, 임계 .48 뒤 Taubin 평활화. 판·낭을 추가하거나 상자로 잘라 붙이지 않았다.",
+    "Jurkat 전체판과는 다른 세포의 골지 대표 표본이다. 인스턴스 ID를 생물학적 더미의 수작업 확정 개수로 해석하지 않는다."
+  ],
+  "generation": {
+    "script": "scripts/build4.py; scripts/diagram4.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals",
+    "smoothing_note": "explicit symmetric float adjacency, normalized row sums=1"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 664,
+    "bytes": 11684,
+    "sha256": "e7a30c5ac8fb2211b6df2b8b947cded413efe9614b7bbc05d6486ae4efe4e15b",
+    "measurement_use": false
+  }
+}

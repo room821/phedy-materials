@@ -1,0 +1,156 @@
+{
+  "id": "bio-taxa",
+  "kind": "dataset",
+  "version": 1,
+  "schema_version": "1.0.0",
+  "name_ko": "교과 대표 생물 분류",
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "rows": 1046,
+  "data_key": "taxa",
+  "primary_key": "id",
+  "license": {
+    "curation": "CC-BY-4.0",
+    "sources": "per-source license; no share-alike or noncommercial data included"
+  },
+  "sources": [
+    {
+      "id": "ncbi",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+      "license": "NCBI public factual taxonomy; NCBI data usage policy",
+      "license_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "attribution": "NCBI Taxonomy, National Library of Medicine",
+      "file": "sources/taxonomy/",
+      "rate_limit": "One request at a time, >=0.4 seconds between requests; no API key"
+    },
+    {
+      "id": "curation",
+      "url": null,
+      "license": "CC-BY-4.0",
+      "attribution": "Bio-base reference board curation, 2026",
+      "file": "scripts/",
+      "changes_ko": "한국어 용어 선정·짧은 기능 설명·교육 단계·연결·표시 색을 직접 큐레이션. 원본의 공식 한국어 번역이라고 주장하지 않음."
+    }
+  ],
+  "fields": {
+    "id": {
+      "description_ko": "안정 기준 ID. 표준 항목은 외부 CURIE, 교육 분류는 명시적 로컬 namespace.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "taxon_id": {
+      "description_ko": "NCBI TaxId 정수; efetch TaxId 그대로.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "scientific_name": {
+      "description_ko": "NCBI가 채택한 ScientificName.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "name_ko": {
+      "description_ko": "직접 선정한 한국어 이름. 미확인 이름은 null.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "rank": {
+      "description_ko": "NCBI rank 그대로. domain·realm·clade·no rank 등을 강제로 바꾸지 않음.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "parent_id": {
+      "description_ko": "직접 부모. 생명 단계에서는 다음 큰 조직 단계, NCBI에서는 실제 분류 부모.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "child_ids": {
+      "description_ko": "현재 표에 포함된 부모 연결의 역방향. 전체 온톨로지의 자식 목록이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "ladder_level": {
+      "description_ko": "생명 조직 단계 키. 분류 계급이나 고정된 길이 구간이 아님.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "is_representative": {
+      "description_ko": "교과 대표 종 선정 여부.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "source_url": {
+      "description_ko": "항목의 원문 링크.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "field_sources": {
+      "description_ko": "필드별 근거.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "lineage_evidence_taxon_id": {
+      "description_ko": "이 조상·부모를 제공한 efetch 대표 종 ID.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "textbook_scientific_name": {
+      "description_ko": "검색에 사용한 익숙한 학명.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "external_ids": {
+      "description_ko": "외부 표준 ID 매핑. 교과 묶음에 대응 표준이 없으면 빈 객체.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "lineage_ids": {
+      "description_ko": "NCBI LineageEx의 원래 순서.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "size": {
+      "description_ko": "μm 수치/축/범위 종류/조건/원문 URL. null은 미검증.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "size_missing_reason": {
+      "description_ko": "수치 결측 이유.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "textbook_name_status": {
+      "description_ko": "현재 채택명과 과거 조합/동의명 구분.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "domain_id": {
+      "description_ko": "NCBI 3역 노드 ID.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    },
+    "teaching_kingdom_id": {
+      "description_ko": "교육용 6계 별도 overlay 소속.",
+      "source": "row.field_sources or dataset sources",
+      "missing": null
+    }
+  },
+  "size_fields": {
+    "min/max": "μm로 정규화한 원문 수치. 범위 없는 단일값도 min=max로 제공하며 kind로 구분.",
+    "dimension": "diameter / length / soma_diameter / total_length 등.",
+    "source_url": "그 숫자를 실제로 확인한 원문.",
+    "context_ko": "종·조직·표본 처리·환산·일반화 범위.",
+    "kind": "typical_range / approximate_mean / approximate_value / upper_bound 등."
+  },
+  "notes_ko": [
+    "원본 NCBI 전체 lineage를 보존한 선정 부분집합. 중간 clade·no rank를 지우지 않는다.",
+    "3역 6계는 teaching_kingdoms 별도 교육 overlay다. 원생생물계는 비단일계통이고 이 판에서는 조류를 포함한다. 식물계는 육상식물 범위. 바이러스는 3역 밖이어서 제외했다.",
+    "한국어 종명 미확인 3종은 null. 희귀 생물의 음역 표기는 공식 한국명 확정이 아니다.",
+    "NCBI 현재 채택명과 교과 학명 동의명을 구별한다. 검색·응답 원본은 sources/taxonomy/에 있다."
+  ],
+  "data_sha256": "68f077b5ee87a7c7947a53a17ae0abe9f8105802fd713a8492f4e75f53c73154",
+  "extra_collections": {
+    "representative_ids": "별도 설명은 guide.md 참조",
+    "domains": "별도 설명은 guide.md 참조",
+    "teaching_kingdoms": "별도 설명은 guide.md 참조"
+  }
+}

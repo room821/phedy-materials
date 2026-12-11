@@ -1,0 +1,1012 @@
+{
+  "id": "cell-animal-diagram-3d",
+  "title_ko": "동물 세포 · 실측 인스턴스 정리판",
+  "kind": "schematic",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "measured_shapes_rearranged",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -6.127009391784668,
+      -10.209270238876343,
+      -3.3271621763706207
+    ],
+    [
+      6.127009391784668,
+      10.209270238876343,
+      3.3271621763706207
+    ]
+  ],
+  "dimensions_um": [
+    12.254018783569336,
+    20.418540477752686,
+    6.6543243527412415
+  ],
+  "origin_translation_display_um": [
+    -1.200887680053711,
+    0.0,
+    0.0
+  ],
+  "parts": [
+    {
+      "key": "GO:0005886",
+      "structure_id": "GO:0005886",
+      "name_ko": "세포막",
+      "name_en": "plasma membrane",
+      "color": "#48a896",
+      "nodes": [
+        "GO_0005886_0"
+      ],
+      "made": false,
+      "triangles": 28105,
+      "source": {
+        "mesh_cache": "whole-shell-v3",
+        "method": "measured PM/ECS shell with quarter cutaway",
+        "boundary_inferred": true
+      }
+    },
+    {
+      "key": "GO:0005634",
+      "structure_id": "GO:0005634",
+      "name_ko": "핵",
+      "name_en": "nucleus",
+      "color": "#8b6fc0",
+      "nodes": [
+        "GO_0005634_1"
+      ],
+      "made": false,
+      "triangles": 15178,
+      "source": {
+        "mesh_cache": "whole-nucleus-v3",
+        "method": "same registered nucleus and contents; quarter surface cut",
+        "uniform_scale": 0.7,
+        "translation_um": [
+          -0.8,
+          1.4,
+          -0.65
+        ]
+      }
+    },
+    {
+      "key": "GO:0005635",
+      "structure_id": "GO:0005635",
+      "name_ko": "핵막",
+      "name_en": "nuclear envelope",
+      "color": "#b19bd8",
+      "nodes": [
+        "GO_0005635_2"
+      ],
+      "made": false,
+      "triangles": 27188,
+      "source": {
+        "mesh_cache": "whole-ne-v3",
+        "method": "same registered nucleus and contents; quarter surface cut",
+        "uniform_scale": 0.7,
+        "translation_um": [
+          -0.8,
+          1.4,
+          -0.65
+        ]
+      }
+    },
+    {
+      "key": "GO:0005643",
+      "structure_id": "GO:0005643",
+      "name_ko": "핵막 구멍",
+      "name_en": "nuclear pore",
+      "color": "#e6b4e8",
+      "nodes": [
+        "GO_0005643_3"
+      ],
+      "made": false,
+      "triangles": 8100,
+      "source": {
+        "mesh_cache": "whole-np-small-v4",
+        "method": "same registered nucleus and contents; quarter surface cut",
+        "uniform_scale": 0.7,
+        "translation_um": [
+          -0.8,
+          1.4,
+          -0.65
+        ]
+      }
+    },
+    {
+      "key": "GO:0000785",
+      "structure_id": "GO:0000785",
+      "name_ko": "염색질",
+      "name_en": "chromatin",
+      "color": "#8060aa",
+      "nodes": [
+        "GO_0000785_4"
+      ],
+      "made": false,
+      "triangles": 93296,
+      "source": {
+        "mesh_cache": "whole-chrom-v3",
+        "method": "same registered nucleus and contents; quarter surface cut",
+        "uniform_scale": 0.7,
+        "translation_um": [
+          -0.8,
+          1.4,
+          -0.65
+        ]
+      }
+    },
+    {
+      "key": "GO:0005730",
+      "structure_id": "GO:0005730",
+      "name_ko": "인",
+      "name_en": "nucleolus",
+      "color": "#553582",
+      "nodes": [
+        "GO_0005730_5"
+      ],
+      "made": false,
+      "triangles": 4694,
+      "source": {
+        "mesh_cache": "whole-nucleolus-v3",
+        "method": "same registered nucleus and contents; quarter surface cut",
+        "uniform_scale": 0.7,
+        "translation_um": [
+          -0.8,
+          1.4,
+          -0.65
+        ]
+      }
+    },
+    {
+      "key": "GO:0005794",
+      "structure_id": "GO:0005794",
+      "name_ko": "골지체",
+      "name_en": "Golgi apparatus",
+      "color": "#df9b4b",
+      "nodes": [
+        "GO_0005794_6"
+      ],
+      "made": false,
+      "triangles": 60134,
+      "source": {
+        "dataset": "jrc_hela-2",
+        "layer": "golgi_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_hela-2/jrc_hela-2.n5/labels/golgi_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            2724,
+            3348
+          ],
+          [
+            4,
+            268
+          ],
+          [
+            1732,
+            2096
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          10.48
+        ],
+        "cached_file": "hela8full-4-golgi_seg-s1.npz",
+        "input_sha256": "fc5d855128e93657d2e5a41e0da9939f815875d2616edfd053a95690685996c2",
+        "instance_id": 8,
+        "selection": "same complete connected stack as close-up",
+        "roi_edge_voxels": 0,
+        "uniform_scale": 1.118333244497305,
+        "translation_um": [
+          2.1,
+          -3.7,
+          0.6
+        ]
+      }
+    },
+    {
+      "key": "GO:0005783",
+      "structure_id": "GO:0005783",
+      "name_ko": "소포체",
+      "name_en": "endoplasmic reticulum",
+      "color": "#518bc2",
+      "nodes": [
+        "GO_0005783_7"
+      ],
+      "made": false,
+      "triangles": 46788,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "er_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/er_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3180,
+            3620
+          ],
+          [
+            320,
+            760
+          ],
+          [
+            1350,
+            1790
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "er4-er_seg-s1.npz",
+        "input_sha256": "919952fcce69811223a7f4ef435bdca8e2014aeae9625ef5a1880bd1f778efc9",
+        "selection": "same geodesic NE-contact patch as close-up",
+        "geodesic_radius_um": 1.05,
+        "roi_edge_voxels": 0,
+        "uniform_scale": 2.298503418010959,
+        "translation_um": [
+          -3.4,
+          0.3,
+          1.35
+        ]
+      }
+    },
+    {
+      "key": "GO:0005739",
+      "structure_id": "GO:0005739",
+      "name_ko": "미토콘드리아 1",
+      "name_en": "mitochondrion",
+      "color": "#e4755e",
+      "nodes": [
+        "GO_0005739_8"
+      ],
+      "made": false,
+      "triangles": 11390,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mito_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mito_seg/s0/",
+        "level": 0,
+        "roi_xyz": [
+          [
+            7728,
+            8096
+          ],
+          [
+            1320,
+            1808
+          ],
+          [
+            2640,
+            3680
+          ]
+        ],
+        "spacing_xyz_nm": [
+          4.0,
+          4.0,
+          3.44
+        ],
+        "cached_file": "mitochondrion-mito_seg-s0.npz",
+        "input_sha256": "0cbe0bdcf37dd8e2a2f5c1cc09a8667a3228475bf1873ed4ac272458d3fa7e85",
+        "translation_um": [
+          3.5,
+          2.9,
+          0.9
+        ],
+        "uniform_scale": 1
+      }
+    },
+    {
+      "key": "GO:0030061",
+      "structure_id": "GO:0030061",
+      "name_ko": "미토콘드리아 · s0 내부 막",
+      "name_en": "mitochondrial crista",
+      "color": "#b34132",
+      "nodes": [
+        "GO_0030061_9"
+      ],
+      "made": false,
+      "triangles": 36692,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mito-mem_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mito-mem_seg/s0/",
+        "level": 0,
+        "roi_xyz": [
+          [
+            7728,
+            8096
+          ],
+          [
+            1320,
+            1808
+          ],
+          [
+            2640,
+            3680
+          ]
+        ],
+        "spacing_xyz_nm": [
+          4.0,
+          4.0,
+          3.44
+        ],
+        "cached_file": "mitochondrion-mito-mem_seg-s0.npz",
+        "input_sha256": "b2e380b5ddc497f36ae51b07253b164e5389b7401fc08fa32cdf0ea45f246401",
+        "translation_um": [
+          3.5,
+          2.9,
+          0.9
+        ],
+        "uniform_scale": 1
+      }
+    },
+    {
+      "key": "GO:0005739/10",
+      "structure_id": "GO:0005739",
+      "name_ko": "미토콘드리아 2 · 인스턴스 309",
+      "name_en": "mitochondrion",
+      "color": "#e4755e",
+      "nodes": [
+        "GO_0005739_10"
+      ],
+      "made": false,
+      "triangles": 12060,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mito_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mito_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-mito_seg-s3.npz",
+        "input_sha256": "7abaacc6cd58dff3c8fd920dfd0237cc038d40c0e8deef04dee0600b3b136390",
+        "component_id": 1,
+        "component_voxels": 32452,
+        "components_before": 1,
+        "positive_voxels": 32452,
+        "minimum_component_voxels": 0,
+        "input_triangles": 20084,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 18000,
+        "maximum_simplification_error_um": 0.024,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "instance_id": 309,
+        "roi_edge_voxels": 0,
+        "translation_um": [
+          -3.5,
+          -3.2,
+          0.6
+        ],
+        "uniform_scale": 1
+      }
+    },
+    {
+      "key": "GO:0005739/11",
+      "structure_id": "GO:0005739",
+      "name_ko": "미토콘드리아 3 · 인스턴스 366",
+      "name_en": "mitochondrion",
+      "color": "#e4755e",
+      "nodes": [
+        "GO_0005739_11"
+      ],
+      "made": false,
+      "triangles": 11820,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mito_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mito_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-mito_seg-s3.npz",
+        "input_sha256": "7abaacc6cd58dff3c8fd920dfd0237cc038d40c0e8deef04dee0600b3b136390",
+        "component_id": 1,
+        "component_voxels": 20610,
+        "components_before": 1,
+        "positive_voxels": 20610,
+        "minimum_component_voxels": 0,
+        "input_triangles": 17644,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 17644,
+        "maximum_simplification_error_um": 0.024,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "instance_id": 366,
+        "roi_edge_voxels": 0,
+        "translation_um": [
+          1.8,
+          6.5,
+          0.2
+        ],
+        "uniform_scale": 1
+      }
+    },
+    {
+      "key": "GO:0005739/12",
+      "structure_id": "GO:0005739",
+      "name_ko": "미토콘드리아 4 · 인스턴스 344",
+      "name_en": "mitochondrion",
+      "color": "#e4755e",
+      "nodes": [
+        "GO_0005739_12"
+      ],
+      "made": false,
+      "triangles": 8258,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mito_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mito_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-mito_seg-s3.npz",
+        "input_sha256": "7abaacc6cd58dff3c8fd920dfd0237cc038d40c0e8deef04dee0600b3b136390",
+        "component_id": 1,
+        "component_voxels": 20551,
+        "components_before": 1,
+        "positive_voxels": 20551,
+        "minimum_component_voxels": 0,
+        "input_triangles": 12328,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 12328,
+        "maximum_simplification_error_um": 0.024,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "instance_id": 344,
+        "roi_edge_voxels": 0,
+        "translation_um": [
+          2.8,
+          -6.6,
+          0.2
+        ],
+        "uniform_scale": 1
+      }
+    },
+    {
+      "key": "GO:0005764",
+      "structure_id": "GO:0005764",
+      "name_ko": "리소좀",
+      "name_en": "lysosome",
+      "color": "#cc6b96",
+      "nodes": [
+        "GO_0005764_13"
+      ],
+      "made": false,
+      "triangles": 4354,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "lyso_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/lyso_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            4000,
+            4052
+          ],
+          [
+            376,
+            436
+          ],
+          [
+            936,
+            996
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "fine-lyso-lyso_seg-s1.npz",
+        "input_sha256": "a7843ec5f7b4ff6691a607da995c20684dd4e01e68b9a713dfe6a7b668134d84",
+        "uniform_scale": 3.604857383507336,
+        "translation_um": [
+          -1.7,
+          -5.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "key": "GO:0005768",
+      "structure_id": "GO:0005768",
+      "name_ko": "엔도솜",
+      "name_en": "endosome",
+      "color": "#9e72ab",
+      "nodes": [
+        "GO_0005768_14"
+      ],
+      "made": false,
+      "triangles": 13556,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "endo_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/endo_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3652,
+            3924
+          ],
+          [
+            136,
+            420
+          ],
+          [
+            2524,
+            2776
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "fine-endo-endo_seg-s1.npz",
+        "input_sha256": "78f0405ebd4b9d6b21b224ca5f05fbd72ab371ac938991e6cd7911cc0fb01483",
+        "uniform_scale": 0.5965322286103086,
+        "translation_um": [
+          -0.2,
+          -6.8,
+          0.2
+        ]
+      }
+    },
+    {
+      "key": "GO:0005811",
+      "structure_id": "GO:0005811",
+      "name_ko": "지방 방울",
+      "name_en": "lipid droplet",
+      "color": "#dfc56d",
+      "nodes": [
+        "GO_0005811_15"
+      ],
+      "made": false,
+      "triangles": 4352,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "ld_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/ld_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3484,
+            3880
+          ],
+          [
+            288,
+            492
+          ],
+          [
+            1144,
+            1360
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "fine-ld-ld_seg-s1.npz",
+        "input_sha256": "f23121ec83cf73b090aa8e3d6aac87a194f29c543813a6e66bc55d05a1927e09",
+        "uniform_scale": 0.2681558873980343,
+        "translation_um": [
+          -1.2,
+          -7.8,
+          0.1
+        ]
+      }
+    },
+    {
+      "key": "GO:0031982",
+      "structure_id": "GO:0031982",
+      "name_ko": "소낭",
+      "name_en": "vesicle",
+      "color": "#cfad79",
+      "nodes": [
+        "GO_0031982_16"
+      ],
+      "made": false,
+      "triangles": 536,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "vesicle_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/vesicle_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3366,
+            3806
+          ],
+          [
+            208,
+            568
+          ],
+          [
+            2426,
+            2866
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "golgi-vesicle_seg-s1.npz",
+        "input_sha256": "485ecd06e57a2ad6c323059c06f16f3d6a879d6aa379554fe7b81e0376adc4cf",
+        "positive_voxels": 212,
+        "minimum_component_voxels": 1,
+        "components_before": 1,
+        "components_retained": 1,
+        "removed_voxels": 0,
+        "input_triangles": 536,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 536,
+        "maximum_simplification_error_um": 0.006,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "instance_id": 24843,
+        "uniform_scale": 6.531972561088657
+      }
+    },
+    {
+      "key": "GO:0031982/17",
+      "structure_id": "GO:0031982",
+      "name_ko": "소낭",
+      "name_en": "vesicle",
+      "color": "#cfad79",
+      "nodes": [
+        "GO_0031982_17"
+      ],
+      "made": false,
+      "triangles": 532,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "vesicle_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/vesicle_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3366,
+            3806
+          ],
+          [
+            208,
+            568
+          ],
+          [
+            2426,
+            2866
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "golgi-vesicle_seg-s1.npz",
+        "input_sha256": "485ecd06e57a2ad6c323059c06f16f3d6a879d6aa379554fe7b81e0376adc4cf",
+        "positive_voxels": 217,
+        "minimum_component_voxels": 1,
+        "components_before": 1,
+        "components_retained": 1,
+        "removed_voxels": 0,
+        "input_triangles": 532,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 532,
+        "maximum_simplification_error_um": 0.006,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "instance_id": 16902,
+        "uniform_scale": 6.593040510194916
+      }
+    },
+    {
+      "key": "GO:0031982/18",
+      "structure_id": "GO:0031982",
+      "name_ko": "소낭",
+      "name_en": "vesicle",
+      "color": "#cfad79",
+      "nodes": [
+        "GO_0031982_18"
+      ],
+      "made": false,
+      "triangles": 556,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "vesicle_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/vesicle_seg/s1/",
+        "level": 1,
+        "roi_xyz": [
+          [
+            3366,
+            3806
+          ],
+          [
+            208,
+            568
+          ],
+          [
+            2426,
+            2866
+          ]
+        ],
+        "spacing_xyz_nm": [
+          8.0,
+          8.0,
+          6.88
+        ],
+        "cached_file": "golgi-vesicle_seg-s1.npz",
+        "input_sha256": "485ecd06e57a2ad6c323059c06f16f3d6a879d6aa379554fe7b81e0376adc4cf",
+        "positive_voxels": 221,
+        "minimum_component_voxels": 1,
+        "components_before": 1,
+        "components_retained": 1,
+        "removed_voxels": 0,
+        "input_triangles": 556,
+        "smoothing": "Taubin, explicit symmetric float adjacency; row sums verified 1",
+        "output_triangles": 556,
+        "maximum_simplification_error_um": 0.006,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds",
+        "instance_id": 496,
+        "uniform_scale": 6.527954464603344
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0000785",
+    "GO:0005634",
+    "GO:0005635",
+    "GO:0005643",
+    "GO:0005730",
+    "GO:0005739",
+    "GO:0005764",
+    "GO:0005768",
+    "GO:0005783",
+    "GO:0005794",
+    "GO:0005811",
+    "GO:0005886",
+    "GO:0030061",
+    "GO:0031982"
+  ],
+  "compression": "KHR_mesh_quantization (16-bit positions); uncompressed indices; normals rebuilt by viewer; no Draco",
+  "size_bytes": 3876756,
+  "sha256": "07176cb3ac499248026d9519e7d015dc42fc4bd186c2cd6293510fd86c432632",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_hela-2, jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "모든 소기관은 실측 분할 모양. 위치·상대 크기를 교육용으로 정리했으며 측정 좌표의 공간 정합은 아니다. 세포막·핵은 ¼ 절단.",
+    "골지는 ROI 경계에 닿지 않는 HeLa 인스턴스 8 연결 성분 전체, 소포체는 핵막 접촉점에서 측지 거리로 닫힌 선택. 상자 절단한 조각을 배치하지 않았다.",
+    "서로 다른 미토콘드리아 4개(s0 한 개, s3 인스턴스 309·366·344). s3 셋에는 크리스타를 합성하지 않았다.",
+    "중심체는 실측으로는 원통이 안 보임: 이번 정리판과 확대판에서 제외했다."
+  ],
+  "generation": {
+    "script": "scripts/build4.py; scripts/diagram4.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals",
+    "smoothing_note": "explicit symmetric float adjacency, normalized row sums=1"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 14259,
+    "bytes": 301996,
+    "sha256": "fc079855735ca79cabab7034ec6fdc1a6388a861a8afedbd3fdbce6a0e290ea1",
+    "measurement_use": false
+  },
+  "packaging5": {
+    "source_brief4_sha256": "c9216ec0497cabd987abf20e102f1a868218ec3a738e9705ddb35c1a35376167",
+    "meshes": [
+      {
+        "mesh": "GO_0005886_0",
+        "input": 41957,
+        "output": 28105,
+        "error_um": 0.0211491659283638,
+        "vertices": 14209,
+        "quantization_max_error_um": 1.6496867289348696e-06
+      },
+      {
+        "mesh": "GO_0005634_1",
+        "input": 22682,
+        "output": 15178,
+        "error_um": 0.015352359041571617,
+        "vertices": 7714,
+        "quantization_max_error_um": 6.441169351960915e-07
+      },
+      {
+        "mesh": "GO_0005635_2",
+        "input": 40940,
+        "output": 27188,
+        "error_um": 0.01776512898504734,
+        "vertices": 12606,
+        "quantization_max_error_um": 5.742621554716432e-07
+      },
+      {
+        "mesh": "GO_0005643_3",
+        "input": 12092,
+        "output": 8100,
+        "error_um": 0.0038338834419846535,
+        "vertices": 4242,
+        "quantization_max_error_um": 7.682416630169067e-05
+      },
+      {
+        "mesh": "GO_0000785_4",
+        "input": 139980,
+        "output": 93296,
+        "error_um": 0.018656495958566666,
+        "vertices": 46033,
+        "quantization_max_error_um": 6.987650825099353e-07
+      },
+      {
+        "mesh": "GO_0005730_5",
+        "input": 7018,
+        "output": 4694,
+        "error_um": 0.017959441989660263,
+        "vertices": 2377,
+        "quantization_max_error_um": 2.3790263493575169e-07
+      },
+      {
+        "mesh": "GO_0005794_6",
+        "input": 89948,
+        "output": 60134,
+        "error_um": 0.0045435503125190735,
+        "vertices": 29429,
+        "quantization_max_error_um": 4.9470766028643315e-05
+      },
+      {
+        "mesh": "GO_0005783_7",
+        "input": 69890,
+        "output": 46788,
+        "error_um": 0.006337080150842667,
+        "vertices": 23210,
+        "quantization_max_error_um": 2.9371813110374413e-07
+      },
+      {
+        "mesh": "GO_0005739_8",
+        "input": 17000,
+        "output": 11390,
+        "error_um": 0.0028065608348697424,
+        "vertices": 5697,
+        "quantization_max_error_um": 3.8643178028029306e-05
+      },
+      {
+        "mesh": "GO_0030061_9",
+        "input": 54842,
+        "output": 36692,
+        "error_um": 0.0023552137427031994,
+        "vertices": 18347,
+        "quantization_max_error_um": 4.4890549573884427e-07
+      },
+      {
+        "mesh": "GO_0005739_10",
+        "input": 18000,
+        "output": 12060,
+        "error_um": 0.0013819520827382803,
+        "vertices": 6032,
+        "quantization_max_error_um": 2.8049961431224147e-07
+      },
+      {
+        "mesh": "GO_0005739_11",
+        "input": 17644,
+        "output": 11820,
+        "error_um": 0.0011096172966063023,
+        "vertices": 5912,
+        "quantization_max_error_um": 3.67428137156813e-05
+      },
+      {
+        "mesh": "GO_0005739_12",
+        "input": 12328,
+        "output": 8258,
+        "error_um": 0.0011349336709827185,
+        "vertices": 4131,
+        "quantization_max_error_um": 3.959380960042636e-07
+      },
+      {
+        "mesh": "GO_0005764_13",
+        "input": 6500,
+        "output": 4354,
+        "error_um": 0.001469919690862298,
+        "vertices": 2179,
+        "quantization_max_error_um": 2.8772694759931757e-07
+      },
+      {
+        "mesh": "GO_0005768_14",
+        "input": 20236,
+        "output": 13556,
+        "error_um": 0.00413935212418437,
+        "vertices": 6722,
+        "quantization_max_error_um": 1.6116374686660638e-05
+      },
+      {
+        "mesh": "GO_0005811_15",
+        "input": 6498,
+        "output": 4352,
+        "error_um": 0.001232647686265409,
+        "vertices": 2176,
+        "quantization_max_error_um": 2.571809280809047e-07
+      },
+      {
+        "mesh": "GO_0031982_16",
+        "input": 536,
+        "output": 536,
+        "error_um": 0,
+        "vertices": 270,
+        "quantization_max_error_um": 2.482455622992119e-07
+      },
+      {
+        "mesh": "GO_0031982_17",
+        "input": 532,
+        "output": 532,
+        "error_um": 0,
+        "vertices": 268,
+        "quantization_max_error_um": 2.59282368713395e-07
+      },
+      {
+        "mesh": "GO_0031982_18",
+        "input": 556,
+        "output": 556,
+        "error_um": 0,
+        "vertices": 280,
+        "quantization_max_error_um": 2.64451275197933e-07
+      }
+    ]
+  }
+}

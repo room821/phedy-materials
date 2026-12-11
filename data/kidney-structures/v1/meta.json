@@ -1,0 +1,11 @@
+{
+  "id": "kidney-structures",
+  "version": 1,
+  "file": "data.json",
+  "count": 36,
+  "title_ko": "콩팥 도식·사실 공통 구조 목록",
+  "ontology_sha256": "d4751a15d7551a8414caee2628c62bf68301d567caf54ccfa3eef383ae7cbb61",
+  "ontology_policy_ko": "UBERON 원본 exact label과 FMA xref를 확인한 항목만 기입; 피라미드 번호를 속질 번호로 대체하지 않음. null은 미확인.",
+  "source": "Uberon primary ontology; Gray Anatomy 1918 plates 1127–1133",
+  "revision": "review3"
+}

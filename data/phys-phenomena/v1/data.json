@@ -1,0 +1,3168 @@
+{
+  "id": "phys-phenomena",
+  "version": 1,
+  "schema_version": "1.0",
+  "created": "2026-12-10",
+  "chapters": [
+    {
+      "id": "phys-chapter:mechanics",
+      "external_ids": {},
+      "name_ko": "역학",
+      "parent_ids": [],
+      "child_ids": [
+        "phys-law:kinematics",
+        "phys-law:newton1",
+        "phys-law:newton2",
+        "phys-law:newton3",
+        "phys-law:gravity",
+        "phys-law:work-energy",
+        "phys-law:energy",
+        "phys-law:momentum",
+        "phys-law:impulse",
+        "phys-law:circular",
+        "phys-law:rotation",
+        "phys-law:angular-momentum",
+        "phys-law:hooke",
+        "phys-law:pendulum",
+        "phys-law:buoyancy",
+        "phys-law:bernoulli"
+      ],
+      "ladder_level": "chapter"
+    },
+    {
+      "id": "phys-chapter:thermal",
+      "external_ids": {},
+      "name_ko": "열역학",
+      "parent_ids": [],
+      "child_ids": [
+        "phys-law:ideal-gas",
+        "phys-law:heat",
+        "phys-law:first-law",
+        "phys-law:second-law",
+        "phys-law:carnot",
+        "phys-law:kinetic-theory",
+        "phys-law:radiation"
+      ],
+      "ladder_level": "chapter"
+    },
+    {
+      "id": "phys-chapter:waves",
+      "external_ids": {},
+      "name_ko": "파동",
+      "parent_ids": [],
+      "child_ids": [
+        "phys-law:wave",
+        "phys-law:superposition",
+        "phys-law:standing",
+        "phys-law:doppler",
+        "phys-law:sound-intensity"
+      ],
+      "ladder_level": "chapter"
+    },
+    {
+      "id": "phys-chapter:electromagnetism",
+      "external_ids": {},
+      "name_ko": "전자기",
+      "parent_ids": [],
+      "child_ids": [
+        "phys-law:coulomb",
+        "phys-law:gauss",
+        "phys-law:potential",
+        "phys-law:capacitor",
+        "phys-law:ohm",
+        "phys-law:joule",
+        "phys-law:kirchhoff",
+        "phys-law:lorentz",
+        "phys-law:wire-field",
+        "phys-law:faraday",
+        "phys-law:inductor",
+        "phys-law:em-wave"
+      ],
+      "ladder_level": "chapter"
+    },
+    {
+      "id": "phys-chapter:optics",
+      "external_ids": {},
+      "name_ko": "광학",
+      "parent_ids": [],
+      "child_ids": [
+        "phys-law:reflection",
+        "phys-law:snell",
+        "phys-law:total-reflection",
+        "phys-law:lens",
+        "phys-law:interference",
+        "phys-law:diffraction",
+        "phys-law:polarization"
+      ],
+      "ladder_level": "chapter"
+    },
+    {
+      "id": "phys-chapter:modern",
+      "external_ids": {},
+      "name_ko": "현대 물리",
+      "parent_ids": [],
+      "child_ids": [
+        "phys-law:relativity",
+        "phys-law:mass-energy",
+        "phys-law:photoelectric",
+        "phys-law:compton",
+        "phys-law:de-broglie",
+        "phys-law:uncertainty",
+        "phys-law:bohr",
+        "phys-law:decay",
+        "phys-law:attenuation",
+        "phys-law:pair",
+        "phys-law:xray",
+        "phys-law:stopping",
+        "phys-law:cherenkov",
+        "phys-law:dose"
+      ],
+      "ladder_level": "chapter"
+    }
+  ],
+  "laws": [
+    {
+      "id": "phys-law:kinematics",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "등가속도 운동",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "x=x₀+v₀t+½at²",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Velocity",
+        "http://qudt.org/vocab/quantitykind/Acceleration",
+        "http://qudt.org/vocab/quantitykind/Time"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:kinematics"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "가속도 일정",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:newton1",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "관성 법칙",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "ΣF=0 ⇒ v=constant",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force",
+        "http://qudt.org/vocab/quantitykind/Velocity"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:newton1"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "관성계",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:newton2",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "뉴턴 제2법칙",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "ΣF=dp/dt=ma",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force",
+        "http://qudt.org/vocab/quantitykind/Mass",
+        "http://qudt.org/vocab/quantitykind/Momentum",
+        "http://qudt.org/vocab/quantitykind/Acceleration"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:newton2"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "ma는 질량 일정일 때",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:newton3",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "작용·반작용",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "F_AB=−F_BA",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:newton3"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "서로 다른 물체에 작용",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:gravity",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "만유인력",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "F=Gm₁m₂/r²",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force",
+        "http://qudt.org/vocab/quantitykind/Mass",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [
+        "codata2022:G"
+      ],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:gravity"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "구대칭 물체 밖 또는 점질량",
+      "simulation_ids": [
+        "inverse-square-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:work-energy",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "일·운동 에너지 정리",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "W_net=Δ(½mv²)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/Mass",
+        "http://qudt.org/vocab/quantitykind/Speed"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:work-energy"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "입자·질량 일정",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:energy",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "역학적 에너지 보존",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "K+U=constant",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/PotentialEnergy"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:energy"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "보존력만 일을 할 때",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:momentum",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "운동량 보존",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "Σp_before=Σp_after",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Momentum"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:momentum"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "계의 외부 충격량 0",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:impulse",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "충격량",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "J=∫Fdt=Δp",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force",
+        "http://qudt.org/vocab/quantitykind/Time",
+        "http://qudt.org/vocab/quantitykind/Momentum"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:impulse"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "관성계",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:circular",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "등속 원운동",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "a_c=v²/r",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Acceleration",
+        "http://qudt.org/vocab/quantitykind/Speed",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:circular"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "속력 일정, 가속도는 중심 방향",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:rotation",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "회전 운동",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "τ=Iα",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Torque",
+        "http://qudt.org/vocab/quantitykind/MomentOfInertia",
+        "http://qudt.org/vocab/quantitykind/AngularVelocity"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:rotation"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "고정 축·I 일정",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:angular-momentum",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "각운동량 보존",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "Στ_ext=0 ⇒ L=constant",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/AngularMomentum",
+        "http://qudt.org/vocab/quantitykind/Torque"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:angular-momentum"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "고립계 또는 외부 돌림힘 0",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:hooke",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "훅 법칙",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "F=−kx",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force",
+        "http://qudt.org/vocab/quantitykind/Displacement"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:hooke"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "탄성 한계 이내",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:pendulum",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "단진자",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "T≈2π√(ℓ/g)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Period",
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Acceleration"
+      ],
+      "constant_ids": [
+        "codata2022:g0"
+      ],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:pendulum"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "작은 진폭·질점·질량 없는 줄; g는 장소별 값",
+      "simulation_ids": [
+        "pendulum-lab",
+        "lab-bench"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:buoyancy",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "아르키메데스 원리",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "F_b=ρgV",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force",
+        "http://qudt.org/vocab/quantitykind/Density",
+        "http://qudt.org/vocab/quantitykind/Volume",
+        "http://qudt.org/vocab/quantitykind/Acceleration"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:buoyancy"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "정지 유체",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:bernoulli",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "베르누이 방정식",
+      "chapter_id": "phys-chapter:mechanics",
+      "formula": "p+½ρv²+ρgh=constant",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Pressure",
+        "http://qudt.org/vocab/quantitykind/Density",
+        "http://qudt.org/vocab/quantitykind/Speed",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:mechanics"
+      ],
+      "child_ids": [
+        "phys-experiment:bernoulli"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "정상·비점성·비압축성, 한 유선",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:ideal-gas",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "이상 기체 상태 방정식",
+      "chapter_id": "phys-chapter:thermal",
+      "formula": "pV=nRT",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Pressure",
+        "http://qudt.org/vocab/quantitykind/Volume",
+        "http://qudt.org/vocab/quantitykind/AmountOfSubstance",
+        "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      ],
+      "constant_ids": [
+        "codata2022:R"
+      ],
+      "parent_ids": [
+        "phys-chapter:thermal"
+      ],
+      "child_ids": [
+        "phys-experiment:ideal-gas"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "희박한 이상 기체",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:heat",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "열량과 비열",
+      "chapter_id": "phys-chapter:thermal",
+      "formula": "Q=mcΔT",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Heat",
+        "http://qudt.org/vocab/quantitykind/Mass",
+        "http://qudt.org/vocab/quantitykind/SpecificHeatCapacity",
+        "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:thermal"
+      ],
+      "child_ids": [
+        "phys-experiment:heat"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "상변화 없이 c 일정",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:first-law",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "열역학 제1법칙",
+      "chapter_id": "phys-chapter:thermal",
+      "formula": "ΔU=Q−W",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Heat",
+        "http://qudt.org/vocab/quantitykind/Work"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:thermal"
+      ],
+      "child_ids": [
+        "phys-experiment:first-law"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "W는 계가 외부에 한 일",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:second-law",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "열역학 제2법칙",
+      "chapter_id": "phys-chapter:thermal",
+      "formula": "ΔS_universe≥0",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Entropy"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:thermal"
+      ],
+      "child_ids": [
+        "phys-experiment:second-law"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "계와 주위 전체",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:carnot",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "카르노 효율",
+      "chapter_id": "phys-chapter:thermal",
+      "formula": "η_max=1−T_c/T_h",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature",
+        "http://qudt.org/vocab/quantitykind/Work",
+        "http://qudt.org/vocab/quantitykind/Heat"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:thermal"
+      ],
+      "child_ids": [
+        "phys-experiment:carnot"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "가역 기관·절대온도",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:kinetic-theory",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "기체 분자 운동론",
+      "chapter_id": "phys-chapter:thermal",
+      "formula": "⟨K⟩=3k_BT/2",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      ],
+      "constant_ids": [
+        "codata2022:kB"
+      ],
+      "parent_ids": [
+        "phys-chapter:thermal"
+      ],
+      "child_ids": [
+        "phys-experiment:kinetic-theory"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "고전적 단원자 기체, 병진 자유도",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:radiation",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "열복사",
+      "chapter_id": "phys-chapter:thermal",
+      "formula": "P=εσAT⁴",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Power",
+        "http://qudt.org/vocab/quantitykind/Area",
+        "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+      ],
+      "constant_ids": [
+        "codata2022:sigma"
+      ],
+      "parent_ids": [
+        "phys-chapter:thermal"
+      ],
+      "child_ids": [
+        "phys-experiment:radiation"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "순복사는 주위 T⁴ 항을 빼야 함",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:wave",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "파동의 속력",
+      "chapter_id": "phys-chapter:waves",
+      "formula": "v=fλ",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Speed",
+        "http://qudt.org/vocab/quantitykind/Frequency",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:waves"
+      ],
+      "child_ids": [
+        "phys-experiment:wave"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "같은 단색 성분의 위상속도",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:superposition",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "중첩 원리",
+      "chapter_id": "phys-chapter:waves",
+      "formula": "y=y₁+y₂",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Displacement"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:waves"
+      ],
+      "child_ids": [
+        "phys-experiment:superposition"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "선형 매질",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:standing",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "정상파",
+      "chapter_id": "phys-chapter:waves",
+      "formula": "f_n=nv/(2L)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Frequency",
+        "http://qudt.org/vocab/quantitykind/Speed",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:waves"
+      ],
+      "child_ids": [
+        "phys-experiment:standing"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "양끝 고정·균일한 줄",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:doppler",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "도플러 효과",
+      "chapter_id": "phys-chapter:waves",
+      "formula": "f′=f(v±v_o)/(v∓v_s)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Frequency",
+        "http://qudt.org/vocab/quantitykind/Speed"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:waves"
+      ],
+      "child_ids": [
+        "phys-experiment:doppler"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "음파·매질 기준·방향별 부호 선택",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:sound-intensity",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "소리 세기와 거리",
+      "chapter_id": "phys-chapter:waves",
+      "formula": "I=P/(4πr²)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Power",
+        "http://qudt.org/vocab/quantitykind/Area",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:waves"
+      ],
+      "child_ids": [
+        "phys-experiment:sound-intensity"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "자유 공간 점음원·등방 방사",
+      "simulation_ids": [
+        "inverse-square-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:coulomb",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "쿨롱 법칙",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "F=q₁q₂/(4πε₀r²)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force",
+        "http://qudt.org/vocab/quantitykind/ElectricCharge",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [
+        "codata2022:epsilon0"
+      ],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:coulomb"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "진공·정지 점전하",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:gauss",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "가우스 법칙",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "∮E·dA=Q_enc/ε₀",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricField",
+        "http://qudt.org/vocab/quantitykind/Area",
+        "http://qudt.org/vocab/quantitykind/ElectricCharge"
+      ],
+      "constant_ids": [
+        "codata2022:epsilon0"
+      ],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:gauss"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "폐곡면·진공",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:potential",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "전위와 전기장",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "E=−∇V",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricField",
+        "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:potential"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "정전기장",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:capacitor",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "평행판 축전기",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "C=ε₀A/d",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Capacitance",
+        "http://qudt.org/vocab/quantitykind/Area",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [
+        "codata2022:epsilon0"
+      ],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:capacitor"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "진공·가장자리 효과 무시",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:ohm",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "옴 법칙",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "V=IR",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricPotential",
+        "http://qudt.org/vocab/quantitykind/ElectricCurrent",
+        "http://qudt.org/vocab/quantitykind/Resistance"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:ohm"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "옴성 도체·온도 일정",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:joule",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "줄열",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "P=IV=I²R",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Power",
+        "http://qudt.org/vocab/quantitykind/ElectricCurrent",
+        "http://qudt.org/vocab/quantitykind/Resistance",
+        "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:joule"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "마지막 등호는 옴성 저항",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:kirchhoff",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "키르히호프 법칙",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "ΣI=0; ΣΔV=0",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricCurrent",
+        "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:kirchhoff"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "집중 소자·준정적 회로",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:lorentz",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "로런츠 힘",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "F=q(E+v×B)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Force",
+        "http://qudt.org/vocab/quantitykind/ElectricCharge",
+        "http://qudt.org/vocab/quantitykind/Velocity",
+        "http://qudt.org/vocab/quantitykind/ElectricField",
+        "http://qudt.org/vocab/quantitykind/MagneticFluxDensity"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:lorentz"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "고전적 하전입자",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:wire-field",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "긴 직선 전류의 자기장",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "B=μ₀I/(2πr)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/MagneticFluxDensity",
+        "http://qudt.org/vocab/quantitykind/ElectricCurrent",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [
+        "codata2022:mu0"
+      ],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:wire-field"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "매우 긴 직선·진공",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:faraday",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "패러데이 전자기 유도",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "ℰ=−dΦ_B/dt",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/ElectricPotential",
+        "http://qudt.org/vocab/quantitykind/MagneticFlux",
+        "http://qudt.org/vocab/quantitykind/Time"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:faraday"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "한 감은 코일·부호는 렌츠 법칙",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:inductor",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "자기 유도",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "ℰ=−L dI/dt",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Inductance",
+        "http://qudt.org/vocab/quantitykind/ElectricCurrent",
+        "http://qudt.org/vocab/quantitykind/ElectricPotential"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:inductor"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "L 일정",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:em-wave",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "전자기파",
+      "chapter_id": "phys-chapter:electromagnetism",
+      "formula": "c=1/√(μ₀ε₀)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Speed",
+        "http://qudt.org/vocab/quantitykind/ElectricField",
+        "http://qudt.org/vocab/quantitykind/MagneticFluxDensity"
+      ],
+      "constant_ids": [
+        "codata2022:c",
+        "codata2022:mu0",
+        "codata2022:epsilon0"
+      ],
+      "parent_ids": [
+        "phys-chapter:electromagnetism"
+      ],
+      "child_ids": [
+        "phys-experiment:em-wave"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "진공의 맥스웰 방정식",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:reflection",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "반사 법칙",
+      "chapter_id": "phys-chapter:optics",
+      "formula": "θ_i=θ_r",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:optics"
+      ],
+      "child_ids": [
+        "phys-experiment:reflection"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "법선 기준 각도",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:snell",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "굴절 법칙",
+      "chapter_id": "phys-chapter:optics",
+      "formula": "n₁sinθ₁=n₂sinθ₂",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/RefractiveIndex",
+        "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:optics"
+      ],
+      "child_ids": [
+        "phys-experiment:snell"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "등방 매질 경계",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:total-reflection",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "전반사",
+      "chapter_id": "phys-chapter:optics",
+      "formula": "sinθ_c=n₂/n₁",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/RefractiveIndex",
+        "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:optics"
+      ],
+      "child_ids": [
+        "phys-experiment:total-reflection"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "n₁>n₂",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:lens",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "얇은 렌즈",
+      "chapter_id": "phys-chapter:optics",
+      "formula": "1/f=1/d_o+1/d_i",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:optics"
+      ],
+      "child_ids": [
+        "phys-experiment:lens"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "근축·얇은 렌즈·실물체/실상 양의 부호",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:interference",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "이중 슬릿 간섭",
+      "chapter_id": "phys-chapter:optics",
+      "formula": "Δy=λL/d",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:optics"
+      ],
+      "child_ids": [
+        "phys-experiment:interference"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "결맞음·작은 각·원거리",
+      "simulation_ids": [
+        "interference-lab",
+        "lab-bench"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:diffraction",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "단일 슬릿 회절",
+      "chapter_id": "phys-chapter:optics",
+      "formula": "a sinθ=mλ (m≠0)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length",
+        "http://qudt.org/vocab/quantitykind/PlaneAngle",
+        "http://qudt.org/vocab/quantitykind/Wavelength"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:optics"
+      ],
+      "child_ids": [
+        "phys-experiment:diffraction"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "프라운호퍼 회절",
+      "simulation_ids": [
+        "interference-lab"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:polarization",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "말뤼스 법칙",
+      "chapter_id": "phys-chapter:optics",
+      "formula": "I=I₀cos²θ",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:optics"
+      ],
+      "child_ids": [
+        "phys-experiment:polarization"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "이상적 선형 편광판",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:relativity",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "특수 상대성 시간 지연",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "Δt=γΔτ; γ=1/√(1−v²/c²)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Time",
+        "http://qudt.org/vocab/quantitykind/Speed"
+      ],
+      "constant_ids": [
+        "codata2022:c"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:relativity"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "Δτ는 같은 장소에서 잰 고유시간",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:mass-energy",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "질량·에너지 동등성",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "E₀=mc²",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Mass",
+        "http://qudt.org/vocab/quantitykind/Speed"
+      ],
+      "constant_ids": [
+        "codata2022:c"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:mass-energy"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "정지 에너지",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:photoelectric",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "광전 효과",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "K_max=hf−Φ",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/KineticEnergy",
+        "http://qudt.org/vocab/quantitykind/Frequency",
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "constant_ids": [
+        "codata2022:h"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:photoelectric"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "단일 광자 흡수",
+      "simulation_ids": [
+        "interactions-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [
+        "photon-interactions"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:compton",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "콤프턴 산란",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "Δλ=h(1−cosθ)/(m_ec)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Wavelength",
+        "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      ],
+      "constant_ids": [
+        "codata2022:h",
+        "codata2022:me",
+        "codata2022:c"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:compton"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "처음 정지한 자유 전자",
+      "simulation_ids": [
+        "interactions-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [
+        "photon-interactions"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:de-broglie",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "드브로이 물질파",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "λ=h/p",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Wavelength",
+        "http://qudt.org/vocab/quantitykind/Momentum"
+      ],
+      "constant_ids": [
+        "codata2022:h"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:de-broglie"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "운동량 크기 p",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:uncertainty",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "불확정성 원리",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "σ_xσ_p≥ℏ/2",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Displacement",
+        "http://qudt.org/vocab/quantitykind/Momentum"
+      ],
+      "constant_ids": [
+        "codata2022:hbar"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:uncertainty"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "표준편차·동일 양자상태",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:bohr",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "보어 수소 원자",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "E_n=−E_H/(2n²)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy"
+      ],
+      "constant_ids": [
+        "codata2022:EH"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:bohr"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "무한 핵질량 비상대론 근사",
+      "simulation_ids": [
+        "atom-model-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [
+        "xray-lines"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:decay",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "방사성 붕괴",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "N=N₀ exp(−λt); T½=ln2/λ",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Time",
+        "http://qudt.org/vocab/quantitykind/Activity"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:decay"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "단일 핵종·일정 붕괴 상수",
+      "simulation_ids": [
+        "decay-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [
+        "radionuclides"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:attenuation",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "광자 감쇠",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "I=I₀ exp(−μx)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:attenuation"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "단색·좁은 빔·균질 물질",
+      "simulation_ids": [
+        "attenuation-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [
+        "photon-attenuation"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:pair",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "전자·양전자 쌍생성",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "E_γ≥2m_ec² (근사)",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Mass"
+      ],
+      "constant_ids": [
+        "codata2022:me",
+        "codata2022:c"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:pair"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "핵 반동 문턱 보정 생략",
+      "simulation_ids": [
+        "interactions-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [
+        "photon-interactions"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:xray",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "X선 발생",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "E_max=eV; ΔE=hf",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/ElectricPotential",
+        "http://qudt.org/vocab/quantitykind/Frequency"
+      ],
+      "constant_ids": [
+        "codata2022:e",
+        "codata2022:h"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:xray"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "전자의 표적 감속·껍질 전이",
+      "simulation_ids": [
+        "xray-spectrum-sim",
+        "xray-tube-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [
+        "xray-lines"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:stopping",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "하전입자 저지",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "S=−dE/dx",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Length"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:stopping"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "저지능·비정·브래그 봉우리",
+      "simulation_ids": [
+        "charged-particle-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [
+        "radiation-units"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:cherenkov",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "체렌코프 복사",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "cosθ=1/(nβ); β=v/c",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/PlaneAngle",
+        "http://qudt.org/vocab/quantitykind/RefractiveIndex",
+        "http://qudt.org/vocab/quantitykind/Speed"
+      ],
+      "constant_ids": [
+        "codata2022:c"
+      ],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:cherenkov"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "βn>1·위상 굴절률",
+      "simulation_ids": [
+        "cherenkov-sim"
+      ],
+      "simulation_status": "연결됨",
+      "dataset_ids": [],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    },
+    {
+      "id": "phys-law:dose",
+      "external_ids": {},
+      "external_id_status": "no-confirmed-global-law-identifier",
+      "name_ko": "흡수 선량과 선량 당량",
+      "chapter_id": "phys-chapter:modern",
+      "formula": "D=ε/m; H=QD",
+      "quantity_ids": [
+        "http://qudt.org/vocab/quantitykind/AbsorbedDose",
+        "http://qudt.org/vocab/quantitykind/DoseEquivalent",
+        "http://qudt.org/vocab/quantitykind/Energy",
+        "http://qudt.org/vocab/quantitykind/Mass"
+      ],
+      "constant_ids": [],
+      "parent_ids": [
+        "phys-chapter:modern"
+      ],
+      "child_ids": [
+        "phys-experiment:dose"
+      ],
+      "ladder_level": "law",
+      "course_levels": [
+        "고등 물리 I·II",
+        "대학 일반물리"
+      ],
+      "assumptions_ko": "H는 선량 당량; 유효선량과 혼동 금지",
+      "simulation_ids": [],
+      "simulation_status": "시뮬 없음",
+      "dataset_ids": [
+        "radiation-units"
+      ],
+      "field_sources": {
+        "formula": "editorial-physics",
+        "assumptions_ko": "editorial-physics",
+        "simulation_ids": "repo-index"
+      }
+    }
+  ],
+  "experiments": [
+    {
+      "id": "phys-experiment:kinematics",
+      "external_ids": {},
+      "name_ko": "경사면 수레의 위치 기록",
+      "parent_ids": [
+        "phys-law:kinematics"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:newton1",
+      "external_ids": {},
+      "name_ko": "공기 부상 궤도의 수레",
+      "parent_ids": [
+        "phys-law:newton1"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:newton2",
+      "external_ids": {},
+      "name_ko": "일정한 힘으로 수레 가속",
+      "parent_ids": [
+        "phys-law:newton2"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:newton3",
+      "external_ids": {},
+      "name_ko": "두 힘 센서 맞당기기",
+      "parent_ids": [
+        "phys-law:newton3"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:gravity",
+      "external_ids": {},
+      "name_ko": "비틀림 저울",
+      "parent_ids": [
+        "phys-law:gravity"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:work-energy",
+      "external_ids": {},
+      "name_ko": "경사로에서 속력 측정",
+      "parent_ids": [
+        "phys-law:work-energy"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:energy",
+      "external_ids": {},
+      "name_ko": "굴림 없는 진자 위치·속력 측정",
+      "parent_ids": [
+        "phys-law:energy"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:momentum",
+      "external_ids": {},
+      "name_ko": "두 수레 충돌",
+      "parent_ids": [
+        "phys-law:momentum"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:impulse",
+      "external_ids": {},
+      "name_ko": "충돌 힘 센서 적분",
+      "parent_ids": [
+        "phys-law:impulse"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:circular",
+      "external_ids": {},
+      "name_ko": "고무마개 회전",
+      "parent_ids": [
+        "phys-law:circular"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:rotation",
+      "external_ids": {},
+      "name_ko": "회전 원판과 추",
+      "parent_ids": [
+        "phys-law:rotation"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:angular-momentum",
+      "external_ids": {},
+      "name_ko": "회전 의자에서 팔 접기",
+      "parent_ids": [
+        "phys-law:angular-momentum"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:hooke",
+      "external_ids": {},
+      "name_ko": "용수철에 추 달기",
+      "parent_ids": [
+        "phys-law:hooke"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:pendulum",
+      "external_ids": {},
+      "name_ko": "길이에 따른 주기 측정",
+      "parent_ids": [
+        "phys-law:pendulum"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:buoyancy",
+      "external_ids": {},
+      "name_ko": "액체 속 물체의 무게 측정",
+      "parent_ids": [
+        "phys-law:buoyancy"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:bernoulli",
+      "external_ids": {},
+      "name_ko": "벤투리관 압력차",
+      "parent_ids": [
+        "phys-law:bernoulli"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:ideal-gas",
+      "external_ids": {},
+      "name_ko": "기체의 부피·압력 측정",
+      "parent_ids": [
+        "phys-law:ideal-gas"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:heat",
+      "external_ids": {},
+      "name_ko": "혼합 열량계",
+      "parent_ids": [
+        "phys-law:heat"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:first-law",
+      "external_ids": {},
+      "name_ko": "피스톤 기체 압축",
+      "parent_ids": [
+        "phys-law:first-law"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:second-law",
+      "external_ids": {},
+      "name_ko": "뜨거운 물과 찬물 혼합",
+      "parent_ids": [
+        "phys-law:second-law"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:carnot",
+      "external_ids": {},
+      "name_ko": "두 온도에서 열기관 효율 비교",
+      "parent_ids": [
+        "phys-law:carnot"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:kinetic-theory",
+      "external_ids": {},
+      "name_ko": "브라운 운동 관찰",
+      "parent_ids": [
+        "phys-law:kinetic-theory"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:radiation",
+      "external_ids": {},
+      "name_ko": "검은 표면의 복사 측정",
+      "parent_ids": [
+        "phys-law:radiation"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:wave",
+      "external_ids": {},
+      "name_ko": "줄 파동의 마루 간격 측정",
+      "parent_ids": [
+        "phys-law:wave"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:superposition",
+      "external_ids": {},
+      "name_ko": "두 파동 펄스의 만남",
+      "parent_ids": [
+        "phys-law:superposition"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:standing",
+      "external_ids": {},
+      "name_ko": "양끝 고정 줄의 공명",
+      "parent_ids": [
+        "phys-law:standing"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:doppler",
+      "external_ids": {},
+      "name_ko": "이동 음원 주파수 기록",
+      "parent_ids": [
+        "phys-law:doppler"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:sound-intensity",
+      "external_ids": {},
+      "name_ko": "거리별 음압 비교",
+      "parent_ids": [
+        "phys-law:sound-intensity"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:coulomb",
+      "external_ids": {},
+      "name_ko": "비틀림 저울 정전기 실험",
+      "parent_ids": [
+        "phys-law:coulomb"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:gauss",
+      "external_ids": {},
+      "name_ko": "도체 내부 전기장 측정",
+      "parent_ids": [
+        "phys-law:gauss"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:potential",
+      "external_ids": {},
+      "name_ko": "등전위선 그리기",
+      "parent_ids": [
+        "phys-law:potential"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:capacitor",
+      "external_ids": {},
+      "name_ko": "판 사이 간격과 정전 용량",
+      "parent_ids": [
+        "phys-law:capacitor"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:ohm",
+      "external_ids": {},
+      "name_ko": "저항의 전압·전류 측정",
+      "parent_ids": [
+        "phys-law:ohm"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:joule",
+      "external_ids": {},
+      "name_ko": "전열선 열량 측정",
+      "parent_ids": [
+        "phys-law:joule"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:kirchhoff",
+      "external_ids": {},
+      "name_ko": "갈림 회로 전류·전압 측정",
+      "parent_ids": [
+        "phys-law:kirchhoff"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:lorentz",
+      "external_ids": {},
+      "name_ko": "전자 빔의 휘어짐",
+      "parent_ids": [
+        "phys-law:lorentz"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:wire-field",
+      "external_ids": {},
+      "name_ko": "도선 주위 나침반",
+      "parent_ids": [
+        "phys-law:wire-field"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:faraday",
+      "external_ids": {},
+      "name_ko": "자석과 코일 유도 전압",
+      "parent_ids": [
+        "phys-law:faraday"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:inductor",
+      "external_ids": {},
+      "name_ko": "코일 전류 차단 응답",
+      "parent_ids": [
+        "phys-law:inductor"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:em-wave",
+      "external_ids": {},
+      "name_ko": "마이크로파 파장 측정",
+      "parent_ids": [
+        "phys-law:em-wave"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:reflection",
+      "external_ids": {},
+      "name_ko": "평면거울의 입사·반사각",
+      "parent_ids": [
+        "phys-law:reflection"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:snell",
+      "external_ids": {},
+      "name_ko": "반원형 유리 블록",
+      "parent_ids": [
+        "phys-law:snell"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:total-reflection",
+      "external_ids": {},
+      "name_ko": "프리즘 임계각",
+      "parent_ids": [
+        "phys-law:total-reflection"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:lens",
+      "external_ids": {},
+      "name_ko": "볼록렌즈 상 맺기",
+      "parent_ids": [
+        "phys-law:lens"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:interference",
+      "external_ids": {},
+      "name_ko": "슬릿 간격별 무늬 측정",
+      "parent_ids": [
+        "phys-law:interference"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:diffraction",
+      "external_ids": {},
+      "name_ko": "슬릿 폭과 첫 어두운 무늬",
+      "parent_ids": [
+        "phys-law:diffraction"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:polarization",
+      "external_ids": {},
+      "name_ko": "편광판 두 장 회전",
+      "parent_ids": [
+        "phys-law:polarization"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:relativity",
+      "external_ids": {},
+      "name_ko": "빠른 뮤온 수명 비교",
+      "parent_ids": [
+        "phys-law:relativity"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:mass-energy",
+      "external_ids": {},
+      "name_ko": "전자·양전자 소멸선",
+      "parent_ids": [
+        "phys-law:mass-energy"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:photoelectric",
+      "external_ids": {},
+      "name_ko": "정지 전압과 진동수",
+      "parent_ids": [
+        "phys-law:photoelectric"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:compton",
+      "external_ids": {},
+      "name_ko": "산란 X선 파장 비교",
+      "parent_ids": [
+        "phys-law:compton"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:de-broglie",
+      "external_ids": {},
+      "name_ko": "전자 회절",
+      "parent_ids": [
+        "phys-law:de-broglie"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:uncertainty",
+      "external_ids": {},
+      "name_ko": "단일 슬릿 뒤 전자 분포",
+      "parent_ids": [
+        "phys-law:uncertainty"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:bohr",
+      "external_ids": {},
+      "name_ko": "수소 선 스펙트럼",
+      "parent_ids": [
+        "phys-law:bohr"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:decay",
+      "external_ids": {},
+      "name_ko": "계수율과 시간 기록",
+      "parent_ids": [
+        "phys-law:decay"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:attenuation",
+      "external_ids": {},
+      "name_ko": "흡수체 두께별 계수",
+      "parent_ids": [
+        "phys-law:attenuation"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:pair",
+      "external_ids": {},
+      "name_ko": "쌍생성 사건 영상 비교",
+      "parent_ids": [
+        "phys-law:pair"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:xray",
+      "external_ids": {},
+      "name_ko": "관전압별 스펙트럼",
+      "parent_ids": [
+        "phys-law:xray"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:stopping",
+      "external_ids": {},
+      "name_ko": "물속 깊이별 에너지 침적",
+      "parent_ids": [
+        "phys-law:stopping"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:cherenkov",
+      "external_ids": {},
+      "name_ko": "투명 매질 속 빛 원뿔",
+      "parent_ids": [
+        "phys-law:cherenkov"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    },
+    {
+      "id": "phys-experiment:dose",
+      "external_ids": {},
+      "name_ko": "흡수 에너지와 질량 비교",
+      "parent_ids": [
+        "phys-law:dose"
+      ],
+      "child_ids": [],
+      "ladder_level": "experiment",
+      "kind": "suggested-demonstration",
+      "note_ko": "직접 작성한 대표 실험 제안. 실측 데이터는 포함하지 않음."
+    }
+  ],
+  "existing_materials": [
+    {
+      "id": "photon-attenuation",
+      "name_ko": "광자 질량감쇠계수·에너지흡수계수 표(물·연조직·뼈·납 등 17물질, NIST)",
+      "files": {
+        "data": "data/photon-attenuation/v1/data.js",
+        "json": "data/photon-attenuation/v1/data.json",
+        "meta": "data/photon-attenuation/v1/meta.json",
+        "guide": "data/photon-attenuation/v1/guide.md"
+      },
+      "role": "dataset"
+    },
+    {
+      "id": "photon-interactions",
+      "name_ko": "광자 상호작용별 단면적 표(간섭성·콤프턴·광전·쌍생성, 18물질, NIST XCOM)",
+      "files": {
+        "data": "data/photon-interactions/v1/data.js",
+        "json": "data/photon-interactions/v1/data.json",
+        "meta": "data/photon-interactions/v1/meta.json",
+        "guide": "data/photon-interactions/v1/guide.md"
+      },
+      "role": "dataset"
+    },
+    {
+      "id": "radionuclides",
+      "name_ko": "의료·방어용 핵종 27종 붕괴 자료(반감기·붕괴 방식·방출선 에너지와 비율)",
+      "files": {
+        "data": "data/radionuclides/v1/data.js",
+        "json": "data/radionuclides/v1/data.json",
+        "meta": "data/radionuclides/v1/meta.json",
+        "guide": "data/radionuclides/v1/guide.md"
+      },
+      "role": "dataset"
+    },
+    {
+      "id": "radiation-units",
+      "name_ko": "방사선 단위·상수·ICRP 가중계수와 선량한도 표",
+      "files": {
+        "data": "data/radiation-units/v1/data.js",
+        "json": "data/radiation-units/v1/data.json",
+        "meta": "data/radiation-units/v1/meta.json",
+        "guide": "data/radiation-units/v1/guide.md"
+      },
+      "role": "dataset"
+    },
+    {
+      "id": "xray-lines",
+      "name_ko": "특성 X선 에너지와 흡수끝 표(W·Mo·Rh·Cu·Pb·I·Ba·Gd, NIST)",
+      "files": {
+        "data": "data/xray-lines/v1/data.js",
+        "json": "data/xray-lines/v1/data.json",
+        "meta": "data/xray-lines/v1/meta.json",
+        "guide": "data/xray-lines/v1/guide.md"
+      },
+      "role": "dataset"
+    },
+    {
+      "id": "attenuation-sim",
+      "name_ko": "지수 감쇠·반가층 시뮬(물질·에너지·두께, 좁은 빔·넓은 빔)",
+      "files": {
+        "module": "parts/attenuation-sim/v1/index.js",
+        "guide": "parts/attenuation-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "interactions-sim",
+      "name_ko": "광자 상호작용 우세 영역 시뮬(광전·콤프턴·쌍생성 대 에너지, Z-에너지 세 구역 그림)",
+      "files": {
+        "module": "parts/interactions-sim/v1/index.js",
+        "guide": "parts/interactions-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "decay-sim",
+      "name_ko": "방사능 붕괴와 방사평형 시뮬(과도평형·영년평형·용리)",
+      "files": {
+        "module": "parts/decay-sim/v1/index.js",
+        "guide": "parts/decay-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "inverse-square-sim",
+      "name_ko": "역제곱 법칙 시뮬(거리와 선량률)",
+      "files": {
+        "module": "parts/inverse-square-sim/v1/index.js",
+        "guide": "parts/inverse-square-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "xray-spectrum-sim",
+      "name_ko": "X선 스펙트럼 시뮬(제동복사·특성선, kVp·mA·여과, 선질 경화)",
+      "files": {
+        "module": "parts/xray-spectrum-sim/v1/index.js",
+        "guide": "parts/xray-spectrum-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "atom-model-sim",
+      "name_ko": "원자 모형 변천 시뮬(톰슨 → 러더퍼드 산란 → 보어 준위·광자 → 여기·전리)",
+      "files": {
+        "module": "parts/atom-model-sim/v1/index.js",
+        "guide": "parts/atom-model-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "charged-particle-sim",
+      "name_ko": "하전입자와 물질 시뮬(충돌·방사 저지능, 브래그 피크·SOBP, 비정과 비적)",
+      "files": {
+        "module": "parts/charged-particle-sim/v1/index.js",
+        "guide": "parts/charged-particle-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "xray-tube-sim",
+      "name_ko": "X선관 시뮬(단면 구조, 열전자 방출·가속·표적 충돌, 관전압·관전류, 열과 X선 비율)",
+      "files": {
+        "module": "parts/xray-tube-sim/v1/index.js",
+        "guide": "parts/xray-tube-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "cherenkov-sim",
+      "name_ko": "체렌코프 복사 시뮬(문턱 속도, 원뿔 파면, cosθ = 1/(nβ))",
+      "files": {
+        "module": "parts/cherenkov-sim/v1/index.js",
+        "guide": "parts/cherenkov-sim/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "lab-bench",
+      "name_ko": "가상 실험대 부품(본보기: 측정값 표·그래프·추세선·우연 오차·CSV, 실험을 얹는 틀)",
+      "files": {
+        "module": "parts/lab-bench/v1/index.js",
+        "guide": "parts/lab-bench/v1/guide.md"
+      },
+      "role": "framework"
+    },
+    {
+      "id": "pendulum-lab",
+      "name_ko": "단진자 실험(실험대 본보기: 줄 길이와 주기, 큰 진폭 보정)",
+      "files": {
+        "module": "parts/pendulum-lab/v1/index.js",
+        "guide": "parts/pendulum-lab/v1/guide.md"
+      },
+      "role": "simulation"
+    },
+    {
+      "id": "interference-lab",
+      "name_ko": "이중 슬릿 간섭 실험(실험대 본보기: 무늬 간격, 단일 슬릿 회절 포락선)",
+      "files": {
+        "module": "parts/interference-lab/v1/index.js",
+        "guide": "parts/interference-lab/v1/guide.md"
+      },
+      "role": "simulation"
+    }
+  ]
+}

@@ -1,0 +1,1997 @@
+{
+  "id": "cell-jurkat-real-3d",
+  "title_ko": "Jurkat 세포 · 실측 ¼ 절단",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -6.127009391784668,
+      -10.209270238876343,
+      -3.3271621763706207
+    ],
+    [
+      6.127009391784668,
+      10.209270238876343,
+      3.3271621763706207
+    ]
+  ],
+  "dimensions_um": [
+    12.254018783569336,
+    20.418540477752686,
+    6.6543243527412415
+  ],
+  "origin_translation_display_um": [
+    30.25240421295166,
+    13.069780588150024,
+    -4.0293470323085785
+  ],
+  "parts": [
+    {
+      "key": "GO:0005886",
+      "structure_id": "GO:0005886",
+      "name_ko": "세포막",
+      "name_en": "plasma membrane",
+      "color": "#48a896",
+      "nodes": [
+        "GO_0005886_0"
+      ],
+      "made": false,
+      "triangles": 24335,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "pm_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/pm_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-pm_seg-s3.npz",
+        "input_sha256": "2f02cbc91b581150f6d086050fd86d7443ef2b703cad68b00c298ea9073a161c",
+        "boundary_inferred": true,
+        "positive_voxels": 21134327,
+        "minimum_component_voxels": 0,
+        "input_triangles": 1764136,
+        "output_triangles": 56496
+      }
+    },
+    {
+      "key": "GO:0005634",
+      "structure_id": "GO:0005634",
+      "name_ko": "핵",
+      "name_en": "nucleus",
+      "color": "#8b6fc0",
+      "nodes": [
+        "GO_0005634_1"
+      ],
+      "made": false,
+      "triangles": 14167,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "nucleus_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/nucleus_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-nucleus_seg-s3.npz",
+        "input_sha256": "1483f56f6ce4982679b880abe2e0c8447322659e81afbb2eac8930feeda01829",
+        "positive_voxels": 10298314,
+        "minimum_component_voxels": 24,
+        "components_before": 13,
+        "components_retained": 2,
+        "removed_voxels": 47,
+        "input_triangles": 833430,
+        "output_triangles": 31482
+      }
+    },
+    {
+      "key": "GO:0005635",
+      "structure_id": "GO:0005635",
+      "name_ko": "핵막",
+      "name_en": "nuclear envelope",
+      "color": "#b19bd8",
+      "nodes": [
+        "GO_0005635_2"
+      ],
+      "made": false,
+      "triangles": 24437,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "ne_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/ne_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-ne_seg-s3.npz",
+        "input_sha256": "6bd6165f37c0d4ebdf565c30ca02bd829954aa776d693e36fed2d336c284c4b2",
+        "positive_voxels": 244288,
+        "minimum_component_voxels": 24,
+        "components_before": 957,
+        "components_retained": 119,
+        "removed_voxels": 3066,
+        "input_triangles": 843144,
+        "output_triangles": 53072
+      }
+    },
+    {
+      "key": "GO:0005643",
+      "structure_id": "GO:0005643",
+      "name_ko": "핵막 구멍",
+      "name_en": "nuclear pore",
+      "color": "#e6b4e8",
+      "nodes": [
+        "GO_0005643_3"
+      ],
+      "made": false,
+      "triangles": 7156,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "np_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/np_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-np_seg-s3.npz",
+        "input_sha256": "17e3800c7f34de2f1bb75aa1624685abe3ec21f9ca555e00518824662984fcd1",
+        "positive_voxels": 2348,
+        "minimum_component_voxels": 1,
+        "components_before": 317,
+        "components_retained": 317,
+        "removed_voxels": 0,
+        "input_triangles": 16996,
+        "output_triangles": 16996,
+        "maximum_simplification_error_um": 0.024,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds"
+      }
+    },
+    {
+      "key": "GO:0000785",
+      "structure_id": "GO:0000785",
+      "name_ko": "염색질",
+      "name_en": "chromatin",
+      "color": "#8060aa",
+      "nodes": [
+        "GO_0000785_4"
+      ],
+      "made": false,
+      "triangles": 86388,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "chrom_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/chrom_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-chrom_seg-s3.npz",
+        "input_sha256": "b9902ed972780a26cd8d460e9e9e9ddeaa0b57146b3d4c3687e8d0f5b3221ac1",
+        "positive_voxels": 1984345,
+        "minimum_component_voxels": 64,
+        "components_before": 7144,
+        "components_retained": 169,
+        "removed_voxels": 25961,
+        "input_triangles": 2779660,
+        "output_triangles": 203760
+      }
+    },
+    {
+      "key": "GO:0005730",
+      "structure_id": "GO:0005730",
+      "name_ko": "인",
+      "name_en": "nucleolus",
+      "color": "#553582",
+      "nodes": [
+        "GO_0005730_5"
+      ],
+      "made": false,
+      "triangles": 4564,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "nucleolus_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/nucleolus_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-nucleolus_seg-s3.npz",
+        "input_sha256": "40c193100a4cd9b61607e9df6afe4fa3c03fb53b193d6e7134c41e389b26eed2",
+        "positive_voxels": 180042,
+        "minimum_component_voxels": 24,
+        "components_before": 15,
+        "components_retained": 6,
+        "removed_voxels": 65,
+        "input_triangles": 190342,
+        "output_triangles": 8878
+      }
+    },
+    {
+      "key": "GO:0005739",
+      "structure_id": "GO:0005739",
+      "name_ko": "미토콘드리아",
+      "name_en": "mitochondrion",
+      "color": "#e4755e",
+      "nodes": [
+        "GO_0005739_6"
+      ],
+      "made": false,
+      "triangles": 15249,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mito_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mito_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-mito_seg-s3.npz",
+        "input_sha256": "7abaacc6cd58dff3c8fd920dfd0237cc038d40c0e8deef04dee0600b3b136390",
+        "positive_voxels": 1087534,
+        "minimum_component_voxels": 24,
+        "components_before": 42,
+        "components_retained": 35,
+        "removed_voxels": 7,
+        "input_triangles": 830126,
+        "output_triangles": 30680
+      }
+    },
+    {
+      "key": "GO:0005783",
+      "structure_id": "GO:0005783",
+      "name_ko": "소포체",
+      "name_en": "endoplasmic reticulum",
+      "color": "#518bc2",
+      "nodes": [
+        "GO_0005783_7"
+      ],
+      "made": false,
+      "triangles": 113647,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "er_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/er_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-er_seg-s3.npz",
+        "input_sha256": "63acdc09f4a164810b64c7bb707d5052b0cab9b7ab170d05730eb17c22b2dab6",
+        "positive_voxels": 1114029,
+        "minimum_component_voxels": 64,
+        "components_before": 2783,
+        "components_retained": 215,
+        "removed_voxels": 20557,
+        "input_triangles": 4332078,
+        "output_triangles": 331520
+      }
+    },
+    {
+      "key": "GO:0070971",
+      "structure_id": "GO:0070971",
+      "name_ko": "소포체 출구",
+      "name_en": "ER exit site",
+      "color": "#518bc2",
+      "nodes": [
+        "GO_0070971_8"
+      ],
+      "made": false,
+      "triangles": 2318,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "eres_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/eres_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-eres_seg-s3.npz",
+        "input_sha256": "ac9d1b701af661ec6476eec1f11609f329a375a96997f4baf397f4966ca34f1c",
+        "positive_voxels": 3954,
+        "minimum_component_voxels": 1,
+        "components_before": 526,
+        "components_retained": 526,
+        "removed_voxels": 0,
+        "input_triangles": 27962,
+        "output_triangles": 2444
+      }
+    },
+    {
+      "key": "GO:0005794",
+      "structure_id": "GO:0005794",
+      "name_ko": "골지체",
+      "name_en": "Golgi apparatus",
+      "color": "#df9b4b",
+      "nodes": [
+        "GO_0005794_9"
+      ],
+      "made": false,
+      "triangles": 33116,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "golgi_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/golgi_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-golgi_seg-s3.npz",
+        "input_sha256": "14e02409d941e63165266b9931675c99d161e2a0f6326214eadea0db965279ca",
+        "positive_voxels": 154387,
+        "minimum_component_voxels": 64,
+        "components_before": 772,
+        "components_retained": 51,
+        "removed_voxels": 4872,
+        "input_triangles": 605282,
+        "output_triangles": 61490
+      }
+    },
+    {
+      "key": "GO:0031982",
+      "structure_id": "GO:0031982",
+      "name_ko": "소낭",
+      "name_en": "vesicle",
+      "color": "#cfad79",
+      "nodes": [
+        "GO_0031982_10"
+      ],
+      "made": false,
+      "triangles": 12756,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "vesicle_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/vesicle_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-vesicle_seg-s3.npz",
+        "input_sha256": "1af0cadd6a1b9e468939859bb136dfa3725f9ebd0b7806bb3900a0bbe68e7862",
+        "positive_voxels": 2852,
+        "minimum_component_voxels": 1,
+        "components_before": 2355,
+        "components_retained": 2355,
+        "removed_voxels": 0,
+        "input_triangles": 22868,
+        "output_triangles": 22868,
+        "maximum_simplification_error_um": 0.024,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds"
+      }
+    },
+    {
+      "key": "GO:0005768",
+      "structure_id": "GO:0005768",
+      "name_ko": "엔도솜",
+      "name_en": "endosome",
+      "color": "#9e72ab",
+      "nodes": [
+        "GO_0005768_11"
+      ],
+      "made": false,
+      "triangles": 18974,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "endo_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/endo_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-endo_seg-s3.npz",
+        "input_sha256": "f193523b0febbacc3536c9c9222c0b603bf40bb70a13d95412ab52528bb19cc5",
+        "positive_voxels": 200910,
+        "minimum_component_voxels": 24,
+        "components_before": 2333,
+        "components_retained": 1033,
+        "removed_voxels": 11692,
+        "input_triangles": 543400,
+        "output_triangles": 38606
+      }
+    },
+    {
+      "key": "GO:0005764",
+      "structure_id": "GO:0005764",
+      "name_ko": "리소좀",
+      "name_en": "lysosome",
+      "color": "#cc6b96",
+      "nodes": [
+        "GO_0005764_12"
+      ],
+      "made": false,
+      "triangles": 96,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "lyso_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/lyso_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-lyso_seg-s3.npz",
+        "input_sha256": "a21364ec3c15f1fe9e7f9c274b8c623183e85fd3ff16e4ff9c26682d1e52de12",
+        "positive_voxels": 179,
+        "minimum_component_voxels": 1,
+        "components_before": 2,
+        "components_retained": 2,
+        "removed_voxels": 0,
+        "input_triangles": 560,
+        "output_triangles": 560
+      }
+    },
+    {
+      "key": "GO:0005811",
+      "structure_id": "GO:0005811",
+      "name_ko": "지방 방울",
+      "name_en": "lipid droplet",
+      "color": "#dfc56d",
+      "nodes": [
+        "GO_0005811_13"
+      ],
+      "made": false,
+      "triangles": 4450,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "ld_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/ld_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-ld_seg-s3.npz",
+        "input_sha256": "feb4d8a3e2a722873364d17c57ef97c13a6f610d71695c9fb74c3b5d37aa09be",
+        "positive_voxels": 79799,
+        "minimum_component_voxels": 24,
+        "components_before": 472,
+        "components_retained": 281,
+        "removed_voxels": 1722,
+        "input_triangles": 202770,
+        "output_triangles": 11898
+      }
+    },
+    {
+      "key": "GO:0005874",
+      "structure_id": "GO:0005874",
+      "name_ko": "미세 소관",
+      "name_en": "microtubule",
+      "color": "#48a1ad",
+      "nodes": [
+        "GO_0005874_14"
+      ],
+      "made": false,
+      "triangles": 688,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mt-out_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mt-out_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-mt-out_seg-s3.npz",
+        "input_sha256": "4c267e9fbe179d590b035f83e909b39e2ef85573dc64f2a3fefba3f2ae876194",
+        "positive_voxels": 99,
+        "minimum_component_voxels": 1,
+        "components_before": 85,
+        "components_retained": 85,
+        "removed_voxels": 0,
+        "input_triangles": 792,
+        "output_triangles": 792
+      }
+    },
+    {
+      "key": "GO:0005813",
+      "structure_id": "GO:0005813",
+      "name_ko": "중심체",
+      "name_en": "centrosome",
+      "color": "#ce8e59",
+      "nodes": [
+        "GO_0005813_15"
+      ],
+      "made": false,
+      "triangles": 3000,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "cent_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/cent_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-cent_seg-s3.npz",
+        "input_sha256": "4c431d865a6f5de427e34322eead615b658336d1ca773cbf7a2a642f3ae51052",
+        "positive_voxels": 410,
+        "minimum_component_voxels": 1,
+        "components_before": 60,
+        "components_retained": 60,
+        "removed_voxels": 0,
+        "input_triangles": 3048,
+        "output_triangles": 3000
+      }
+    },
+    {
+      "key": "GO:0005814",
+      "structure_id": "GO:0005814",
+      "name_ko": "중심립",
+      "name_en": "centriole",
+      "color": "#ab713d",
+      "nodes": [
+        "GO_0005814_16"
+      ],
+      "made": false,
+      "triangles": 16,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "cent-dapp_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/cent-dapp_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-cent-dapp_seg-s3.npz",
+        "input_sha256": "e0dfb48574cfe9da6dbba74c4e3922278a32b7e1982b14f1eb713156284679e5",
+        "positive_voxels": 2,
+        "minimum_component_voxels": 1,
+        "components_before": 2,
+        "components_retained": 2,
+        "removed_voxels": 0,
+        "input_triangles": 16,
+        "output_triangles": 16
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0000785",
+    "GO:0005634",
+    "GO:0005635",
+    "GO:0005643",
+    "GO:0005730",
+    "GO:0005739",
+    "GO:0005764",
+    "GO:0005768",
+    "GO:0005783",
+    "GO:0005794",
+    "GO:0005811",
+    "GO:0005813",
+    "GO:0005814",
+    "GO:0005874",
+    "GO:0005886",
+    "GO:0031982",
+    "GO:0070971"
+  ],
+  "compression": "KHR_mesh_quantization (16-bit positions); uncompressed indices; normals rebuilt by viewer; no Draco",
+  "size_bytes": 3627236,
+  "sha256": "2718f0d586c92dfd72fe975d9ff34f66d50ed864d5e46e8dd0b4ea9f9bfd80be",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "소포체 기본 불투명도 0.16. 핵·미토콘드리아가 먼저 보이도록 원본 재질만 조정했다.",
+    "전체 문맥은 s3(32×32×27.52 nm), 확대판은 s0/s1. 전체판에서 미세 구조를 해석하지 않는다.",
+    "세포 외곽은 PM/ECS 기반 추정. 추정 경계로 소기관을 선택했으므로 인접 세포 오염 가능성을 배제할 수 없다.",
+    "¼은 화면 X>중심, Z>중심의 분면 표면을 제거. 절단면은 새로 채우지 않아 내부 실측 구조가 보인다.",
+    "chrom과 nhchrom은 중첩 분류. 독립 개수로 합산하지 않는다. 리보솜은 s3에서 0으로 확대판에 보존."
+  ],
+  "generation": {
+    "script": "scripts/build_brief3.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 30206,
+    "bytes": 662224,
+    "sha256": "f51b154faf3553bb7362d3e3f47107528f376e9dcce7e6dfdf744c24ca1af82b",
+    "measurement_use": false
+  },
+  "full_cell_dimensions_um_display_xyz": [
+    14.686298370361328,
+    20.420544862747192,
+    6.659396171569824
+  ],
+  "full_cell_dimensions_um_source_xyz": [
+    14.686298370361328,
+    6.659396171569824,
+    20.420544862747192
+  ],
+  "boundary_selection": {
+    "selection": "largest enclosed section containing nucleus instance 10; PM+ECS barrier, binary closing radius 2 s3 voxels; excludes sections leaking to ROI edge",
+    "bounds_local_s3": [
+      [
+        33,
+        492
+      ],
+      [
+        22,
+        230
+      ],
+      [
+        4,
+        746
+      ]
+    ],
+    "voxel_count": 21134327,
+    "slices": [
+      {
+        "y": 22,
+        "area": 4382,
+        "closing_radius_voxels": 8
+      },
+      {
+        "y": 23,
+        "area": 4575,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 24,
+        "area": 4343,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 25,
+        "area": 5016,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 26,
+        "area": 6967,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 27,
+        "area": 10163,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 28,
+        "area": 13318,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 29,
+        "area": 20570,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 30,
+        "area": 25263,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 31,
+        "area": 28497,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 32,
+        "area": 33183,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 33,
+        "area": 36579,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 34,
+        "area": 42189,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 35,
+        "area": 45773,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 36,
+        "area": 50325,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 37,
+        "area": 54758,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 38,
+        "area": 61032,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 39,
+        "area": 64265,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 40,
+        "area": 67257,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 41,
+        "area": 70398,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 42,
+        "area": 71801,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 43,
+        "area": 74843,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 44,
+        "area": 77529,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 45,
+        "area": 80532,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 46,
+        "area": 83608,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 47,
+        "area": 90097,
+        "closing_radius_voxels": 4
+      },
+      {
+        "y": 48,
+        "area": 106039,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 49,
+        "area": 119097,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 50,
+        "area": 108912,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 51,
+        "area": 108994,
+        "closing_radius_voxels": 4
+      },
+      {
+        "y": 52,
+        "area": 102072,
+        "closing_radius_voxels": 8
+      },
+      {
+        "y": 60,
+        "area": 121178,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 61,
+        "area": 123392,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 62,
+        "area": 122556,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 63,
+        "area": 118577,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 64,
+        "area": 126848,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 65,
+        "area": 125141,
+        "closing_radius_voxels": 4
+      },
+      {
+        "y": 66,
+        "area": 127375,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 67,
+        "area": 128011,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 68,
+        "area": 127481,
+        "closing_radius_voxels": 4
+      },
+      {
+        "y": 69,
+        "area": 127133,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 70,
+        "area": 127331,
+        "closing_radius_voxels": 8
+      },
+      {
+        "y": 71,
+        "area": 128632,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 72,
+        "area": 129783,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 73,
+        "area": 129488,
+        "closing_radius_voxels": 8
+      },
+      {
+        "y": 74,
+        "area": 130576,
+        "closing_radius_voxels": 8
+      },
+      {
+        "y": 75,
+        "area": 132036,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 76,
+        "area": 132641,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 77,
+        "area": 133374,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 78,
+        "area": 134026,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 79,
+        "area": 134929,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 80,
+        "area": 135132,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 81,
+        "area": 133616,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 82,
+        "area": 134427,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 83,
+        "area": 135430,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 84,
+        "area": 136015,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 85,
+        "area": 136840,
+        "closing_radius_voxels": 6
+      },
+      {
+        "y": 86,
+        "area": 136886,
+        "closing_radius_voxels": 8
+      },
+      {
+        "y": 87,
+        "area": 137647,
+        "closing_radius_voxels": 8
+      },
+      {
+        "y": 103,
+        "area": 157597,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 104,
+        "area": 157896,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 105,
+        "area": 157942,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 106,
+        "area": 158126,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 107,
+        "area": 156540,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 108,
+        "area": 156775,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 109,
+        "area": 156836,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 110,
+        "area": 157250,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 111,
+        "area": 157417,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 112,
+        "area": 157953,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 113,
+        "area": 157864,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 114,
+        "area": 157501,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 115,
+        "area": 157200,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 116,
+        "area": 157099,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 117,
+        "area": 156860,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 118,
+        "area": 156394,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 119,
+        "area": 155991,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 120,
+        "area": 155559,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 121,
+        "area": 155118,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 122,
+        "area": 154776,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 123,
+        "area": 154402,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 124,
+        "area": 153757,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 125,
+        "area": 153033,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 126,
+        "area": 152404,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 127,
+        "area": 151666,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 128,
+        "area": 151155,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 129,
+        "area": 150498,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 130,
+        "area": 149882,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 131,
+        "area": 149216,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 132,
+        "area": 148500,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 133,
+        "area": 147917,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 134,
+        "area": 147620,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 135,
+        "area": 146753,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 136,
+        "area": 145793,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 137,
+        "area": 144830,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 138,
+        "area": 143631,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 139,
+        "area": 142657,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 140,
+        "area": 141772,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 141,
+        "area": 140804,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 142,
+        "area": 139776,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 143,
+        "area": 138890,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 144,
+        "area": 137986,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 145,
+        "area": 136992,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 146,
+        "area": 135911,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 147,
+        "area": 134960,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 148,
+        "area": 134048,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 149,
+        "area": 133118,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 150,
+        "area": 132058,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 151,
+        "area": 131014,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 152,
+        "area": 130048,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 153,
+        "area": 128855,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 154,
+        "area": 127915,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 155,
+        "area": 126793,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 156,
+        "area": 125596,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 157,
+        "area": 124473,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 158,
+        "area": 123193,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 159,
+        "area": 121927,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 160,
+        "area": 120654,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 161,
+        "area": 119255,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 162,
+        "area": 117986,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 163,
+        "area": 116675,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 164,
+        "area": 115438,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 165,
+        "area": 114187,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 166,
+        "area": 112712,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 167,
+        "area": 111281,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 168,
+        "area": 109898,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 169,
+        "area": 108686,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 170,
+        "area": 106888,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 171,
+        "area": 105495,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 172,
+        "area": 104072,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 173,
+        "area": 102416,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 174,
+        "area": 100771,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 175,
+        "area": 99125,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 176,
+        "area": 97483,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 177,
+        "area": 96149,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 178,
+        "area": 94643,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 179,
+        "area": 94140,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 180,
+        "area": 91736,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 181,
+        "area": 91327,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 182,
+        "area": 88487,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 183,
+        "area": 88147,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 184,
+        "area": 86405,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 185,
+        "area": 85252,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 186,
+        "area": 83796,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 187,
+        "area": 81854,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 188,
+        "area": 79965,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 189,
+        "area": 78034,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 190,
+        "area": 76105,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 191,
+        "area": 74133,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 192,
+        "area": 71995,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 193,
+        "area": 69864,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 194,
+        "area": 67603,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 195,
+        "area": 65286,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 196,
+        "area": 63199,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 197,
+        "area": 61204,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 198,
+        "area": 59163,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 199,
+        "area": 57109,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 200,
+        "area": 55144,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 201,
+        "area": 53077,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 202,
+        "area": 50499,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 203,
+        "area": 48639,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 204,
+        "area": 46650,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 205,
+        "area": 44728,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 206,
+        "area": 42824,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 207,
+        "area": 41037,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 208,
+        "area": 39117,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 209,
+        "area": 37367,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 210,
+        "area": 35686,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 211,
+        "area": 34006,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 212,
+        "area": 32344,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 213,
+        "area": 30609,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 214,
+        "area": 28822,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 215,
+        "area": 27105,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 216,
+        "area": 25274,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 217,
+        "area": 23100,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 218,
+        "area": 20878,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 219,
+        "area": 18852,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 220,
+        "area": 16961,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 221,
+        "area": 15061,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 222,
+        "area": 13110,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 223,
+        "area": 11464,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 224,
+        "area": 10294,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 225,
+        "area": 8664,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 226,
+        "area": 7184,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 227,
+        "area": 5481,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 228,
+        "area": 1825,
+        "closing_radius_voxels": 2
+      },
+      {
+        "y": 229,
+        "area": 966,
+        "closing_radius_voxels": 2
+      }
+    ],
+    "boundary_inferred": true,
+    "interpolated_slices": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102
+    ],
+    "note": "Cell shell is a region fill derived from PM/ECS, not the unmodified membrane label. Adaptive 64–256 nm closing; missing internal sections interpolated by signed distance; not a manually proofread whole2-cell instance."
+  },
+  "packaging5": {
+    "source_brief4_sha256": "bf38832d3561a09d38f682657c9455bb529a3bb64ae8a58736012b6cc53fc885",
+    "meshes": [
+      {
+        "mesh": "GO_0005886_0",
+        "input": 41957,
+        "output": 24335,
+        "error_um": 0.02442137710750103,
+        "vertices": 12328,
+        "quantization_max_error_um": 1.6640423872906178e-06
+      },
+      {
+        "mesh": "GO_0005634_1",
+        "input": 24479,
+        "output": 14167,
+        "error_um": 0.025545259937644005,
+        "vertices": 7212,
+        "quantization_max_error_um": 0.00014480642472603552
+      },
+      {
+        "mesh": "GO_0005635_2",
+        "input": 42827,
+        "output": 24437,
+        "error_um": 0.02899174951016903,
+        "vertices": 11307,
+        "quantization_max_error_um": 0.00013940060572814288
+      },
+      {
+        "mesh": "GO_0005643_3",
+        "input": 12348,
+        "output": 7156,
+        "error_um": 0.007012999150902033,
+        "vertices": 3782,
+        "quantization_max_error_um": 0.00010948962293351333
+      },
+      {
+        "mesh": "GO_0000785_4",
+        "input": 150508,
+        "output": 86388,
+        "error_um": 0.030291803181171417,
+        "vertices": 42493,
+        "quantization_max_error_um": 7.990445516224037e-07
+      },
+      {
+        "mesh": "GO_0005730_5",
+        "input": 7882,
+        "output": 4564,
+        "error_um": 0.02920890785753727,
+        "vertices": 2280,
+        "quantization_max_error_um": 4.3405840471855736e-07
+      },
+      {
+        "mesh": "GO_0005739_6",
+        "input": 26435,
+        "output": 15249,
+        "error_um": 0.02706315368413925,
+        "vertices": 7685,
+        "quantization_max_error_um": 1.4831911880454936e-06
+      },
+      {
+        "mesh": "GO_0005783_7",
+        "input": 268025,
+        "output": 113647,
+        "error_um": 0.03928714245557785,
+        "vertices": 48959,
+        "quantization_max_error_um": 1.1065486148425332e-06
+      },
+      {
+        "mesh": "GO_0070971_8",
+        "input": 2318,
+        "output": 2318,
+        "error_um": 0,
+        "vertices": 1744,
+        "quantization_max_error_um": 9.597777398610055e-07
+      },
+      {
+        "mesh": "GO_0005794_9",
+        "input": 59962,
+        "output": 33116,
+        "error_um": 0.0316610224545002,
+        "vertices": 12821,
+        "quantization_max_error_um": 0.00017021910008721309
+      },
+      {
+        "mesh": "GO_0031982_10",
+        "input": 21996,
+        "output": 12756,
+        "error_um": 0.008593911305069923,
+        "vertices": 10866,
+        "quantization_max_error_um": 0.00024165928938227964
+      },
+      {
+        "mesh": "GO_0005768_11",
+        "input": 33062,
+        "output": 18974,
+        "error_um": 0.030680770054459572,
+        "vertices": 11218,
+        "quantization_max_error_um": 0.00023555938688105284
+      },
+      {
+        "mesh": "GO_0005764_12",
+        "input": 96,
+        "output": 96,
+        "error_um": 0,
+        "vertices": 50,
+        "quantization_max_error_um": 4.659927082669792e-07
+      },
+      {
+        "mesh": "GO_0005811_13",
+        "input": 7690,
+        "output": 4450,
+        "error_um": 0.0312376469373703,
+        "vertices": 2657,
+        "quantization_max_error_um": 0.0002230214127868038
+      },
+      {
+        "mesh": "GO_0005874_14",
+        "input": 688,
+        "output": 688,
+        "error_um": 0,
+        "vertices": 488,
+        "quantization_max_error_um": 7.834116762390893e-07
+      },
+      {
+        "mesh": "GO_0005813_15",
+        "input": 3000,
+        "output": 3000,
+        "error_um": 0,
+        "vertices": 1534,
+        "quantization_max_error_um": 9.563791999139057e-07
+      },
+      {
+        "mesh": "GO_0005814_16",
+        "input": 16,
+        "output": 16,
+        "error_um": 0,
+        "vertices": 12,
+        "quantization_max_error_um": 2.8249269328263606e-07
+      }
+    ]
+  }
+}

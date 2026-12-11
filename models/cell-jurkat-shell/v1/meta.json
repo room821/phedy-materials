@@ -1,0 +1,128 @@
+{
+  "id": "cell-jurkat-shell-3d",
+  "title_ko": "Jurkat 세포 · 닫힌 외곽",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -7.343149185180664,
+      -10.210272431373596,
+      -3.329698085784912
+    ],
+    [
+      7.343149185180664,
+      10.210272431373596,
+      3.329698085784912
+    ]
+  ],
+  "dimensions_um": [
+    14.686298370361328,
+    20.420544862747192,
+    6.659396171569824
+  ],
+  "origin_translation_display_um": [
+    31.438608169555664,
+    13.07054078578949,
+    -4.029923915863037
+  ],
+  "parts": [
+    {
+      "key": "GO:0005886",
+      "structure_id": "GO:0005886",
+      "name_ko": "세포막",
+      "name_en": "plasma membrane",
+      "color": "#48a896",
+      "nodes": [
+        "GO_0005886_0"
+      ],
+      "made": false,
+      "triangles": 264586,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "pm_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/pm_seg/s3/",
+        "level": 3,
+        "roi_xyz": [
+          [
+            720,
+            1220
+          ],
+          [
+            0,
+            330
+          ],
+          [
+            100,
+            1000
+          ]
+        ],
+        "spacing_xyz_nm": [
+          32.0,
+          32.0,
+          27.52
+        ],
+        "cached_file": "whole2-pm_seg-s3.npz",
+        "input_sha256": "2f02cbc91b581150f6d086050fd86d7443ef2b703cad68b00c298ea9073a161c",
+        "boundary_inferred": true,
+        "watertight": false,
+        "open_boundary_edges": 0,
+        "nonmanifold_edges": 27,
+        "positive_voxels": 21134327,
+        "minimum_component_voxels": 0,
+        "input_triangles": 1764136,
+        "output_triangles": 1764136,
+        "maximum_simplification_error_um": 0.024,
+        "simplifier": "meshoptimizer; LockBorder, PreserveFolds"
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0005886"
+  ],
+  "compression": "KHR_mesh_quantization (16-bit positions); uncompressed indices; normals rebuilt by viewer; no Draco",
+  "size_bytes": 4232264,
+  "sha256": "345747b7e0fd5157b98a7b450400f86576924619c6ad60f3cb1baddc4a5b25d1",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "PM·ECS 분할에서 복원한 영역. 닫힌 표면을 유지하기 위해 이 외곽 메시에는 감축을 적용하지 않았다. 경계 추정·64–256 nm 닫기·일부 단면 보간을 포함."
+  ],
+  "generation": {
+    "script": "scripts/build_brief3.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 5706,
+    "bytes": 103392,
+    "sha256": "1c5a8d9bd9d5f03cd44ac5617d037c0e812dd37e707ed4ea50d9ef7bbfe4ad8d",
+    "measurement_use": false
+  },
+  "packaging5": {
+    "source_brief4_sha256": "9a4a11740067940008b652fe5e3d8aaff9307dfed7dfb507d05108fc41360ae2",
+    "meshes": [
+      {
+        "mesh": "GO_0005886_0",
+        "input": 1764136,
+        "output": 264586,
+        "error_um": 0.00788260716944933,
+        "vertices": 132002,
+        "quantization_max_error_um": 0.0002607297884451267
+      }
+    ]
+  }
+}

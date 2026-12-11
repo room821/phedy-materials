@@ -1,0 +1,427 @@
+{
+  "id": "bio-levels",
+  "version": 1,
+  "levels": [
+    {
+      "id": "bio-level:molecule",
+      "external_ids": {
+        "concept": "CHEBI:25367"
+      },
+      "name_ko": "분자",
+      "name_en": "molecule",
+      "order": 0,
+      "parent_id": "bio-level:organelle",
+      "child_ids": [],
+      "ladder_level": "molecule",
+      "representative_ko": "ATP와 물",
+      "references": [
+        {
+          "dataset": "chem-molecules",
+          "id": "pubchem:5957"
+        },
+        {
+          "dataset": "chem-molecules",
+          "id": "pubchem:962"
+        }
+      ],
+      "description_ko": "작은 화학 실체가 생명 활동의 재료가 된다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:organelle",
+      "external_ids": {
+        "concept": "GO:0043226"
+      },
+      "name_ko": "세포소기관",
+      "name_en": "organelle",
+      "order": 1,
+      "parent_id": "bio-level:cell",
+      "child_ids": [
+        "bio-level:molecule"
+      ],
+      "ladder_level": "organelle",
+      "representative_ko": "미토콘드리아",
+      "references": [
+        {
+          "dataset": "bio-organelles",
+          "id": "GO:0005739"
+        }
+      ],
+      "description_ko": "세포 안의 구조가 특정 기능을 맡는다. 리보솜·막·세포벽도 이 탐색 단계에서 함께 다룬다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:cell",
+      "external_ids": {
+        "concept": "CL:0000000"
+      },
+      "name_ko": "세포",
+      "name_en": "cell",
+      "order": 2,
+      "parent_id": "bio-level:tissue",
+      "child_ids": [
+        "bio-level:organelle"
+      ],
+      "ladder_level": "cell",
+      "representative_ko": "동물·식물·세균 세포",
+      "references": [
+        {
+          "dataset": "bio-cells",
+          "id": "CL:0000540"
+        },
+        {
+          "dataset": "bio-cells",
+          "id": "CL:0000232"
+        }
+      ],
+      "description_ko": "세포는 생명 활동의 기본 단위다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:tissue",
+      "external_ids": {
+        "concept": "UBERON:0000479"
+      },
+      "name_ko": "조직",
+      "name_en": "tissue",
+      "order": 3,
+      "parent_id": "bio-level:organ",
+      "child_ids": [
+        "bio-level:cell"
+      ],
+      "ladder_level": "tissue",
+      "representative_ko": "뼈 조직과 상피 조직",
+      "references": [
+        {
+          "dataset": "bio-cells",
+          "id": "CL:0000137"
+        },
+        {
+          "material_id": "osteon-3d",
+          "files": {
+            "model": "models/osteon/v1/osteon.glb.js",
+            "meta": "models/osteon/v1/meta.js",
+            "guide": "models/osteon/v1/guide.md"
+          },
+          "name_ko": "골단위(뼈 조직)"
+        },
+        {
+          "material_id": "basic-tissues-3d",
+          "files": {
+            "model": "models/basic-tissues/v1/micro-basic-tissues.glb.js",
+            "meta": "models/basic-tissues/v1/meta.js",
+            "guide": "models/basic-tissues/v1/guide.md"
+          },
+          "name_ko": "기본 조직 16가지(상피 6·결합조직 4·연골 3·근육 3, 현미 구조)"
+        }
+      ],
+      "description_ko": "세포와 세포외 바탕질이 조직을 이룬다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:organ",
+      "external_ids": {
+        "concept": "UBERON:0000062"
+      },
+      "name_ko": "기관",
+      "name_en": "organ",
+      "order": 4,
+      "parent_id": "bio-level:system",
+      "child_ids": [
+        "bio-level:tissue"
+      ],
+      "ladder_level": "organ",
+      "representative_ko": "허파와 콩팥",
+      "references": [
+        {
+          "material_id": "lung-organ-diagram-3d",
+          "files": {
+            "model": "models/lung-organ-diagram/v1/lung-organ-diagram.glb.js",
+            "meta": "models/lung-organ-diagram/v1/meta.js",
+            "guide": "models/lung-organ-diagram/v1/guide.md"
+          },
+          "name_ko": "(도식) 허파 전체(허파엽, 기관지 나무, 허파동맥·정맥; 사실판과 같은 구조 목록 lung-structures)"
+        },
+        {
+          "material_id": "lung-real-3d",
+          "files": {
+            "model": "models/lung-real/v1/lung-real.glb.js",
+            "meta": "models/lung-real/v1/meta.js",
+            "guide": "models/lung-real/v1/guide.md"
+          },
+          "name_ko": "(사실) 왼허파 일부(HiP-CT 실제 스캔: 기관지·혈관, 스캔 범위에서 잘린 면은 옅게 닫음)"
+        },
+        {
+          "material_id": "kidney-left-3d",
+          "files": {
+            "model": "models/kidney-left/v1/kidney-left.glb.js",
+            "meta": "models/kidney-left/v1/meta.js",
+            "guide": "models/kidney-left/v1/guide.md"
+          },
+          "name_ko": "왼콩팥 속 구조(관상 단면: 겉질·피라미드·콩팥잔·깔때기·엽사이·활꼴동맥)"
+        }
+      ],
+      "description_ko": "여러 조직이 함께 특정 기능을 수행한다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:system",
+      "external_ids": {
+        "concept": "UBERON:0000467"
+      },
+      "name_ko": "기관계",
+      "name_en": "system",
+      "order": 5,
+      "parent_id": "bio-level:organism",
+      "child_ids": [
+        "bio-level:organ"
+      ],
+      "ladder_level": "system",
+      "representative_ko": "호흡계와 소화계",
+      "references": [
+        {
+          "material_id": "respiratory-3d",
+          "files": {
+            "model": "models/respiratory/v1/respiratory.glb.js",
+            "meta": "models/respiratory/v1/meta.js",
+            "guide": "models/respiratory/v1/guide.md"
+          },
+          "name_ko": "호흡계통(기관·기관지 가지·폐혈관·가로막)"
+        },
+        {
+          "material_id": "digestive-3d",
+          "files": {
+            "model": "models/digestive/v1/digestive.glb.js",
+            "meta": "models/digestive/v1/meta.js",
+            "guide": "models/digestive/v1/guide.md"
+          },
+          "name_ko": "소화계통(식도·위·장·간·이자·쓸개)"
+        }
+      ],
+      "description_ko": "관련 기관들이 기능적으로 연결된다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:organism",
+      "external_ids": {
+        "concept": "COB:0000022"
+      },
+      "name_ko": "개체",
+      "name_en": "organism",
+      "order": 6,
+      "parent_id": "bio-level:population",
+      "child_ids": [
+        "bio-level:system"
+      ],
+      "ladder_level": "organism",
+      "representative_ko": "사람·애기장대·대장균",
+      "references": [
+        {
+          "dataset": "bio-taxa",
+          "id": "ncbi:9606"
+        },
+        {
+          "dataset": "bio-taxa",
+          "id": "ncbi:3702"
+        },
+        {
+          "dataset": "bio-taxa",
+          "id": "ncbi:562"
+        }
+      ],
+      "description_ko": "하나의 생물 개체. 분류군은 개체의 종류를 참조하며 특정 개인의 ID가 아니다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:population",
+      "external_ids": {
+        "concept": "PCO:0000001"
+      },
+      "name_ko": "개체군",
+      "name_en": "population",
+      "order": 7,
+      "parent_id": "bio-level:community",
+      "child_ids": [
+        "bio-level:organism"
+      ],
+      "ladder_level": "population",
+      "representative_ko": "한 논의 벼 개체군",
+      "references": [
+        {
+          "dataset": "bio-taxa",
+          "id": "ncbi:4530"
+        },
+        {
+          "dataset": "geo-korea",
+          "id": "gb:68945753B5424648896322"
+        }
+      ],
+      "description_ko": "일정한 시간·장소에 사는 같은 종의 집단. 예시는 가상이며 실제 개체 수 자료가 아니다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:community",
+      "external_ids": {
+        "concept": "PCO:0000002"
+      },
+      "name_ko": "군집",
+      "name_en": "community",
+      "order": 8,
+      "parent_id": "bio-level:ecosystem",
+      "child_ids": [
+        "bio-level:population"
+      ],
+      "ladder_level": "community",
+      "representative_ko": "논의 생물 군집",
+      "references": [
+        {
+          "dataset": "bio-taxa",
+          "id": "ncbi:4530"
+        },
+        {
+          "dataset": "bio-taxa",
+          "id": "ncbi:562"
+        }
+      ],
+      "description_ko": "여러 종의 개체군이 함께 존재하는 집합. 예시의 조합은 교육용이며 현장 조사 자료가 아니다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:ecosystem",
+      "external_ids": {
+        "concept": "ENVO:01001110"
+      },
+      "name_ko": "생태계",
+      "name_en": "ecosystem",
+      "order": 9,
+      "parent_id": "bio-level:biosphere",
+      "child_ids": [
+        "bio-level:community"
+      ],
+      "ladder_level": "ecosystem",
+      "representative_ko": "논 생태계",
+      "references": [
+        {
+          "dataset": "geo-korea",
+          "id": "gb:68945753B5424648896322"
+        }
+      ],
+      "description_ko": "군집과 물·토양·빛 등 비생물 요소의 상호작용. 행정 경계가 생태계 경계는 아니다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    },
+    {
+      "id": "bio-level:biosphere",
+      "external_ids": {
+        "concept": "ENVO:01000817"
+      },
+      "name_ko": "생물권",
+      "name_en": "biosphere",
+      "order": 10,
+      "parent_id": null,
+      "child_ids": [
+        "bio-level:ecosystem"
+      ],
+      "ladder_level": "biosphere",
+      "representative_ko": "지구 생물권",
+      "references": [
+        {
+          "dataset": "geo-world",
+          "id": "iso:KOR"
+        }
+      ],
+      "description_ko": "지구의 생물과 상호작용하는 환경을 포함한다. 나라 ID는 지도 탐색용 위치 참조다.",
+      "size": null,
+      "size_note_ko": "생물학적 조직 단계는 고정된 길이 구간이 아님. 실제 개체·구조의 size 필드를 사용.",
+      "field_sources": {
+        "external_ids": "GO/CL/UBERON/PCO/ENVO/CHEBI concept IDs; ontology exact lookup where locally supplied",
+        "order": "curation: educational organizational sequence, not metric size",
+        "parent_id": "curation: next broader organization; not taxonomic is_a",
+        "references": "existing repo/index.json and new canonical IDs"
+      }
+    }
+  ],
+  "direction": "small_to_large",
+  "default_level": "bio-level:cell",
+  "default_organelle": "GO:0005739",
+  "models": {
+    "animal": "cell-animal-diagram-3d",
+    "plant": "cell-plant-diagram-3d",
+    "bacterium": "cell-bacterium-diagram-3d",
+    "real": "cell-hela-real-3d"
+  },
+  "datasets": {
+    "bio-organelles": "../../bio-organelles/v1/data.js",
+    "bio-cells": "../../bio-cells/v1/data.js",
+    "bio-taxa": "../../bio-taxa/v1/data.js"
+  }
+}

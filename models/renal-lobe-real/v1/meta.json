@@ -1,0 +1,1060 @@
+{
+  "id": "renal-lobe-real-3d",
+  "version": 1,
+  "revision": "kidney-pair-review3",
+  "title_ko": "겉질 조각 · 1.29 μm 토리 후보 2개",
+  "file": "renal-lobe-real.glb",
+  "units": "um",
+  "unit_um": 1,
+  "meters_per_unit": 1e-06,
+  "default_scene": "whole",
+  "parts": [
+    {
+      "structure_id": "kidney.glomerulus",
+      "node": "kidney.glomerulus__01",
+      "name_ko": "토리(추정)",
+      "name_en": "Renal glomerulus",
+      "color": "#9B62B4",
+      "color_rgb": [
+        155,
+        98,
+        180
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "1.29μm 원본에서 주머니 경계 안의 치밀한 토리 모양을 선택. 2배 stride 후 영상 gradient로 진화시킨 3D 표면. 전체 토리의 완전한 바깥 경계가 아니라 내부 관찰 조직의 부분 분할; 모세혈관·발세포는 별도 동정 못 함.",
+      "source_instance_id": 1,
+      "source_mask_voxels": 153168,
+      "source_intensity_threshold": 25666.2109375,
+      "envelope_voxels": 204225,
+      "source_dataset_seed_xyz": [
+        1066,
+        1041,
+        9984
+      ],
+      "segmentation": {
+        "method": "morphological geodesic active contour",
+        "iterations": 65,
+        "init_seed_radius_working_vox": 35,
+        "gradient_sigma_working_vox": 3.5,
+        "alpha": 2000,
+        "balloon": 1,
+        "threshold": 0.6,
+        "smoothing": 2,
+        "bbox_native_zyx": [
+          [
+            136,
+            392
+          ],
+          [
+            24,
+            280
+          ],
+          [
+            48,
+            304
+          ]
+        ],
+        "seed_native_zyx": [
+          256,
+          145,
+          170
+        ],
+        "working_stride": 2
+      },
+      "partial_segmentation": true,
+      "nodes": [
+        "kidney.glomerulus__01"
+      ],
+      "group": "glomerulus",
+      "bounds": [
+        [
+          109.91624633789063,
+          86.5974740600586,
+          225.90179962158203
+        ],
+        [
+          327.0133837890625,
+          292.81565185546873,
+          427.05383056640625
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.glomerulus",
+      "node": "kidney.glomerulus__02",
+      "name_ko": "토리(추정)",
+      "name_en": "Renal glomerulus",
+      "color": "#9B62B4",
+      "color_rgb": [
+        155,
+        98,
+        180
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "1.29μm 원본에서 주머니 경계 안의 치밀한 토리 모양을 선택. 2배 stride 후 영상 gradient로 진화시킨 3D 표면. 전체 토리의 완전한 바깥 경계가 아니라 내부 관찰 조직의 부분 분할; 모세혈관·발세포는 별도 동정 못 함.",
+      "source_instance_id": 2,
+      "source_mask_voxels": 133956,
+      "source_intensity_threshold": 25024.7109375,
+      "envelope_voxels": 178609,
+      "source_dataset_seed_xyz": [
+        1306,
+        1426,
+        9984
+      ],
+      "segmentation": {
+        "method": "morphological geodesic active contour",
+        "iterations": 65,
+        "init_seed_radius_working_vox": 35,
+        "gradient_sigma_working_vox": 3.5,
+        "alpha": 2000,
+        "balloon": 1,
+        "threshold": 0.6,
+        "smoothing": 2,
+        "bbox_native_zyx": [
+          [
+            136,
+            392
+          ],
+          [
+            392,
+            640
+          ],
+          [
+            280,
+            536
+          ]
+        ],
+        "seed_native_zyx": [
+          256,
+          530,
+          410
+        ],
+        "working_stride": 2
+      },
+      "partial_segmentation": true,
+      "nodes": [
+        "kidney.glomerulus__02"
+      ],
+      "group": "glomerulus",
+      "bounds": [
+        [
+          416.7763244628906,
+          584.4144970703126,
+          236.0445913696289
+        ],
+        [
+          610.1484405517579,
+          785.6912609863282,
+          421.7437567138672
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "kidney.context",
+      "node": "kidney.context",
+      "name_ko": "주변 관찰 조직",
+      "name_en": "Observed tissue context",
+      "color": "#C4B9AE",
+      "color_rgb": [
+        196,
+        185,
+        174
+      ],
+      "display_alpha": 0.3,
+      "made": false,
+      "anatomical_identity": "scan_visible_structure",
+      "evidence_ko": "같은 1.29μm 추가 ROI의 실제 고신호 관찰 조직. stride2 Gaussian0.9 > 25673.1. 조직 종류 미분류. z=250..258 native, 12.9μm 얇은 단면만 주변 문맥으로 남기고 덩이 문맥은 제거. 취득 경계는 열어 둠.",
+      "source_mask_voxels": 213034,
+      "source_isosurface_before_decimation": 497522,
+      "nodes": [
+        "kidney.context"
+      ],
+      "group": "context",
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          319.78009033203125
+        ],
+        [
+          820.4400024414062,
+          820.4400024414062,
+          334.9919128417969
+        ]
+      ],
+      "closed": false
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "kidney.glomerulus__01",
+      "vertices": 18867,
+      "triangles": 38000,
+      "watertight": false
+    },
+    {
+      "node": "kidney.glomerulus__02",
+      "vertices": 19046,
+      "triangles": 38000,
+      "watertight": false
+    },
+    {
+      "node": "kidney.context",
+      "vertices": 26582,
+      "triangles": 54499,
+      "watertight": false
+    }
+  ],
+  "structure_registry": "../../codex/kidney-pair/out-data/kidney-structures/data.json",
+  "license": "CC BY 4.0",
+  "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
+  "optimization3": {
+    "bytes": 1819328,
+    "triangles": 130499,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "review": {
+    "directory": "../../codex/kidney-pair/review3"
+  },
+  "source": "HiP-CT LADAF-2020-27 kidney-left 1.29um central-column; newly acquired cortical ROI, not a complete renal lobe",
+  "credit": "Human Organ Atlas / HiP-CT / ESRF, CC BY 4.0; DOI 10.15151/ESRF-DC-572174012",
+  "doi": "10.15151/ESRF-DC-572174012",
+  "voxel_size_um": 1.29,
+  "working_voxel_um": 2.58,
+  "working_stride": 2,
+  "input_file": "/Users/sarimyun/Library/Application Support/Claude/side-session-notes/local_c9394e67-5dfc-4080-83b3-b78a6f3addb5/materials/work/codex/kidney-pair/cache/cortex_native.npy",
+  "source_shape_zyx": [
+    640,
+    640,
+    640
+  ],
+  "source_dataset_crop_xyz": [
+    896,
+    896,
+    9728
+  ],
+  "source_dataset_url": "https://storage.googleapis.com/ucl-hip-ct-35a68e99feaae8932b1d44da0358940b/LADAF-2020-27/kidney-left/1.29um_central-column_bm05",
+  "source_dataset_level": 0,
+  "source_dataset_download_missing_blocks": 0,
+  "specimen_scope": {
+    "whole_organ": false,
+    "whole_lobe": false,
+    "cortex_only": true
+  },
+  "geometry_provenance": {
+    "made": false,
+    "method": "image-driven geodesic contour of observed glomerular interiors and measured intensity context",
+    "initialization": "manual seed points are initialization only; seed spheres are never exported",
+    "registration_ko": "같은 고해상도 dataset 안의 crop 위치는 알려져 있음. organ/12um 별도 스캔과의 정합변환은 미제공."
+  },
+  "glomerular_instances": [
+    {
+      "instance": 1,
+      "bounds_um": [
+        [
+          109.91624633789063,
+          86.5974740600586,
+          225.90179962158203
+        ],
+        [
+          327.0133837890625,
+          292.81565185546873,
+          427.05383056640625
+        ]
+      ],
+      "voxels": 153168,
+      "mask_sha256": "bdfd2faab099603106b70d0ff326058d21b34e00c54f746e528db0a5167d86f0",
+      "partial_segmentation": true
+    },
+    {
+      "instance": 2,
+      "bounds_um": [
+        [
+          416.7763244628906,
+          584.4144970703126,
+          236.0445913696289
+        ],
+        [
+          610.1484405517579,
+          785.6912609863282,
+          421.7437567138672
+        ]
+      ],
+      "voxels": 133956,
+      "mask_sha256": "a2a3278a6119ad778ec390276f5d26ba41ee7e3fa04abd77096e5e53195f6be1",
+      "partial_segmentation": true
+    }
+  ],
+  "limitations_ko": [
+    "토리 후보 2개의 내부 조직 부분 분할이다. 바깥 주머니 전체와 모세혈관 개별 고리는 못 가름.",
+    "상대적으로 조밀한 조직과 주머니 경계를 원본 세 방향으로 확인했지만 전문가 정답 분할은 없다.",
+    "이 겉질 ROI는 콩팥엽 전체나 겉질·속질 경계판이 아니다. 기존 실패한 renal-lobe-real-3d를 이 명시적 겉질 조각으로 교체했다.",
+    "1.29μm dataset 내부의 crop 위치는 알려져 있지만 장기/12.1μm dataset에 대한 취득 위치 정합은 미제공."
+  ],
+  "bounds": [
+    [
+      0.0,
+      0.0,
+      225.90179962158203
+    ],
+    [
+      820.4400024414062,
+      820.4400024414062,
+      427.05383056640625
+    ]
+  ],
+  "dimensions_from_mesh": {
+    "extents_um": [
+      820.4400024414062,
+      820.4400024414062,
+      201.15203094482422
+    ],
+    "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
+  },
+  "views": {
+    "focus_organ": {
+      "name_ko": "콩팥",
+      "structure_id": "kidney.organ",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_cortex": {
+      "name_ko": "겉질",
+      "structure_id": "kidney.cortex",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_medulla": {
+      "name_ko": "속질",
+      "structure_id": "kidney.medulla",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_pyramid": {
+      "name_ko": "콩팥피라미드",
+      "structure_id": "kidney.pyramid",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_papilla": {
+      "name_ko": "콩팥유두",
+      "structure_id": "kidney.papilla",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_minor_calyx": {
+      "name_ko": "작은콩팥잔",
+      "structure_id": "kidney.minor_calyx",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_major_calyx": {
+      "name_ko": "큰콩팥잔",
+      "structure_id": "kidney.major_calyx",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_pelvis": {
+      "name_ko": "콩팥깔때기",
+      "structure_id": "kidney.pelvis",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_column": {
+      "name_ko": "콩팥기둥",
+      "structure_id": "kidney.column",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_lobe": {
+      "name_ko": "콩팥엽",
+      "structure_id": "kidney.lobe",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_lobule": {
+      "name_ko": "콩팥소엽",
+      "structure_id": "kidney.lobule",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_medullary_ray": {
+      "name_ko": "속질살",
+      "structure_id": "kidney.medullary_ray",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_nephron": {
+      "name_ko": "콩팥단위",
+      "structure_id": "kidney.nephron",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_corpuscle": {
+      "name_ko": "콩팥소체",
+      "structure_id": "kidney.corpuscle",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_glomerulus": {
+      "name_ko": "토리",
+      "structure_id": "kidney.glomerulus",
+      "resolved": true,
+      "status_ko": "후보 분할 · 원본 단면에서 확인 필요",
+      "show": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02"
+      ],
+      "ghost": [
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.glomerulus__01"
+          ],
+          "color": "#9B62B4"
+        },
+        {
+          "nodes": [
+            "kidney.glomerulus__02"
+          ],
+          "color": "#9B62B4"
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_bowman": {
+      "name_ko": "보먼주머니",
+      "structure_id": "kidney.bowman",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_proximal": {
+      "name_ko": "근위세관",
+      "structure_id": "kidney.proximal",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_henle": {
+      "name_ko": "헨레고리",
+      "structure_id": "kidney.henle",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_distal": {
+      "name_ko": "원위세관",
+      "structure_id": "kidney.distal",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_collecting": {
+      "name_ko": "집합관",
+      "structure_id": "kidney.collecting",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_capillary": {
+      "name_ko": "토리 모세혈관",
+      "structure_id": "kidney.capillary",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_renal_artery": {
+      "name_ko": "콩팥동맥",
+      "structure_id": "kidney.renal_artery",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_interlobar": {
+      "name_ko": "엽사이동맥",
+      "structure_id": "kidney.interlobar",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_arcuate": {
+      "name_ko": "활꼴동맥",
+      "structure_id": "kidney.arcuate",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_interlobular": {
+      "name_ko": "소엽사이동맥",
+      "structure_id": "kidney.interlobular",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_afferent": {
+      "name_ko": "들세동맥",
+      "structure_id": "kidney.afferent",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_efferent": {
+      "name_ko": "날세동맥",
+      "structure_id": "kidney.efferent",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_vessel": {
+      "name_ko": "혈관 후보",
+      "structure_id": "kidney.vessel",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_tubule": {
+      "name_ko": "세관",
+      "structure_id": "kidney.tubule",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_lumen": {
+      "name_ko": "세관 내강",
+      "structure_id": "kidney.lumen",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_sinus": {
+      "name_ko": "콩팥굴 저신호 공간",
+      "structure_id": "kidney.sinus",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_podocyte": {
+      "name_ko": "발세포",
+      "structure_id": "kidney.podocyte",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_mesangium": {
+      "name_ko": "토리사이 조직",
+      "structure_id": "kidney.mesangium",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_context": {
+      "name_ko": "주변 관찰 조직",
+      "structure_id": "kidney.context",
+      "resolved": true,
+      "status_ko": "원본 관찰 신호의 분할",
+      "show": [
+        "kidney.context"
+      ],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.context"
+          ],
+          "color": "#C4B9AE"
+        }
+      ],
+      "aggregate": false
+    },
+    "focus_ureter": {
+      "name_ko": "요관",
+      "structure_id": "kidney.ureter",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "focus_renal_vein": {
+      "name_ko": "콩팥정맥",
+      "structure_id": "kidney.renal_vein",
+      "resolved": false,
+      "status_ko": "못 가름 — 이 스캔에서 해당 구조를 구별할 근거 부족",
+      "show": [],
+      "ghost": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [],
+      "aggregate": false
+    },
+    "all": {
+      "name_ko": "전체 구성",
+      "structure_id": null,
+      "resolved": true,
+      "status_ko": "공통 식별색 · 전체 구성",
+      "show": [
+        "kidney.glomerulus__01",
+        "kidney.glomerulus__02",
+        "kidney.context"
+      ],
+      "ghost": [],
+      "ghost_color": "#B5BDC5",
+      "ghost_opacity": 0.13,
+      "highlight": [
+        {
+          "nodes": [
+            "kidney.glomerulus__01"
+          ],
+          "color": "#9B62B4",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.glomerulus__02"
+          ],
+          "color": "#9B62B4",
+          "opacity": 1
+        },
+        {
+          "nodes": [
+            "kidney.context"
+          ],
+          "color": "#C4B9AE",
+          "opacity": 0.3
+        }
+      ]
+    }
+  },
+  "default_view": "all",
+  "scale_bar": {
+    "coordinate_units": "um",
+    "um_per_coordinate": 1,
+    "reference_plane": "camera target",
+    "conversion": "native distance * unit_um -> μm -> mm/μm label"
+  },
+  "child_links": [
+    {
+      "parent": "renal-lobe-real-3d",
+      "child": "kidney-tubules-real-3d",
+      "structure_id": "kidney.context",
+      "anchor": [
+        410.2200012207031,
+        410.2200012207031,
+        327.38600158691406
+      ],
+      "parent_units": "um",
+      "child_units": "um",
+      "unit_um": 1,
+      "parent_unit_um": 1,
+      "local_origin": [
+        260.5846866572392,
+        245.83754775300622,
+        246.39000184834003
+      ],
+      "basis_parent": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "status": "unregistered",
+      "registered": false,
+      "semantics_ko": "같은 부위로 가는 확대 탐색 링크. 표본 간 정합·스캔 조각 실제 취득 위치를 단언하지 않음."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent": "kidney-real-3d",
+      "child": "renal-lobe-real-3d",
+      "structure_id": "kidney.cortex",
+      "anchor": [
+        39827.03999999999,
+        37720.32,
+        27497.679999999997
+      ],
+      "parent_units": "um",
+      "child_units": "um",
+      "unit_um": 1,
+      "parent_unit_um": 1,
+      "local_origin": [
+        410.2200012207031,
+        410.2200012207031,
+        326.47781509399414
+      ],
+      "basis_parent": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "status": "unregistered",
+      "registered": false,
+      "semantics_ko": "같은 부위로 가는 확대 탐색 링크. 표본 간 정합·스캔 조각 실제 취득 위치를 단언하지 않음."
+    }
+  ],
+  "camera": {
+    "direction": [
+      0.1,
+      -0.04,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ]
+  }
+}

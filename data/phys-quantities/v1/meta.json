@@ -1,0 +1,115 @@
+{
+  "id": "phys-quantities",
+  "kind": "dataset",
+  "version": 1,
+  "created": "2026-12-10",
+  "retrieved": "2026-12-10",
+  "license": {
+    "curation": "CC-BY-4.0",
+    "source_terms": "Each factual source cited in rows; no SA/NC/ODbL content exported",
+    "share_alike_sources_used": false
+  },
+  "primary_key": "id",
+  "collections": {
+    "quantities": {
+      "rows": 54,
+      "primary_key": "id"
+    },
+    "units": {
+      "rows": 73,
+      "primary_key": "id"
+    }
+  },
+  "sources": [
+    {
+      "id": "qudt-3.5.4",
+      "url": "https://github.com/qudt/qudt-public-repo/tree/v3.5.4",
+      "license": "CC-BY-4.0",
+      "attribution": "QUDT.org; release 3.5.4. Selected IRIs, dimension vectors and numeric conversions; Korean labels and navigation added. No UCUM fields exported."
+    },
+    {
+      "id": "codata-2022",
+      "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "license": "US-government-public-data",
+      "attribution": "NIST, 2022 CODATA adjustment",
+      "raw_file": "sources/codata-2022-allascii.txt",
+      "sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67"
+    },
+    {
+      "id": "bipm-si",
+      "url": "https://www.bipm.org/en/publications/si-brochure",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "editorial-physics",
+      "license": "CC-BY-4.0",
+      "description_ko": "독립 작성한 교과 법칙·식·성립조건·실험 제안. 공개된 수학·물리 사실; 외부 교재 문장·도표·문항을 옮기지 않음."
+    },
+    {
+      "id": "editorial-benchmark",
+      "license": "CC-BY-4.0",
+      "description_ko": "비교를 위해 명시적으로 정한 크기·질량·시간 시나리오. 실측값 아님."
+    },
+    {
+      "id": "editorial",
+      "license": "CC-BY-4.0",
+      "description_ko": "직접 선정한 한국어 이름·관계·표시 기호"
+    },
+    {
+      "id": "editorial-dependency",
+      "license": "CC-BY-4.0",
+      "description_ko": "교수 순서를 위한 의존 관계; QUDT 분류 간선이 아님"
+    },
+    {
+      "id": "repo-index",
+      "path": "../../../repo/index.json",
+      "sha256": "9df4c4dfc722f923be68bacced5dce86eb60e78aa4e0ce8d09bbe29defc49ac4",
+      "license": "reference-only; original material licenses apply"
+    },
+    {
+      "id": "pdg-2025",
+      "url": "https://pdg.lbl.gov/2025/tables/contents_tables.html",
+      "citation": "S. Navas et al. (Particle Data Group), Phys. Rev. D 110, 030001 (2024) and 2025 update",
+      "license": "factual-citations-only",
+      "description_ko": "선별한 질량·전하·스핀 사실만 인용. 표·서술·PDF·그림 재배포 없음."
+    },
+    {
+      "id": "nasa-jpl",
+      "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "license": "US-government-factual-data",
+      "description_ko": "숫자 사실만 인용. 사진·기관 로고 미포함."
+    },
+    {
+      "id": "nasa-epic",
+      "url": "https://www.nasa.gov/news-release/nasa-satellite-camera-provides-epic-view-of-earth/",
+      "license": "NASA media usage guidelines; factual educational use; no endorsement",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "attribution": "NASA / DSCOVR EPIC, observation 2015-07-06; downloaded 768px rendition unmodified"
+    }
+  ],
+  "fields": {
+    "id": "기준 ID. QUDT·PDG는 외부 ID, phys-*·codata2022는 로컬 안정 ID",
+    "external_ids": "확인한 외부 식별자; 없는 경우 {}이며 임의 번호를 발급하지 않는다",
+    "name_ko": "직접 큐레이션한 한국어 교과 용어",
+    "parent_ids": "위 항목 ID. 분류·의존·사다리의 관계 종류는 각 guide 참조",
+    "child_ids": "아래 항목 ID. 상수의 양방향 연결은 상수 표 밖 quantity 참조이므로 역간선을 삽입하지 않음",
+    "ladder_level": "분류/의존/사다리 탐색 단계. 개념에 특정 물리 크기를 주장하지 않음",
+    "field_sources": "숫자·식 필드의 출처 ID 또는 URL·행·계산식; 상속 가능한 출처도 행마다 명시",
+    "dimension": "L M T I Θ N J 정수 지수. N=물질량, J=광도이며 줄 단위 기호와 다름",
+    "rank": "scalar/vector/axial_vector. 관성모멘트는 고정축 성분",
+    "si_unit_id": "일관된 SI 단위 IRI",
+    "si_base": "SI 기본 7 물리량 여부",
+    "parent_relation_ko": "교수용 의존 관계; 부분집합·QUDT broader 아님",
+    "multiplier": "SI = value × multiplier + offset",
+    "multiplier_decimal": "원본 QUDT 십진 문자열. JS number는 근사 계산",
+    "offset": "절대 온도용 후위 SI 오프셋; 온도차는 사용하지 않음",
+    "qudt_offset_decimal": "QUDT 원본 곱셈 전 오프셋 문자열",
+    "quantity_ids": "같은 차원의 물리량 후보; 서로 대체 가능하다는 뜻 아님"
+  },
+  "data_sha256": "de563ae3b8cd6e72f467c34aee4db556788fa424570eb0a5c659a96d116e204b",
+  "notes_ko": [
+    "로컬 안정 ID를 국제 표준 번호로 오인하지 말 것.",
+    "생물 기준판은 인접 작업 폴더의 실제 ID로 참조하며 저장소 미설치를 표시. 해부는 기존 skeleton-body-3d 재료로 연결.",
+    "표시 모형은 직접 작성한 SVG 도식. 지구에는 같은 solar:earth ID로 NASA EPIC RGB 관측 합성 영상을 짝지음."
+  ]
+}

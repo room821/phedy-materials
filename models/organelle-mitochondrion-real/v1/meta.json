@@ -1,0 +1,162 @@
+{
+  "id": "organelle-mitochondrion-real-3d",
+  "title_ko": "실측 미토콘드리아 · 내부 막",
+  "kind": "real",
+  "version": 4,
+  "units": "um",
+  "unit_um": 1,
+  "scale_status": "source_calibrated",
+  "axes": "display XYZ = source X,Z,-Y; source N5 XYZ spacing, ZYX transforms reversed",
+  "bounds_um": [
+    [
+      -0.6518325805664062,
+      -1.7146916389465332,
+      -0.8898494243621826
+    ],
+    [
+      0.6518325805664062,
+      1.7146916389465332,
+      0.8898494243621826
+    ]
+  ],
+  "dimensions_um": [
+    1.3036651611328125,
+    3.4293832778930664,
+    1.7796988487243652
+  ],
+  "origin_translation_display_um": [
+    31.637989044189453,
+    10.860086917877197,
+    -6.2359702587127686
+  ],
+  "parts": [
+    {
+      "key": "GO:0005739",
+      "structure_id": "GO:0005739",
+      "name_ko": "미토콘드리아",
+      "name_en": "mitochondrion",
+      "color": "#e4755e",
+      "nodes": [
+        "GO_0005739_0"
+      ],
+      "made": false,
+      "triangles": 30026,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mito_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mito_seg/s0/",
+        "level": 0,
+        "roi_xyz": [
+          [
+            7728,
+            8096
+          ],
+          [
+            1320,
+            1808
+          ],
+          [
+            2640,
+            3680
+          ]
+        ],
+        "spacing_xyz_nm": [
+          4.0,
+          4.0,
+          3.44
+        ],
+        "cached_file": "mitochondrion-mito_seg-s0.npz",
+        "input_sha256": "0cbe0bdcf37dd8e2a2f5c1cc09a8667a3228475bf1873ed4ac272458d3fa7e85",
+        "roi_boundary_trim_voxels": 1.1,
+        "positive_voxels": 11688268,
+        "minimum_component_voxels": 64,
+        "components_before": 1,
+        "components_retained": 1,
+        "removed_voxels": 0,
+        "input_triangles": 1235508,
+        "output_triangles": 30026
+      }
+    },
+    {
+      "key": "GO:0030061",
+      "structure_id": "GO:0030061",
+      "name_ko": "크리스타",
+      "name_en": "mitochondrial crista",
+      "color": "#b34132",
+      "nodes": [
+        "GO_0030061_1"
+      ],
+      "made": false,
+      "triangles": 189888,
+      "source": {
+        "dataset": "jrc_jurkat-1",
+        "layer": "mito-mem_seg",
+        "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_jurkat-1/jrc_jurkat-1.n5/labels/mito-mem_seg/s0/",
+        "level": 0,
+        "roi_xyz": [
+          [
+            7728,
+            8096
+          ],
+          [
+            1320,
+            1808
+          ],
+          [
+            2640,
+            3680
+          ]
+        ],
+        "spacing_xyz_nm": [
+          4.0,
+          4.0,
+          3.44
+        ],
+        "cached_file": "mitochondrion-mito-mem_seg-s0.npz",
+        "input_sha256": "b2e380b5ddc497f36ae51b07253b164e5389b7401fc08fa32cdf0ea45f246401",
+        "roi_boundary_trim_voxels": 1.1,
+        "positive_voxels": 998180,
+        "minimum_component_voxels": 48,
+        "components_before": 655,
+        "components_retained": 78,
+        "removed_voxels": 1831,
+        "input_triangles": 951714,
+        "output_triangles": 189888
+      }
+    }
+  ],
+  "structure_ids": [
+    "GO:0005739",
+    "GO:0030061"
+  ],
+  "compression": "Uncompressed float32 positions and indices; normals rebuilt by viewer; no Draco",
+  "size_bytes": 3957132,
+  "sha256": "8b801f05dc449727bd9db998fedc85010338fc2a400bc5dc0dc4d02769b375f5",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://registry.opendata.aws/janelia-cosem/",
+  "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+  "limitations_ko": [
+    "모든 표면은 원본 분할에서 추출. 확대해도 원자료 이상의 분자 구조를 뜻하지 않는다.",
+    "s0, 4×4×3.44 nm. 외막 표면을 투명하게 두고 mito-mem 분할 중 외곽에서 12 voxel(축 방향 약 41–48 nm) 안쪽 막을 표시. 내부 막에는 크리스타와 분할 오류가 함께 있을 수 있다. 정형 지그재그를 만들지 않았다."
+  ],
+  "generation": {
+    "script": "scripts/build_brief3.py",
+    "method": "marching cubes 0.5; Taubin lambda=.45 nu=.5 4 iterations; meshoptimizer edge collapse with border/fold preservation and error limit 0.75 source voxel; smooth vertex normals"
+  },
+  "default_view": {
+    "direction": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  "svg_preview": {
+    "file": "preview.glb",
+    "method": "quadric decimation from delivered GLB; common frame and canonical GO IDs retained",
+    "triangles": 1200,
+    "bytes": 23328,
+    "sha256": "a919a3956bc847479a45338fd64e532a378937897cacbf010ac1b73744f0ca17",
+    "measurement_use": false
+  }
+}

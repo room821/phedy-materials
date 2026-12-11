@@ -1,0 +1,5273 @@
+{
+  "id": "phys-scales",
+  "version": 1,
+  "schema_version": "1.0",
+  "created": "2026-12-10",
+  "axes": [
+    {
+      "id": "phys-axis:length",
+      "name_ko": "길이",
+      "unit": "m"
+    },
+    {
+      "id": "phys-axis:mass",
+      "name_ko": "질량",
+      "unit": "kg"
+    },
+    {
+      "id": "phys-axis:time",
+      "name_ko": "시간",
+      "unit": "s"
+    },
+    {
+      "id": "phys-axis:energy",
+      "name_ko": "에너지",
+      "unit": "J"
+    }
+  ],
+  "scales": [
+    {
+      "id": "phys-scale:length:planck",
+      "entity_id": "phys-entity:planck",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "플랑크 길이",
+      "value_si": 1.616255e-35,
+      "unit": "m",
+      "log10_value": -34.79149011858855,
+      "value_status": "recommended",
+      "definition_ko": "양자중력의 이론적 특성 길이. 관측한 최소 길이가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Planck length"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "phys-entity:planck",
+        "schematic_asset": {
+          "path": "assets/planck-schematic-embedded.svg",
+          "entity_id": "phys-entity:planck",
+          "kind": "textbook-schematic",
+          "caption_ko": "크기·구조를 설명하는 교과 삽화",
+          "sha256": "be0a5a498bf876ed2f290e16424a5b4edadcc4957b6560b775256ce45113108b",
+          "source_url": null,
+          "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+          "license": "CC-BY-4.0",
+          "original_schematic_source": {
+            "name": "planck-schematic.svg",
+            "sha256": "be0a5a498bf876ed2f290e16424a5b4edadcc4957b6560b775256ce45113108b",
+            "source_url": null,
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "be0a5a498bf876ed2f290e16424a5b4edadcc4957b6560b775256ce45113108b"
+        },
+        "fact_asset": null,
+        "fact_status_ko": "사실 그림 없음"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:proton-radius"
+      ],
+      "child_ids": [],
+      "ladder_level": "length-scale",
+      "step": 0
+    },
+    {
+      "id": "phys-scale:length:proton-radius",
+      "entity_id": "pdg:2212",
+      "external_ids": {
+        "pdg_monte_carlo": 2212
+      },
+      "axis": "length",
+      "name_ko": "양성자 전하 반지름",
+      "value_si": 8.4075e-16,
+      "unit": "m",
+      "log10_value": -15.075333124013326,
+      "value_status": "recommended",
+      "definition_ko": "전하 분포의 RMS 반지름",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "proton rms charge radius"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "pdg:2212",
+        "schematic_asset": {
+          "path": "assets/proton-radius-schematic.svg",
+          "entity_id": "pdg:2212",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "ffbef866940d313798c4b9631e761dda245ddde86f2d52e863ce29e1a5b9942d",
+          "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://doi.org/10.1103/PhysRevC.70.068202",
+          "calculation_source": {
+            "name": "charge-density.json",
+            "sha256": "cf9c7f6dd3122056f9f5d9ca17041f685b74c80e2b3fa9b36215b70c130b4de2",
+            "source_url": "https://doi.org/10.1103/PhysRevC.70.068202",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "ffbef866940d313798c4b9631e761dda245ddde86f2d52e863ce29e1a5b9942d"
+        },
+        "fact_asset": {
+          "path": "assets/proton-radius-fact.svg",
+          "entity_id": "pdg:2212",
+          "kind": "measured-density-fit",
+          "caption_ko": "Kelly 2004 전자 산란 GE 적합의 Breit계 구대칭 밀도. 적합 RMS 0.863 fm는 사다리의 CODATA 0.84075 fm와 다름. 상대론적 고유 밀도가 아님.",
+          "sha256": "d2bf9fd5a797cf5816047009f1c9c6eaf766b4f2e8e3fc730c2668240b697b97",
+          "source_url": "https://doi.org/10.1103/PhysRevC.70.068202",
+          "credit": "J.J. Kelly, Phys. Rev. C 70, 068202 (2004), Table I · 수치 사실 인용 / 독립 계산",
+          "license": "CC-BY-4.0",
+          "source_data_license": "numeric-facts-only",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "calculation_source": {
+            "name": "charge-density.json",
+            "sha256": "cf9c7f6dd3122056f9f5d9ca17041f685b74c80e2b3fa9b36215b70c130b4de2",
+            "source_url": "https://doi.org/10.1103/PhysRevC.70.068202",
+            "bundled": false
+          },
+          "fit_rms_fm": 0.8627793281963644,
+          "self_contained_svg": true,
+          "original_sha256": "d2bf9fd5a797cf5816047009f1c9c6eaf766b4f2e8e3fc730c2668240b697b97"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "phys-particles",
+          "record_id": "pdg:2212",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:nucleus"
+      ],
+      "child_ids": [
+        "phys-scale:length:planck"
+      ],
+      "ladder_level": "length-scale",
+      "composition": {
+        "protons": 1,
+        "neutrons": 0,
+        "electrons": 0,
+        "quarks": {
+          "u": 2,
+          "d": 1
+        }
+      },
+      "step": 1
+    },
+    {
+      "id": "phys-scale:length:nucleus",
+      "entity_id": "pdg:1000020040",
+      "external_ids": {
+        "pdg_monte_carlo": 1000020040
+      },
+      "axis": "length",
+      "name_ko": "헬륨-4 원자핵",
+      "value_si": 3.357e-15,
+      "unit": "m",
+      "log10_value": -14.474048658751988,
+      "value_status": "derived",
+      "definition_ko": "양성자 2개·중성자 2개. 2 × 전하 RMS 반지름이며 단단한 표면의 지름이 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "alpha particle rms charge radius",
+          "method": "2 × 1.6785e-15 m"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "pdg:1000020040",
+        "schematic_asset": {
+          "path": "assets/nucleus-schematic.svg",
+          "entity_id": "pdg:1000020040",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "c67d7d459b859db1ff925a419fac9f51a18f2a5645dc0f11ae70a05a8b6b75ad",
+          "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://arxiv.org/pdf/1612.04192",
+          "calculation_source": {
+            "name": "charge-density.json",
+            "sha256": "cf9c7f6dd3122056f9f5d9ca17041f685b74c80e2b3fa9b36215b70c130b4de2",
+            "source_url": "https://doi.org/10.1103/PhysRevC.70.068202",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "c67d7d459b859db1ff925a419fac9f51a18f2a5645dc0f11ae70a05a8b6b75ad"
+        },
+        "fact_asset": {
+          "path": "assets/nucleus-fact.svg",
+          "entity_id": "pdg:1000020040",
+          "kind": "measured-density-fit",
+          "caption_ko": "전자 산란 He-4 3pF 적합값 c=1.008 fm, a=0.327 fm, w=0.445로 계산. 역사적 적합 RMS와 CODATA 값은 다름.",
+          "sha256": "c0c2158aed81bbe9e8e9dfa8a9cf037f214ff9b96c797e75778e18292bb175e9",
+          "source_url": "https://arxiv.org/pdf/1612.04192",
+          "credit": "de Jager, de Vries & de Vries (1974), ADNDT 14, 479; parameters reproduced in Amos et al., PRC 96, 014619 (2017), Eq.8, Table II, Appendix A · 수치 사실 인용 / 독립 계산",
+          "license": "CC-BY-4.0",
+          "source_data_license": "numeric-facts-only",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "calculation_source": {
+            "name": "charge-density.json",
+            "sha256": "cf9c7f6dd3122056f9f5d9ca17041f685b74c80e2b3fa9b36215b70c130b4de2",
+            "source_url": "https://doi.org/10.1103/PhysRevC.70.068202",
+            "bundled": false
+          },
+          "fit_rms_fm": 1.7168331454548122,
+          "self_contained_svg": true,
+          "original_sha256": "c0c2158aed81bbe9e8e9dfa8a9cf037f214ff9b96c797e75778e18292bb175e9"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:hydrogen"
+      ],
+      "child_ids": [
+        "phys-scale:length:proton-radius"
+      ],
+      "ladder_level": "length-scale",
+      "composition": {
+        "protons": 2,
+        "neutrons": 2,
+        "electrons": 0
+      },
+      "step": 2
+    },
+    {
+      "id": "phys-scale:length:hydrogen",
+      "entity_id": "element:1",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "수소 원자",
+      "value_si": 1.058354421088e-10,
+      "unit": "m",
+      "log10_value": -9.975368871670332,
+      "value_status": "derived",
+      "definition_ko": "보어 모형 지름 2a₀; 전자 구름의 경계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "method": "2 × Bohr radius"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "element:1",
+        "schematic_asset": {
+          "path": "assets/hydrogen-schematic-embedded.svg",
+          "entity_id": "element:1",
+          "kind": "textbook-schematic",
+          "caption_ko": "크기·구조를 설명하는 교과 삽화",
+          "sha256": "813ace7d473e6570de0098359881bdda062940d2c1f5e3b9076daf366bb75e70",
+          "source_url": null,
+          "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+          "license": "CC-BY-4.0",
+          "original_schematic_source": {
+            "name": "hydrogen-schematic.svg",
+            "sha256": "813ace7d473e6570de0098359881bdda062940d2c1f5e3b9076daf366bb75e70",
+            "source_url": null,
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "813ace7d473e6570de0098359881bdda062940d2c1f5e3b9076daf366bb75e70"
+        },
+        "fact_asset": {
+          "path": "assets/hydrogen-1s-embedded.svg",
+          "entity_id": "element:1",
+          "kind": "calculated-probability",
+          "caption_ko": "1s 단면·확률 구름 · 무한 핵질량 비상대론 근사",
+          "sha256": "c8525e6936bfc4f199efc835ab6fd23c71c3c36729aeec1b60979b667fe6a0cf",
+          "source_url": "https://physics.nist.gov/cuu/Constants/",
+          "credit": "직접 계산 / NIST CODATA 2022",
+          "license": "CC-BY-4.0",
+          "calculation": {
+            "a0_m": 5.29177210544e-11,
+            "a0_source": "CODATA 2022: Bohr radius",
+            "formula": "exp(-2*r/a0)/(pi*a0**3)",
+            "slice": "z=0; ±4a0; 240×240 pixel-center samples",
+            "cloud": "60000 isotropic 3D samples; r/a0 ~ Gamma(k=3, theta=0.5); xy histogram; seed 202212",
+            "transfer": "sqrt(relative density)",
+            "approximation": "nonrelativistic infinite-nuclear-mass hydrogen 1s"
+          },
+          "original_schematic_source": {
+            "name": "hydrogen-1s.svg",
+            "sha256": "9c88425a670adbc24ed5033376615f7e5fa626dd09e11cc18b01d7e8e7ec44c0",
+            "source_url": "https://physics.nist.gov/cuu/Constants/",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "c8525e6936bfc4f199efc835ab6fd23c71c3c36729aeec1b60979b667fe6a0cf"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "chem-elements",
+          "record_id": "element:1",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:molecule"
+      ],
+      "child_ids": [
+        "phys-scale:length:nucleus"
+      ],
+      "ladder_level": "length-scale",
+      "composition": {
+        "protons": 1,
+        "neutrons": 0,
+        "electrons": 1,
+        "isotope": "protium"
+      },
+      "step": 3
+    },
+    {
+      "id": "phys-scale:length:molecule",
+      "entity_id": "pubchem:962",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "물 분자 · H₂O",
+      "value_si": 1.5269386005992512e-10,
+      "unit": "m",
+      "log10_value": -9.816178425914796,
+      "value_status": "derived",
+      "definition_ko": "기존 PubChem3D 좌표에서 가장 먼 원자핵 중심 사이 거리. 원자 반지름을 포함한 분자 외곽 지름이 아니다.",
+      "field_sources": {
+        "value_si": {
+          "dataset_id": "chem-molecules",
+          "record_id": "pubchem:962",
+          "field": "structure_3d.atoms",
+          "method": "max pairwise 3D atom-center distance × 1e-10 m/Å",
+          "source_sha256": "6a9ea8555273874bd3b1cbfcdfb60cbe64ec492e715cbe9e630fecab194ddee7"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "pubchem:962",
+        "schematic_asset": {
+          "path": "assets/molecule-schematic-embedded.svg",
+          "entity_id": "pubchem:962",
+          "kind": "textbook-schematic",
+          "caption_ko": "크기·구조를 설명하는 교과 삽화",
+          "sha256": "285707633b4b28dc56eba119c5fa780990bc601dcb7214a11b9b76b5d4625a28",
+          "source_url": null,
+          "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+          "license": "CC-BY-4.0",
+          "original_schematic_source": {
+            "name": "molecule-schematic.svg",
+            "sha256": "285707633b4b28dc56eba119c5fa780990bc601dcb7214a11b9b76b5d4625a28",
+            "source_url": null,
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "285707633b4b28dc56eba119c5fa780990bc601dcb7214a11b9b76b5d4625a28"
+        },
+        "fact_asset": {
+          "path": "assets/water-coordinate-fact-embedded.svg",
+          "entity_id": "pubchem:962",
+          "kind": "coordinate-render",
+          "caption_ko": "기존 물 3D 좌표의 투영과 원자별 좌표표 · 2H + 1O",
+          "sha256": "9cf2ca3b4845df5b6746495213d89cbaa4a6414fe6861aad2b64f0a2936e46cf",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+          "credit": "PubChem3D / chem-molecules",
+          "license": "US-government-public-data",
+          "coordinate_source": {
+            "name": "water-coordinates.json",
+            "sha256": "f4dfee189cf46092745cc2aeca2eefb5fe2c87aa96058ac60d2a3128b2732152",
+            "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+            "bundled": false
+          },
+          "original_schematic_source": {
+            "name": "water-coordinate-fact.svg",
+            "sha256": "9cf2ca3b4845df5b6746495213d89cbaa4a6414fe6861aad2b64f0a2936e46cf",
+            "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "9cf2ca3b4845df5b6746495213d89cbaa4a6414fe6861aad2b64f0a2936e46cf"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "chem-molecules",
+          "record_id": "pubchem:962",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:virus"
+      ],
+      "child_ids": [
+        "phys-scale:length:hydrogen"
+      ],
+      "ladder_level": "length-scale",
+      "step": 4
+    },
+    {
+      "id": "phys-scale:length:virus",
+      "entity_id": "pdb:1IHM",
+      "external_ids": {
+        "pdb": "1IHM",
+        "assembly_id": "1"
+      },
+      "axis": "length",
+      "name_ko": "노로바이러스 · 캡시드",
+      "value_si": 4.002127431329372e-08,
+      "unit": "m",
+      "log10_value": -7.397709087153562,
+      "value_status": "derived",
+      "definition_ko": "PDB 1IHM 생물학적 조립체 1의 렌더 방향 원자 중심 x 폭 약 40.0 nm. 캡시드 단백질 180개이며 유전체는 이 좌표에 없다.",
+      "field_sources": {
+        "value_si": {
+          "url": "https://www.rcsb.org/structure/1IHM",
+          "assembly": "1",
+          "method": "rotated max(x)-min(x), Å × 1e-10",
+          "calculation_source": {
+            "name": "capsid-render.json",
+            "sha256": "16c8ced4e73da58252b4b04730139c6bed9925e97b842aeb978d6e8ac5f938dc",
+            "source_url": "https://www.rcsb.org/structure/1IHM",
+            "bundled": false
+          }
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "pdb:1IHM",
+        "schematic_asset": {
+          "path": "assets/virus-schematic.svg",
+          "entity_id": "pdb:1IHM",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "5a53a0295365b8981f9be940f1dd4c88874670e0ed76f12406a1ff744d81a074",
+          "credit": "Prasad et al. / wwPDB 1IHM (CC0) · 실측 좌표의 표면·이름표",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://www.rcsb.org/structure/1IHM",
+          "self_contained_svg": true,
+          "original_sha256": "f8ee7ace1917d2140e66f58f0d3bde5c88e4bb804009e3ca5ed3b67d4e25ea89"
+        },
+        "fact_asset": {
+          "path": "assets/virus-fact.svg",
+          "entity_id": "pdb:1IHM",
+          "kind": "coordinate-surface-and-TEM",
+          "caption_ko": "왼쪽: 실제 캡시드 전체 조립체의 가우스 밀도 표면. 오른쪽: CDC PHIL 10708 TEM 인공색 관찰. 서로 다른 표본이며 영상에 임의 눈금을 붙이지 않음.",
+          "sha256": "44468746e91565f44e5c7bf01a5a4564979dcdaa66e28204e5803ced21f3e92e",
+          "source_url": "https://www.rcsb.org/structure/1IHM",
+          "credit": "Prasad et al. / wwPDB 1IHM (CC0); CDC / Charles D. Humphrey · PHIL 10708",
+          "license": "CC-BY-4.0",
+          "source_data_license": [
+            "CC0-1.0",
+            "US-government-public-domain"
+          ],
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "references": [
+            {
+              "file": "1ihm-assembly1.cif.gz",
+              "download_url": "https://files.rcsb.org/download/1IHM-assembly1.cif.gz",
+              "source_url": "https://www.rcsb.org/structure/1IHM",
+              "credit": "Prasad et al. (1999), Science 286, 287–290 / wwPDB 1IHM, assembly 1",
+              "license": "CC0-1.0",
+              "license_url": "https://www.rcsb.org/pages/policies",
+              "path_source": {
+                "name": "1ihm-assembly1.cif.gz",
+                "sha256": "b4b670bd65449b8842d05b573eeb0289bdce1755776af05907ae8d20dc9fe197",
+                "source_url": "https://www.rcsb.org/structure/1IHM",
+                "bundled": false
+              },
+              "sha256": "b4b670bd65449b8842d05b573eeb0289bdce1755776af05907ae8d20dc9fe197",
+              "bytes": 16587519,
+              "retrieved": "2026-12-11",
+              "processing_ko": "다운로드 원본 보존"
+            },
+            {
+              "file": "norovirus-tem.jpg",
+              "download_url": "https://wwwn.cdc.gov/phil/PHIL_Images/10708/10708_lores.jpg",
+              "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10708",
+              "credit": "CDC / Charles D. Humphrey · PHIL 10708",
+              "license": "US-government-public-domain",
+              "license_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10708",
+              "path_source": {
+                "name": "norovirus-tem.jpg",
+                "sha256": "2a4441f486cd35a82399c507533ef684634272c5d305a742b77131d67c3a6023",
+                "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10708",
+                "bundled": false
+              },
+              "sha256": "2a4441f486cd35a82399c507533ef684634272c5d305a742b77131d67c3a6023",
+              "bytes": 91084,
+              "retrieved": "2026-12-11",
+              "processing_ko": "다운로드 원본 보존"
+            }
+          ],
+          "calculation_source": {
+            "name": "capsid-render.json",
+            "sha256": "16c8ced4e73da58252b4b04730139c6bed9925e97b842aeb978d6e8ac5f938dc",
+            "source_url": "https://www.rcsb.org/structure/1IHM",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "48e46043fa5578ec60c6c5449777dc43d552c343fa9a9a36f6f4cea941f9c649"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:bacterium"
+      ],
+      "child_ids": [
+        "phys-scale:length:molecule"
+      ],
+      "ladder_level": "length-scale",
+      "step": 5
+    },
+    {
+      "id": "phys-scale:length:bacterium",
+      "entity_id": "phys-entity:bacterium",
+      "external_ids": {
+        "ncbi_taxonomy": 562
+      },
+      "axis": "length",
+      "name_ko": "대장균 · 세균",
+      "value_si": 2e-06,
+      "unit": "m",
+      "log10_value": -5.698970004336019,
+      "value_status": "benchmark",
+      "definition_ko": "대표 길이 2 μm",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "대표 길이 2 μm"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/ecoli-sem.jpg",
+          "entity_id": "phys-entity:bacterium",
+          "kind": "observation",
+          "caption_ko": "대장균 O157:H7의 SEM 관찰 · CDC 인공색. 원본 5 μm 눈금 보존. 왼쪽 내부 구조 도식과 같은 개체가 아니며 편모를 이 사진에서 읽을 수 없음.",
+          "sha256": "935d18b1e225c90ed599923b3b1c403d9860f7f829dec7e09069aea6e2a2491f",
+          "download_url": "https://wwwn.cdc.gov/phil/PHIL_Images/10068/10068_lores.jpg",
+          "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10068",
+          "credit": "CDC / Janice Haney Carr · PHIL 10068",
+          "license": "US-government-public-domain",
+          "license_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10068",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "observation_date": "2006",
+          "record_id": "cdc-phil:10068",
+          "original_sha256": "935d18b1e225c90ed599923b3b1c403d9860f7f829dec7e09069aea6e2a2491f"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "phys-entity:bacterium",
+        "schematic_asset": {
+          "path": "assets/bacterium-diagram-plate-embedded.svg",
+          "entity_id": "phys-entity:bacterium",
+          "kind": "textbook-schematic",
+          "caption_ko": "크기·구조를 설명하는 교과 삽화",
+          "sha256": "52e429a424f64b248dd9b70c1f7809e5800f4eb3a79a4ccd0b12d9fc63398672",
+          "source_url": null,
+          "credit": "생물 기준판 · CC BY 4.0 · 원본 도식 메시를 렌더하고 이름표 추가",
+          "license": "CC-BY-4.0",
+          "original_schematic_source": {
+            "name": "bacterium-diagram-plate.svg",
+            "sha256": "a6e670780b7d9b96add34140c443f0833d583936e8569f253e96a430fb94b7f3",
+            "source_url": null,
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "52e429a424f64b248dd9b70c1f7809e5800f4eb3a79a4ccd0b12d9fc63398672"
+        },
+        "fact_asset": {
+          "path": "assets/ecoli-sem.jpg",
+          "entity_id": "phys-entity:bacterium",
+          "kind": "observation",
+          "caption_ko": "대장균 O157:H7의 SEM 관찰 · CDC 인공색. 원본 5 μm 눈금 보존. 왼쪽 내부 구조 도식과 같은 개체가 아니며 편모를 이 사진에서 읽을 수 없음.",
+          "sha256": "935d18b1e225c90ed599923b3b1c403d9860f7f829dec7e09069aea6e2a2491f",
+          "download_url": "https://wwwn.cdc.gov/phil/PHIL_Images/10068/10068_lores.jpg",
+          "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10068",
+          "credit": "CDC / Janice Haney Carr · PHIL 10068",
+          "license": "US-government-public-domain",
+          "license_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10068",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "observation_date": "2006",
+          "record_id": "cdc-phil:10068",
+          "original_sha256": "935d18b1e225c90ed599923b3b1c403d9860f7f829dec7e09069aea6e2a2491f"
+        },
+        "fact_status_ko": "사실 자료 제공",
+        "related_material_ids": [
+          "cell-bacterium-diagram-3d"
+        ]
+      },
+      "cross_links": [
+        {
+          "dataset_id": "bio-taxa",
+          "record_id": "ncbi:562",
+          "status": "verified-in-sibling-not-installed",
+          "relation": "observed-organism-species"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:cell"
+      ],
+      "child_ids": [
+        "phys-scale:length:virus"
+      ],
+      "ladder_level": "length-scale",
+      "step": 6
+    },
+    {
+      "id": "phys-scale:length:cell",
+      "entity_id": "bio-level:cell",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "Jurkat 세포 · ¼ 절단",
+      "value_si": 2.0418540477752685e-05,
+      "unit": "m",
+      "log10_value": -4.689975304615024,
+      "value_status": "derived",
+      "definition_ko": "실측 Jurkat 분할 bbox 최대 축 길이 20.418540 μm (Y). 등가 구 지름이나 세포 집단 평균이 아님.",
+      "field_sources": {
+        "value_si": {
+          "record_id": "cell-jurkat-real-3d",
+          "source_url": "https://registry.opendata.aws/janelia-cosem/",
+          "meta_path": "../../../models/cell-jurkat-real/v1/meta.js",
+          "meta_sha256": "131dd34beaf7505f71a5820ec9d272f2ba16fdf8707196f7a21d4f32fbbf3653",
+          "bounds_um": [
+            [
+              -6.127009391784668,
+              -10.209270238876343,
+              -3.3271621763706207
+            ],
+            [
+              6.127009391784668,
+              10.209270238876343,
+              3.3271621763706207
+            ]
+          ],
+          "dimensions_um": [
+            12.254018783569336,
+            20.418540477752686,
+            6.6543243527412415
+          ],
+          "method": "max(bbox_max - bbox_min) × 1e-6 m/μm",
+          "axis": "Y",
+          "unit_um": 1,
+          "original_meta_sha256": "47cb5d63f1ab09a4ae38a58e8dae12ced107a3b621ae872a2e473fde4eec2839"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "measured-shapes-pair",
+        "measured_asset": null,
+        "measured_asset_status": "FIB-SEM 분할 표면 렌더 · fact_asset 참조",
+        "pair_entity_id": "bio-level:cell",
+        "schematic_asset": {
+          "path": "assets/cell-animal-diagram-3d-plate.svg",
+          "entity_id": "bio-level:cell",
+          "kind": "measured-shapes-rearranged",
+          "record_id": "cell-animal-diagram-3d",
+          "caption_ko": "COSEM 실측 소기관 모양을 교육용으로 재배치한 정리판. 위치·상대 크기는 원자료의 공간 정합과 다름. 세포막·핵 ¼ 절단. 외곽 bbox는 오른쪽과 동일.",
+          "sha256": "8117385bb3ffe2c774cca97877f4c1e71f85abfe2e3b57e1be150ce9060d69b7",
+          "model_path": "../../../models/cell-animal-diagram/v1/cell-animal-diagram-3d.glb.js",
+          "model_sha256": "07176cb3ac499248026d9519e7d015dc42fc4bd186c2cd6293510fd86c432632",
+          "meta_path": "../../../models/cell-animal-diagram/v1/meta.js",
+          "render_evidence_source": {
+            "name": "cell-animal-diagram-3d.render.json",
+            "sha256": "b0b874b4e1303966e11fdf7e772db3ef844f4c7e726eb6bec7fac9c75a610902",
+            "source_url": "https://registry.opendata.aws/janelia-cosem/",
+            "bundled": false
+          },
+          "source_url": "https://registry.opendata.aws/janelia-cosem/",
+          "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_hela-2, jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "self_contained_svg": true,
+          "original_sha256": "fc87f5ffc9a50f97ad879b2c8e38e0edda38e03751bafdde7bbd4e63e7aa739c",
+          "render_model_sha256": "c9216ec0497cabd987abf20e102f1a868218ec3a738e9705ddb35c1a35376167",
+          "meta_sha256": "8131ba513be66b7c47e5408b5a2958014576a9ae5103105fd76b9ca3d780cf78"
+        },
+        "fact_asset": {
+          "path": "assets/cell-jurkat-real-3d-plate.svg",
+          "entity_id": "bio-level:cell",
+          "kind": "segmentation-render",
+          "record_id": "cell-jurkat-real-3d",
+          "caption_ko": "jrc_jurkat-1 FIB-SEM 분할의 ¼ 절단. 원래 좌표·상대 크기 유지, 종류별 인공색. 외곽은 PM/ECS 기반 추정·보간을 포함하며 이웃 세포 일부 혼입 가능. 전자현미경 원사진이 아닌 표면 렌더.",
+          "sha256": "1935166e360631d60438a1858cc8a272d3d75ab5c62c3592bb48b3514a3b6065",
+          "model_path": "../../../models/cell-jurkat-real/v1/cell-jurkat-real-3d.glb.js",
+          "model_sha256": "2718f0d586c92dfd72fe975d9ff34f66d50ed864d5e46e8dd0b4ea9f9bfd80be",
+          "meta_path": "../../../models/cell-jurkat-real/v1/meta.js",
+          "render_evidence_source": {
+            "name": "cell-jurkat-real-3d.render.json",
+            "sha256": "ca69202210345a9c671d673415a2a3520e91023e289c423e4fcafc2e83cd6a0c",
+            "source_url": "https://registry.opendata.aws/janelia-cosem/",
+            "bundled": false
+          },
+          "source_url": "https://registry.opendata.aws/janelia-cosem/",
+          "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "self_contained_svg": true,
+          "original_sha256": "82768073fe367caf9d0d1b4189deba645410fc99b00d3e808103d3c929bd7888",
+          "render_model_sha256": "bf38832d3561a09d38f682657c9455bb529a3bb64ae8a58736012b6cc53fc885",
+          "meta_sha256": "131dd34beaf7505f71a5820ec9d272f2ba16fdf8707196f7a21d4f32fbbf3653"
+        },
+        "fact_status_ko": "사실 자료 제공",
+        "related_material_ids": [
+          "cell-animal-diagram-3d",
+          "cell-jurkat-real-3d"
+        ],
+        "review_revision": 5,
+        "measurement": {
+          "bounds_um": [
+            [
+              -6.127009391784668,
+              -10.209270238876343,
+              -3.3271621763706207
+            ],
+            [
+              6.127009391784668,
+              10.209270238876343,
+              3.3271621763706207
+            ]
+          ],
+          "dimensions_um": [
+            12.254018783569336,
+            20.418540477752686,
+            6.6543243527412415
+          ],
+          "reference_length_um": 20.418540477752686,
+          "reference_axis": "Y",
+          "projection": "v7 perspective FOV35; no pixel ruler on perspective image"
+        }
+      },
+      "cross_links": [
+        {
+          "dataset_id": "bio-levels",
+          "record_id": "bio-level:cell",
+          "status": "verified-in-sibling-not-installed",
+          "relation": "organization-level"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:hair"
+      ],
+      "child_ids": [
+        "phys-scale:length:bacterium"
+      ],
+      "ladder_level": "length-scale",
+      "step": 7
+    },
+    {
+      "id": "phys-scale:length:hair",
+      "entity_id": "phys-entity:hair",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "머리카락",
+      "value_si": 7e-05,
+      "unit": "m",
+      "log10_value": -4.154901959985743,
+      "value_status": "benchmark",
+      "definition_ko": "대표 굵기 70 μm",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "대표 굵기 70 μm"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/hair-nist.jpg",
+          "entity_id": "phys-entity:hair",
+          "kind": "observation",
+          "caption_ko": "실제 사람 모발의 SEM. 금 글자 NIST를 전사한 시료이며 글자는 인공색. 표면의 겹친 큐티클을 관찰. 사진에서 굵기 70 μm를 측정한 것이 아님.",
+          "sha256": "b54fe31963a285751470122e45fb2c0fde75b412325a09346c3ad2534ff5905b",
+          "download_url": "https://www.nist.gov/sites/default/files/images/2022/11/23/hair_nist_falsecolor.jpg",
+          "source_url": "https://www.nist.gov/image/nist-human-hair",
+          "credit": "G. Zabow/NIST",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nist.gov/open/license",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "b54fe31963a285751470122e45fb2c0fde75b412325a09346c3ad2534ff5905b"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "phys-entity:hair",
+        "schematic_asset": {
+          "path": "assets/hair-schematic.svg",
+          "entity_id": "phys-entity:hair",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "0c10ad32f1ccd9379e8b7a081ca79f2ea70a9acf37035237c74c1508c80beab7",
+          "credit": "G. Zabow/NIST · SEM 위쪽 범위에서 표면선 추출",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://www.nist.gov/image/nist-human-hair",
+          "processing_ko": "원본 (100,0)~(1220,370) px 크롭, FIND_EDGES 반전·색 매핑. 금 글자 영역 제외.",
+          "self_contained_svg": true,
+          "original_sha256": "74db0f7bd6eda41341c136da27ce326799888c0bf74aefaa4c2e970eebdc46d6"
+        },
+        "fact_asset": {
+          "path": "assets/hair-nist.jpg",
+          "entity_id": "phys-entity:hair",
+          "kind": "observation",
+          "caption_ko": "실제 사람 모발의 SEM. 금 글자 NIST를 전사한 시료이며 글자는 인공색. 표면의 겹친 큐티클을 관찰. 사진에서 굵기 70 μm를 측정한 것이 아님.",
+          "sha256": "b54fe31963a285751470122e45fb2c0fde75b412325a09346c3ad2534ff5905b",
+          "download_url": "https://www.nist.gov/sites/default/files/images/2022/11/23/hair_nist_falsecolor.jpg",
+          "source_url": "https://www.nist.gov/image/nist-human-hair",
+          "credit": "G. Zabow/NIST",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nist.gov/open/license",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "b54fe31963a285751470122e45fb2c0fde75b412325a09346c3ad2534ff5905b"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:grain"
+      ],
+      "child_ids": [
+        "phys-scale:length:cell"
+      ],
+      "ladder_level": "length-scale",
+      "step": 8
+    },
+    {
+      "id": "phys-scale:length:grain",
+      "entity_id": "phys-entity:grain",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "모래알",
+      "value_si": 0.001,
+      "unit": "m",
+      "log10_value": -3.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 지름 1 mm",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "대표 지름 1 mm"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/quartz-sem.png",
+          "entity_id": "phys-entity:grain",
+          "kind": "observation",
+          "caption_ko": "USGS 석영 모래알 SEM · SIR 2023–5062 그림 4. 원본 10 μm 눈금 보존. 이 표본은 1 mm보다 작으며 사다리의 1 mm는 모래알 비교 기준이다.",
+          "sha256": "08a30a7052f7408309e599d5f2b225bcf877e727fa3877e2e0bf0280e949e2de",
+          "download_url": "https://pubs.usgs.gov/sir/2023/5062/images/sir20235062_fig04.png",
+          "source_url": "https://pubs.usgs.gov/publication/sir20235062/full",
+          "credit": "G.N. White / USGS · SIR 2023–5062, figure 4",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "08a30a7052f7408309e599d5f2b225bcf877e727fa3877e2e0bf0280e949e2de"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "phys-entity:grain",
+        "schematic_asset": {
+          "path": "assets/grain-schematic.svg",
+          "entity_id": "phys-entity:grain",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "6d1ee839b5a08cb0874dbf91140e2313e4224ae41a8a9cdb2041dc058fe70b94",
+          "credit": "G.N. White / USGS · fig.4 SEM 윤곽·표면선 추출",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://pubs.usgs.gov/publication/sir20235062/full",
+          "processing_ko": "threshold 70/255 after sigma=1.5px; opening/closing 3px; largest component; holes filled; contour simplified 2px; complete grain retained and instrument legend excluded by component selection",
+          "calculation_source": {
+            "name": "quartz-outline.json",
+            "sha256": "400492e0c8211e2922c67c95878b29520e2eb7d64f9b249737695bbc4885fe5e",
+            "source_url": "https://pubs.usgs.gov/publication/sir20235062/full",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "6d1ee839b5a08cb0874dbf91140e2313e4224ae41a8a9cdb2041dc058fe70b94"
+        },
+        "fact_asset": {
+          "path": "assets/quartz-sem.png",
+          "entity_id": "phys-entity:grain",
+          "kind": "observation",
+          "caption_ko": "USGS 석영 모래알 SEM · SIR 2023–5062 그림 4. 원본 10 μm 눈금 보존. 이 표본은 1 mm보다 작으며 사다리의 1 mm는 모래알 비교 기준이다.",
+          "sha256": "08a30a7052f7408309e599d5f2b225bcf877e727fa3877e2e0bf0280e949e2de",
+          "download_url": "https://pubs.usgs.gov/sir/2023/5062/images/sir20235062_fig04.png",
+          "source_url": "https://pubs.usgs.gov/publication/sir20235062/full",
+          "credit": "G.N. White / USGS · SIR 2023–5062, figure 4",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "08a30a7052f7408309e599d5f2b225bcf877e727fa3877e2e0bf0280e949e2de"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:hand"
+      ],
+      "child_ids": [
+        "phys-scale:length:hair"
+      ],
+      "ladder_level": "length-scale",
+      "step": 9
+    },
+    {
+      "id": "phys-scale:length:hand",
+      "entity_id": "phys-entity:hand",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "손",
+      "value_si": 0.18,
+      "unit": "m",
+      "log10_value": -0.744727494896694,
+      "value_status": "benchmark",
+      "definition_ko": "비교용 길이 18 cm",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 길이 18 cm"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "phys-entity:hand",
+        "schematic_asset": {
+          "path": "assets/hand-schematic.svg",
+          "entity_id": "phys-entity:hand",
+          "kind": "source-derived-schematic",
+          "caption_ko": "BodyParts3D 왼손 손바닥면의 실제 표면 명암을 유지한 해부 삽화. 기존 메시 렌더를 180° 돌려 손가락이 위로 오게 배치. 점선·엣지 윤곽 처리 제거.",
+          "sha256": "250b5e7c34e4111092de6015ba885955ab37a441d1104a79e9e20a9bd0d4e748",
+          "source_url": "https://lifesciencedb.jp/bp3d/",
+          "credit": "BodyParts3D © DBCLS / room821 phedy-materials · 기존 메시의 손바닥면 음영 렌더",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "self_contained_svg": true,
+          "model_sha256": "eea9cbfb3670ef0ac5a37b468daf8b1ce1faf51b66b29e31c9dfab1a61bd92b0",
+          "render_input_source": {
+            "name": "hand-model.render.json",
+            "sha256": "99253d981fb2d81e914fbd32dbb73b157ad76dd9e7f6b19aad9a95a273fef375",
+            "source_url": "https://lifesciencedb.jp/bp3d/",
+            "bundled": false
+          },
+          "original_sha256": "250b5e7c34e4111092de6015ba885955ab37a441d1104a79e9e20a9bd0d4e748"
+        },
+        "fact_asset": {
+          "path": "assets/hand-anatomy-fact.svg",
+          "entity_id": "phys-entity:hand",
+          "kind": "anatomy-model-render",
+          "caption_ko": "기존 BodyParts3D 기반 왼손 해부 메시의 투영. 손목에서 잘라낸 모형이며 개인의 손 사진이나 인구 평균 길이 측정이 아님.",
+          "sha256": "2df5cd8c54fc9d8f67f71cdc8e16c1183d19b3dde8c579e2aed4b1fff11d1a76",
+          "source_url": "https://lifesciencedb.jp/bp3d/",
+          "credit": "BodyParts3D © DBCLS / room821 phedy-materials",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "record_id": "body-skin-3d",
+          "model_sha256": "eea9cbfb3670ef0ac5a37b468daf8b1ce1faf51b66b29e31c9dfab1a61bd92b0",
+          "self_contained_svg": true,
+          "original_sha256": "2df5cd8c54fc9d8f67f71cdc8e16c1183d19b3dde8c579e2aed4b1fff11d1a76"
+        },
+        "fact_status_ko": "사실 자료 제공",
+        "review_revision": 4
+      },
+      "cross_links": [
+        {
+          "dataset_id": "repo-materials",
+          "record_id": "skeleton-body-3d",
+          "status": "verified",
+          "relation": "related-anatomy-model"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:human"
+      ],
+      "child_ids": [
+        "phys-scale:length:grain"
+      ],
+      "ladder_level": "length-scale",
+      "step": 10
+    },
+    {
+      "id": "phys-scale:length:human",
+      "entity_id": "ncbi:9606",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "사람",
+      "value_si": 1.7,
+      "unit": "m",
+      "log10_value": 0.2304489213782739,
+      "value_status": "benchmark",
+      "definition_ko": "비교용 키 1.7 m; 평균 키 아님",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 키 1.7 m; 평균 키 아님"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "ncbi:9606",
+        "schematic_asset": {
+          "path": "assets/human-silhouette-plate-embedded.svg",
+          "entity_id": "ncbi:9606",
+          "kind": "textbook-schematic",
+          "caption_ko": "크기·구조를 설명하는 교과 삽화",
+          "sha256": "adf7ade25d968bc9008bfe8e576d1e3f1f14046fd2dbd045fb11e3bb80da0f50",
+          "source_url": "https://dbarchive.biosciencedbc.jp/update_histories/180",
+          "credit": "BodyParts3D © DBCLS / room821 phedy-materials · 실루엣·투영·이름표 추가",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "original_schematic_source": {
+            "name": "human-silhouette-plate.svg",
+            "sha256": "7d53b4f52e7d37721a076b4592ae5c6ad0a34a8e987b01777b617a6325ab7121",
+            "source_url": "https://dbarchive.biosciencedbc.jp/update_histories/180",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "adf7ade25d968bc9008bfe8e576d1e3f1f14046fd2dbd045fb11e3bb80da0f50"
+        },
+        "fact_asset": {
+          "path": "assets/human-full-plate-embedded.svg",
+          "entity_id": "ncbi:9606",
+          "kind": "anatomy-model-render",
+          "caption_ko": "BodyParts3D 기반 전신 해부 모형. 사진·평균 신장 자료가 아니며 사다리의 1.7 m는 비교값.",
+          "sha256": "77d2923bafd87efeac4f1fb4c15b7e6216060cac759b857da12405cce0ffe2ca",
+          "source_url": "https://lifesciencedb.jp/bp3d/",
+          "credit": "BodyParts3D © DBCLS / room821 phedy-materials",
+          "license": "CC-BY-4.0",
+          "record_id": "body-skin-3d",
+          "model_sha256": "eea9cbfb3670ef0ac5a37b468daf8b1ce1faf51b66b29e31c9dfab1a61bd92b0",
+          "original_schematic_source": {
+            "name": "human-full-plate.svg",
+            "sha256": "adefaa772245f51ca9d68606c7e9858932f7aace2519df45946525aab5686b36",
+            "source_url": "https://lifesciencedb.jp/bp3d/",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "77d2923bafd87efeac4f1fb4c15b7e6216060cac759b857da12405cce0ffe2ca"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "repo-materials",
+          "record_id": "skeleton-body-3d",
+          "status": "verified",
+          "relation": "related-anatomy-model"
+        },
+        {
+          "dataset_id": "bio-taxa",
+          "record_id": "ncbi:9606",
+          "status": "verified-in-sibling-not-installed",
+          "relation": "organism"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:hubble"
+      ],
+      "child_ids": [
+        "phys-scale:length:hand"
+      ],
+      "ladder_level": "length-scale",
+      "step": 11
+    },
+    {
+      "id": "phys-scale:length:hubble",
+      "entity_id": "spacecraft:hubble",
+      "external_ids": {
+        "source_page": "https://science.nasa.gov/mission/hubble/overview/about-hubble/"
+      },
+      "axis": "length",
+      "name_ko": "허블 우주 망원경",
+      "value_si": 13.2,
+      "unit": "m",
+      "log10_value": 1.1205739312058498,
+      "value_status": "reference",
+      "definition_ko": "NASA 제원: 본체 길이 13.2 m. 태양 전지판의 가로 폭이 아니다.",
+      "field_sources": {
+        "value_si": {
+          "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+          "field": "Length",
+          "value": 13.2,
+          "unit": "m"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/hubble.webp.jpg",
+          "entity_id": "spacecraft:hubble",
+          "kind": "observation",
+          "caption_ko": "NASA 우주왕복선 임무에서 촬영한 허블 우주 망원경. 지구 위 실제 사진이며 본체 길이 13.2 m는 NASA 제원에서 인용.",
+          "sha256": "864680557a70c075e07293d2ab9d912b604a7cc755136b8013fee96ae78a5001",
+          "download_url": "https://science.nasa.gov/wp-content/uploads/2023/04/28045752710-6a9cca2c72-k-jpg.webp",
+          "source_url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+          "credit": "NASA · STS-125, 2009",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "WebP 원본 보존; 같은 화소를 PNG 표시본으로 무손실 변환",
+          "original_source": {
+            "name": "hubble.webp",
+            "sha256": "9781d53a0040880116f3d26b3926e985ead6f6fe17ea028a8d4ac87f30517aae",
+            "source_url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+            "bundled": false
+          },
+          "original_sha256": "aa81acf070c5ab9c0808ba39f5dedb4f6cc109f135cd50344311792bbb7cbcc1"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "spacecraft:hubble",
+        "schematic_asset": {
+          "path": "assets/bus-schematic.svg",
+          "entity_id": "spacecraft:hubble",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "06acf9f1787439776afd614a32ee4a418cd6951601af8f5decd9cee60159a7f9",
+          "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+          "self_contained_svg": true,
+          "original_sha256": "06acf9f1787439776afd614a32ee4a418cd6951601af8f5decd9cee60159a7f9"
+        },
+        "fact_asset": {
+          "path": "assets/hubble.webp.jpg",
+          "entity_id": "spacecraft:hubble",
+          "kind": "observation",
+          "caption_ko": "NASA 우주왕복선 임무에서 촬영한 허블 우주 망원경. 지구 위 실제 사진이며 본체 길이 13.2 m는 NASA 제원에서 인용.",
+          "sha256": "864680557a70c075e07293d2ab9d912b604a7cc755136b8013fee96ae78a5001",
+          "download_url": "https://science.nasa.gov/wp-content/uploads/2023/04/28045752710-6a9cca2c72-k-jpg.webp",
+          "source_url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+          "credit": "NASA · STS-125, 2009",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "WebP 원본 보존; 같은 화소를 PNG 표시본으로 무손실 변환",
+          "original_source": {
+            "name": "hubble.webp",
+            "sha256": "9781d53a0040880116f3d26b3926e985ead6f6fe17ea028a8d4ac87f30517aae",
+            "source_url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+            "bundled": false
+          },
+          "original_sha256": "aa81acf070c5ab9c0808ba39f5dedb4f6cc109f135cd50344311792bbb7cbcc1"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:saturn-v"
+      ],
+      "child_ids": [
+        "phys-scale:length:human"
+      ],
+      "ladder_level": "length-scale",
+      "legacy_ids": [
+        "phys-scale:length:bus"
+      ],
+      "step": 12
+    },
+    {
+      "id": "phys-scale:length:saturn-v",
+      "entity_id": "rocket:saturn-v",
+      "external_ids": {
+        "source_page": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+      },
+      "axis": "length",
+      "name_ko": "새턴 V 로켓",
+      "value_si": 111.0,
+      "unit": "m",
+      "log10_value": 2.0453229787866576,
+      "value_status": "reference",
+      "definition_ko": "NASA 교과 자료의 아폴로 새턴 V 총높이 약 111 m. 발사대와 화염은 제외.",
+      "field_sources": {
+        "value_si": {
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+          "field": "height",
+          "value": 111.0,
+          "unit": "m"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/saturn-v.jpg",
+          "entity_id": "rocket:saturn-v",
+          "kind": "observation",
+          "caption_ko": "NASA Apollo 15 새턴 V 발사 사진 · KSC-71PC-0571. 화염·탑 높이를 로켓 제원에 포함하지 않음.",
+          "sha256": "025c43b54ddadfe63d681c84da726e319f6f07f4086a359711668c6e9e3ffc1b",
+          "download_url": "https://images-assets.nasa.gov/image/KSC-71PC-0571/KSC-71PC-0571~large.jpg",
+          "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+          "credit": "NASA · Apollo 15, KSC-71PC-0571",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "fae0668bd06633cc206a342f6caaf4a98f2aed62f7ce8d59bac7a22bfa2ac881"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "rocket:saturn-v",
+        "schematic_asset": {
+          "path": "assets/field-schematic.svg",
+          "entity_id": "rocket:saturn-v",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "1aa889af720a555fb77bb2e23c5829b494bc236fa7184eb34a8201167b91b2c6",
+          "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+          "self_contained_svg": true,
+          "original_sha256": "1aa889af720a555fb77bb2e23c5829b494bc236fa7184eb34a8201167b91b2c6"
+        },
+        "fact_asset": {
+          "path": "assets/saturn-v.jpg",
+          "entity_id": "rocket:saturn-v",
+          "kind": "observation",
+          "caption_ko": "NASA Apollo 15 새턴 V 발사 사진 · KSC-71PC-0571. 화염·탑 높이를 로켓 제원에 포함하지 않음.",
+          "sha256": "025c43b54ddadfe63d681c84da726e319f6f07f4086a359711668c6e9e3ffc1b",
+          "download_url": "https://images-assets.nasa.gov/image/KSC-71PC-0571/KSC-71PC-0571~large.jpg",
+          "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+          "credit": "NASA · Apollo 15, KSC-71PC-0571",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "fae0668bd06633cc206a342f6caaf4a98f2aed62f7ce8d59bac7a22bfa2ac881"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:korea"
+      ],
+      "child_ids": [
+        "phys-scale:length:hubble"
+      ],
+      "ladder_level": "length-scale",
+      "legacy_ids": [
+        "phys-scale:length:field"
+      ],
+      "step": 13
+    },
+    {
+      "id": "phys-scale:length:korea",
+      "entity_id": "phys-entity:korea",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "대한민국",
+      "value_si": 603428.7533320487,
+      "unit": "m",
+      "log10_value": 5.780626000429503,
+      "value_status": "derived",
+      "definition_ko": "Natural Earth 1:10m 대한민국 육지 경계의 남북 위도 범위를 평균 지구 반지름으로 환산. 섬 포함 약 603 km이며 국토 길이의 법적 정의가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "dataset_id": "geo-world",
+          "record_id": "iso:KOR",
+          "source_file": "countries-10m.js",
+          "source_sha256": "81348c8be07efae508c1556fd50721d482600ec1f57940ad28f186299cc4ff1d",
+          "method": "6371008.4 m × radians(max latitude - min latitude)",
+          "latitude_min": 33.197577,
+          "latitude_max": 38.624335
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/korea-worldview-original.jpg",
+          "download_url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-05-05&CRS=EPSG:4326&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=960&HEIGHT=1440&BBOX=32.4,124,43.2,131.2",
+          "source_url": "https://worldview.earthdata.nasa.gov/?v=124,32.4,131.2,43.2&l=MODIS_Aqua_CorrectedReflectance_TrueColor&t=2026-05-05",
+          "credit": "NASA Worldview / LANCE / EOSDIS / GIBS · Aqua/MODIS",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.earthdata.nasa.gov/engage/open-data-services-software/data-and-information-policy",
+          "observation_date": "2026-05-05",
+          "retrieved": "2026-12-11",
+          "sha256": "fe3024c8437466fd1be90c0e9c65fe9e9a63c2adf16c2efee3999fbd5d59b559",
+          "processing_ko": "NASA Worldview의 한반도 중심 요청 범위. 지도 경계·글자·구름 제거·채색 추가 없음.",
+          "entity_id": "phys-entity:korea",
+          "kind": "observation",
+          "caption_ko": "2026-05-05 Aqua/MODIS 참색상 관측 · NASA Worldview. 한반도 중심 동경 124–131.2°, 북위 32.4–43.2°로 범위를 좁혀 중국·주변 바다 비중을 줄임. 한반도 육지는 대체로 맑고 북쪽 가장자리에 구름이 남음. EPSG:4326 지도 투영, 북쪽이 위. 국경선·색 보정·구름 제거 없음.",
+          "original_sha256": "fe3024c8437466fd1be90c0e9c65fe9e9a63c2adf16c2efee3999fbd5d59b559"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "phys-entity:korea",
+        "schematic_asset": {
+          "path": "assets/korea-schematic.svg",
+          "entity_id": "phys-entity:korea",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "7ee2ce01039bd254cfe557edc9f2a6bb885d49ff23058769ccdfbadf0dc90aa0",
+          "credit": "Made with Natural Earth · public domain · 투영·주석 추가",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "self_contained_svg": true,
+          "original_sha256": "7ee2ce01039bd254cfe557edc9f2a6bb885d49ff23058769ccdfbadf0dc90aa0"
+        },
+        "fact_asset": {
+          "path": "assets/korea-worldview-original.jpg",
+          "download_url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-05-05&CRS=EPSG:4326&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=960&HEIGHT=1440&BBOX=32.4,124,43.2,131.2",
+          "source_url": "https://worldview.earthdata.nasa.gov/?v=124,32.4,131.2,43.2&l=MODIS_Aqua_CorrectedReflectance_TrueColor&t=2026-05-05",
+          "credit": "NASA Worldview / LANCE / EOSDIS / GIBS · Aqua/MODIS",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.earthdata.nasa.gov/engage/open-data-services-software/data-and-information-policy",
+          "observation_date": "2026-05-05",
+          "retrieved": "2026-12-11",
+          "sha256": "fe3024c8437466fd1be90c0e9c65fe9e9a63c2adf16c2efee3999fbd5d59b559",
+          "processing_ko": "NASA Worldview의 한반도 중심 요청 범위. 지도 경계·글자·구름 제거·채색 추가 없음.",
+          "entity_id": "phys-entity:korea",
+          "kind": "observation",
+          "caption_ko": "2026-05-05 Aqua/MODIS 참색상 관측 · NASA Worldview. 한반도 중심 동경 124–131.2°, 북위 32.4–43.2°로 범위를 좁혀 중국·주변 바다 비중을 줄임. 한반도 육지는 대체로 맑고 북쪽 가장자리에 구름이 남음. EPSG:4326 지도 투영, 북쪽이 위. 국경선·색 보정·구름 제거 없음.",
+          "original_sha256": "fe3024c8437466fd1be90c0e9c65fe9e9a63c2adf16c2efee3999fbd5d59b559"
+        },
+        "fact_status_ko": "사실 자료 제공",
+        "review_revision": 4
+      },
+      "cross_links": [
+        {
+          "dataset_id": "geo-world",
+          "record_id": "iso:KOR",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:earth"
+      ],
+      "child_ids": [
+        "phys-scale:length:saturn-v"
+      ],
+      "ladder_level": "length-scale",
+      "step": 14
+    },
+    {
+      "id": "phys-scale:length:earth",
+      "entity_id": "solar:earth",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "지구",
+      "value_si": 12742016.8,
+      "unit": "m",
+      "log10_value": 7.105238173351774,
+      "value_status": "reference",
+      "definition_ko": "평균 지름. 적도 지름과 구별",
+      "field_sources": {
+        "value_si": {
+          "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+          "field": "Earth mean radius 6371.0084 km; ×2"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/earth-epic.png",
+          "entity_id": "solar:earth",
+          "observation_date": "2015-07-06",
+          "source_url": "https://www.nasa.gov/news-release/nasa-satellite-camera-provides-epic-view-of-earth/",
+          "download_url": "https://www.nasa.gov/wp-content/uploads/2015/07/187_1003705_americas_dxm.png?resize=768,768",
+          "credit": "NASA / DSCOVR EPIC",
+          "license": "NASA media usage guidelines; factual educational use; no endorsement",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "processing_ko": "NASA가 적·녹·청 3개 관측을 합성한 지구 영상. 내려받은 768px 제공본을 수정하지 않음. 지름 값을 이 영상에서 측정한 것은 아님.",
+          "sha256": "1c355272c813e8cff6024a60125074a6978f262a554a79bbe012175b9a37f205",
+          "kind": "observation",
+          "caption_ko": "NASA EPIC RGB 관측 합성 · 지름을 이 사진에서 측정하지 않음",
+          "original_sha256": "1c355272c813e8cff6024a60125074a6978f262a554a79bbe012175b9a37f205"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "solar:earth",
+        "schematic_asset": {
+          "path": "assets/earth-schematic.svg",
+          "entity_id": "solar:earth",
+          "kind": "source-derived-schematic",
+          "caption_ko": "Natural Earth 1:10m 대륙 경계를 구에 정사영. 자전축 23.4°는 공전면 법선에 대한 기울기. 바다·육지 색과 조명은 설명용.",
+          "sha256": "76681fae78443978e13e5cf849045979593b5a4bccbaf99a8489bad47318a1d6",
+          "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "credit": "Made with Natural Earth (public domain) · 정사영·명암·축 주석",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "self_contained_svg": true,
+          "calculation_source": {
+            "name": "render-calculations.json",
+            "sha256": "0b9787820899e685102ddff1c01a143ea106df20d06f2d2edcd5468539bcb3b0",
+            "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "bundled": false
+          },
+          "original_sha256": "76681fae78443978e13e5cf849045979593b5a4bccbaf99a8489bad47318a1d6"
+        },
+        "fact_asset": {
+          "path": "assets/earth-epic.png",
+          "entity_id": "solar:earth",
+          "observation_date": "2015-07-06",
+          "source_url": "https://www.nasa.gov/news-release/nasa-satellite-camera-provides-epic-view-of-earth/",
+          "download_url": "https://www.nasa.gov/wp-content/uploads/2015/07/187_1003705_americas_dxm.png?resize=768,768",
+          "credit": "NASA / DSCOVR EPIC",
+          "license": "NASA media usage guidelines; factual educational use; no endorsement",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "processing_ko": "NASA가 적·녹·청 3개 관측을 합성한 지구 영상. 내려받은 768px 제공본을 수정하지 않음. 지름 값을 이 영상에서 측정한 것은 아님.",
+          "sha256": "1c355272c813e8cff6024a60125074a6978f262a554a79bbe012175b9a37f205",
+          "kind": "observation",
+          "caption_ko": "NASA EPIC RGB 관측 합성 · 지름을 이 사진에서 측정하지 않음",
+          "original_sha256": "1c355272c813e8cff6024a60125074a6978f262a554a79bbe012175b9a37f205"
+        },
+        "fact_status_ko": "사실 자료 제공",
+        "review_revision": 4
+      },
+      "cross_links": [
+        {
+          "dataset_id": "geo-world",
+          "record_id": "world",
+          "status": "virtual-root",
+          "relation": "coverage"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:length:moon-distance"
+      ],
+      "child_ids": [
+        "phys-scale:length:korea"
+      ],
+      "ladder_level": "length-scale",
+      "step": 15
+    },
+    {
+      "id": "phys-scale:length:moon-distance",
+      "entity_id": "phys-entity:moon-distance",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "지구–달",
+      "value_si": 384400000.0,
+      "unit": "m",
+      "log10_value": 8.584783378996507,
+      "value_status": "approximate",
+      "definition_ko": "평균 중심간 거리",
+      "field_sources": {
+        "value_si": {
+          "url": "https://science.nasa.gov/moon/facts/",
+          "field": "average distance"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/earth-moon.jpg",
+          "entity_id": "phys-entity:moon-distance",
+          "kind": "observation",
+          "caption_ko": "2015-07-16 DSCOVR/EPIC에서 달이 지구 앞을 지나는 실제 RGB 관측 합성. 하늘에 투영된 모습이므로 두 천체 사이 평균 거리 384,400 km가 사진의 간격으로 나타나지 않음.",
+          "sha256": "70def5f55e28f531be47f44cc66907d6f2c983c6d52cc6d7db75a145243ba6aa",
+          "download_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011900/a011971/198_1972220.png",
+          "source_url": "https://science.nasa.gov/svs/from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth/",
+          "credit": "NASA/NOAA · DSCOVR/EPIC",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "observation_date": "2015-07-16",
+          "original_sha256": "7477d69fb14ac9917f6d99335c10a3207346f2a804b12e87efbe4f84a1b088b2"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "phys-entity:moon-distance",
+        "schematic_asset": {
+          "path": "assets/moon-distance-schematic.svg",
+          "entity_id": "phys-entity:moon-distance",
+          "kind": "source-derived-schematic",
+          "caption_ko": "지구와 달의 지름 비율을 유지. 중심 거리 384,400 km는 끊음 표시로 생략. 지구 지름 10 cm 모형에서 중심 거리는 약 3.017 m. 달의 명암은 설명용.",
+          "sha256": "13704cb1f025682de3e117700bd4d20ed9637c7b5873f04a3dd6c61974a18403",
+          "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+          "credit": "물리 기준판 · 공개 자료의 비율·형태를 바탕으로 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "self_contained_svg": true,
+          "calculation_source": {
+            "name": "distance-calculations.json",
+            "sha256": "dd83ccb690a2d5bcf990374e40f4dfafc11ecddb8ce6d73e177b1c50cc472124",
+            "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+            "bundled": false
+          },
+          "original_sha256": "13704cb1f025682de3e117700bd4d20ed9637c7b5873f04a3dd6c61974a18403"
+        },
+        "fact_asset": {
+          "path": "assets/earth-moon.jpg",
+          "entity_id": "phys-entity:moon-distance",
+          "kind": "observation",
+          "caption_ko": "2015-07-16 DSCOVR/EPIC에서 달이 지구 앞을 지나는 실제 RGB 관측 합성. 하늘에 투영된 모습이므로 두 천체 사이 평균 거리 384,400 km가 사진의 간격으로 나타나지 않음.",
+          "sha256": "70def5f55e28f531be47f44cc66907d6f2c983c6d52cc6d7db75a145243ba6aa",
+          "download_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011900/a011971/198_1972220.png",
+          "source_url": "https://science.nasa.gov/svs/from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth/",
+          "credit": "NASA/NOAA · DSCOVR/EPIC",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "observation_date": "2015-07-16",
+          "original_sha256": "7477d69fb14ac9917f6d99335c10a3207346f2a804b12e87efbe4f84a1b088b2"
+        },
+        "fact_status_ko": "사실 자료 제공",
+        "review_revision": 4
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:sun"
+      ],
+      "child_ids": [
+        "phys-scale:length:earth"
+      ],
+      "ladder_level": "length-scale",
+      "step": 16
+    },
+    {
+      "id": "phys-scale:length:sun",
+      "entity_id": "solar:sun",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "태양",
+      "value_si": 1391400000.0,
+      "unit": "m",
+      "log10_value": 9.14345199902163,
+      "value_status": "nominal",
+      "definition_ko": "IAU 명목 반지름의 두 배",
+      "field_sources": {
+        "value_si": {
+          "url": "https://www.iau.org/static/resolutions/IAU2015_English.pdf",
+          "field": "resolution B3 nominal solar radius ×2"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/sun-sdo-171.jpg",
+          "entity_id": "solar:sun",
+          "kind": "observation",
+          "caption_ko": "SDO/AIA 171 Å 극자외선 관측 · 인공색. 가시광 표면 사진이 아니다.",
+          "sha256": "a1df8a95a3c7aac209ead92164414bf3c4ff163afcabbc9398e6bd28a6b00536",
+          "source_url": "https://sdo.gsfc.nasa.gov/data/bestpractice.php",
+          "download_url": "https://sdo.gsfc.nasa.gov/assets/img/browse/2024/01/01/20240101_000622_1024_0171.jpg",
+          "observation_date": "2024-01-01T00:06:22Z",
+          "credit": "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.",
+          "license": "NASA public-domain media; no endorsement",
+          "license_url": "https://sdo.gsfc.nasa.gov/gallery/copyright/",
+          "processing_ko": "NASA 제공 JPEG 원본 보존. 태양 지름은 IAU 명목값이며 관측 파장에 따른 방출 높이와 구분.",
+          "original_sha256": "a1df8a95a3c7aac209ead92164414bf3c4ff163afcabbc9398e6bd28a6b00536"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "solar:sun",
+        "schematic_asset": {
+          "path": "assets/sun-schematic.svg",
+          "entity_id": "solar:sun",
+          "kind": "source-derived-schematic",
+          "caption_ko": "구의 앞쪽 90° 쐐기(전체의 1/4)를 제거한 두 방사 단면. 핵 0–0.25 R, 복사층 0.25–0.70 R, 대류층 0.70–1 R. 원래 구의 반지름을 기준으로 경계를 계산했고, 두 단면은 원근 확대 없는 정사영. 쌀알 무늬는 확대 개념 표현이다.",
+          "sha256": "c0e6bcdc8d285dd24823f5738fdcc4a76d61293e3246eccc1979babe5042c563",
+          "source_url": "https://solarscience.msfc.nasa.gov/interior.shtml",
+          "credit": "물리 기준판 · 공개 자료의 비율·형태를 바탕으로 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "self_contained_svg": true,
+          "calculation_source": {
+            "name": "sun-section.json",
+            "sha256": "37bc8348674a5adb65215c7137913ba2bcf0871f847623797ab5cd3b2b51110b",
+            "source_url": "https://solarscience.msfc.nasa.gov/interior.shtml",
+            "bundled": false
+          },
+          "original_sha256": "e823e642f5df25d91219ddb7ba75f882c7224107b17e32a967876d79c750f654"
+        },
+        "fact_asset": {
+          "path": "assets/sun-sdo-171.jpg",
+          "entity_id": "solar:sun",
+          "kind": "observation",
+          "caption_ko": "SDO/AIA 171 Å 극자외선 관측 · 인공색. 가시광 표면 사진이 아니다.",
+          "sha256": "a1df8a95a3c7aac209ead92164414bf3c4ff163afcabbc9398e6bd28a6b00536",
+          "source_url": "https://sdo.gsfc.nasa.gov/data/bestpractice.php",
+          "download_url": "https://sdo.gsfc.nasa.gov/assets/img/browse/2024/01/01/20240101_000622_1024_0171.jpg",
+          "observation_date": "2024-01-01T00:06:22Z",
+          "credit": "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.",
+          "license": "NASA public-domain media; no endorsement",
+          "license_url": "https://sdo.gsfc.nasa.gov/gallery/copyright/",
+          "processing_ko": "NASA 제공 JPEG 원본 보존. 태양 지름은 IAU 명목값이며 관측 파장에 따른 방출 높이와 구분.",
+          "original_sha256": "a1df8a95a3c7aac209ead92164414bf3c4ff163afcabbc9398e6bd28a6b00536"
+        },
+        "fact_status_ko": "사실 자료 제공",
+        "review_revision": 4
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:au"
+      ],
+      "child_ids": [
+        "phys-scale:length:moon-distance"
+      ],
+      "ladder_level": "length-scale",
+      "step": 17
+    },
+    {
+      "id": "phys-scale:length:au",
+      "entity_id": "phys-entity:au",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "지구–태양",
+      "value_si": 149597870700,
+      "unit": "m",
+      "log10_value": 11.17492541204568,
+      "value_status": "exact-definition",
+      "definition_ko": "1 au 정의 거리; 실제 거리는 변함",
+      "field_sources": {
+        "value_si": {
+          "source_id": "qudt-3.5.4",
+          "unit": "http://qudt.org/vocab/unit/AU"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "phys-entity:au",
+        "schematic_asset": {
+          "path": "assets/au-schematic.svg",
+          "entity_id": "phys-entity:au",
+          "kind": "source-derived-schematic",
+          "caption_ko": "태양과 지구 원반의 지름 비율 약 109.2:1 유지. 중심 거리 1 au는 끊음 표시로 생략. 태양 지름 10 cm 모형이면 중심 거리는 10.752 m, 지구 지름 0.916 mm. 지구를 보기 위해 키우지 않음.",
+          "sha256": "5bfdb5639b52e2ff248e33bf6bdcd2b1ad77ea24f6b30a10b2d5d38cdb39e4a9",
+          "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+          "credit": "물리 기준판 · 공개 자료의 비율·형태를 바탕으로 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "self_contained_svg": true,
+          "calculation_source": {
+            "name": "distance-calculations.json",
+            "sha256": "dd83ccb690a2d5bcf990374e40f4dfafc11ecddb8ce6d73e177b1c50cc472124",
+            "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+            "bundled": false
+          },
+          "original_sha256": "afc098922cc3035736beee6d95a28752b13965d81dd3ecf54a5c2d1002a945f0"
+        },
+        "fact_asset": {
+          "path": "assets/au-fact.svg",
+          "entity_id": "phys-entity:au",
+          "kind": "calculated-distance",
+          "caption_ko": "정의된 au와 출처 반지름의 비를 직접 계산한 크기 비교. 관측 사진이 아니며 지구의 작은 크기를 임의로 키우지 않음.",
+          "sha256": "8b786d44fa941af2633a122ad7d1077bfdbf03bd04d7b76520a945610894180a",
+          "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+          "credit": "NASA/JPL 상수 사실 · 독립 비율 계산",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "calculation_source": {
+            "name": "au-calculation.json",
+            "sha256": "b7eb083a13bb86856b289629b83b24845a0ff2350252d0e0fdbe372d3b53ce0e",
+            "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "8b786d44fa941af2633a122ad7d1077bfdbf03bd04d7b76520a945610894180a"
+        },
+        "fact_status_ko": "사실 자료 제공",
+        "review_revision": 4
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:solar-system"
+      ],
+      "child_ids": [
+        "phys-scale:length:sun"
+      ],
+      "ladder_level": "length-scale",
+      "step": 18
+    },
+    {
+      "id": "phys-scale:length:solar-system",
+      "entity_id": "phys-entity:solar-system",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "태양계",
+      "value_si": 8996792834018.934,
+      "unit": "m",
+      "log10_value": 12.954087720248193,
+      "value_status": "derived",
+      "definition_ko": "해왕성 J2000 궤도 긴반지름의 두 배. 오르트 구름을 포함한 태양계 경계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+          "field": "Table 1, Neptune a at J2000.0",
+          "method": "2 × 30.06992276 au × 149597870700 m/au"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": null,
+        "measured_asset_status": "계산·좌표·분할·해부 모형은 fact_asset.kind 참조",
+        "pair_entity_id": "phys-entity:solar-system",
+        "schematic_asset": {
+          "path": "assets/solar-system-schematic-embedded.svg",
+          "entity_id": "phys-entity:solar-system",
+          "kind": "textbook-schematic",
+          "caption_ko": "크기·구조를 설명하는 교과 삽화",
+          "sha256": "353b7764c308b02787bb7a95239900c143e38564093e2620dd067b882e9de78d",
+          "source_url": null,
+          "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+          "license": "CC-BY-4.0",
+          "original_schematic_source": {
+            "name": "solar-system-schematic.svg",
+            "sha256": "353b7764c308b02787bb7a95239900c143e38564093e2620dd067b882e9de78d",
+            "source_url": null,
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "353b7764c308b02787bb7a95239900c143e38564093e2620dd067b882e9de78d"
+        },
+        "fact_asset": {
+          "path": "assets/solar-system-log-embedded.svg",
+          "entity_id": "phys-entity:solar-system",
+          "kind": "calculated-orbits",
+          "caption_ko": "JPL 긴반지름을 로그 거리축으로 변환. 실제 영상 아님.",
+          "sha256": "95cb7d5ef856dd368ddf9215d5895a249e29f1a7bb6c06534b654cfe8c098499",
+          "source_url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+          "credit": "NASA/JPL SSD · 계산 삽화",
+          "license": "US-government-factual-data",
+          "coordinate_source": {
+            "name": "jpl-orbits.json",
+            "sha256": "91465b43af63f5c0b09cef7e3340f83938b60e73c518f13564cf3eb87c07bab2",
+            "source_url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+            "bundled": false
+          },
+          "original_schematic_source": {
+            "name": "solar-system-log.svg",
+            "sha256": "95cb7d5ef856dd368ddf9215d5895a249e29f1a7bb6c06534b654cfe8c098499",
+            "source_url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+            "bundled": false
+          },
+          "self_contained_svg": true,
+          "original_sha256": "95cb7d5ef856dd368ddf9215d5895a249e29f1a7bb6c06534b654cfe8c098499"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:milky-way"
+      ],
+      "child_ids": [
+        "phys-scale:length:au"
+      ],
+      "ladder_level": "length-scale",
+      "step": 19
+    },
+    {
+      "id": "phys-scale:length:milky-way",
+      "entity_id": "phys-entity:milky-way",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "우리은하",
+      "value_si": 9.4607304725808e+20,
+      "unit": "m",
+      "log10_value": 20.975924670013157,
+      "value_status": "approximate",
+      "definition_ko": "별 원반의 대표 지름",
+      "field_sources": {
+        "value_si": {
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+          "field": "diameter about 100000 light years"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/milky-way.jpg",
+          "entity_id": "phys-entity:milky-way",
+          "kind": "panorama-observation",
+          "caption_ko": "우리은하 안에서 본 360° 은하수 파노라마 · 별과 성운의 광학 관측. 우리은하 바깥에서 촬영한 위·옆 모습이 아님. 원본 비율 유지.",
+          "sha256": "d1b0df1b9f9c380b7f03338544fe1035cfd34da5e80cb0f67746a97bfea2da61",
+          "download_url": "https://cdn.eso.org/images/publicationjpg/eso0932a.jpg",
+          "source_url": "https://www.eso.org/public/images/eso0932a/",
+          "credit": "ESO/S. Brunier",
+          "license": "CC-BY-4.0",
+          "license_url": "https://www.eso.org/public/outreach/copyright/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "5363732a1629eed9df2f707b31eaae6b117c0ee35d7cc8d6ddd636bc6512302d"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "phys-entity:milky-way",
+        "schematic_asset": {
+          "path": "assets/milky-way-schematic.svg",
+          "entity_id": "phys-entity:milky-way",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "903ec705c6e5ad62b97753024b272671cc5dbe075d9bfa87279de15289504ace",
+          "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+          "self_contained_svg": true,
+          "original_sha256": "903ec705c6e5ad62b97753024b272671cc5dbe075d9bfa87279de15289504ace"
+        },
+        "fact_asset": {
+          "path": "assets/milky-way.jpg",
+          "entity_id": "phys-entity:milky-way",
+          "kind": "panorama-observation",
+          "caption_ko": "우리은하 안에서 본 360° 은하수 파노라마 · 별과 성운의 광학 관측. 우리은하 바깥에서 촬영한 위·옆 모습이 아님. 원본 비율 유지.",
+          "sha256": "d1b0df1b9f9c380b7f03338544fe1035cfd34da5e80cb0f67746a97bfea2da61",
+          "download_url": "https://cdn.eso.org/images/publicationjpg/eso0932a.jpg",
+          "source_url": "https://www.eso.org/public/images/eso0932a/",
+          "credit": "ESO/S. Brunier",
+          "license": "CC-BY-4.0",
+          "license_url": "https://www.eso.org/public/outreach/copyright/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "5363732a1629eed9df2f707b31eaae6b117c0ee35d7cc8d6ddd636bc6512302d"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:length:observable"
+      ],
+      "child_ids": [
+        "phys-scale:length:solar-system"
+      ],
+      "ladder_level": "length-scale",
+      "step": 20
+    },
+    {
+      "id": "phys-scale:length:observable",
+      "entity_id": "phys-entity:observable",
+      "external_ids": {},
+      "axis": "length",
+      "name_ko": "관측 가능한 우주",
+      "value_si": 8.703872034774336e+26,
+      "unit": "m",
+      "log10_value": 26.93971249735871,
+      "value_status": "approximate",
+      "definition_ko": "현재 거리로 표시한 지름. 우주 나이×광속과 다름.",
+      "field_sources": {
+        "value_si": {
+          "url": "https://www.nasa.gov/science-research/astrophysics/how-big-is-space-we-asked-a-nasa-expert-episode-61/",
+          "field": "92 billion light-years across"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "textbook-schematic",
+        "measured_asset": {
+          "path": "assets/wmap-ilc.jpg",
+          "entity_id": "phys-entity:observable",
+          "kind": "CMB-observation",
+          "caption_ko": "가장 먼 빛: WMAP 9년 CMB 전천 온도 요동 지도. 은하 전경을 줄인 ILC·몰바이데 투영·인공색(−200~+200 μK). 우주 바깥 사진이나 현재 물질 지도가 아님.",
+          "sha256": "07006ce3b66fc85ed194a4f6ad913461ce477f88eba3ec6db45543c775e11086",
+          "download_url": "https://lambda.gsfc.nasa.gov/product/wmap/dr5/map_images/9yr_2048/ilc_9yr_temp_2048.png",
+          "source_url": "https://lambda.gsfc.nasa.gov/product/wmap/dr5/m_images.html",
+          "credit": "NASA / WMAP Science Team / LAMBDA Archive Team",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "b19c9906fc66c08b510e417ba3dc39dc2e68ac89d7d82892ea3c8e0f0cf86b98"
+        },
+        "measured_asset_status": "관측 영상 제공 · 세부 종류와 촬영 조건 확인",
+        "pair_entity_id": "phys-entity:observable",
+        "schematic_asset": {
+          "path": "assets/observable-schematic.svg",
+          "entity_id": "phys-entity:observable",
+          "kind": "source-derived-schematic",
+          "caption_ko": "자료의 형태·비율을 정리한 교과 삽화",
+          "sha256": "f69d15a53c350f8299fc0df069938154f5adc6f0d7210acc4f5f5c274b07f4f7",
+          "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://lambda.gsfc.nasa.gov/product/wmap/dr5/m_images.html",
+          "self_contained_svg": true,
+          "original_sha256": "f69d15a53c350f8299fc0df069938154f5adc6f0d7210acc4f5f5c274b07f4f7"
+        },
+        "fact_asset": {
+          "path": "assets/wmap-ilc.jpg",
+          "entity_id": "phys-entity:observable",
+          "kind": "CMB-observation",
+          "caption_ko": "가장 먼 빛: WMAP 9년 CMB 전천 온도 요동 지도. 은하 전경을 줄인 ILC·몰바이데 투영·인공색(−200~+200 μK). 우주 바깥 사진이나 현재 물질 지도가 아님.",
+          "sha256": "07006ce3b66fc85ed194a4f6ad913461ce477f88eba3ec6db45543c775e11086",
+          "download_url": "https://lambda.gsfc.nasa.gov/product/wmap/dr5/map_images/9yr_2048/ilc_9yr_temp_2048.png",
+          "source_url": "https://lambda.gsfc.nasa.gov/product/wmap/dr5/m_images.html",
+          "credit": "NASA / WMAP Science Team / LAMBDA Archive Team",
+          "license": "US-government-public-domain",
+          "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "retrieved": "2026-12-11",
+          "processing_ko": "다운로드 원본 보존",
+          "original_sha256": "b19c9906fc66c08b510e417ba3dc39dc2e68ac89d7d82892ea3c8e0f0cf86b98"
+        },
+        "fact_status_ko": "사실 자료 제공"
+      },
+      "cross_links": [],
+      "parent_ids": [],
+      "child_ids": [
+        "phys-scale:length:milky-way"
+      ],
+      "ladder_level": "length-scale",
+      "step": 21
+    },
+    {
+      "id": "phys-scale:mass:electron",
+      "entity_id": "pdg:11",
+      "external_ids": {
+        "pdg_monte_carlo": 11
+      },
+      "axis": "mass",
+      "name_ko": "전자",
+      "value_si": 9.1093837139e-31,
+      "unit": "kg",
+      "log10_value": -30.040511003785078,
+      "value_status": "recommended",
+      "definition_ko": "정지 질량",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "electron mass"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "pdg:11"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "phys-particles",
+          "record_id": "pdg:11",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:mass:proton"
+      ],
+      "child_ids": [],
+      "ladder_level": "mass-scale",
+      "step": 0
+    },
+    {
+      "id": "phys-scale:mass:proton",
+      "entity_id": "pdg:2212",
+      "external_ids": {
+        "pdg_monte_carlo": 2212
+      },
+      "axis": "mass",
+      "name_ko": "양성자",
+      "value_si": 1.67262192595e-27,
+      "unit": "kg",
+      "log10_value": -26.776602214464607,
+      "value_status": "recommended",
+      "definition_ko": "정지 질량",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "proton mass"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "pdg:2212"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "phys-particles",
+          "record_id": "pdg:2212",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:mass:alpha"
+      ],
+      "child_ids": [
+        "phys-scale:mass:electron"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 1
+    },
+    {
+      "id": "phys-scale:mass:alpha",
+      "entity_id": "pdg:1000020040",
+      "external_ids": {
+        "pdg_monte_carlo": 1000020040
+      },
+      "axis": "mass",
+      "name_ko": "알파 입자",
+      "value_si": 6.644657345e-27,
+      "unit": "kg",
+      "log10_value": -26.177527410057994,
+      "value_status": "recommended",
+      "definition_ko": "정지 질량",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "alpha particle mass"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "pdg:1000020040"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "phys-particles",
+          "record_id": "pdg:1000020040",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:mass:water"
+      ],
+      "child_ids": [
+        "phys-scale:mass:proton"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 2
+    },
+    {
+      "id": "phys-scale:mass:water",
+      "entity_id": "pubchem:962",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "물 분자",
+      "value_si": 2.99146113265938e-26,
+      "unit": "kg",
+      "log10_value": -25.52411663546984,
+      "value_status": "derived",
+      "definition_ko": "18.015 u의 비교용 물 분자",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "method": "18.015 × atomic mass constant; textbook representative molecular mass"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "pubchem:962"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "chem-molecules",
+          "record_id": "pubchem:962",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:mass:protein"
+      ],
+      "child_ids": [
+        "phys-scale:mass:alpha"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 3
+    },
+    {
+      "id": "phys-scale:mass:protein",
+      "entity_id": "phys-entity:protein",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "단백질 모형 (100 ku)",
+      "value_si": 1.66053906892e-22,
+      "unit": "kg",
+      "log10_value": -21.77975090192843,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 1.66053906892e-22 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:protein"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:virus"
+      ],
+      "child_ids": [
+        "phys-scale:mass:water"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 4
+    },
+    {
+      "id": "phys-scale:mass:virus",
+      "entity_id": "phys-entity:virus",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "바이러스 모형",
+      "value_si": 1e-18,
+      "unit": "kg",
+      "log10_value": -18.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 1e-18 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:virus"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:bacterium"
+      ],
+      "child_ids": [
+        "phys-scale:mass:protein"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 5
+    },
+    {
+      "id": "phys-scale:mass:bacterium",
+      "entity_id": "phys-entity:bacterium",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "세균 모형",
+      "value_si": 1e-15,
+      "unit": "kg",
+      "log10_value": -15.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 1e-15 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:bacterium"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:cell"
+      ],
+      "child_ids": [
+        "phys-scale:mass:virus"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 6
+    },
+    {
+      "id": "phys-scale:mass:cell",
+      "entity_id": "bio-level:cell",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "동물 세포 모형",
+      "value_si": 4e-12,
+      "unit": "kg",
+      "log10_value": -11.397940008672037,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 4e-12 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "bio-level:cell"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "bio-levels",
+          "record_id": "bio-level:cell",
+          "status": "verified-in-sibling-not-installed",
+          "relation": "organization-level"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:mass:planck"
+      ],
+      "child_ids": [
+        "phys-scale:mass:bacterium"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 7
+    },
+    {
+      "id": "phys-scale:mass:grain",
+      "entity_id": "phys-entity:grain",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "모래알",
+      "value_si": 1e-06,
+      "unit": "kg",
+      "log10_value": -6.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 1e-06 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:grain"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:paperclip"
+      ],
+      "child_ids": [
+        "phys-scale:mass:planck"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 9
+    },
+    {
+      "id": "phys-scale:mass:paperclip",
+      "entity_id": "phys-entity:paperclip",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "클립",
+      "value_si": 0.001,
+      "unit": "kg",
+      "log10_value": -3.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 0.001 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:paperclip"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:apple"
+      ],
+      "child_ids": [
+        "phys-scale:mass:grain"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 10
+    },
+    {
+      "id": "phys-scale:mass:apple",
+      "entity_id": "phys-entity:apple",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "사과",
+      "value_si": 0.2,
+      "unit": "kg",
+      "log10_value": -0.6989700043360187,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 0.2 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:apple"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:water-liter"
+      ],
+      "child_ids": [
+        "phys-scale:mass:paperclip"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 11
+    },
+    {
+      "id": "phys-scale:mass:water-liter",
+      "entity_id": "phys-entity:water-liter",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "물 1 L",
+      "value_si": 1,
+      "unit": "kg",
+      "log10_value": 0.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 1 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:water-liter"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:human"
+      ],
+      "child_ids": [
+        "phys-scale:mass:apple"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 12
+    },
+    {
+      "id": "phys-scale:mass:human",
+      "entity_id": "ncbi:9606",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "사람",
+      "value_si": 70,
+      "unit": "kg",
+      "log10_value": 1.845098040014257,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 70 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "ncbi:9606"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "bio-taxa",
+          "record_id": "ncbi:9606",
+          "status": "verified-in-sibling-not-installed",
+          "relation": "organism"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:mass:car"
+      ],
+      "child_ids": [
+        "phys-scale:mass:water-liter"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 13
+    },
+    {
+      "id": "phys-scale:mass:car",
+      "entity_id": "phys-entity:car",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "자동차",
+      "value_si": 1500,
+      "unit": "kg",
+      "log10_value": 3.1760912590556813,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 1500 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:car"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:aircraft"
+      ],
+      "child_ids": [
+        "phys-scale:mass:human"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 14
+    },
+    {
+      "id": "phys-scale:mass:aircraft",
+      "entity_id": "phys-entity:aircraft",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "여객기",
+      "value_si": 100000.0,
+      "unit": "kg",
+      "log10_value": 5.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 100000.0 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:aircraft"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:ship"
+      ],
+      "child_ids": [
+        "phys-scale:mass:car"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 15
+    },
+    {
+      "id": "phys-scale:mass:ship",
+      "entity_id": "phys-entity:ship",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "선박",
+      "value_si": 100000000.0,
+      "unit": "kg",
+      "log10_value": 8.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 비교값이며 평균·실측 통계가 아니다.",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 지정 질량 100000000.0 kg"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:ship"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:moon"
+      ],
+      "child_ids": [
+        "phys-scale:mass:aircraft"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 16
+    },
+    {
+      "id": "phys-scale:mass:planck",
+      "entity_id": "phys-entity:planck",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "플랑크 질량",
+      "value_si": 2.176434e-08,
+      "unit": "kg",
+      "log10_value": -7.662254498215018,
+      "value_status": "recommended",
+      "definition_ko": "중력·양자 이론의 특성 질량",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Planck mass"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:planck"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:grain"
+      ],
+      "child_ids": [
+        "phys-scale:mass:cell"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 8
+    },
+    {
+      "id": "phys-scale:mass:moon",
+      "entity_id": "solar:moon",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "달",
+      "value_si": 7.346e+22,
+      "unit": "kg",
+      "log10_value": 22.866050924009276,
+      "value_status": "approximate",
+      "definition_ko": "중력 상수에 의존하는 근삿값",
+      "field_sources": {
+        "value_si": {
+          "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+          "field": "mass from GM/G; rounded",
+          "method": "4902.800118 × 10^9 / G"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "solar:moon"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:earth"
+      ],
+      "child_ids": [
+        "phys-scale:mass:ship"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 17
+    },
+    {
+      "id": "phys-scale:mass:earth",
+      "entity_id": "solar:earth",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "지구",
+      "value_si": 5.9722e+24,
+      "unit": "kg",
+      "log10_value": 24.776134343165843,
+      "value_status": "approximate",
+      "definition_ko": "중력 상수에 의존하는 근삿값",
+      "field_sources": {
+        "value_si": {
+          "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+          "field": "mass from GM/G; rounded",
+          "method": "398600.435507 × 10^9 / G"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "solar:earth"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:mass:sun"
+      ],
+      "child_ids": [
+        "phys-scale:mass:moon"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 18
+    },
+    {
+      "id": "phys-scale:mass:sun",
+      "entity_id": "solar:sun",
+      "external_ids": {},
+      "axis": "mass",
+      "name_ko": "태양",
+      "value_si": 1.9884e+30,
+      "unit": "kg",
+      "log10_value": 30.29850375446696,
+      "value_status": "approximate",
+      "definition_ko": "중력 상수에 의존하는 근삿값",
+      "field_sources": {
+        "value_si": {
+          "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+          "field": "mass from GM/G; rounded",
+          "method": "1.32712440041279419e20 / G"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "solar:sun"
+      },
+      "cross_links": [],
+      "parent_ids": [],
+      "child_ids": [
+        "phys-scale:mass:earth"
+      ],
+      "ladder_level": "mass-scale",
+      "step": 19
+    },
+    {
+      "id": "phys-scale:time:planck",
+      "entity_id": "phys-entity:planck",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "플랑크 시간",
+      "value_si": 5.391247e-44,
+      "unit": "s",
+      "log10_value": -43.26831077051236,
+      "value_status": "recommended",
+      "definition_ko": "이론적 특성 시간",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Planck time"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:planck"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:nuclear"
+      ],
+      "child_ids": [],
+      "ladder_level": "time-scale",
+      "step": 0
+    },
+    {
+      "id": "phys-scale:time:nuclear",
+      "entity_id": "phys-entity:nuclear",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "핵 길이 광속 통과",
+      "value_si": 3.3356409519815205e-24,
+      "unit": "s",
+      "log10_value": -23.476820702927927,
+      "value_status": "derived",
+      "definition_ko": "1 fm / c",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "method": "1 fm / c"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:nuclear"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:visible"
+      ],
+      "child_ids": [
+        "phys-scale:time:planck"
+      ],
+      "ladder_level": "time-scale",
+      "step": 1
+    },
+    {
+      "id": "phys-scale:time:visible",
+      "entity_id": "phys-entity:visible",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "가시광 진동 주기",
+      "value_si": 1.8346025235898364e-15,
+      "unit": "s",
+      "log10_value": -14.736458013433683,
+      "value_status": "derived",
+      "definition_ko": "550 nm / c",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "method": "550 nm / c"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:visible"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:atomic"
+      ],
+      "child_ids": [
+        "phys-scale:time:nuclear"
+      ],
+      "ladder_level": "time-scale",
+      "step": 2
+    },
+    {
+      "id": "phys-scale:time:atomic",
+      "entity_id": "phys-entity:atomic",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "원자 진동 모형",
+      "value_si": 1e-13,
+      "unit": "s",
+      "log10_value": -13.0,
+      "value_status": "benchmark",
+      "definition_ko": "대표 주기 0.1 ps",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "대표 주기 0.1 ps"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:atomic"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:ns"
+      ],
+      "child_ids": [
+        "phys-scale:time:visible"
+      ],
+      "ladder_level": "time-scale",
+      "step": 3
+    },
+    {
+      "id": "phys-scale:time:ns",
+      "entity_id": "phys-entity:ns",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "빛의 30 cm 진행",
+      "value_si": 1.0006922855944562e-09,
+      "unit": "s",
+      "log10_value": -8.999699448208265,
+      "value_status": "derived",
+      "definition_ko": "0.3 m / c",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "method": "0.3 m / c"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:ns"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:us"
+      ],
+      "child_ids": [
+        "phys-scale:time:atomic"
+      ],
+      "ladder_level": "time-scale",
+      "step": 4
+    },
+    {
+      "id": "phys-scale:time:us",
+      "entity_id": "phys-entity:us",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "마이크로초 펄스",
+      "value_si": 1e-06,
+      "unit": "s",
+      "log10_value": -6.0,
+      "value_status": "benchmark",
+      "definition_ko": "지정 펄스 폭",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "지정 펄스 폭"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:us"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:muon"
+      ],
+      "child_ids": [
+        "phys-scale:time:ns"
+      ],
+      "ladder_level": "time-scale",
+      "step": 5
+    },
+    {
+      "id": "phys-scale:time:ms",
+      "entity_id": "phys-entity:ms",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "밀리초 펄스",
+      "value_si": 0.001,
+      "unit": "s",
+      "log10_value": -3.0,
+      "value_status": "benchmark",
+      "definition_ko": "지정 펄스 폭",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "지정 펄스 폭"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:ms"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:blink"
+      ],
+      "child_ids": [
+        "phys-scale:time:muon"
+      ],
+      "ladder_level": "time-scale",
+      "step": 7
+    },
+    {
+      "id": "phys-scale:time:blink",
+      "entity_id": "phys-entity:blink",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "눈 깜박임 모형",
+      "value_si": 0.2,
+      "unit": "s",
+      "log10_value": -0.6989700043360187,
+      "value_status": "benchmark",
+      "definition_ko": "비교용 0.2 s",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 0.2 s"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:blink"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:heartbeat"
+      ],
+      "child_ids": [
+        "phys-scale:time:ms"
+      ],
+      "ladder_level": "time-scale",
+      "step": 8
+    },
+    {
+      "id": "phys-scale:time:heartbeat",
+      "entity_id": "phys-entity:heartbeat",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "심장 박동 모형",
+      "value_si": 1,
+      "unit": "s",
+      "log10_value": 0.0,
+      "value_status": "benchmark",
+      "definition_ko": "비교용 1 s",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "비교용 1 s"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:heartbeat"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:minute"
+      ],
+      "child_ids": [
+        "phys-scale:time:blink"
+      ],
+      "ladder_level": "time-scale",
+      "step": 9
+    },
+    {
+      "id": "phys-scale:time:minute",
+      "entity_id": "phys-entity:minute",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "1분",
+      "value_si": 60,
+      "unit": "s",
+      "log10_value": 1.7781512503836436,
+      "value_status": "benchmark",
+      "definition_ko": "60 s 정의",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "60 s 정의"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:minute"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:sun-light"
+      ],
+      "child_ids": [
+        "phys-scale:time:heartbeat"
+      ],
+      "ladder_level": "time-scale",
+      "step": 10
+    },
+    {
+      "id": "phys-scale:time:hour",
+      "entity_id": "phys-entity:hour",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "1시간",
+      "value_si": 3600,
+      "unit": "s",
+      "log10_value": 3.5563025007672873,
+      "value_status": "benchmark",
+      "definition_ko": "3600 s 정의",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "3600 s 정의"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:hour"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:day"
+      ],
+      "child_ids": [
+        "phys-scale:time:sun-light"
+      ],
+      "ladder_level": "time-scale",
+      "step": 12
+    },
+    {
+      "id": "phys-scale:time:day",
+      "entity_id": "phys-entity:day",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "1일",
+      "value_si": 86400,
+      "unit": "s",
+      "log10_value": 4.936513742478893,
+      "value_status": "benchmark",
+      "definition_ko": "86400 s 정의",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "86400 s 정의"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:day"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:year"
+      ],
+      "child_ids": [
+        "phys-scale:time:hour"
+      ],
+      "ladder_level": "time-scale",
+      "step": 13
+    },
+    {
+      "id": "phys-scale:time:year",
+      "entity_id": "phys-entity:year",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "율리우스년",
+      "value_si": 31557600,
+      "unit": "s",
+      "log10_value": 7.499103967085228,
+      "value_status": "benchmark",
+      "definition_ko": "365.25 × 86400 s 정의",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "365.25 × 86400 s 정의"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:year"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:life"
+      ],
+      "child_ids": [
+        "phys-scale:time:day"
+      ],
+      "ladder_level": "time-scale",
+      "step": 14
+    },
+    {
+      "id": "phys-scale:time:life",
+      "entity_id": "phys-entity:life",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "80 율리우스년",
+      "value_si": 2524608000,
+      "unit": "s",
+      "log10_value": 9.402193954077172,
+      "value_status": "benchmark",
+      "definition_ko": "80 × 31557600 s",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "80 × 31557600 s"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:life"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:millennium"
+      ],
+      "child_ids": [
+        "phys-scale:time:year"
+      ],
+      "ladder_level": "time-scale",
+      "step": 15
+    },
+    {
+      "id": "phys-scale:time:millennium",
+      "entity_id": "phys-entity:millennium",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "1000 율리우스년",
+      "value_si": 31557600000,
+      "unit": "s",
+      "log10_value": 10.499103967085228,
+      "value_status": "benchmark",
+      "definition_ko": "1000 × 31557600 s",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "1000 × 31557600 s"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:millennium"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:million-years"
+      ],
+      "child_ids": [
+        "phys-scale:time:life"
+      ],
+      "ladder_level": "time-scale",
+      "step": 16
+    },
+    {
+      "id": "phys-scale:time:million-years",
+      "entity_id": "phys-entity:million-years",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "100만 율리우스년",
+      "value_si": 31557600000000.0,
+      "unit": "s",
+      "log10_value": 13.499103967085228,
+      "value_status": "benchmark",
+      "definition_ko": "10^6 × 31557600 s",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "10^6 × 31557600 s"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:million-years"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:earth-age"
+      ],
+      "child_ids": [
+        "phys-scale:time:millennium"
+      ],
+      "ladder_level": "time-scale",
+      "step": 17
+    },
+    {
+      "id": "phys-scale:time:earth-age",
+      "entity_id": "phys-entity:earth-age",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "지구 나이 모형",
+      "value_si": 1.43271504e+17,
+      "unit": "s",
+      "log10_value": 17.15615981994233,
+      "value_status": "benchmark",
+      "definition_ko": "약 45.4억 년 대표값",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "약 45.4억 년 대표값"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:earth-age"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:universe-age"
+      ],
+      "child_ids": [
+        "phys-scale:time:million-years"
+      ],
+      "ladder_level": "time-scale",
+      "step": 18
+    },
+    {
+      "id": "phys-scale:time:muon",
+      "entity_id": "pdg:13",
+      "external_ids": {
+        "pdg_monte_carlo": 13
+      },
+      "axis": "time",
+      "name_ko": "뮤온 평균 수명",
+      "value_si": 2.1969811e-06,
+      "unit": "s",
+      "log10_value": -5.6581736791746255,
+      "value_status": "recommended",
+      "definition_ko": "정지계 평균 수명",
+      "field_sources": {
+        "value_si": {
+          "url": "https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf#page=1"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "pdg:13"
+      },
+      "cross_links": [
+        {
+          "dataset_id": "phys-particles",
+          "record_id": "pdg:13",
+          "status": "verified",
+          "relation": "related-entity"
+        }
+      ],
+      "parent_ids": [
+        "phys-scale:time:ms"
+      ],
+      "child_ids": [
+        "phys-scale:time:us"
+      ],
+      "ladder_level": "time-scale",
+      "step": 6
+    },
+    {
+      "id": "phys-scale:time:sun-light",
+      "entity_id": "phys-entity:sun-light",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "태양–지구 빛 진행",
+      "value_si": 499.00478383615643,
+      "unit": "s",
+      "log10_value": 2.6981047091177515,
+      "value_status": "derived",
+      "definition_ko": "정의상 1 au에 대한 빛 진행 시간",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "method": "1 au / c"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:sun-light"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:time:hour"
+      ],
+      "child_ids": [
+        "phys-scale:time:minute"
+      ],
+      "ladder_level": "time-scale",
+      "step": 11
+    },
+    {
+      "id": "phys-scale:time:universe-age",
+      "entity_id": "phys-entity:universe-age",
+      "external_ids": {},
+      "axis": "time",
+      "name_ko": "우주 나이",
+      "value_si": 4.3549488e+17,
+      "unit": "s",
+      "log10_value": 17.638983053486463,
+      "value_status": "approximate",
+      "definition_ko": "표준 우주론에서 약 138억 년",
+      "field_sources": {
+        "value_si": {
+          "url": "https://science.nasa.gov/universe/overview/",
+          "field": "13.8 billion years"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:universe-age"
+      },
+      "cross_links": [],
+      "parent_ids": [],
+      "child_ids": [
+        "phys-scale:time:earth-age"
+      ],
+      "ladder_level": "time-scale",
+      "step": 19
+    },
+    {
+      "id": "phys-scale:energy:radio",
+      "entity_id": "phys-entity:radio",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "1 MHz 광자",
+      "value_si": 6.62607015e-28,
+      "unit": "J",
+      "log10_value": -27.178743970567457,
+      "value_status": "derived",
+      "definition_ko": "h × 1 MHz",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Planck constant",
+          "method": "h × 1 MHz"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:radio"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:microwave"
+      ],
+      "child_ids": [],
+      "ladder_level": "energy-scale",
+      "step": 0
+    },
+    {
+      "id": "phys-scale:energy:microwave",
+      "entity_id": "phys-entity:microwave",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "2.45 GHz 광자",
+      "value_si": 1.62338718675e-24,
+      "unit": "J",
+      "log10_value": -23.789577886202924,
+      "value_status": "derived",
+      "definition_ko": "h × 2.45 GHz",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Planck constant",
+          "method": "h × 2.45 GHz"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:microwave"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:thermal"
+      ],
+      "child_ids": [
+        "phys-scale:energy:radio"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 1
+    },
+    {
+      "id": "phys-scale:energy:thermal",
+      "entity_id": "phys-entity:thermal",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "300 K 열에너지 kT",
+      "value_si": 4.141947e-21,
+      "unit": "J",
+      "log10_value": -20.382795462602104,
+      "value_status": "derived",
+      "definition_ko": "kB × 300 K",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Boltzmann constant",
+          "method": "kB × 300 K"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:thermal"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:infrared"
+      ],
+      "child_ids": [
+        "phys-scale:energy:microwave"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 2
+    },
+    {
+      "id": "phys-scale:energy:infrared",
+      "entity_id": "phys-entity:infrared",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "10 μm 광자",
+      "value_si": 1.9864458571489286e-20,
+      "unit": "J",
+      "log10_value": -19.70192326763953,
+      "value_status": "derived",
+      "definition_ko": "hc / 10 μm",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Planck constant",
+          "method": "hc / 10 μm"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:infrared"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:ev"
+      ],
+      "child_ids": [
+        "phys-scale:energy:thermal"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 3
+    },
+    {
+      "id": "phys-scale:energy:ev",
+      "entity_id": "phys-entity:ev",
+      "external_ids": {
+        "qudt_unit": "http://qudt.org/vocab/unit/EV"
+      },
+      "axis": "energy",
+      "name_ko": "1 eV",
+      "value_si": 1.602176634e-19,
+      "unit": "J",
+      "log10_value": -18.795289606265015,
+      "value_status": "derived",
+      "definition_ko": "1 eV의 J 환산",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "elementary charge",
+          "method": "1 eV의 J 환산"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:ev"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:visible"
+      ],
+      "child_ids": [
+        "phys-scale:energy:infrared"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 4
+    },
+    {
+      "id": "phys-scale:energy:visible",
+      "entity_id": "phys-entity:visible",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "550 nm 광자",
+      "value_si": 3.611719740270779e-19,
+      "unit": "J",
+      "log10_value": -18.442285957133773,
+      "value_status": "derived",
+      "definition_ko": "hc / 550 nm",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Planck constant",
+          "method": "hc / 550 nm"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:visible"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:rydberg"
+      ],
+      "child_ids": [
+        "phys-scale:energy:ev"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 5
+    },
+    {
+      "id": "phys-scale:energy:rydberg",
+      "entity_id": "phys-entity:rydberg",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "수소 이온화 근사",
+      "value_si": 2.179872361103e-18,
+      "unit": "J",
+      "log10_value": -17.661568935061222,
+      "value_status": "derived",
+      "definition_ko": "하트리 에너지 / 2; 무한 핵질량 근사",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Hartree energy",
+          "method": "하트리 에너지 / 2; 무한 핵질량 근사"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:rydberg"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:xray"
+      ],
+      "child_ids": [
+        "phys-scale:energy:visible"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 6
+    },
+    {
+      "id": "phys-scale:energy:xray",
+      "entity_id": "phys-entity:xray",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "50 keV 광자",
+      "value_si": 8.010883169999999e-15,
+      "unit": "J",
+      "log10_value": -14.096319601928995,
+      "value_status": "derived",
+      "definition_ko": "50 keV × e",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "elementary charge",
+          "method": "50 keV × e"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:xray"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:electron-rest"
+      ],
+      "child_ids": [
+        "phys-scale:energy:rydberg"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 7
+    },
+    {
+      "id": "phys-scale:energy:electron-rest",
+      "entity_id": "phys-entity:electron-rest",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "전자 정지 에너지",
+      "value_si": 8.187105787968451e-14,
+      "unit": "J",
+      "log10_value": -13.086869597929224,
+      "value_status": "derived",
+      "definition_ko": "m_e c²",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "electron mass",
+          "method": "m_e c²"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:electron-rest"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:gamma"
+      ],
+      "child_ids": [
+        "phys-scale:energy:xray"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 8
+    },
+    {
+      "id": "phys-scale:energy:gamma",
+      "entity_id": "phys-entity:gamma",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "1 MeV 광자",
+      "value_si": 1.6021766339999998e-13,
+      "unit": "J",
+      "log10_value": -12.795289606265014,
+      "value_status": "derived",
+      "definition_ko": "1 MeV × e",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "elementary charge",
+          "method": "1 MeV × e"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:gamma"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:proton-rest"
+      ],
+      "child_ids": [
+        "phys-scale:energy:electron-rest"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 9
+    },
+    {
+      "id": "phys-scale:energy:proton-rest",
+      "entity_id": "phys-entity:proton-rest",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "양성자 정지 에너지",
+      "value_si": 1.503277618016312e-10,
+      "unit": "J",
+      "log10_value": -9.822960808608753,
+      "value_status": "derived",
+      "definition_ko": "m_p c²",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "proton mass",
+          "method": "m_p c²"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:proton-rest"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:erg"
+      ],
+      "child_ids": [
+        "phys-scale:energy:gamma"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 10
+    },
+    {
+      "id": "phys-scale:energy:erg",
+      "entity_id": "phys-entity:erg",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "1 erg",
+      "value_si": 1e-07,
+      "unit": "J",
+      "log10_value": -7.0,
+      "value_status": "derived",
+      "definition_ko": "10^-7 J 정의",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "erg definition",
+          "method": "10^-7 J 정의"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:erg"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:drop"
+      ],
+      "child_ids": [
+        "phys-scale:energy:proton-rest"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 11
+    },
+    {
+      "id": "phys-scale:energy:drop",
+      "entity_id": "phys-entity:drop",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "1 g 물체 1 m 낙하",
+      "value_si": 0.00980665,
+      "unit": "J",
+      "log10_value": -2.0084793244227312,
+      "value_status": "derived",
+      "definition_ko": "m g₀ h",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "standard acceleration of gravity",
+          "method": "m g₀ h"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:drop"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:joule"
+      ],
+      "child_ids": [
+        "phys-scale:energy:erg"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 12
+    },
+    {
+      "id": "phys-scale:energy:joule",
+      "entity_id": "phys-entity:joule",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "1 N으로 1 m 이동",
+      "value_si": 1,
+      "unit": "J",
+      "log10_value": 0.0,
+      "value_status": "derived",
+      "definition_ko": "1 N × 1 m",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "SI definition",
+          "method": "1 N × 1 m"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:joule"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:apple"
+      ],
+      "child_ids": [
+        "phys-scale:energy:drop"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 13
+    },
+    {
+      "id": "phys-scale:energy:calorie",
+      "entity_id": "phys-entity:calorie",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "열화학 1 cal",
+      "value_si": 4.184,
+      "unit": "J",
+      "log10_value": 0.6215916758592178,
+      "value_status": "derived",
+      "definition_ko": "4.184 J 정의",
+      "field_sources": {
+        "value_si": {
+          "source_id": "qudt-3.5.4",
+          "unit": "http://qudt.org/vocab/unit/CAL_TH",
+          "method": "4.184 J 정의"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:calorie"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:kcal"
+      ],
+      "child_ids": [
+        "phys-scale:energy:apple"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 15
+    },
+    {
+      "id": "phys-scale:energy:apple",
+      "entity_id": "phys-entity:apple",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "사과 모형 1 m 낙하",
+      "value_si": 1.96133,
+      "unit": "J",
+      "log10_value": 0.29255067124124995,
+      "value_status": "derived",
+      "definition_ko": ".2 kg × g₀ × 1 m",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "standard acceleration of gravity",
+          "method": ".2 kg × g₀ × 1 m"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:apple"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:calorie"
+      ],
+      "child_ids": [
+        "phys-scale:energy:joule"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 14
+    },
+    {
+      "id": "phys-scale:energy:kcal",
+      "entity_id": "phys-entity:kcal",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "열화학 1 kcal",
+      "value_si": 4184,
+      "unit": "J",
+      "log10_value": 3.621591675859218,
+      "value_status": "derived",
+      "definition_ko": "1000 × 4.184 J",
+      "field_sources": {
+        "value_si": {
+          "source_id": "qudt-3.5.4",
+          "unit": "http://qudt.org/vocab/unit/KiloCAL_TH",
+          "method": "1000 × 4.184 J"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:kcal"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:kwh"
+      ],
+      "child_ids": [
+        "phys-scale:energy:calorie"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 16
+    },
+    {
+      "id": "phys-scale:energy:kwh",
+      "entity_id": "phys-entity:kwh",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "1 kWh",
+      "value_si": 3600000.0,
+      "unit": "J",
+      "log10_value": 6.556302500767287,
+      "value_status": "derived",
+      "definition_ko": "1000 W × 3600 s",
+      "field_sources": {
+        "value_si": {
+          "source_id": "editorial-benchmark",
+          "definition": "definition",
+          "method": "1000 W × 3600 s"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:kwh"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:planck"
+      ],
+      "child_ids": [
+        "phys-scale:energy:kcal"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 17
+    },
+    {
+      "id": "phys-scale:energy:planck",
+      "entity_id": "phys-entity:planck",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "플랑크 에너지",
+      "value_si": 1956081328.6788871,
+      "unit": "J",
+      "log10_value": 9.291386907640838,
+      "value_status": "derived",
+      "definition_ko": "m_P c²",
+      "field_sources": {
+        "value_si": {
+          "source_id": "codata-2022",
+          "row": "Planck mass",
+          "method": "m_P c²"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:planck"
+      },
+      "cross_links": [],
+      "parent_ids": [
+        "phys-scale:energy:sun-second"
+      ],
+      "child_ids": [
+        "phys-scale:energy:kwh"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 18
+    },
+    {
+      "id": "phys-scale:energy:sun-second",
+      "entity_id": "phys-entity:sun-second",
+      "external_ids": {},
+      "axis": "energy",
+      "name_ko": "태양 명목 광도 1초",
+      "value_si": 3.828e+26,
+      "unit": "J",
+      "log10_value": 26.582971929104804,
+      "value_status": "derived",
+      "definition_ko": "명목 태양 광도 × 1 s",
+      "field_sources": {
+        "value_si": {
+          "url": "https://www.iau.org/static/resolutions/IAU2015_English.pdf",
+          "field": "resolution B3 nominal solar luminosity",
+          "method": "명목 태양 광도 × 1 s"
+        },
+        "log10_value": {
+          "method": "log10(value_si)"
+        }
+      },
+      "model": {
+        "type": "scalar-reference",
+        "measured_asset": null,
+        "measured_asset_status": "미제공",
+        "pair_entity_id": "phys-entity:sun-second"
+      },
+      "cross_links": [],
+      "parent_ids": [],
+      "child_ids": [
+        "phys-scale:energy:planck"
+      ],
+      "ladder_level": "energy-scale",
+      "step": 19
+    }
+  ],
+  "source_artifacts": [
+    {
+      "name": "au-schematic.svg",
+      "sha256": "c8e590c2caf3e5d43f398a88e8ade217912e81c9147cf83da9155f6b0565f374",
+      "bytes": 1417,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "bacterium-diagram-plate.svg",
+      "sha256": "a6e670780b7d9b96add34140c443f0833d583936e8569f253e96a430fb94b7f3",
+      "bytes": 1290,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "bacterium-diagram.png",
+      "sha256": "f63b0e004249c2dc3513ba163bf35c1e791ef8f87ca16f8ead7cb37a04af5fd3",
+      "bytes": 82066,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "bacterium-diagram.render.json",
+      "sha256": "d095f2d210dc041a596dfa4b8e4c285b77515f8e582d0ca4d7dd8be2f3fb6008",
+      "bytes": 596,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "bus-schematic.svg",
+      "sha256": "34e26ef03b333c3dc0941c886de544adc25800f0be5371bf141a2321b7f61e6a",
+      "bytes": 1873,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-diagram-plate.svg",
+      "sha256": "23b47e4602b94f58db263c063328d72ec06443f03d67200c94301e14f08ae264",
+      "bytes": 1314,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-diagram.png",
+      "sha256": "da78e4d3b9a6af448f2eb8c872354e34c7198e4bbe75394ff69aaae6989ed75f",
+      "bytes": 164113,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-diagram.render.json",
+      "sha256": "e03b98317e773d4e826be9e5fcf3f6ad445911ee5b234e19c65346e4ceb4dd49",
+      "bytes": 578,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-real-plate.svg",
+      "sha256": "5535753871d421a9984918f46ecd600ef7cb3466a88f1e792b8f8382836e515c",
+      "bytes": 1137,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-real.png",
+      "sha256": "276acf215b1f5b59cc162a7671e6414d40cade45d269000fcce81b142322cb1b",
+      "bytes": 554121,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-real.render.json",
+      "sha256": "ef04acf17aac7891463ca520b4a84e3c5859b2fd4d70d2e0e886b41ac0f49d53",
+      "bytes": 564,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "earth-epic.png",
+      "sha256": "1c355272c813e8cff6024a60125074a6978f262a554a79bbe012175b9a37f205",
+      "bytes": 233478,
+      "bundled": true,
+      "source_url": "https://www.nasa.gov/news-release/nasa-satellite-camera-provides-epic-view-of-earth/",
+      "download_url": "https://www.nasa.gov/wp-content/uploads/2015/07/187_1003705_americas_dxm.png?resize=768,768",
+      "credit": "NASA / DSCOVR EPIC",
+      "license": "NASA media usage guidelines; factual educational use; no endorsement"
+    },
+    {
+      "name": "earth-schematic.svg",
+      "sha256": "6988fed267c650248e2228dfbc1e8849a394a7fa226e8e4e9189db386b97168f",
+      "bytes": 1405,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "field-schematic.svg",
+      "sha256": "058a150927f9d975cab8e50974f736df3f568c6403e212f81a2287f5d8e61b4f",
+      "bytes": 1310,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "grain-schematic.svg",
+      "sha256": "6cff879464b75fa5a9c500cb89183d7a7d88f0d3f05ee631dddaf35ed8c32902",
+      "bytes": 1223,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hair-schematic.svg",
+      "sha256": "02fca205a81ee5e591fb368e927d03f05cdb0b3253d149a3cf4b1b98b618d9f9",
+      "bytes": 1159,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hand-model-plate.svg",
+      "sha256": "e56f7ba8ec7739ed8f01d840d637ba5c6cc5ee1e838835ace2671350e83b1a64",
+      "bytes": 1302,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hand-model.png",
+      "sha256": "035dfe22df353e6a76005048e7702f1f3b4e7339d8340b7f79a6fb854782bf6f",
+      "bytes": 145892,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hand-model.render.json",
+      "sha256": "99253d981fb2d81e914fbd32dbb73b157ad76dd9e7f6b19aad9a95a273fef375",
+      "bytes": 569,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "human-full-plate.svg",
+      "sha256": "adefaa772245f51ca9d68606c7e9858932f7aace2519df45946525aab5686b36",
+      "bytes": 974,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "human-full.png",
+      "sha256": "8264ce4bca628865e18178efe72be060ede9b9ff98b5317673b7230f780f3996",
+      "bytes": 101806,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "human-full.render.json",
+      "sha256": "b90be6ba833dc498dd72aa21eb5225cc6006929b997acad653f8f8459efe97e3",
+      "bytes": 554,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "human-silhouette-plate.svg",
+      "sha256": "7d53b4f52e7d37721a076b4592ae5c6ad0a34a8e987b01777b617a6325ab7121",
+      "bytes": 1314,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "human-silhouette.png",
+      "sha256": "8d33447a0dbc45ab75e23118dfbb2a3df995f16f7eff5c800a954659ea2be61c",
+      "bytes": 17656,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "human-silhouette.render.json",
+      "sha256": "e7f5e68f4d8286f37b373c4ecc1a7c1f4fd5b332c8a1a350b5328effabf3e68e",
+      "bytes": 582,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hydrogen-1s-cloud.png",
+      "sha256": "4621ad9140fb0485bcd1bedc370e0576251aa42fa25fd3db0aa7afdb8d4188ad",
+      "bytes": 27000,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hydrogen-1s-slice.png",
+      "sha256": "f3c9ba1cafcf42b6b6e606560957a10c9d886964d3ac1b63bf6e63a5e7df8c2e",
+      "bytes": 17208,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hydrogen-1s.svg",
+      "sha256": "9c88425a670adbc24ed5033376615f7e5fa626dd09e11cc18b01d7e8e7ec44c0",
+      "bytes": 1632,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hydrogen-calculation.json",
+      "sha256": "1d0bec558533a2c6664f51a4517c280211bfd6335be379b015ca3a43beb40bfc",
+      "bytes": 389,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hydrogen-schematic.svg",
+      "sha256": "813ace7d473e6570de0098359881bdda062940d2c1f5e3b9076daf366bb75e70",
+      "bytes": 1607,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "jpl-orbits.json",
+      "sha256": "91465b43af63f5c0b09cef7e3340f83938b60e73c518f13564cf3eb87c07bab2",
+      "bytes": 743,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "korea-schematic.svg",
+      "sha256": "d4580bcb60a43928b6a26df0304b7f8f73bde7990639c8537968394150554c39",
+      "bytes": 1403,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "manifest2.json",
+      "sha256": "59640114b72bab8f63fc4b3436dab3211145fd8acda1a81f0a3d28ff009a747e",
+      "bytes": 9758,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "manifest3.json",
+      "sha256": "fdc38bce90a072056802f86e3eab8a39f64a50a0cef5f97d58444785ff100fc4",
+      "bytes": 54542,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "manifest4.json",
+      "sha256": "2b3bc5bfc3482e08e385b4db5f9be3dd2d8bbf1e220f09163a5c19b384fd730a",
+      "bytes": 23809,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "manifest5.json",
+      "sha256": "7989953b8abc7f7f929071d87e00b23ca454f39d255062c88feb4ec9589ad9a6",
+      "bytes": 7451,
+      "bundled": false
+    },
+    {
+      "name": "milky-way-schematic.svg",
+      "sha256": "dbe0b4bf76ab04de99e1b5cc6e9a455a7659657b618d05adf7080ce766947d7a",
+      "bytes": 1397,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "molecule-schematic.svg",
+      "sha256": "285707633b4b28dc56eba119c5fa780990bc601dcb7214a11b9b76b5d4625a28",
+      "bytes": 2092,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "moon-distance-schematic.svg",
+      "sha256": "0109b4b24c0a6298975eb722489f6eda6ae909abdb90838f5c650762ecd59baf",
+      "bytes": 1451,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "nucleus-schematic.svg",
+      "sha256": "dc7db8ee59a946e2fd985368f772dcb48a5451879d61d169c60612257f82ea5c",
+      "bytes": 1830,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "observable-schematic.svg",
+      "sha256": "5ae2b4614ed50b21be65bef36342b8fd8625ac4f55ee2adb6c7b6cb7c572567c",
+      "bytes": 1409,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "planck-schematic.svg",
+      "sha256": "be0a5a498bf876ed2f290e16424a5b4edadcc4957b6560b775256ce45113108b",
+      "bytes": 988,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "proton-radius-schematic.svg",
+      "sha256": "137aab3beb60742e5a47753c642179720f7f9806258400f8881755a4ec4eae44",
+      "bytes": 1964,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "1ihm-assembly1.cif.gz",
+      "sha256": "b4b670bd65449b8842d05b573eeb0289bdce1755776af05907ae8d20dc9fe197",
+      "bytes": 16587519,
+      "bundled": false,
+      "download_url": "https://files.rcsb.org/download/1IHM-assembly1.cif.gz",
+      "source_url": "https://www.rcsb.org/structure/1IHM",
+      "credit": "Prasad et al. (1999), Science 286, 287–290 / wwPDB 1IHM, assembly 1",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "au-calculation.json",
+      "sha256": "b7eb083a13bb86856b289629b83b24845a0ff2350252d0e0fdbe372d3b53ce0e",
+      "bytes": 351,
+      "bundled": false,
+      "source_url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    },
+    {
+      "name": "au-fact.svg",
+      "sha256": "8b786d44fa941af2633a122ad7d1077bfdbf03bd04d7b76520a945610894180a",
+      "bytes": 1251,
+      "bundled": true,
+      "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "credit": "NASA/JPL 상수 사실 · 독립 비율 계산",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "au-schematic.svg",
+      "sha256": "4aefb31b477c67fcb1eef0a01fb4a813bc6ed9ea3acb9e8ff28cec0a3817782a",
+      "bytes": 1761,
+      "bundled": false,
+      "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+      "license": "CC-BY-4.0",
+      "source_url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    },
+    {
+      "name": "bacterium-diagram-plate-embedded.svg",
+      "sha256": "52e429a424f64b248dd9b70c1f7809e5800f4eb3a79a4ccd0b12d9fc63398672",
+      "bytes": 110715,
+      "bundled": true,
+      "credit": "생물 기준판 · CC BY 4.0 · 원본 도식 메시를 렌더하고 이름표 추가",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "bus-schematic.svg",
+      "sha256": "06acf9f1787439776afd614a32ee4a418cd6951601af8f5decd9cee60159a7f9",
+      "bytes": 3780,
+      "bundled": true,
+      "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+      "license": "CC-BY-4.0",
+      "source_url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/"
+    },
+    {
+      "name": "capsid-render.json",
+      "sha256": "16c8ced4e73da58252b4b04730139c6bed9925e97b842aeb978d6e8ac5f938dc",
+      "bytes": 14914,
+      "bundled": false,
+      "source_url": "https://www.rcsb.org/structure/1IHM"
+    },
+    {
+      "name": "cell-diagram-plate-embedded.svg",
+      "sha256": "422faefd6e81b2808155afd78a14fc0fe16d44dde5e70454ffd52d4a5f8123a1",
+      "bytes": 220140,
+      "bundled": false,
+      "credit": "생물 기준판 · CC BY 4.0 · 원본 도식 메시를 렌더하고 이름표 추가",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "cell-real-plate-embedded.svg",
+      "sha256": "6b171b5802be9491b3600c4efa9fccba880a0d2e77db6bdb4fc890ad702b086e",
+      "bytes": 739974,
+      "bundled": false,
+      "source_url": "https://registry.opendata.aws/janelia-cosem/",
+      "credit": "Janelia COSEM / jrc_hela-2 / 생물 기준판",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "charge-density.json",
+      "sha256": "cf9c7f6dd3122056f9f5d9ca17041f685b74c80e2b3fa9b36215b70c130b4de2",
+      "bytes": 228745,
+      "bundled": false,
+      "source_url": "https://doi.org/10.1103/PhysRevC.70.068202"
+    },
+    {
+      "name": "downloads.json",
+      "sha256": "ff26b2a7a2d9f458e8ea57acbecaf9a2b2546b4ca217a0e844de3d01d631b509",
+      "bytes": 6876,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "earth-moon.png",
+      "sha256": "7477d69fb14ac9917f6d99335c10a3207346f2a804b12e87efbe4f84a1b088b2",
+      "bytes": 2997900,
+      "bundled": true,
+      "download_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011900/a011971/198_1972220.png",
+      "source_url": "https://science.nasa.gov/svs/from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth/",
+      "credit": "NASA/NOAA · DSCOVR/EPIC",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "earth-schematic-embedded.svg",
+      "sha256": "6988fed267c650248e2228dfbc1e8849a394a7fa226e8e4e9189db386b97168f",
+      "bytes": 1405,
+      "bundled": false,
+      "source_url": null,
+      "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "ecoli-sem.jpg",
+      "sha256": "935d18b1e225c90ed599923b3b1c403d9860f7f829dec7e09069aea6e2a2491f",
+      "bytes": 77898,
+      "bundled": true,
+      "download_url": "https://wwwn.cdc.gov/phil/PHIL_Images/10068/10068_lores.jpg",
+      "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10068",
+      "credit": "CDC / Janice Haney Carr · PHIL 10068",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "field-schematic.svg",
+      "sha256": "1aa889af720a555fb77bb2e23c5829b494bc236fa7184eb34a8201167b91b2c6",
+      "bytes": 2635,
+      "bundled": true,
+      "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+      "license": "CC-BY-4.0",
+      "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    },
+    {
+      "name": "grain-schematic.svg",
+      "sha256": "6d1ee839b5a08cb0874dbf91140e2313e4224ae41a8a9cdb2041dc058fe70b94",
+      "bytes": 451945,
+      "bundled": true,
+      "credit": "G.N. White / USGS · fig.4 SEM 윤곽·표면선 추출",
+      "license": "CC-BY-4.0",
+      "source_url": "https://pubs.usgs.gov/publication/sir20235062/full"
+    },
+    {
+      "name": "hair-linework.png",
+      "sha256": "0eb6b838454eed98349193e1a2d66d41d96a94010e9885d4fb6127075ddfba67",
+      "bytes": 538818,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hair-nist.jpg",
+      "sha256": "b54fe31963a285751470122e45fb2c0fde75b412325a09346c3ad2534ff5905b",
+      "bytes": 265245,
+      "bundled": true,
+      "download_url": "https://www.nist.gov/sites/default/files/images/2022/11/23/hair_nist_falsecolor.jpg",
+      "source_url": "https://www.nist.gov/image/nist-human-hair",
+      "credit": "G. Zabow/NIST",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "hair-schematic.svg",
+      "sha256": "74db0f7bd6eda41341c136da27ce326799888c0bf74aefaa4c2e970eebdc46d6",
+      "bytes": 719627,
+      "bundled": true,
+      "credit": "G. Zabow/NIST · SEM 위쪽 범위에서 표면선 추출",
+      "license": "CC-BY-4.0",
+      "source_url": "https://www.nist.gov/image/nist-human-hair"
+    },
+    {
+      "name": "hand-anatomy-fact.svg",
+      "sha256": "2df5cd8c54fc9d8f67f71cdc8e16c1183d19b3dde8c579e2aed4b1fff11d1a76",
+      "bytes": 195834,
+      "bundled": true,
+      "source_url": "https://lifesciencedb.jp/bp3d/",
+      "credit": "BodyParts3D © DBCLS / room821 phedy-materials",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "hand-linework.png",
+      "sha256": "0b363da70caf87a867936eac9fec8e0458b8e2085004228b5d5e2559a6ab0335",
+      "bytes": 92846,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hand-schematic.svg",
+      "sha256": "a687d91504e73978442d55871cfcc01944a65043f34640d3b4f4b8958f2bbbfe",
+      "bytes": 124763,
+      "bundled": false,
+      "credit": "BodyParts3D © DBCLS / room821 phedy-materials · 표면선 처리",
+      "license": "CC-BY-4.0",
+      "source_url": "https://lifesciencedb.jp/bp3d/"
+    },
+    {
+      "name": "helium4-density-slice.png",
+      "sha256": "419ad5f2005b758b5ba16c3503e5ae7d397eb5623315e4e217e5598087884c06",
+      "bytes": 54500,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "hubble.webp",
+      "sha256": "9781d53a0040880116f3d26b3926e985ead6f6fe17ea028a8d4ac87f30517aae",
+      "bytes": 170080,
+      "bundled": false,
+      "download_url": "https://science.nasa.gov/wp-content/uploads/2023/04/28045752710-6a9cca2c72-k-jpg.webp",
+      "source_url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+      "credit": "NASA · STS-125, 2009",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "hubble.webp.png",
+      "sha256": "aa81acf070c5ab9c0808ba39f5dedb4f6cc109f135cd50344311792bbb7cbcc1",
+      "bytes": 1032709,
+      "bundled": true,
+      "download_url": "https://science.nasa.gov/wp-content/uploads/2023/04/28045752710-6a9cca2c72-k-jpg.webp",
+      "source_url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+      "credit": "NASA · STS-125, 2009",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "human-full-plate-embedded.svg",
+      "sha256": "77d2923bafd87efeac4f1fb4c15b7e6216060cac759b857da12405cce0ffe2ca",
+      "bytes": 136726,
+      "bundled": true,
+      "source_url": "https://lifesciencedb.jp/bp3d/",
+      "credit": "BodyParts3D © DBCLS / room821 phedy-materials",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "human-silhouette-plate-embedded.svg",
+      "sha256": "adf7ade25d968bc9008bfe8e576d1e3f1f14046fd2dbd045fb11e3bb80da0f50",
+      "bytes": 24860,
+      "bundled": true,
+      "source_url": "https://dbarchive.biosciencedbc.jp/update_histories/180",
+      "credit": "BodyParts3D © DBCLS / room821 phedy-materials · 실루엣·투영·이름표 추가",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "hydrogen-1s-embedded.svg",
+      "sha256": "c8525e6936bfc4f199efc835ab6fd23c71c3c36729aeec1b60979b667fe6a0cf",
+      "bytes": 60578,
+      "bundled": true,
+      "source_url": "https://physics.nist.gov/cuu/Constants/",
+      "credit": "직접 계산 / NIST CODATA 2022",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "hydrogen-schematic-embedded.svg",
+      "sha256": "813ace7d473e6570de0098359881bdda062940d2c1f5e3b9076daf366bb75e70",
+      "bytes": 1607,
+      "bundled": true,
+      "source_url": null,
+      "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "korea-modis.jpg",
+      "sha256": "92c1c84e12d9e4482bf289878fffcd4314695e47e1f0e2cf8061b60fee31d7e8",
+      "bytes": 212929,
+      "bundled": false,
+      "download_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/87000/87596/korea_amo_2015105.jpg",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/field-campaign-will-sample-korean-air-87596/",
+      "credit": "NASA Earth Observatory / Jeff Schmaltz, LANCE/EOSDIS Rapid Response · Aqua/MODIS",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "korea-schematic.svg",
+      "sha256": "7ee2ce01039bd254cfe557edc9f2a6bb885d49ff23058769ccdfbadf0dc90aa0",
+      "bytes": 26946,
+      "bundled": true,
+      "credit": "Made with Natural Earth · public domain · 투영·주석 추가",
+      "license": "CC-BY-4.0",
+      "source_url": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "name": "milky-way-schematic.svg",
+      "sha256": "903ec705c6e5ad62b97753024b272671cc5dbe075d9bfa87279de15289504ace",
+      "bytes": 10310,
+      "bundled": true,
+      "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+      "license": "CC-BY-4.0",
+      "source_url": "https://science.nasa.gov/resource/the-milky-way-galaxy/"
+    },
+    {
+      "name": "milky-way.jpg",
+      "sha256": "5363732a1629eed9df2f707b31eaae6b117c0ee35d7cc8d6ddd636bc6512302d",
+      "bytes": 4857484,
+      "bundled": true,
+      "download_url": "https://cdn.eso.org/images/publicationjpg/eso0932a.jpg",
+      "source_url": "https://www.eso.org/public/images/eso0932a/",
+      "credit": "ESO/S. Brunier",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "molecule-schematic-embedded.svg",
+      "sha256": "285707633b4b28dc56eba119c5fa780990bc601dcb7214a11b9b76b5d4625a28",
+      "bytes": 2092,
+      "bundled": true,
+      "source_url": null,
+      "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "moon-distance-schematic-embedded.svg",
+      "sha256": "0109b4b24c0a6298975eb722489f6eda6ae909abdb90838f5c650762ecd59baf",
+      "bytes": 1451,
+      "bundled": false,
+      "source_url": null,
+      "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "norovirus-tem.jpg",
+      "sha256": "2a4441f486cd35a82399c507533ef684634272c5d305a742b77131d67c3a6023",
+      "bytes": 91084,
+      "bundled": false,
+      "download_url": "https://wwwn.cdc.gov/phil/PHIL_Images/10708/10708_lores.jpg",
+      "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10708",
+      "credit": "CDC / Charles D. Humphrey · PHIL 10708",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "norwalk-capsid-surface.png",
+      "sha256": "a0a7c729c75197151b1d2dac8a69ae5d6747792423bca1a9368e875baf2204fe",
+      "bytes": 712534,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "nucleus-fact.svg",
+      "sha256": "c0c2158aed81bbe9e8e9dfa8a9cf037f214ff9b96c797e75778e18292bb175e9",
+      "bytes": 36627,
+      "bundled": true,
+      "source_url": "https://arxiv.org/pdf/1612.04192",
+      "credit": "de Jager, de Vries & de Vries (1974), ADNDT 14, 479; parameters reproduced in Amos et al., PRC 96, 014619 (2017), Eq.8, Table II, Appendix A · 수치 사실 인용 / 독립 계산",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "nucleus-schematic.svg",
+      "sha256": "c67d7d459b859db1ff925a419fac9f51a18f2a5645dc0f11ae70a05a8b6b75ad",
+      "bytes": 74201,
+      "bundled": true,
+      "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+      "license": "CC-BY-4.0",
+      "source_url": "https://arxiv.org/pdf/1612.04192"
+    },
+    {
+      "name": "observable-schematic.svg",
+      "sha256": "f69d15a53c350f8299fc0df069938154f5adc6f0d7210acc4f5f5c274b07f4f7",
+      "bytes": 1762,
+      "bundled": true,
+      "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+      "license": "CC-BY-4.0",
+      "source_url": "https://lambda.gsfc.nasa.gov/product/wmap/dr5/m_images.html"
+    },
+    {
+      "name": "planck-schematic-embedded.svg",
+      "sha256": "be0a5a498bf876ed2f290e16424a5b4edadcc4957b6560b775256ce45113108b",
+      "bytes": 988,
+      "bundled": true,
+      "source_url": null,
+      "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "proton-density-slice.png",
+      "sha256": "c63c53365de439c7a87cd46b206ffea355f04479fe91400c645dc4d121527607",
+      "bytes": 38506,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "proton-radius-fact.svg",
+      "sha256": "d2bf9fd5a797cf5816047009f1c9c6eaf766b4f2e8e3fc730c2668240b697b97",
+      "bytes": 22744,
+      "bundled": true,
+      "source_url": "https://doi.org/10.1103/PhysRevC.70.068202",
+      "credit": "J.J. Kelly, Phys. Rev. C 70, 068202 (2004), Table I · 수치 사실 인용 / 독립 계산",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "proton-radius-schematic.svg",
+      "sha256": "ffbef866940d313798c4b9631e761dda245ddde86f2d52e863ce29e1a5b9942d",
+      "bytes": 52859,
+      "bundled": true,
+      "credit": "물리 기준판 · 공개 자료를 바탕으로 직접 작성",
+      "license": "CC-BY-4.0",
+      "source_url": "https://doi.org/10.1103/PhysRevC.70.068202"
+    },
+    {
+      "name": "quartz-linework.png",
+      "sha256": "3b46210b76463ab2e716357746a730405e4873cbea840dbf5a2d42f66849e97e",
+      "bytes": 336394,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "quartz-outline.json",
+      "sha256": "400492e0c8211e2922c67c95878b29520e2eb7d64f9b249737695bbc4885fe5e",
+      "bytes": 3549,
+      "bundled": false,
+      "source_url": "https://pubs.usgs.gov/publication/sir20235062/full"
+    },
+    {
+      "name": "quartz-sem.png",
+      "sha256": "08a30a7052f7408309e599d5f2b225bcf877e727fa3877e2e0bf0280e949e2de",
+      "bytes": 372466,
+      "bundled": true,
+      "download_url": "https://pubs.usgs.gov/sir/2023/5062/images/sir20235062_fig04.png",
+      "source_url": "https://pubs.usgs.gov/publication/sir20235062/full",
+      "credit": "G.N. White / USGS · SIR 2023–5062, figure 4",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "saturn-v.jpg",
+      "sha256": "fae0668bd06633cc206a342f6caaf4a98f2aed62f7ce8d59bac7a22bfa2ac881",
+      "bytes": 276715,
+      "bundled": true,
+      "download_url": "https://images-assets.nasa.gov/image/KSC-71PC-0571/KSC-71PC-0571~large.jpg",
+      "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+      "credit": "NASA · Apollo 15, KSC-71PC-0571",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "solar-system-log-embedded.svg",
+      "sha256": "95cb7d5ef856dd368ddf9215d5895a249e29f1a7bb6c06534b654cfe8c098499",
+      "bytes": 4026,
+      "bundled": true,
+      "source_url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+      "credit": "NASA/JPL SSD · 계산 삽화",
+      "license": "US-government-factual-data"
+    },
+    {
+      "name": "solar-system-schematic-embedded.svg",
+      "sha256": "353b7764c308b02787bb7a95239900c143e38564093e2620dd067b882e9de78d",
+      "bytes": 2114,
+      "bundled": true,
+      "source_url": null,
+      "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "sun-schematic-embedded.svg",
+      "sha256": "827852a608036534932ae79380fe601362e037d52ce1d95949993db9bf4145fa",
+      "bytes": 1437,
+      "bundled": false,
+      "source_url": null,
+      "credit": "직접 작성; 기존 메시·좌표는 개별 사실 자료 참조",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "virus-fact.svg",
+      "sha256": "48e46043fa5578ec60c6c5449777dc43d552c343fa9a9a36f6f4cea941f9c649",
+      "bytes": 1072610,
+      "bundled": true,
+      "source_url": "https://www.rcsb.org/structure/1IHM",
+      "credit": "Prasad et al. / wwPDB 1IHM (CC0); CDC / Charles D. Humphrey · PHIL 10708",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "virus-schematic.svg",
+      "sha256": "f8ee7ace1917d2140e66f58f0d3bde5c88e4bb804009e3ca5ed3b67d4e25ea89",
+      "bytes": 951570,
+      "bundled": true,
+      "credit": "Prasad et al. / wwPDB 1IHM (CC0) · 실측 좌표의 표면·이름표",
+      "license": "CC-BY-4.0",
+      "source_url": "https://www.rcsb.org/structure/1IHM"
+    },
+    {
+      "name": "water-coordinate-fact-embedded.svg",
+      "sha256": "9cf2ca3b4845df5b6746495213d89cbaa4a6414fe6861aad2b64f0a2936e46cf",
+      "bytes": 2361,
+      "bundled": true,
+      "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+      "credit": "PubChem3D / chem-molecules",
+      "license": "US-government-public-data"
+    },
+    {
+      "name": "wmap-ilc.png",
+      "sha256": "b19c9906fc66c08b510e417ba3dc39dc2e68ac89d7d82892ea3c8e0f0cf86b98",
+      "bytes": 1154413,
+      "bundled": true,
+      "download_url": "https://lambda.gsfc.nasa.gov/product/wmap/dr5/map_images/9yr_2048/ilc_9yr_temp_2048.png",
+      "source_url": "https://lambda.gsfc.nasa.gov/product/wmap/dr5/m_images.html",
+      "credit": "NASA / WMAP Science Team / LAMBDA Archive Team",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "au-schematic.svg",
+      "sha256": "afc098922cc3035736beee6d95a28752b13965d81dd3ecf54a5c2d1002a945f0",
+      "bytes": 1132170,
+      "bundled": true,
+      "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "credit": "물리 기준판 · 공개 자료의 비율·형태를 바탕으로 작성",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "cell-replacement-slot.json",
+      "sha256": "06eb50218887b78e1019a05ac18248fdd05d31ff9227e6b9c796954613747ce5",
+      "bytes": 399,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "distance-calculations.json",
+      "sha256": "dd83ccb690a2d5bcf990374e40f4dfafc11ecddb8ce6d73e177b1c50cc472124",
+      "bytes": 633,
+      "bundled": false,
+      "source_url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    },
+    {
+      "name": "downloads.json",
+      "sha256": "e77bed3ae5114c14c36ffd2b53330c6203ff351336909615a30545c2e6556d63",
+      "bytes": 1256,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "earth-orthographic.png",
+      "sha256": "c957415d8e90263e37162a3b8ca0c6df1526348e3e9f055fa6b413cc2793e8f6",
+      "bytes": 150426,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "earth-schematic.svg",
+      "sha256": "76681fae78443978e13e5cf849045979593b5a4bccbaf99a8489bad47318a1d6",
+      "bytes": 202653,
+      "bundled": true,
+      "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "credit": "Made with Natural Earth (public domain) · 정사영·명암·축 주석",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "hand-schematic.svg",
+      "sha256": "250b5e7c34e4111092de6015ba885955ab37a441d1104a79e9e20a9bd0d4e748",
+      "bytes": 195812,
+      "bundled": true,
+      "source_url": "https://lifesciencedb.jp/bp3d/",
+      "credit": "BodyParts3D © DBCLS / room821 phedy-materials · 기존 메시의 손바닥면 음영 렌더",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "korea-worldview-original.jpg",
+      "sha256": "fe3024c8437466fd1be90c0e9c65fe9e9a63c2adf16c2efee3999fbd5d59b559",
+      "bytes": 178198,
+      "bundled": true,
+      "download_url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-05-05&CRS=EPSG:4326&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=960&HEIGHT=1440&BBOX=32.4,124,43.2,131.2",
+      "source_url": "https://worldview.earthdata.nasa.gov/?v=124,32.4,131.2,43.2&l=MODIS_Aqua_CorrectedReflectance_TrueColor&t=2026-05-05",
+      "credit": "NASA Worldview / LANCE / EOSDIS / GIBS · Aqua/MODIS",
+      "license": "US-government-public-domain"
+    },
+    {
+      "name": "moon-distance-schematic.svg",
+      "sha256": "13704cb1f025682de3e117700bd4d20ed9637c7b5873f04a3dd6c61974a18403",
+      "bytes": 202363,
+      "bundled": true,
+      "source_url": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "credit": "물리 기준판 · 공개 자료의 비율·형태를 바탕으로 작성",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "natural-earth-land-mask.png",
+      "sha256": "b47c7f61de1fd6f9fdfafc533343ecebd819d8a20f3e1e7e9f16ce0e5868d8cf",
+      "bytes": 65288,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "render-calculations.json",
+      "sha256": "0b9787820899e685102ddff1c01a143ea106df20d06f2d2edcd5468539bcb3b0",
+      "bytes": 891,
+      "bundled": false,
+      "source_url": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "name": "sun-granulation.png",
+      "sha256": "e752139593e9dfa59fb4ff84f50e63c0d446b2b7b2edf6c7d5fb9e634975d57b",
+      "bytes": 847930,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "sun-quarter-section.png",
+      "sha256": "2b8437cb71af902aa5f853e3482fd632ad3cd1afa1b8673f5bd6a12ceb607d8b",
+      "bytes": 573345,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "sun-schematic.svg",
+      "sha256": "e823e642f5df25d91219ddb7ba75f882c7224107b17e32a967876d79c750f654",
+      "bytes": 765970,
+      "bundled": true,
+      "source_url": "https://solarscience.msfc.nasa.gov/interior.shtml",
+      "credit": "물리 기준판 · 공개 자료의 비율·형태를 바탕으로 작성",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "sun-section-render.json",
+      "sha256": "c0f230c55ae4953ec330c651e3ca29f20d41175e57bc3881f04ab284ac5a8485",
+      "bytes": 534,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "sun-section.json",
+      "sha256": "37bc8348674a5adb65215c7137913ba2bcf0871f847623797ab5cd3b2b51110b",
+      "bytes": 893,
+      "bundled": false,
+      "source_url": "https://solarscience.msfc.nasa.gov/interior.shtml"
+    },
+    {
+      "name": "cell-animal-diagram-3d-plate.svg",
+      "sha256": "fc87f5ffc9a50f97ad879b2c8e38e0edda38e03751bafdde7bbd4e63e7aa739c",
+      "bytes": 532879,
+      "bundled": true,
+      "source_url": "https://registry.opendata.aws/janelia-cosem/",
+      "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_hela-2, jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "cell-animal-diagram-3d.glb",
+      "sha256": "c9216ec0497cabd987abf20e102f1a868218ec3a738e9705ddb35c1a35376167",
+      "bytes": 1982896,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-animal-diagram-3d.meta.json",
+      "sha256": "f5224d7ce81e394a833301d099814d888079c595ce8847aeb0db45fc044d5cd0",
+      "bytes": 22563,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-animal-diagram-3d.png",
+      "sha256": "f16c0dd94c43dc9d0af3ba32035333984527b8adbc123397ac6680f10c24d498",
+      "bytes": 399231,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-animal-diagram-3d.render.json",
+      "sha256": "b0b874b4e1303966e11fdf7e772db3ef844f4c7e726eb6bec7fac9c75a610902",
+      "bytes": 913,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-jurkat-real-3d-plate.svg",
+      "sha256": "82768073fe367caf9d0d1b4189deba645410fc99b00d3e808103d3c929bd7888",
+      "bytes": 671995,
+      "bundled": true,
+      "source_url": "https://registry.opendata.aws/janelia-cosem/",
+      "credit": "Janelia COSEM / CellMap; Heinrich et al. 2021, doi:10.1038/s41586-021-03977-3; jrc_jurkat-1, accessed 2026-12-10–11; surface extraction, Taubin smoothing, simplification, cutaway and false colors by Bio-base.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "cell-jurkat-real-3d.glb",
+      "sha256": "bf38832d3561a09d38f682657c9455bb529a3bb64ae8a58736012b6cc53fc885",
+      "bytes": 2685404,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-jurkat-real-3d.meta.json",
+      "sha256": "47cb5d63f1ab09a4ae38a58e8dae12ced107a3b621ae872a2e473fde4eec2839",
+      "bytes": 41315,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-jurkat-real-3d.png",
+      "sha256": "a707a44987343e00871947fb353d953bb29005293d99c3faf4400848567cda79",
+      "bytes": 503567,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "cell-jurkat-real-3d.render.json",
+      "sha256": "ca69202210345a9c671d673415a2a3520e91023e289c423e4fcafc2e83cd6a0c",
+      "bytes": 910,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "solar-system-log.svg",
+      "sha256": "95cb7d5ef856dd368ddf9215d5895a249e29f1a7bb6c06534b654cfe8c098499",
+      "bytes": 4026,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "solar-system-schematic.svg",
+      "sha256": "353b7764c308b02787bb7a95239900c143e38564093e2620dd067b882e9de78d",
+      "bytes": 2114,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "sun-schematic.svg",
+      "sha256": "827852a608036534932ae79380fe601362e037d52ce1d95949993db9bf4145fa",
+      "bytes": 1437,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "sun-sdo-171.jpg",
+      "sha256": "a1df8a95a3c7aac209ead92164414bf3c4ff163afcabbc9398e6bd28a6b00536",
+      "bytes": 200956,
+      "bundled": true,
+      "source_url": "https://sdo.gsfc.nasa.gov/data/bestpractice.php",
+      "download_url": "https://sdo.gsfc.nasa.gov/assets/img/browse/2024/01/01/20240101_000622_1024_0171.jpg",
+      "credit": "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.",
+      "license": "NASA public-domain media; no endorsement"
+    },
+    {
+      "name": "virus-schematic.svg",
+      "sha256": "d91015319d84384d089154b0fa00c44c0994e3591652989b91329dd4367ac8b5",
+      "bytes": 3827,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "water-coordinate-fact.svg",
+      "sha256": "9cf2ca3b4845df5b6746495213d89cbaa4a6414fe6861aad2b64f0a2936e46cf",
+      "bytes": 2361,
+      "bundled": false,
+      "source_url": null
+    },
+    {
+      "name": "water-coordinates.json",
+      "sha256": "f4dfee189cf46092745cc2aeca2eefb5fe2c87aa96058ac60d2a3128b2732152",
+      "bytes": 1328,
+      "bundled": false,
+      "source_url": null
+    }
+  ]
+}
