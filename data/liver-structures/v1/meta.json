@@ -1,0 +1,10 @@
+{
+  "id": "liver-structures",
+  "version": 1,
+  "title_ko": "간 도식·사실 공통 구조 목록",
+  "file": "data.json",
+  "count": 37,
+  "source": "Uberon primary ontology; Gray Anatomy1918 figs1089–1094",
+  "ontology_sha256": "d4751a15d7551a8414caee2628c62bf68301d567caf54ccfa3eef383ae7cbb61",
+  "ontology_policy_ko": "정확한 ontology label과 FMA xref만 기입, 미확인은 null. Hepatocyte·Kupffer·stellate cell은 세포형 CL 영역이므로 UBERON/FMA를 억지 대응하지 않음."
+}

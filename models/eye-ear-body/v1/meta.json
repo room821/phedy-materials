@@ -18,7 +18,9 @@
    "nodes": [
     "FJ1282"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#C2DFEA",
+   "display_alpha": 0.06
   },
   {
    "name_ko": "왼쪽 맥락막",
@@ -29,7 +31,9 @@
     "FJ1285",
     "FJ1286"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#805047",
+   "display_alpha": 1
   },
   {
    "name_ko": "왼쪽 각막",
@@ -39,7 +43,9 @@
    "nodes": [
     "FJ1289"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#BBD9E4",
+   "display_alpha": 0.13
   },
   {
    "name_ko": "왼쪽 홍채",
@@ -49,7 +55,9 @@
    "nodes": [
     "FJ1297"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#84603D",
+   "display_alpha": 1
   },
   {
    "name_ko": "왼쪽 눈물소관",
@@ -59,7 +67,9 @@
    "nodes": [
     "FJ1298"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "왼쪽 눈물샘",
@@ -69,7 +79,9 @@
    "nodes": [
     "FJ1299"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "왼쪽 눈물호수",
@@ -79,7 +91,9 @@
    "nodes": [
     "FJ1301"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "왼쪽 코눈물관",
@@ -89,7 +103,9 @@
    "nodes": [
     "FJ1302"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "왼쪽 수정체",
@@ -99,7 +115,9 @@
    "nodes": [
     "FJ1305"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#CDE4EC",
+   "display_alpha": 0.16
   },
   {
    "name_ko": "왼쪽 눈물주머니",
@@ -109,7 +127,9 @@
    "nodes": [
     "FJ1309"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "왼쪽 망막시각부분",
@@ -131,7 +151,9 @@
    "nodes": [
     "FJ1317"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#EEE6D9",
+   "display_alpha": 1
   },
   {
    "name_ko": "왼쪽 섬모체띠",
@@ -173,7 +195,9 @@
    "nodes": [
     "FJ1331"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#CCE0E6",
+   "display_alpha": 0.05
   },
   {
    "name_ko": "오른쪽 앞방",
@@ -183,7 +207,9 @@
    "nodes": [
     "FJ1332"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#C2DFEA",
+   "display_alpha": 0.06
   },
   {
    "name_ko": "오른쪽 맥락막",
@@ -194,7 +220,9 @@
     "FJ1336",
     "FJ1337"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#805047",
+   "display_alpha": 1
   },
   {
    "name_ko": "오른쪽 각막",
@@ -204,7 +232,9 @@
    "nodes": [
     "FJ1340"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#BBD9E4",
+   "display_alpha": 0.13
   },
   {
    "name_ko": "오른쪽 홍채",
@@ -214,7 +244,9 @@
    "nodes": [
     "FJ1348"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#84603D",
+   "display_alpha": 1
   },
   {
    "name_ko": "오른쪽 눈물소관",
@@ -224,7 +256,9 @@
    "nodes": [
     "FJ1349"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "오른쪽 눈물샘",
@@ -234,7 +268,9 @@
    "nodes": [
     "FJ1350"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "오른쪽 눈물호수",
@@ -244,7 +280,9 @@
    "nodes": [
     "FJ1352"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "오른쪽 코눈물관",
@@ -254,7 +292,9 @@
    "nodes": [
     "FJ1353"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "오른쪽 수정체",
@@ -264,7 +304,9 @@
    "nodes": [
     "FJ1356"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#CDE4EC",
+   "display_alpha": 0.16
   },
   {
    "name_ko": "오른쪽 눈물주머니",
@@ -274,7 +316,9 @@
    "nodes": [
     "FJ1360"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#D0A477",
+   "display_alpha": 1
   },
   {
    "name_ko": "오른쪽 망막시각부분",
@@ -296,7 +340,9 @@
    "nodes": [
     "FJ1368"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#EEE6D9",
+   "display_alpha": 1
   },
   {
    "name_ko": "오른쪽 섬모체띠",
@@ -338,7 +384,27 @@
    "nodes": [
     "FJ1382"
    ],
-   "aliases_ko": []
+   "aliases_ko": [],
+   "color": "#CCE0E6",
+   "display_alpha": 0.05
   }
- ]
+ ],
+ "view": {
+  "target": "all",
+  "hide": [
+   "눈꺼풀판"
+  ],
+  "from": [
+   0.45,
+   0.1,
+   1
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "fit": "tight",
+  "distance": 1.08
+ }
 }

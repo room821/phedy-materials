@@ -1,218 +1,676 @@
 {
- "id": "prostate-3d",
- "version": 1,
- "title_ko": "전립샘(맥닐 구역·관·정구·전립샘작은방·사정관·정낭·정관, Visible Human 실측을 몸 좌표에 맞춤)",
- "file": "prostate.glb",
- "units": "m",
- "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
- "source": "HuBMAP 기준 장기(VH 남성 전립샘)를 BodyParts3D 전립샘 자리에 같은 배율·ICP(강체)로 맞춤. 방광 바닥과 겹치지 않게 7 mm 내림. 정관은 원본 노드의 L/R 표기가 자리와 반대라 자리(+X=환자 왼쪽)대로 이름을 붙임",
- "license": "CC BY 4.0",
- "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤 room821",
- "parts": [
-  {
-   "name_ko": "전립샘 앞섬유근육기질",
-   "name_en": "anterior fibromuscular stroma of prostate",
-   "group": "zone",
-   "nodes": [
-    "VH_M_anterior_fibromuscular_stroma_R",
-    "VH_M_anterior_fibromuscular_stroma_L"
-   ],
-   "aliases_ko": [
-    "앞섬유근육기질",
-    "앞섬유근육띠",
-    "전방섬유근간질"
-   ],
-   "made": false,
-   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
+  "id": "prostate-3d",
+  "version": 1,
+  "title_ko": "전립샘 · 공식 McNeal 참조 구역의 축상 단면",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "공식 HRA 좌표(m): +Y 위, +Z 앞, +X 환자 왼쪽. 자체 원점/회전은 modifications에 기록. 기존 BodyParts3D 몸 좌표와 호환되지 않음.",
+  "source": "HuBMAP HRA 공식 참조 장기. 원본 설명·DOI·파일·SHA-256은 sources에 기록. 의료 일러스트레이터가 실측 자료를 참고해 만든 참조 장기이며 모든 세부가 원시 영상의 직접 분할인 것은 아님.",
+  "license": "CC BY 4.0",
+  "credit": "HuBMAP Human Reference Atlas / Heidi Schlehlein, Kristen Browne · CC BY 4.0 · 표시색·경량화·시점 수정",
+  "parts": [
+    {
+      "name_ko": "전립샘 앞섬유근육기질",
+      "name_en": "anterior fibromuscular stroma of prostate",
+      "group": "zone",
+      "nodes": [
+        "VH_M_anterior_fibromuscular_stroma_R",
+        "VH_M_anterior_fibromuscular_stroma_L"
+      ],
+      "aliases_ko": [
+        "앞섬유근육기질",
+        "앞섬유근육띠",
+        "전방섬유근간질"
+      ],
+      "made": false,
+      "key": "전립샘 앞섬유근육기질",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#bfc4b4"
+    },
+    {
+      "name_ko": "전립샘 중심구역",
+      "name_en": "central zone of prostate CZ",
+      "group": "zone",
+      "nodes": [
+        "VH_M_central_zone_of_prostate_L",
+        "VH_M_central_zone_of_prostate_R"
+      ],
+      "aliases_ko": [
+        "중심구역",
+        "중심대",
+        "중앙대"
+      ],
+      "made": false,
+      "key": "전립샘 중심구역",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b45e75"
+    },
+    {
+      "name_ko": "전립샘 이행구역",
+      "name_en": "transition zone of prostate TZ",
+      "group": "zone",
+      "nodes": [
+        "VH_M_transition_zone_of_prostate_R",
+        "VH_M_transition_zone__of_prostate_L"
+      ],
+      "aliases_ko": [
+        "이행구역",
+        "이행대",
+        "移行대"
+      ],
+      "made": false,
+      "key": "전립샘 이행구역",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#ddb15f"
+    },
+    {
+      "name_ko": "전립샘 말초구역",
+      "name_en": "peripheral zone of prostate PZ",
+      "group": "zone",
+      "nodes": [
+        "VH_M_peripheral_zone_of_prostate_L",
+        "VH_M_peripheral_zone_of_prostate_R"
+      ],
+      "aliases_ko": [
+        "말초구역",
+        "말초대",
+        "주변구역",
+        "주변대"
+      ],
+      "made": false,
+      "key": "전립샘 말초구역",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b982a0"
+    },
+    {
+      "name_ko": "전립샘바닥",
+      "name_en": "base of prostate",
+      "group": "landmark",
+      "nodes": [
+        "VH_M_base_of_prostate"
+      ],
+      "aliases_ko": [
+        "전립샘 바닥",
+        "전립선 기저부"
+      ],
+      "made": false,
+      "key": "전립샘바닥",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#d8b1a1"
+    },
+    {
+      "name_ko": "전립샘꼭대기",
+      "name_en": "apex of prostate",
+      "group": "landmark",
+      "nodes": [
+        "VH_M_apex_of_prostate"
+      ],
+      "aliases_ko": [
+        "전립샘 꼭대기",
+        "전립선 첨부"
+      ],
+      "made": false,
+      "key": "전립샘꼭대기",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#d8b1a1"
+    },
+    {
+      "name_ko": "전립샘관",
+      "name_en": "prostatic ducts",
+      "group": "duct",
+      "nodes": [
+        "VH_M_prostate_duct_L",
+        "VH_M_prostate_duct_R"
+      ],
+      "aliases_ko": [
+        "전립샘관",
+        "전립선관"
+      ],
+      "made": false,
+      "key": "전립샘관",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#ead7b5"
+    },
+    {
+      "name_ko": "정구",
+      "name_en": "seminal colliculus verumontanum",
+      "group": "urethra",
+      "nodes": [
+        "VH_M_seminal_colliculus"
+      ],
+      "aliases_ko": [
+        "요도둔덕"
+      ],
+      "made": false,
+      "key": "정구",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#d8b1a1"
+    },
+    {
+      "name_ko": "전립샘작은방",
+      "name_en": "prostatic utricle",
+      "group": "urethra",
+      "nodes": [
+        "VH_M_prostatic_utricle"
+      ],
+      "aliases_ko": [
+        "전립샘소실",
+        "전립선소실"
+      ],
+      "made": false,
+      "key": "전립샘작은방",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#8f657a"
+    },
+    {
+      "name_ko": "사정관",
+      "name_en": "ejaculatory ducts",
+      "group": "duct",
+      "nodes": [
+        "VH_M_ejaculatory_duct"
+      ],
+      "aliases_ko": [
+        "사정관"
+      ],
+      "made": false,
+      "key": "사정관",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#8cb8c3"
+    },
+    {
+      "name_ko": "정낭",
+      "name_en": "seminal vesicles",
+      "group": "seminal",
+      "nodes": [
+        "VH_M_seminal_vesicle"
+      ],
+      "aliases_ko": [
+        "정낭",
+        "정낭샘"
+      ],
+      "made": false,
+      "key": "정낭",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#d8b1a1"
+    },
+    {
+      "name_ko": "왼쪽 정관",
+      "name_en": "left ductus deferens",
+      "group": "seminal",
+      "nodes": [
+        "VH_M_vas_deferens_R"
+      ],
+      "aliases_ko": [
+        "정관",
+        "정관팽대"
+      ],
+      "made": false,
+      "key": "왼쪽 정관",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#d8b1a1"
+    },
+    {
+      "name_ko": "오른쪽 정관",
+      "name_en": "right ductus deferens",
+      "group": "seminal",
+      "nodes": [
+        "VH_M_vas_deferens_L"
+      ],
+      "aliases_ko": [
+        "정관",
+        "정관팽대"
+      ],
+      "made": false,
+      "key": "오른쪽 정관",
+      "source_ids": [
+        "prostate-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#d8b1a1"
+    }
+  ],
+  "catalog_id": "prostate-zones-3d",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "sources": [
+    {
+      "id": "prostate-male",
+      "title": "3D Reference Organ for Prostate, Male",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM545.CTNV.442",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/prostate-male/v1.2/raw/3d-vh-m-prostate.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/prostate-male/v1.2/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Prostate, Male v1.2.\" https://doi.org/10.48539/HBM545.CTNV.442. Accessed on June 15, 2024.",
+      "description": "This reference organ, Prostate-male (https://humanatlas.io/3d-reference-library) was created using data from the\nVisible Human Male, provided by the National Library of Medicine (Spitzer et al. 1996; Ackerman 1998).\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Spitzer, V., M. J. Ackerman, A. L. Scherzinger, and D. Whitlock. 1996. “The Visible Human Male: A Technical Report.” *Journal of the American Medical Informatics Association* 3 (2): 118–30. https://doi.org/10.1136/jamia.1996.96236280.",
+      "sha256": "b456bf89571b8ad46f7c01941cdc45d6c2176c1554849755b009819231142321"
+    }
+  ],
+  "view": {
+    "target": [
+      "group:zone",
+      "group:urethra"
+    ],
+    "fit": "tight",
+    "from": [
+      0.22,
+      1,
+      0.35
+    ],
+    "up": [
+      0,
+      0,
+      -1
+    ],
+    "distance": 1.18,
+    "hide": [
+      "정낭",
+      "왼쪽 정관",
+      "오른쪽 정관",
+      "전립샘바닥",
+      "전립샘꼭대기"
+    ],
+    "clip": {
+      "part": "전립샘 이행구역",
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "offset": 0,
+      "fill": true
+    }
   },
-  {
-   "name_ko": "전립샘 중심구역",
-   "name_en": "central zone of prostate CZ",
-   "group": "zone",
-   "nodes": [
-    "VH_M_central_zone_of_prostate_L",
-    "VH_M_central_zone_of_prostate_R"
-   ],
-   "aliases_ko": [
-    "중심구역",
-    "중심대",
-    "중앙대"
-   ],
-   "made": false,
-   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
-  },
-  {
-   "name_ko": "전립샘 이행구역",
-   "name_en": "transition zone of prostate TZ",
-   "group": "zone",
-   "nodes": [
-    "VH_M_transition_zone_of_prostate_R",
-    "VH_M_transition_zone__of_prostate_L"
-   ],
-   "aliases_ko": [
-    "이행구역",
-    "이행대",
-    "移行대"
-   ],
-   "made": false,
-   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
-  },
-  {
-   "name_ko": "전립샘 말초구역",
-   "name_en": "peripheral zone of prostate PZ",
-   "group": "zone",
-   "nodes": [
-    "VH_M_peripheral_zone_of_prostate_L",
-    "VH_M_peripheral_zone_of_prostate_R"
-   ],
-   "aliases_ko": [
-    "말초구역",
-    "말초대",
-    "주변구역",
-    "주변대"
-   ],
-   "made": false,
-   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
-  },
-  {
-   "name_ko": "전립샘바닥",
-   "name_en": "base of prostate",
-   "group": "landmark",
-   "nodes": [
-    "VH_M_base_of_prostate"
-   ],
-   "aliases_ko": [
-    "전립샘 바닥",
-    "전립선 기저부"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "전립샘꼭대기",
-   "name_en": "apex of prostate",
-   "group": "landmark",
-   "nodes": [
-    "VH_M_apex_of_prostate"
-   ],
-   "aliases_ko": [
-    "전립샘 꼭대기",
-    "전립선 첨부"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "전립샘관",
-   "name_en": "prostatic ducts",
-   "group": "duct",
-   "nodes": [
-    "VH_M_prostate_duct_L",
-    "VH_M_prostate_duct_R"
-   ],
-   "aliases_ko": [
-    "전립샘관",
-    "전립선관"
-   ],
-   "made": false,
-   "note": "원본의 왼쪽·오른쪽 반을 한 부위로 묶음(노드 2개)"
-  },
-  {
-   "name_ko": "정구",
-   "name_en": "seminal colliculus verumontanum",
-   "group": "urethra",
-   "nodes": [
-    "VH_M_seminal_colliculus"
-   ],
-   "aliases_ko": [
-    "요도둔덕"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "전립샘작은방",
-   "name_en": "prostatic utricle",
-   "group": "urethra",
-   "nodes": [
-    "VH_M_prostatic_utricle"
-   ],
-   "aliases_ko": [
-    "전립샘소실",
-    "전립선소실"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "사정관",
-   "name_en": "ejaculatory ducts",
-   "group": "duct",
-   "nodes": [
-    "VH_M_ejaculatory_duct"
-   ],
-   "aliases_ko": [
-    "사정관"
-   ],
-   "made": false,
-   "note": "원본 노드 이름의 L/R 이 자리와 반대라 자리(+X=환자 왼쪽)대로 이름 붙임"
-  },
-  {
-   "name_ko": "정낭",
-   "name_en": "seminal vesicles",
-   "group": "seminal",
-   "nodes": [
-    "VH_M_seminal_vesicle"
-   ],
-   "aliases_ko": [
-    "정낭",
-    "정낭샘"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "왼쪽 정관",
-   "name_en": "left ductus deferens",
-   "group": "seminal",
-   "nodes": [
-    "VH_M_vas_deferens_R"
-   ],
-   "aliases_ko": [
-    "정관",
-    "정관팽대"
-   ],
-   "made": false,
-   "note": "원본 노드 이름의 L/R 이 자리와 반대라 자리(+X=환자 왼쪽)대로 이름 붙임"
-  },
-  {
-   "name_ko": "오른쪽 정관",
-   "name_en": "right ductus deferens",
-   "group": "seminal",
-   "nodes": [
-    "VH_M_vas_deferens_L"
-   ],
-   "aliases_ko": [
-    "정관",
-    "정관팽대"
-   ],
-   "made": false,
-   "note": "원본 노드 이름의 L/R 이 자리와 반대라 자리(+X=환자 왼쪽)대로 이름 붙임"
-  }
- ],
- "section": {
-  "axial": {
-   "normal": [
-    0,
-    1,
-    0
-   ],
-   "part": "전립샘 이행구역",
-   "note": "가운데 높이 가로 단면(위쪽을 걷어냄). 아래로 내리려면 offset 음수"
-  },
-  "sagittal": {
-   "normal": [
-    1,
-    0,
-    0
-   ],
-   "part": "정구",
-   "note": "정중 시상 단면(환자 왼쪽 반을 걷어냄)"
-  }
- }
+  "coords": "own",
+  "modifications": [
+    "공식 McNeal 구역 분할 그대로 사용. BodyParts3D 맞춤을 제거하고 중심 [0.004041698412038386, 0.027022413639166458, -0.02117951426606086] m만 이동.",
+    "첫 화면은 이행구역 가운데를 지나는 축상 표시단면. 원본 구역별 색을 구분하고 정낭·긴 정관·표지면을 숨겨 전립샘 구역을 크게 봄."
+  ],
+  "limitations_ko": [
+    "구역 경계는 제공된 HRA 참조 모델의 경계이며 개별 환자 MRI에서 새로 추출한 경계가 아님.",
+    "정관 명칭은 기존 한국어 이름과 원본 노드 대응을 유지함."
+  ],
+  "stats": [
+    {
+      "node": "VH_M_anterior_fibromuscular_stroma_R",
+      "faces_source": 1278,
+      "faces": 1278,
+      "vertices": 641,
+      "bounds_m": [
+        [
+          -0.013349397690035403,
+          -0.03422889971155773,
+          0.009763572625326188
+        ],
+        [
+          -0.0028720389818772674,
+          -0.009297674251535042,
+          0.021424341537732827
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_anterior_fibromuscular_stroma_L",
+      "faces_source": 1294,
+      "faces": 1294,
+      "vertices": 649,
+      "bounds_m": [
+        [
+          -0.003948301062337123,
+          -0.03416048708353291,
+          0.009980348199116262
+        ],
+        [
+          0.00607351993676275,
+          -0.0090501231232668,
+          0.021272613141428875
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_central_zone_of_prostate_L",
+      "faces_source": 1436,
+      "faces": 1436,
+      "vertices": 730,
+      "bounds_m": [
+        [
+          -0.0033968909992836416,
+          -0.019297500336357458,
+          -0.008141793050361602
+        ],
+        [
+          0.008819172508083284,
+          0.0005238636305545732,
+          0.011594534180568727
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_central_zone_of_prostate_R",
+      "faces_source": 1590,
+      "faces": 1590,
+      "vertices": 806,
+      "bounds_m": [
+        [
+          -0.016106263385154307,
+          -0.019298457735964163,
+          -0.00803120594520661
+        ],
+        [
+          -0.0030837057856842875,
+          0.0005125406106923983,
+          0.011661439463006528
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_transition_zone_of_prostate_R",
+      "faces_source": 834,
+      "faces": 834,
+      "vertices": 419,
+      "bounds_m": [
+        [
+          -0.013869525515474379,
+          -0.023531815232523783,
+          0.0027244093636741955
+        ],
+        [
+          -0.0030118077993392944,
+          -0.00795112523231755,
+          0.014600778258847268
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_transition_zone__of_prostate_L",
+      "faces_source": 738,
+      "faces": 738,
+      "vertices": 371,
+      "bounds_m": [
+        [
+          -0.0034389469656161964,
+          -0.023438770985045536,
+          0.002664216123031648
+        ],
+        [
+          0.006575463688932359,
+          -0.008126852763631447,
+          0.014491897336648973
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_peripheral_zone_of_prostate_L",
+      "faces_source": 2978,
+      "faces": 2978,
+      "vertices": 1491,
+      "bounds_m": [
+        [
+          -0.0037660281523130834,
+          -0.03515921412948619,
+          -0.009165309109283416
+        ],
+        [
+          0.011175011633895338,
+          0.00022661712970484943,
+          0.018605656949313553
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_peripheral_zone_of_prostate_R",
+      "faces_source": 3012,
+      "faces": 3012,
+      "vertices": 1508,
+      "bounds_m": [
+        [
+          -0.01842377579305321,
+          -0.03530283338371764,
+          -0.009167050682497947
+        ],
+        [
+          -0.002803588635288179,
+          0.00019244876708735675,
+          0.01867009911637214
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_base_of_prostate",
+      "faces_source": 2145,
+      "faces": 2145,
+      "vertices": 1167,
+      "bounds_m": [
+        [
+          -0.014631125726737082,
+          -0.022715076999553545,
+          0.005796898416685136
+        ],
+        [
+          0.006015161401592195,
+          -0.004991301996448143,
+          0.021349366039595762
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_apex_of_prostate",
+      "faces_source": 500,
+      "faces": 500,
+      "vertices": 294,
+      "bounds_m": [
+        [
+          -0.011239065905101597,
+          -0.03520544684473525,
+          -0.00041239868898483925
+        ],
+        [
+          0.0029417522018775344,
+          -0.024499096870237096,
+          0.016255100052314075
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_prostate_duct_L",
+      "faces_source": 32004,
+      "faces": 7000,
+      "vertices": 3500,
+      "bounds_m": [
+        [
+          -0.0020267994412883636,
+          -0.031739221419203614,
+          0.0075843177752966725
+        ],
+        [
+          0.0030932453054752576,
+          -0.020321050465411026,
+          0.010063405747815
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_prostate_duct_R",
+      "faces_source": 32004,
+      "faces": 7000,
+      "vertices": 3500,
+      "bounds_m": [
+        [
+          -0.010117108397270796,
+          -0.031548814876594895,
+          0.007069590244040697
+        ],
+        [
+          -0.005152255024695538,
+          -0.020823477618334103,
+          0.009035455985766327
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_seminal_colliculus",
+      "faces_source": 240,
+      "faces": 240,
+      "vertices": 180,
+      "bounds_m": [
+        [
+          -0.005827373475767672,
+          -0.028555396208354338,
+          0.007617514840768846
+        ],
+        [
+          -0.0015045368345454335,
+          -0.020778322787770136,
+          0.010854507125424417
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_prostatic_utricle",
+      "faces_source": 60178,
+      "faces": 7000,
+      "vertices": 3502,
+      "bounds_m": [
+        [
+          -0.004109118683499386,
+          -0.024673183045236195,
+          0.005267060739134771
+        ],
+        [
+          -0.0032095809404879654,
+          -0.018645747837752344,
+          0.010880963614837633
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_ejaculatory_duct",
+      "faces_source": 66688,
+      "faces": 7000,
+      "vertices": 3500,
+      "bounds_m": [
+        [
+          -0.005174547699216328,
+          -0.02613390201670909,
+          -0.003109853549040779
+        ],
+        [
+          -0.0017788441908200168,
+          -0.005796788929050559,
+          0.00986792353489703
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_seminal_vesicle",
+      "faces_source": 15895,
+      "faces": 6999,
+      "vertices": 3506,
+      "bounds_m": [
+        [
+          -0.030668967324840608,
+          -0.006813075966362302,
+          -0.018992179550977574
+        ],
+        [
+          0.02087009154168232,
+          0.019920274203807705,
+          0.004096880776342496
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_vas_deferens_R",
+      "faces_source": 870,
+      "faces": 870,
+      "vertices": 440,
+      "bounds_m": [
+        [
+          -0.004449169773579342,
+          0.010693845133232585,
+          -0.018961671820375243
+        ],
+        [
+          0.04148559528402984,
+          0.027960939232453977,
+          0.018861425362481088
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_vas_deferens_L",
+      "faces_source": 992,
+      "faces": 992,
+      "vertices": 500,
+      "bounds_m": [
+        [
+          -0.04148559528402984,
+          0.010923078371423381,
+          -0.021424341537732827
+        ],
+        [
+          -0.005310443702910561,
+          0.03530283338371764,
+          0.017361809104719725
+        ]
+      ],
+      "watertight": false
+    }
+  ]
 }

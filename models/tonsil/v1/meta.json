@@ -1,151 +1,156 @@
 {
- "id": "hub-tonsil-3d",
- "version": 1,
- "title_ko": "입천장편도(좌우, Visible Human 남성 실측, 몸 좌표에 맞춤)",
- "file": "hub-tonsil.glb",
- "units": "m",
- "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
- "source": "HuBMAP 기준 장기 3d-vh-m-palatine-tonsil-l/r (v1.4, VH 남성). 같은 VH 남성 후두를 BodyParts3D 후두 연골에 맞춘 닮음 변환(배율 0.758)을 그대로 쓰고, BodyParts3D 목구멍(혀·입천장인두근·위인두수축근·목젖) 사이 편도오목 자리로 평행이동만 더함",
- "license": "CC BY 4.0",
- "credit": "HuBMAP CCF 3D Reference Object Library v1.4 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤 room821",
- "fit": {
-  "larynx_similarity_scale": 0.758,
-  "note": "후두 맞춤 변환을 따른 뒤 평행이동(shift_after_larynx_mm)으로 편도오목에 놓음. 배율은 후두와 같아 실측 크기의 약 76%",
-  "parts": {
-   "왼쪽 입천장편도": {
-    "center": [
-     0.014,
-     1.4585,
-     0.1104
-    ],
-    "extent_mm": [
-     12.4,
-     18.4,
-     12.2
-    ],
-    "shift_after_larynx_mm": [
-     2.0,
-     -14.0,
-     -6.0
-    ],
-    "neighbors": {
-     "tongue": {
-      "min_mm": 6.5,
-      "inside": 0.0
-     },
-     "left palatopharyngeus": {
-      "min_mm": 2.0,
-      "inside": 0.0
-     },
-     "left superior pharyngeal constrictor": {
-      "min_mm": 0.4,
-      "inside": 0.0
-     },
-     "uvular muscle": {
-      "min_mm": 11.8,
-      "inside": 0.0
-     },
-     "left tensor veli palatini": {
-      "min_mm": 3.0,
-      "inside": 0.0
-     },
-     "left levator veli palatini": {
-      "min_mm": 6.2,
-      "inside": 0.0
-     },
-     "mandible": {
-      "min_mm": 13.5,
-      "inside": 0.0
-     },
-     "hyoid bone": {
-      "min_mm": 13.8,
-      "inside": 0.0
-     }
+  "id": "hub-tonsil-3d",
+  "version": 1,
+  "title_ko": "좌우 입천장편도 · Visible Human 참조 겉면(내부 움 미확보)",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "공식 HRA 좌표(m): +Y 위, +Z 앞, +X 환자 왼쪽. 자체 원점/회전은 modifications에 기록. 기존 BodyParts3D 몸 좌표와 호환되지 않음.",
+  "source": "HuBMAP HRA 공식 참조 장기. 원본 설명·DOI·파일·SHA-256은 sources에 기록. 의료 일러스트레이터가 실측 자료를 참고해 만든 참조 장기이며 모든 세부가 원시 영상의 직접 분할인 것은 아님.",
+  "license": "CC BY 4.0",
+  "credit": "HuBMAP Human Reference Atlas / Heidi Schlehlein, Kristen Browne · CC BY 4.0 · 표시색·경량화·시점 수정",
+  "parts": [
+    {
+      "name_ko": "왼쪽 입천장편도",
+      "name_en": "left palatine tonsil",
+      "group": "tonsil",
+      "nodes": [
+        "VH_M_palatine_tonsil_L"
+      ],
+      "aliases_ko": [
+        "입천장편도",
+        "구개편도",
+        "편도",
+        "편도선"
+      ],
+      "made": false,
+      "key": "왼쪽 입천장편도",
+      "source_ids": [
+        "palatine-tonsil-male-left",
+        "palatine-tonsil-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#bc7b83"
+    },
+    {
+      "name_ko": "오른쪽 입천장편도",
+      "name_en": "right palatine tonsil",
+      "group": "tonsil",
+      "nodes": [
+        "VH_M_palatine_tonsil_R"
+      ],
+      "aliases_ko": [
+        "입천장편도",
+        "구개편도",
+        "편도",
+        "편도선"
+      ],
+      "made": false,
+      "key": "오른쪽 입천장편도",
+      "source_ids": [
+        "palatine-tonsil-male-left",
+        "palatine-tonsil-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#bc7b83"
     }
-   },
-   "오른쪽 입천장편도": {
-    "center": [
-     -0.0152,
-     1.46,
-     0.11
-    ],
-    "extent_mm": [
-     12.7,
-     18.1,
-     10.7
-    ],
-    "shift_after_larynx_mm": [
-     -2.0,
-     -12.0,
-     -6.0
-    ],
-    "neighbors": {
-     "tongue": {
-      "min_mm": 7.0,
-      "inside": 0.0
-     },
-     "right palatopharyngeus": {
-      "min_mm": 2.3,
-      "inside": 0.0
-     },
-     "right superior pharyngeal constrictor": {
-      "min_mm": 0.5,
-      "inside": 0.0
-     },
-     "uvular muscle": {
-      "min_mm": 11.0,
-      "inside": 0.0
-     },
-     "right tensor veli palatini": {
-      "min_mm": 2.0,
-      "inside": 0.0
-     },
-     "right levator veli palatini": {
-      "min_mm": 5.3,
-      "inside": 0.0
-     },
-     "mandible": {
-      "min_mm": 14.2,
-      "inside": 0.0
-     },
-     "hyoid bone": {
-      "min_mm": 14.5,
-      "inside": 0.0
-     }
+  ],
+  "catalog_id": "tonsil-3d",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "sources": [
+    {
+      "id": "palatine-tonsil-male-left",
+      "title": "3D Reference Organ for Palatine Tonsil, Male, Left",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM366.GHGT.974",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/palatine-tonsil-male-left/v1.2/raw/3d-vh-m-palatine-tonsil-l.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/palatine-tonsil-male-left/v1.2/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Palatine Tonsil, Male, Left v1.2.\" https://doi.org/10.48539/HBM366.GHGT.974. Accessed on June 15, 2025.",
+      "description": "This reference organ, Left-male-palatine-tonsil (https://humanatlas.io/3d-reference-library) was created using data\nfrom the Visible Human Male, provided by the National Library of Medicine (Spitzer et al. 1996; Ackerman 1998).\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Spitzer, V., M. J. Ackerman, A. L. Scherzinger, and D. Whitlock. 1996. “The Visible Human Male: A Technical Report.” *Journal of the American Medical Informatics Association* 3 (2): 118–30. https://doi.org/10.1136/jamia.1996.96236280.",
+      "sha256": "6bacedee00b821f05f24a06a434f867814ca233d2ec1b898bc8344c56aa7be80"
+    },
+    {
+      "id": "palatine-tonsil-male-right",
+      "title": "3D Reference Organ for Palatine Tonsil, Male, Right",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM867.FQCX.589",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/palatine-tonsil-male-right/v1.2/raw/3d-vh-m-palatine-tonsil-r.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/palatine-tonsil-male-right/v1.2/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Palatine Tonsil, Male, Right v1.2.\" https://doi.org/10.48539/HBM867.FQCX.589. Accessed on June 15, 2025.",
+      "description": "This reference organ, Right-male-palatine-tonsil (https://humanatlas.io/3d-reference-library) was created using data\nfrom the Visible Human Male, provided by the National Library of Medicine (Spitzer et al. 1996; Ackerman 1998).\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Spitzer, V., M. J. Ackerman, A. L. Scherzinger, and D. Whitlock. 1996. “The Visible Human Male: A Technical Report.” *Journal of the American Medical Informatics Association* 3 (2): 118–30. https://doi.org/10.1136/jamia.1996.96236280.",
+      "sha256": "7164e38f8cdbee2d6f107ce63bb666e52786871e78bd6724e9200a71eea59961"
     }
-   }
-  }
- },
- "parts": [
-  {
-   "name_ko": "왼쪽 입천장편도",
-   "name_en": "left palatine tonsil",
-   "group": "tonsil",
-   "nodes": [
-    "VH_M_palatine_tonsil_L"
-   ],
-   "aliases_ko": [
-    "입천장편도",
-    "구개편도",
-    "편도",
-    "편도선"
-   ],
-   "made": false
+  ],
+  "view": {
+    "target": "all",
+    "fit": "tight",
+    "from": [
+      0.45,
+      0.05,
+      1
+    ],
+    "distance": 1.13,
+    "up": [
+      0,
+      1,
+      0
+    ]
   },
-  {
-   "name_ko": "오른쪽 입천장편도",
-   "name_en": "right palatine tonsil",
-   "group": "tonsil",
-   "nodes": [
-    "VH_M_palatine_tonsil_R"
-   ],
-   "aliases_ko": [
-    "입천장편도",
-    "구개편도",
-    "편도",
-    "편도선"
-   ],
-   "made": false
-  }
- ]
+  "coords": "own",
+  "modifications": [
+    "공식 v1.2 좌우 원본. BodyParts3D 맞춤 좌표를 폐기하고 원래 쌍의 상대위치·실제 크기 유지. 중심 [-0.002675037831068039, 0.7275414168834686, 0.04132860526442528] m만 이동."
+  ],
+  "limitations_ko": [
+    "편도 움 내부의 분지·문합 분할을 못 구함. 원본은 겉면만 있으며 표면 골을 내부 움의 재구성으로 주장하지 않음.",
+    "고해상도 MRI 논문 DOI 10.1111/joa.13532는 CC BY-NC이며 원시 자료도 공유하지 않음. 해당 그림의 윤곽·좌표를 사용하지 않음."
+  ],
+  "stats": [
+    {
+      "node": "VH_M_palatine_tonsil_L",
+      "faces_source": 17202,
+      "faces": 17202,
+      "vertices": 8603,
+      "bounds_m": [
+        [
+          0.0066956523805856705,
+          -0.011919170618057251,
+          -0.008203931152820587
+        ],
+        [
+          0.02319551445543766,
+          0.01227608323097229,
+          0.008203931152820587
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_palatine_tonsil_R",
+      "faces_source": 12256,
+      "faces": 12256,
+      "vertices": 6130,
+      "bounds_m": [
+        [
+          -0.02319551445543766,
+          -0.01227608323097229,
+          -0.008029989898204803
+        ],
+        [
+          -0.006428355351090431,
+          0.011679142713546753,
+          0.006367918103933334
+        ]
+      ],
+      "watertight": true
+    }
+  ]
 }

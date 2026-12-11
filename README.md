@@ -38,6 +38,12 @@
 - 물리: data/phys-quantities·phys-constants·phys-phenomena·phys-particles·phys-scales(크기 사다리, 칸마다 도식·사실), 보기 parts/phys-viewer/v1
 - 화학·지리 표와 보기(chem-viewer·map-viewer)는 1.12.0 주소에 그대로 있다(index.json 의 ref)
 
+과목 기준판 (1.14.0)
+- 간 도식·사실 짝: models/liver-*(도식 6, 사실 4), data/liver-structures 같은 구조 id·이름·색
+- 역사: data/hist-periods·hist-states·hist-rulers·hist-events·hist-ladder(Wikidata 번호, 날짜 불확도·출처 대조), 보기 parts/hist-viewer/v1(나란한 연표 + 현재 지도 위 사건·수도). 이 판에는 지도 보기와 세계 경계(data/geo-world 일부)도 함께 실음
+- 다시 만든 모형: 림프절·편도·유방·태반·내분비·후두와 가슴샘·눈알·전립샘 구역은 HuBMAP 실측으로, 허파꽈리·호흡 단위·허파소엽·사이막·콩팥엽·콩팥단위·뼈단위 도식은 실측 수치로 생성. 뼈단위 사실판 osteon-real-3d 추가
+- 보기 부품 v7: meta 의 view 칸으로 첫 화면(방향·대상·비침·감춤) 지정. 첫 화면이 잘못돼 있던 14개 모형에 적용
+
 npm 으로 낼 때: `npm publish` (prepack 이 scripts/build-npm.mjs 로 .glb.js·meta.js 를 만든다)
 
 라이선스는 LICENSE.md (코드: 비상업 사용만, 모형: CC BY 4.0).

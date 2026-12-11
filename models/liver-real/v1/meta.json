@@ -1,0 +1,1270 @@
+{
+  "id": "liver-real-3d",
+  "version": 1,
+  "revision": "liver-pair-human-review-3",
+  "title_ko": "간 반절단 · HiP-CT 원본 단면과 관강 후보",
+  "file": "liver-real.glb",
+  "units": "um",
+  "unit_um": 1,
+  "meters_per_unit": 1e-06,
+  "default_scene": "whole",
+  "parts": [
+    {
+      "structure_id": "liver.organ",
+      "node": "liver.organ__back_surface",
+      "name_ko": "간",
+      "name_en": "Liver",
+      "color": "#B57563",
+      "color_rgb": [
+        181,
+        117,
+        99
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "scan_visible_structure",
+      "evidence_ko": "Largest connected tissue envelope from source 22.56µm dataset s4=360.96µm; threshold19500, Gaussian0.8, closing3vox, hole-fill. Kept source y>=102873.6µm. Outer shape follows measured mask, no synthetic organ primitive.",
+      "nodes": [
+        "liver.organ__back_surface"
+      ],
+      "group": "organ",
+      "bounds": [
+        [
+          1232.4073486328125,
+          -168328.875,
+          -197116.40625
+        ],
+        [
+          218558.78125,
+          -36529.6115645956,
+          -102873.59999999999
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.organ",
+      "node": "liver.organ__native_section",
+      "name_ko": "간",
+      "name_en": "Liver",
+      "color": "#B57563",
+      "color_rgb": [
+        181,
+        117,
+        99
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "scan_visible_structure",
+      "evidence_ko": "Source s2 y=1140 section90.24µm, original gray values, window19700–22000. No fabricated histological texture.",
+      "native_section_texture": true,
+      "nodes": [
+        "liver.organ__native_section"
+      ],
+      "group": "organ",
+      "bounds": [
+        [
+          1443.84,
+          -163514.88,
+          -102869.59999999999
+        ],
+        [
+          217297.91999999998,
+          -36817.92,
+          -102869.59999999999
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.portal_vein",
+      "node": "liver.portal_vein__candidate",
+      "name_ko": "간문맥(추정)",
+      "name_en": "Hepatic portal vein",
+      "color": "#9263B6",
+      "color_rgb": [
+        146,
+        99,
+        182
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Connected low-signal lumen component label2876, threshold19650 after Gaussian0.8, eroded organ mask2vox. Branching vascular-shaped lumen is observed; portal-vs-hepatic venous identity is tentative from root/branch morphology, not histologically validated. Geometry not copied from reference donor.",
+      "nodes": [
+        "liver.portal_vein__candidate"
+      ],
+      "group": "portal_vein",
+      "bounds": [
+        [
+          102504.2578125,
+          -155925.984375,
+          -157507.5625
+        ],
+        [
+          209120.40625,
+          -82018.4296875,
+          -34997.69140625
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.hepatic_vein",
+      "node": "liver.hepatic_vein__candidate",
+      "name_ko": "간정맥(추정)",
+      "name_en": "Hepatic vein",
+      "color": "#4D87BE",
+      "color_rgb": [
+        77,
+        135,
+        190
+      ],
+      "display_alpha": 1,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Connected low-signal lumen component label1032, threshold19650 after Gaussian0.8, eroded organ mask2vox. Branching vascular-shaped lumen is observed; portal-vs-hepatic venous identity is tentative from root/branch morphology, not histologically validated. Geometry not copied from reference donor.",
+      "nodes": [
+        "liver.hepatic_vein__candidate"
+      ],
+      "group": "hepatic_vein",
+      "bounds": [
+        [
+          79950.6640625,
+          -112023.296875,
+          -167397.34375
+        ],
+        [
+          166814.546875,
+          -45699.171875,
+          -63053.3046875
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.vessel",
+      "node": "liver.vessel",
+      "name_ko": "정체 미확정 관강(추정)",
+      "name_en": "Unclassified vascular lumen",
+      "color": "#7BA6A9",
+      "color_rgb": [
+        123,
+        166,
+        169
+      ],
+      "display_alpha": 0.65,
+      "made": false,
+      "anatomical_identity": "tentative",
+      "evidence_ko": "Nine other large connected low-signal lumina, branching/ring wall appearances; no artery/vein/duct identity assigned.",
+      "nodes": [
+        "liver.vessel"
+      ],
+      "group": "vessel",
+      "bounds": [
+        [
+          14060.537109375,
+          -148404.265625,
+          -194076.875
+        ],
+        [
+          195842.28125,
+          -75704.1171875,
+          -32301.421875
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.context",
+      "node": "liver.context__zoom_0",
+      "nodes": [
+        "liver.context__zoom_0"
+      ],
+      "name_ko": "확대 조각 위치 틀 1",
+      "name_en": "Zoom ROI frame 1",
+      "group": "landmark",
+      "role": "landmark",
+      "made": true,
+      "color": "#C5BCAF",
+      "color_rgb": [
+        197,
+        188,
+        175
+      ],
+      "display_alpha": 0.85,
+      "bounds": [
+        [
+          98371.88659576133,
+          -113667.82989110287,
+          -95867.11364673154
+        ],
+        [
+          100711.5610264996,
+          -109135.15678943449,
+          -91334.44054506316
+        ]
+      ],
+      "anatomical_identity": "nonanatomical_roi_frame",
+      "evidence_ko": "official-HOA-metadata-registration",
+      "zoom_child": "liver-lobule-real-3d",
+      "closed": false
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "liver.organ__back_surface",
+      "vertices": 14410,
+      "triangles": 26127,
+      "watertight": false
+    },
+    {
+      "node": "liver.organ__native_section",
+      "vertices": 9837,
+      "triangles": 17999,
+      "watertight": false
+    },
+    {
+      "node": "liver.portal_vein__candidate",
+      "vertices": 14929,
+      "triangles": 29994,
+      "watertight": false
+    },
+    {
+      "node": "liver.hepatic_vein__candidate",
+      "vertices": 15012,
+      "triangles": 30000,
+      "watertight": false
+    },
+    {
+      "node": "liver.vessel",
+      "vertices": 10906,
+      "triangles": 22000,
+      "watertight": false
+    },
+    {
+      "node": "liver.context__zoom_0",
+      "vertices": 288,
+      "triangles": 384,
+      "watertight": false
+    }
+  ],
+  "structure_registry": "../liver-structures/data.json",
+  "license": "CC BY 4.0",
+  "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
+  "optimization": {
+    "bytes": 3228144,
+    "triangles": 126504,
+    "glb_extensions": [
+      "KHR_mesh_quantization",
+      "KHR_materials_unlit"
+    ]
+  },
+  "review": {
+    "directory": "../../codex/liver-pair/review3"
+  },
+  "source": "LADAF-2021-17 liver22.56µm complete organ BM18; s4 surface and s2 section",
+  "credit": "Human Organ Atlas / HiP-CT / ESRF, CC BY4.0; DOI 10.15151/ESRF-DC-2222689488",
+  "doi": "10.15151/ESRF-DC-2222689488",
+  "dataset_page": "https://human-organ-atlas.esrf.fr/datasets/2222688527",
+  "input_file": "/private/tmp/claude-501/-Users-sarimyun-coding-phedy/60ce8d71-6c9d-473a-8c88-4da45541c93b/scratchpad/dl/hoa/liver/organ-s4.npy",
+  "voxel_size_um": 22.56,
+  "working_voxel_um": 360.96,
+  "default_camera": {
+    "from_xyz": [
+      0.02,
+      0.1,
+      1
+    ],
+    "up_xyz": [
+      0,
+      1,
+      0
+    ]
+  },
+  "source_to_display": {
+    "source_xyz_to_display": "[sourceZ, -sourceX, -sourceY] in µm; rigid reorientation only",
+    "anatomical_axes_registered": false
+  },
+  "specimen_scope": {
+    "whole_organ": true,
+    "observed_model": "one half cut open; complete-organ source acquired at reduced pyramid resolution"
+  },
+  "cutaway": {
+    "source_axis": "y",
+    "s4_index": 285,
+    "s2_index": 1140,
+    "plane_um": 102873.59999999999,
+    "kept": "sourceY>=plane"
+  },
+  "vascular_candidates": [
+    {
+      "label": 2876,
+      "assigned_candidate_id": "liver.portal_vein",
+      "voxels": 179688,
+      "bounds_source_zyx": [
+        [
+          283,
+          97,
+          226
+        ],
+        [
+          580,
+          437,
+          434
+        ]
+      ],
+      "seed_source_zyx": [
+        485,
+        268,
+        313
+      ],
+      "identity_confirmed": false
+    },
+    {
+      "label": 1032,
+      "assigned_candidate_id": "liver.hepatic_vein",
+      "voxels": 108763,
+      "bounds_source_zyx": [
+        [
+          221,
+          175,
+          126
+        ],
+        [
+          462,
+          464,
+          310
+        ]
+      ],
+      "seed_source_zyx": [
+        315,
+        319,
+        170
+      ],
+      "identity_confirmed": false
+    }
+  ],
+  "limitations_ko": [
+    "문맥·간정맥은 다른 두 관강 연결 성분의 후보 동정. 두 계통으로 확정된 완전 나무가 아니며 미세 가지 단절·미분할이 있다.",
+    "고유간동맥·온간관·쿠이노 구역·엽 경계·미세 소엽은 이 사실판에서 못 가름.",
+    "측정 단면의 회색조가 사실 근거이며 구조색은 선택용 식별색이다."
+  ],
+  "bounds": [
+    [
+      1232.4073486328125,
+      -168328.875,
+      -197116.40625
+    ],
+    [
+      218558.78125,
+      -36529.6115645956,
+      -32301.421875
+    ]
+  ],
+  "dimensions_from_mesh": {
+    "extents_um": [
+      217326.3739013672,
+      131799.2634354044,
+      164814.984375
+    ],
+    "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
+  },
+  "texture_source": {
+    "file": "/private/tmp/claude-501/-Users-sarimyun-coding-phedy/60ce8d71-6c9d-473a-8c88-4da45541c93b/scratchpad/dl/hoa/liver/organ-section90.npy",
+    "level": 2,
+    "voxel_um": 90.24,
+    "source_y": 1140,
+    "resolution_xy": [
+      2280,
+      2475
+    ],
+    "intensity_window": [
+      19700,
+      22000
+    ],
+    "jpeg_quality": 94,
+    "bytes": 1336048,
+    "embedded": true,
+    "interpolated": false,
+    "array_sha256": "5b8a1b287f80e36e3e19bda8e5b6b1abe0e3ccf879dbe667452b16a91ca6860d"
+  },
+  "views": {
+    "focus_organ": {
+      "structure_id": "liver.organ",
+      "show": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost": [],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#B57563",
+      "preserve_component_colors": true,
+      "status_ko": "후보·동정 미검증",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_left_lobe": {
+      "structure_id": "liver.left_lobe",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D9AC71",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_right_lobe": {
+      "structure_id": "liver.right_lobe",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CC8C72",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_caudate_lobe": {
+      "structure_id": "liver.caudate_lobe",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#AC9BC8",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_quadrate_lobe": {
+      "structure_id": "liver.quadrate_lobe",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A8BE8C",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_porta": {
+      "structure_id": "liver.porta",
+      "show": [
+        "liver.portal_vein__candidate"
+      ],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D4BC93",
+      "preserve_component_colors": true,
+      "status_ko": "후보·동정 미검증",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_portal_vein": {
+      "structure_id": "liver.portal_vein",
+      "show": [
+        "liver.portal_vein__candidate"
+      ],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9263B6",
+      "preserve_component_colors": false,
+      "status_ko": "후보·동정 미검증",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_hepatic_artery": {
+      "structure_id": "liver.hepatic_artery",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CF4F50",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatic_duct": {
+      "structure_id": "liver.hepatic_duct",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#6FA85B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatic_vein": {
+      "structure_id": "liver.hepatic_vein",
+      "show": [
+        "liver.hepatic_vein__candidate"
+      ],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#4D87BE",
+      "preserve_component_colors": false,
+      "status_ko": "후보·동정 미검증",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_lobule": {
+      "structure_id": "liver.lobule",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D29B77",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_acinus": {
+      "structure_id": "liver.acinus",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#BD9F68",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_portal_tract": {
+      "structure_id": "liver.portal_tract",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D8C7A2",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_portal_venule": {
+      "structure_id": "liver.portal_venule",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9263B6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_arteriole": {
+      "structure_id": "liver.arteriole",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CF4F50",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_bile_duct": {
+      "structure_id": "liver.bile_duct",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#6FA85B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_central_vein": {
+      "structure_id": "liver.central_vein",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#4D87BE",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_plate": {
+      "structure_id": "liver.plate",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C58C6B",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_sinusoid": {
+      "structure_id": "liver.sinusoid",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#B95B7E",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_canaliculus": {
+      "structure_id": "liver.canaliculus",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A3B947",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatocyte": {
+      "structure_id": "liver.hepatocyte",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#DCA780",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_kupffer": {
+      "structure_id": "liver.kupffer",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A66C9F",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_stellate": {
+      "structure_id": "liver.stellate",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D5AD4B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone1": {
+      "structure_id": "liver.zone1",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#E9C16B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone2": {
+      "structure_id": "liver.zone2",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#DDA07A",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone3": {
+      "structure_id": "liver.zone3",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9D8FC6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_vessel": {
+      "structure_id": "liver.vessel",
+      "show": [
+        "liver.vessel"
+      ],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#7BA6A9",
+      "preserve_component_colors": false,
+      "status_ko": "후보·동정 미검증",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_context": {
+      "structure_id": "liver.context",
+      "show": [
+        "liver.context__zoom_0"
+      ],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C5BCAF",
+      "preserve_component_colors": false,
+      "status_ko": "관찰 조직",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_segment_1": {
+      "structure_id": "liver.segment_1",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A89BCD",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_2": {
+      "structure_id": "liver.segment_2",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D0B969",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_3": {
+      "structure_id": "liver.segment_3",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#8FB08B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_4a": {
+      "structure_id": "liver.segment_4a",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A9BADC",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_4b": {
+      "structure_id": "liver.segment_4b",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#8499C6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_5": {
+      "structure_id": "liver.segment_5",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D69479",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_6": {
+      "structure_id": "liver.segment_6",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C6A483",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_7": {
+      "structure_id": "liver.segment_7",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#AABF8A",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_8": {
+      "structure_id": "liver.segment_8",
+      "show": [],
+      "ghost": [
+        "liver.organ__back_surface",
+        "liver.organ__native_section",
+        "liver.portal_vein__candidate",
+        "liver.hepatic_vein__candidate",
+        "liver.vessel",
+        "liver.context__zoom_0"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D9B786",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    }
+  },
+  "ontology_registry": "liver-structures",
+  "aliases_policy_ko": "엽 선택은 구역 합침 근사. 전체·소엽·문맥역·간세엽 집합은 하위 색을 유지. 단면 텍스처는 선택 후에도 유지.",
+  "scale_bar": {
+    "coordinate_units": "um",
+    "unit_um": 1,
+    "meters_per_unit": 1e-06,
+    "reference_plane": "camera target plane",
+    "conversion_ko": "거리(um) ×1 -> µm, 1000µm=1mm; 원근 기준면 눈금"
+  },
+  "unresolved_structures": [
+    {
+      "structure_id": "liver.left_lobe",
+      "name_ko": "왼엽",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.right_lobe",
+      "name_ko": "오른엽",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.caudate_lobe",
+      "name_ko": "꼬리엽",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.quadrate_lobe",
+      "name_ko": "네모엽",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.hepatic_artery",
+      "name_ko": "고유간동맥",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.hepatic_duct",
+      "name_ko": "온간관",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.lobule",
+      "name_ko": "간소엽",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.acinus",
+      "name_ko": "간세엽",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.portal_tract",
+      "name_ko": "문맥역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.portal_venule",
+      "name_ko": "소엽사이문맥",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.arteriole",
+      "name_ko": "소엽사이동맥",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.bile_duct",
+      "name_ko": "소엽사이담관",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.central_vein",
+      "name_ko": "중심정맥",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.plate",
+      "name_ko": "간판",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.sinusoid",
+      "name_ko": "굴모세혈관",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.canaliculus",
+      "name_ko": "쓸개모세관",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "name_ko": "간세포",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.kupffer",
+      "name_ko": "쿠퍼세포",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.stellate",
+      "name_ko": "간별세포",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.zone1",
+      "name_ko": "간세엽 1구역(문맥주위)",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.zone2",
+      "name_ko": "간세엽 2구역(중간)",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.zone3",
+      "name_ko": "간세엽 3구역(중심정맥주위)",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_1",
+      "name_ko": "쿠이노 1구역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_2",
+      "name_ko": "쿠이노 2구역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_3",
+      "name_ko": "쿠이노 3구역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_4a",
+      "name_ko": "쿠이노 4a구역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_4b",
+      "name_ko": "쿠이노 4b구역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_5",
+      "name_ko": "쿠이노 5구역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_6",
+      "name_ko": "쿠이노 6구역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_7",
+      "name_ko": "쿠이노 7구역",
+      "status_ko": "못 가름"
+    },
+    {
+      "structure_id": "liver.segment_8",
+      "name_ko": "쿠이노 8구역",
+      "status_ko": "못 가름"
+    }
+  ],
+  "zoom": {
+    "children": [
+      {
+        "parent": "liver-real-3d",
+        "child": "liver-lobule-real-3d",
+        "parent_anchor_xyz_um": [
+          99541.72381113048,
+          -111401.49334026867,
+          -93600.77709589734
+        ],
+        "child_bounds_in_parent_um": [
+          [
+            98481.88659576133,
+            -113557.82989110287,
+            -95757.11364673154
+          ],
+          [
+            100601.5610264996,
+            -109245.15678943449,
+            -91444.44054506316
+          ]
+        ],
+        "registration_status": "official-HOA-metadata-registration",
+        "registration": {
+          "source_dataset": "LADAF-2021-17_liver_VOI-03_4.14um_bm18",
+          "target_dataset": "LADAF-2021-17_liver_complete-organ_22.56um_bm18",
+          "translation": [
+            4176.629900110747,
+            3598.4284167205337,
+            4224.396052732887
+          ],
+          "rotation": 0.9997671450011183,
+          "scale": 0.183510156140766
+        },
+        "registration_source": "hoa-tools packaged metadata, source VOI-03→complete organ",
+        "note_ko": "공식 강체·배율 정합. 원본별 변형·잔여 정합 오차는 미평가. 중앙부 표시는 donor anatomical axes 동정과 다르다."
+      }
+    ]
+  }
+}

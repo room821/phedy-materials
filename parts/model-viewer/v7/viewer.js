@@ -97,7 +97,9 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
   r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
   const scene = new THREE.Scene();
   if (background != null) scene.background = new THREE.Color(background);
+  const initialView = loaded.length === 1 ? info?.view : null;
   const cam = new THREE.PerspectiveCamera(35, 1, 0.001, 100);
+  if (initialView?.up) cam.up.set(...initialView.up).normalize();
   scene.add(new THREE.HemisphereLight(0xffffff, 0x334455, 1.2));
   const sun = new THREE.DirectionalLight(0xffffff, 1.4); sun.position.set(0.4, 0.6, 0.8); scene.add(sun);
   const head = new THREE.PointLight(0xffffff, 0.7, 0, 0); cam.add(head); scene.add(cam);   // 머리등: 뇌 바닥처럼 아래·뒤에서 볼 때도 보는 쪽 면이 어둡지 않게
@@ -291,6 +293,23 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
     });
   }
 
+  // Eight box corners in the requested camera basis; include depth as well as
+  // horizontal/vertical FOV so oblique views and portrait hosts fit without clipping.
+  function tightDistance(box, center, direction) {
+    const basis = new THREE.Matrix4().lookAt(direction, new THREE.Vector3(), cam.up);
+    const right = new THREE.Vector3().setFromMatrixColumn(basis, 0);
+    const up = new THREE.Vector3().setFromMatrixColumn(basis, 1);
+    const back = new THREE.Vector3().setFromMatrixColumn(basis, 2);
+    const tanV = Math.tan(THREE.MathUtils.degToRad(cam.fov / 2)) / cam.zoom;
+    const tanH = tanV * cam.aspect;
+    let distance = 0;
+    for (const x of [box.min.x, box.max.x]) for (const y of [box.min.y, box.max.y]) for (const z of [box.min.z, box.max.z]) {
+      const v = new THREE.Vector3(x, y, z).sub(center);
+      distance = Math.max(distance, v.dot(back) + Math.max(Math.abs(v.dot(right)) / tanH, Math.abs(v.dot(up)) / tanV));
+    }
+    return Math.max(distance, Number.EPSILON);
+  }
+
   const api = {
     setLook(name) {
       const keep = [...colors].map(([m, s]) => [m, s.color, s.opacity]);
@@ -368,20 +387,23 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
       return api;
     },
     unhighlight(q) { meshSet(q).forEach((m) => { const b = m.userData._base; if (b.emissive) m.material.emissive.copy(b.emissive); else m.material.color.copy(b.color); }); return api; },
-    focus(q, { duration = 600, distance = 1.4, from = null } = {}) {
+    focus(q, { duration = 600, distance = null, from = null, fit = null } = {}) {
       const box = new THREE.Box3();
-      meshSet(q).forEach((m) => box.expandByObject(m));
+      (q === 'all' ? meshes.filter((m) => m.visible) : meshSet(q)).forEach((m) => box.expandByObject(m));
       if (box.isEmpty()) return api;
       // 아주 작은 부위도 둘레가 보이게 너무 가까이 가지 않는다: 모형 크기의 절반, 단 12 cm 를 넘지 않게(온몸 모형에서도 작은 부위를 볼 수 있게).
       const c = box.getCenter(new THREE.Vector3()), s = Math.max(box.getSize(new THREE.Vector3()).length(), Math.min(sizeAll * 0.5, 0.12));
       const dir = from ? new THREE.Vector3(...from).normalize() : cam.position.clone().sub(ctl.target).normalize();
-      const fromP = cam.position.clone(), fromT = ctl.target.clone(), toP = c.clone().add(dir.multiplyScalar(s * distance));
+      const d = fit === 'tight' ? tightDistance(box, c, dir) * (distance ?? 1.08) : s * (distance ?? 1.4);
+      if (fit === 'tight') { cam.near = Math.max(Number.EPSILON, Math.min(sizeAll / 100, d / 100)); cam.far = Math.max(sizeAll * 10, d + sizeAll * 2); cam.updateProjectionMatrix(); }
+      const fromP = cam.position.clone(), fromT = ctl.target.clone(), toP = c.clone().add(dir.multiplyScalar(d));
       const t0 = performance.now();
       anim = (now) => {
         const k = duration > 0 ? Math.min(1, Math.max(0, now - t0) / duration) : 1, e = k < 0.5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2;
         cam.position.lerpVectors(fromP, toP, e); ctl.target.lerpVectors(fromT, c, e);
         if (k >= 1) anim = null;
       };
+      if (duration <= 0) { anim(t0); ctl.update(); }
       return api;
     },
     clip({ part = null, normal = [1, 0, 0], offset = 0, fill = true } = {}) {
@@ -534,7 +556,24 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
     return api;
   };
   function size() { const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return; r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); if (composer) composer.setSize(w, h); }
-  const ro = new ResizeObserver(size); ro.observe(el); size();
+  const ro = new ResizeObserver(() => { size(); if (initialView && !viewMoved) frameInitialView(); });
+  // Only a single model's explicit opt-in changes its initial screen. Composite
+  // mounts keep their shared body coordinates and the existing whole-scene view.
+  let viewMoved = false;
+  function frameInitialView() {
+    api.focus(initialView.target ?? 'all', { ...initialView, duration: 0 });
+  }
+  if (initialView) {
+    for (const [m] of loaded) for (const p of m?.parts || []) {
+      if (p.color) api.setColor(p.name_ko || p.name_en, p.color, { opacity: p.display_alpha });
+    }
+    if (initialView.ghost) api.ghost(initialView.ghost, initialView.ghostOpacity ?? 0.15);
+    if (initialView.hide) api.hide(initialView.hide);
+    if (initialView.clip) api.clip(initialView.clip);
+    ctl.addEventListener('start', () => { viewMoved = true; });
+  }
+  ro.observe(el); size();
+  if (initialView) frameInitialView();
   const v3 = new THREE.Vector3();
   (function loop(now) {
     const tnow = now ?? performance.now(), dt = Math.max(0, Math.min(100, tnow - last)); last = tnow;

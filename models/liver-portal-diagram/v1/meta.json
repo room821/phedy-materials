@@ -1,0 +1,1006 @@
+{
+  "id": "liver-portal-diagram-3d",
+  "version": 1,
+  "revision": "liver-pair-human-review-3",
+  "title_ko": "문맥역 · 실측 관강 윤곽의 벽·상피 정리판",
+  "file": "liver-portal-diagram.glb",
+  "units": "um",
+  "unit_um": 1,
+  "meters_per_unit": 1e-06,
+  "default_scene": "whole",
+  "parts": [
+    {
+      "structure_id": "liver.portal_venule",
+      "node": "liver.portal_venule",
+      "name_ko": "소엽사이문맥",
+      "name_en": "Interlobular portal vein",
+      "color": "#9263B6",
+      "color_rgb": [
+        146,
+        99,
+        182
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Wall reconstructed about native HiP-CT component 191; source lumen path/calibre preserved, wall thickness 8µm is instructional. Companion artery assignment NOT confirmed in source.",
+      "nodes": [
+        "liver.portal_venule"
+      ],
+      "group": "portal_venule",
+      "bounds": [
+        [
+          1231.2105664062499,
+          -3631.5633837890623,
+          -1853.28177734375
+        ],
+        [
+          2228.86046875,
+          -1851.9950337123869,
+          -1214.5569848632813
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.arteriole",
+      "node": "liver.arteriole",
+      "name_ko": "소엽사이동맥",
+      "name_en": "Interlobular hepatic artery",
+      "color": "#CF4F50",
+      "color_rgb": [
+        207,
+        79,
+        80
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Wall reconstructed about native HiP-CT component 146; source lumen path/calibre preserved, wall thickness 18µm is instructional. Companion artery assignment NOT confirmed in source.",
+      "nodes": [
+        "liver.arteriole"
+      ],
+      "group": "arteriole",
+      "bounds": [
+        [
+          1206.8467968749999,
+          -3404.9247119140623,
+          -1852.7748193359375
+        ],
+        [
+          2051.2456005859376,
+          -1852.520319433212,
+          -1214.9874047851563
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "liver.bile_duct",
+      "node": "liver.bile_duct",
+      "name_ko": "소엽사이담관",
+      "name_en": "Interlobular bile duct",
+      "color": "#6FA85B",
+      "color_rgb": [
+        111,
+        168,
+        91
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Cuboidal epithelial ring follows a separately observed low-signal section contour near portal candidate; serial extension and cell boundaries calculated. Source duct identity/epithelium NOT resolved by CT. Not measured individual epithelial cells.",
+      "nodes": [
+        "liver.bile_duct"
+      ],
+      "group": "bile_duct",
+      "bounds": [
+        [
+          1297.9152478027343,
+          -3636.874296875,
+          -1852.67435546875
+        ],
+        [
+          1923.0273388671874,
+          -2341.2062365722654,
+          -1219.2062768554688
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "liver.portal_tract",
+      "node": "liver.portal_tract",
+      "name_ko": "문맥역",
+      "name_en": "Portal tract",
+      "color": "#D8C7A2",
+      "color_rgb": [
+        216,
+        199,
+        162
+      ],
+      "display_alpha": 0.13,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Calculated connective-tissue mantle, 65µm neighbourhood of measured lumina, not histological CT segmentation.",
+      "nodes": [
+        "liver.portal_tract"
+      ],
+      "group": "portal_tract",
+      "bounds": [
+        [
+          1161.3706005859374,
+          -3690.5328662109373,
+          -1852.6822900390625
+        ],
+        [
+          2287.100703125,
+          -1852.5451659870146,
+          -1215.0833520507813
+        ]
+      ],
+      "closed": false
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "liver.portal_venule",
+      "vertices": 16200,
+      "triangles": 33000,
+      "watertight": false
+    },
+    {
+      "node": "liver.arteriole",
+      "vertices": 16502,
+      "triangles": 33000,
+      "watertight": true
+    },
+    {
+      "node": "liver.bile_duct",
+      "vertices": 20038,
+      "triangles": 40000,
+      "watertight": true
+    },
+    {
+      "node": "liver.portal_tract",
+      "vertices": 11990,
+      "triangles": 24000,
+      "watertight": false
+    }
+  ],
+  "structure_registry": "../liver-structures/data.json",
+  "license": "CC BY 4.0",
+  "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
+  "optimization": {
+    "bytes": 1821088,
+    "triangles": 130000,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "review": {
+    "directory": "../../codex/liver-pair/review3"
+  },
+  "source": "HiP-CT native4.14µm portal vicinity; calculated wall/epithelial reconstruction; Gray1918 fig1093",
+  "credit": "Human Organ Atlas / HiP-CT / ESRF CC BY 4.0; DOI10.15151/ESRF-DC-2222688790; calculated teaching reconstruction room821 CC BY4.0; Gray1918 public domain",
+  "default_camera": {
+    "from_xyz": [
+      0.25,
+      0.25,
+      1
+    ],
+    "up_xyz": [
+      0,
+      1,
+      0
+    ]
+  },
+  "measured_basis": {
+    "source_model": "liver-portal-real-3d",
+    "component_ids": [
+      191,
+      146
+    ],
+    "native_roi_xyz": [
+      [
+        192,
+        448,
+        64
+      ],
+      [
+        560,
+        960,
+        448
+      ]
+    ],
+    "cut_local_z": 230,
+    "voxel_um": 4.14
+  },
+  "limitations_ko": [
+    "문맥 가지와 인접 관강의 실측 윤곽·비율·배치를 바탕으로 벽을 계산했다.",
+    "동맥·담관 정체는 CT에서 미검증. 담관 상피 세포 경계와 직렬 연장은 교육용 계산이며 실측 세포 분할이 아니다.",
+    "실측 문맥역 전체의 세 관 조직학 동정 요구는 미달성이다."
+  ],
+  "bounds": [
+    [
+      1161.3706005859374,
+      -3690.5328662109373,
+      -1853.28177734375
+    ],
+    [
+      2287.100703125,
+      -1851.9950337123869,
+      -1214.5569848632813
+    ]
+  ],
+  "dimensions_from_mesh": {
+    "extents_um": [
+      1125.7301025390627,
+      1838.5378324985504,
+      638.7247924804688
+    ],
+    "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
+  },
+  "views": {
+    "focus_organ": {
+      "structure_id": "liver.organ",
+      "show": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost": [],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#B57563",
+      "preserve_component_colors": true,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_left_lobe": {
+      "structure_id": "liver.left_lobe",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D9AC71",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_right_lobe": {
+      "structure_id": "liver.right_lobe",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CC8C72",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_caudate_lobe": {
+      "structure_id": "liver.caudate_lobe",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#AC9BC8",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_quadrate_lobe": {
+      "structure_id": "liver.quadrate_lobe",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A8BE8C",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_porta": {
+      "structure_id": "liver.porta",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D4BC93",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_portal_vein": {
+      "structure_id": "liver.portal_vein",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9263B6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatic_artery": {
+      "structure_id": "liver.hepatic_artery",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CF4F50",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatic_duct": {
+      "structure_id": "liver.hepatic_duct",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#6FA85B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatic_vein": {
+      "structure_id": "liver.hepatic_vein",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#4D87BE",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_lobule": {
+      "structure_id": "liver.lobule",
+      "show": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost": [],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D29B77",
+      "preserve_component_colors": true,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_acinus": {
+      "structure_id": "liver.acinus",
+      "show": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct"
+      ],
+      "ghost": [
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#BD9F68",
+      "preserve_component_colors": true,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_portal_tract": {
+      "structure_id": "liver.portal_tract",
+      "show": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost": [],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D8C7A2",
+      "preserve_component_colors": true,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_portal_venule": {
+      "structure_id": "liver.portal_venule",
+      "show": [
+        "liver.portal_venule"
+      ],
+      "ghost": [
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9263B6",
+      "preserve_component_colors": false,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_arteriole": {
+      "structure_id": "liver.arteriole",
+      "show": [
+        "liver.arteriole"
+      ],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CF4F50",
+      "preserve_component_colors": false,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_bile_duct": {
+      "structure_id": "liver.bile_duct",
+      "show": [
+        "liver.bile_duct"
+      ],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#6FA85B",
+      "preserve_component_colors": false,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_central_vein": {
+      "structure_id": "liver.central_vein",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#4D87BE",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_plate": {
+      "structure_id": "liver.plate",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C58C6B",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_sinusoid": {
+      "structure_id": "liver.sinusoid",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#B95B7E",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_canaliculus": {
+      "structure_id": "liver.canaliculus",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A3B947",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatocyte": {
+      "structure_id": "liver.hepatocyte",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#DCA780",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_kupffer": {
+      "structure_id": "liver.kupffer",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A66C9F",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_stellate": {
+      "structure_id": "liver.stellate",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D5AD4B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone1": {
+      "structure_id": "liver.zone1",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#E9C16B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone2": {
+      "structure_id": "liver.zone2",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#DDA07A",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone3": {
+      "structure_id": "liver.zone3",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9D8FC6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_vessel": {
+      "structure_id": "liver.vessel",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#7BA6A9",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_context": {
+      "structure_id": "liver.context",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C5BCAF",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_1": {
+      "structure_id": "liver.segment_1",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A89BCD",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_2": {
+      "structure_id": "liver.segment_2",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D0B969",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_3": {
+      "structure_id": "liver.segment_3",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#8FB08B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_4a": {
+      "structure_id": "liver.segment_4a",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A9BADC",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_4b": {
+      "structure_id": "liver.segment_4b",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#8499C6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_5": {
+      "structure_id": "liver.segment_5",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D69479",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_6": {
+      "structure_id": "liver.segment_6",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C6A483",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_7": {
+      "structure_id": "liver.segment_7",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#AABF8A",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_8": {
+      "structure_id": "liver.segment_8",
+      "show": [],
+      "ghost": [
+        "liver.portal_venule",
+        "liver.arteriole",
+        "liver.bile_duct",
+        "liver.portal_tract"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D9B786",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    }
+  },
+  "ontology_registry": "liver-structures",
+  "aliases_policy_ko": "엽 선택은 구역 합침 근사. 전체·소엽·문맥역·간세엽 집합은 하위 색을 유지. 단면 텍스처는 선택 후에도 유지.",
+  "scale_bar": {
+    "coordinate_units": "um",
+    "unit_um": 1,
+    "meters_per_unit": 1e-06,
+    "reference_plane": "camera target plane",
+    "conversion_ko": "거리(um) ×1 -> µm, 1000µm=1mm; 원근 기준면 눈금"
+  },
+  "unresolved_structures": [
+    {
+      "structure_id": "liver.left_lobe",
+      "name_ko": "왼엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.right_lobe",
+      "name_ko": "오른엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.caudate_lobe",
+      "name_ko": "꼬리엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.quadrate_lobe",
+      "name_ko": "네모엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.porta",
+      "name_ko": "간문",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.portal_vein",
+      "name_ko": "간문맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.hepatic_artery",
+      "name_ko": "고유간동맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.hepatic_duct",
+      "name_ko": "온간관",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.hepatic_vein",
+      "name_ko": "간정맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.central_vein",
+      "name_ko": "중심정맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.plate",
+      "name_ko": "간판",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.sinusoid",
+      "name_ko": "굴모세혈관",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.canaliculus",
+      "name_ko": "쓸개모세관",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "name_ko": "간세포",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.kupffer",
+      "name_ko": "쿠퍼세포",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.stellate",
+      "name_ko": "간별세포",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.zone1",
+      "name_ko": "간세엽 1구역(문맥주위)",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.zone2",
+      "name_ko": "간세엽 2구역(중간)",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.zone3",
+      "name_ko": "간세엽 3구역(중심정맥주위)",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.vessel",
+      "name_ko": "정체 미확정 관강",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.context",
+      "name_ko": "주변 관찰 조직",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_1",
+      "name_ko": "쿠이노 1구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_2",
+      "name_ko": "쿠이노 2구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_3",
+      "name_ko": "쿠이노 3구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_4a",
+      "name_ko": "쿠이노 4a구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_4b",
+      "name_ko": "쿠이노 4b구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_5",
+      "name_ko": "쿠이노 5구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_6",
+      "name_ko": "쿠이노 6구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_7",
+      "name_ko": "쿠이노 7구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_8",
+      "name_ko": "쿠이노 8구역",
+      "status_ko": "개별 메시 없음"
+    }
+  ],
+  "zoom": {
+    "parent": "liver-lobule-diagram-3d"
+  }
+}

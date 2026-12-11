@@ -1,243 +1,537 @@
 {
- "id": "osteon-3d",
- "version": 1,
- "title_ko": "골단위(뼈 조직)",
- "file": "osteon.glb",
- "units": "m",
- "axes": "Y=위(뼈막, 뼈 바깥) -> 아래(골수안 쪽), Z=뼈 긴 축(+Z 앞 면이 가로 단면), X=둘레 방향",
- "source": "조직학 교과서(Ross, Junqueira) 표준 치수로 만든 모형",
- "license": "CC BY 4.0",
- "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
- "parts": [
-  {
-   "name_ko": "뼈막 섬유층",
-   "name_en": "Periosteum, fibrous layer",
-   "group": "periosteum",
-   "nodes": [
-    "periosteum_fibrous"
-   ],
-   "aliases_ko": [
-    "골막 섬유층"
-   ],
-   "made": true,
-   "desc_ko": "뼈 겉을 싸는 질긴 치밀결합조직 층이에요."
+  "id": "osteon-3d",
+  "version": 1,
+  "title_ko": "뼈단위 · 층판과 뼈방을 드러낸 절단",
+  "requested_id": "osteon-3d",
+  "revision": "remake-micro-statistical-2",
+  "file": "model.glb",
+  "units": "m",
+  "unit_um": 1000000,
+  "meters_per_unit": 1,
+  "status": "schematic",
+  "status_ko": "실측 통계 제약 · 유기적 도식",
+  "made": true,
+  "parts": [
+    {
+      "name_ko": "뼈막 섬유층",
+      "name_en": "Periosteum, fibrous layer",
+      "group": "periosteum",
+      "nodes": [],
+      "aliases_ko": [
+        "골막 섬유층"
+      ],
+      "made": true,
+      "desc_ko": "뼈 겉을 싸는 질긴 치밀결합조직 층이에요.",
+      "anatomical_identity": "schematic",
+      "status": "out_of_scope",
+      "evidence_ko": "이 대표 절단 범위 밖. 기존 부위 이름은 보존하고 해당 형상을 표시하지 않음."
+    },
+    {
+      "name_ko": "뼈막 속층",
+      "name_en": "Periosteum, osteogenic (cellular) layer",
+      "group": "periosteum",
+      "nodes": [],
+      "aliases_ko": [
+        "뼈형성층",
+        "골막 형성층",
+        "골막 세포층"
+      ],
+      "made": true,
+      "desc_ko": "뼈모세포가 될 세포가 있는 안쪽 층이에요. 뼈가 굵어지고 아물 때 일해요.",
+      "anatomical_identity": "schematic",
+      "status": "out_of_scope",
+      "evidence_ko": "이 대표 절단 범위 밖. 기존 부위 이름은 보존하고 해당 형상을 표시하지 않음."
+    },
+    {
+      "name_ko": "바깥둘레층판",
+      "name_en": "Outer circumferential lamellae",
+      "group": "lamellae",
+      "nodes": [],
+      "aliases_ko": [
+        "외환상층판",
+        "바깥 둘레 층판"
+      ],
+      "made": true,
+      "desc_ko": "치밀뼈 바깥을 한 바퀴 두르는 층판이에요.",
+      "anatomical_identity": "schematic",
+      "status": "out_of_scope",
+      "evidence_ko": "이 대표 절단 범위 밖. 기존 부위 이름은 보존하고 해당 형상을 표시하지 않음."
+    },
+    {
+      "name_ko": "동심층판",
+      "name_en": "Concentric lamellae (osteon)",
+      "group": "osteon",
+      "nodes": [
+        "lamellar_matrix_0",
+        "lamellar_matrix_1"
+      ],
+      "aliases_ko": [
+        "뼈단위 층판",
+        "하버스층판",
+        "골단위"
+      ],
+      "made": true,
+      "desc_ko": "중심관을 둘러 나이테처럼 겹친 층판이에요. 한 뼈단위(하버스계)를 이뤄요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "사이층판",
+      "name_en": "Interstitial lamellae",
+      "group": "lamellae",
+      "nodes": [
+        "사이층판__generated_2"
+      ],
+      "aliases_ko": [
+        "간질층판",
+        "사이 층판"
+      ],
+      "made": true,
+      "desc_ko": "뼈단위 사이를 메운, 예전 뼈단위의 남은 조각이에요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#E8DFC8",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "속둘레층판",
+      "name_en": "Inner circumferential lamellae",
+      "group": "lamellae",
+      "nodes": [],
+      "aliases_ko": [
+        "내환상층판"
+      ],
+      "made": true,
+      "desc_ko": "치밀뼈 안쪽(골수안 쪽)을 두르는 층판이에요.",
+      "anatomical_identity": "schematic",
+      "status": "out_of_scope",
+      "evidence_ko": "이 대표 절단 범위 밖. 기존 부위 이름은 보존하고 해당 형상을 표시하지 않음."
+    },
+    {
+      "name_ko": "뼈속막",
+      "name_en": "Endosteum",
+      "group": "periosteum",
+      "nodes": [],
+      "aliases_ko": [
+        "골내막"
+      ],
+      "made": true,
+      "desc_ko": "골수안 쪽 뼈 면을 덮는 얇은 세포층이에요.",
+      "anatomical_identity": "schematic",
+      "status": "out_of_scope",
+      "evidence_ko": "이 대표 절단 범위 밖. 기존 부위 이름은 보존하고 해당 형상을 표시하지 않음."
+    },
+    {
+      "name_ko": "해면뼈",
+      "name_en": "Spongy (trabecular) bone",
+      "group": "spongy",
+      "nodes": [],
+      "aliases_ko": [
+        "뼈잔기둥",
+        "골소주",
+        "해면골"
+      ],
+      "made": true,
+      "desc_ko": "뼈잔기둥이 그물처럼 얽힌 뼈예요. 사이 공간에 골수가 차요.",
+      "anatomical_identity": "schematic",
+      "status": "out_of_scope",
+      "evidence_ko": "이 대표 절단 범위 밖. 기존 부위 이름은 보존하고 해당 형상을 표시하지 않음."
+    },
+    {
+      "name_ko": "중심관",
+      "name_en": "Central (Haversian) canal",
+      "group": "canal",
+      "nodes": [
+        "중심관__generated_3"
+      ],
+      "aliases_ko": [
+        "하버스관"
+      ],
+      "made": true,
+      "desc_ko": "뼈단위 가운데 세로로 난 관이에요. 혈관과 신경이 지나가요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#CFE0E6",
+      "display_alpha": 0.15
+    },
+    {
+      "name_ko": "관통관",
+      "name_en": "Perforating (Volkmann) canal",
+      "group": "canal",
+      "nodes": [
+        "관통관__generated_9"
+      ],
+      "aliases_ko": [
+        "폴크만관"
+      ],
+      "made": true,
+      "desc_ko": "중심관끼리, 또는 뼈막·골수안과 중심관을 가로로 잇는 관이에요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#CFE0E6",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "뼈세포",
+      "name_en": "Osteocytes in lacunae",
+      "group": "cell",
+      "nodes": [
+        "뼈세포__generated_7"
+      ],
+      "aliases_ko": [
+        "골세포",
+        "뼈방",
+        "골소강"
+      ],
+      "made": true,
+      "desc_ko": "층판 사이 뼈방에 들어 있는 세포예요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#B9786A",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "뼈모세관",
+      "name_en": "Canaliculi",
+      "group": "cell",
+      "nodes": [
+        "뼈모세관__generated_8"
+      ],
+      "aliases_ko": [
+        "골세관",
+        "뼈세관"
+      ],
+      "made": true,
+      "desc_ko": "뼈방에서 사방으로 뻗은 아주 가는 관이에요. 뼈세포 돌기가 들어 있어 영양과 신호를 나눠요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#B9786A",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "동맥 가지",
+      "name_en": "Arterioles and capillaries",
+      "group": "vessel",
+      "nodes": [
+        "동맥 가지__generated_4"
+      ],
+      "aliases_ko": [
+        "뼈막 동맥",
+        "중심관 동맥"
+      ],
+      "made": true,
+      "desc_ko": "뼈막과 관통관을 거쳐 중심관으로 들어가는 혈관이에요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#C8322B",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "정맥 가지",
+      "name_en": "Venules",
+      "group": "vessel",
+      "nodes": [
+        "정맥 가지__generated_5"
+      ],
+      "aliases_ko": [
+        "뼈막 정맥",
+        "중심관 정맥"
+      ],
+      "made": true,
+      "desc_ko": "중심관에서 피를 모아 나오는 혈관이에요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#3B5AA8",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "신경섬유",
+      "name_en": "Nerve fibres",
+      "group": "vessel",
+      "nodes": [
+        "신경섬유__generated_6"
+      ],
+      "aliases_ko": [
+        "신경"
+      ],
+      "made": true,
+      "desc_ko": "혈관을 따라 중심관으로 들어가는 신경이에요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#F0D050",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "관통섬유",
+      "name_en": "Perforating (Sharpey's) fibres",
+      "group": "periosteum",
+      "nodes": [],
+      "aliases_ko": [
+        "샤피섬유"
+      ],
+      "made": true,
+      "desc_ko": "뼈막 섬유가 바깥 층판 속으로 박혀 뼈막을 붙잡는 섬유예요.",
+      "anatomical_identity": "schematic",
+      "status": "out_of_scope",
+      "evidence_ko": "이 대표 절단 범위 밖. 기존 부위 이름은 보존하고 해당 형상을 표시하지 않음."
+    }
+  ],
+  "view": {
+    "from": [
+      0.5,
+      -1,
+      0.8
+    ],
+    "target": "all",
+    "fit": "tight",
+    "distance": 0.9610777366550088,
+    "up": [
+      0,
+      0,
+      1
+    ]
   },
-  {
-   "name_ko": "뼈막 속층",
-   "name_en": "Periosteum, osteogenic (cellular) layer",
-   "group": "periosteum",
-   "nodes": [
-    "periosteum_cellular"
-   ],
-   "aliases_ko": [
-    "뼈형성층",
-    "골막 형성층",
-    "골막 세포층"
-   ],
-   "made": true,
-   "desc_ko": "뼈모세포가 될 세포가 있는 안쪽 층이에요. 뼈가 굵어지고 아물 때 일해요."
+  "license": "CC BY 4.0",
+  "credit": "Generated schematic: remake-micro (2026), CC BY 4.0. Numerical constraints: Human Organ Atlas / HiP-CT / ESRF (CC BY 4.0), Ostergaard et al. (Zenodo 7743859, CC BY 4.0). Generated geometry; display colors distinguish structures.",
+  "sources": [
+    {
+      "title": "Ostergaard et al. human cortical bone X-ray microCT",
+      "doi": "10.5281/zenodo.7743859",
+      "url": "https://zenodo.org/records/7743859",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "literature": [
+    {
+      "title": "Repp et al., Spatial heterogeneity in canalicular density of human osteons",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5369863/",
+      "use": "numerical measurements only: lacuna 15 um, canaliculus 0.3 um"
+    },
+    {
+      "title": "A Polarized Raman Spectroscopic Method for Advanced Analyses of the Osteon Lamellar Structure of Human Bone",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9149888/",
+      "use": "numerical lamella thickness range 3–7 um only"
+    }
+  ],
+  "limitations_ko": [
+    "사람 µCT에서 잰 중심관 후보 간격 중앙값 200 μm·관 지름 73 μm로 제약한 뼈단위 3개다. 실측 관망 원본은 osteon-real-3d로 별도 보존했다.",
+    "층판은 겹친 원통이 아니라 하나의 연속 뼈바탕질에 낸 관·뼈방과 계단 절단면이다. 단면의 층 경계는 반지름이 흔들리는 6 μm 간격 표시다.",
+    "뼈세포방 15 μm·뼈세관 지름 0.3 μm 문헌 제약. 뼈세관은 화면 가독성을 위해 지름 1.2 μm로 4배 확대했다.",
+    "이 절단 범위에는 뼈막·해면뼈·골수면이 없다. 기존 부위 이름은 보존하되 보이지 않는 범위는 빈 노드다."
+  ],
+  "geometry_provenance": {
+    "method": "implicit fields / irregular Voronoi shared walls / curvature-continuous anatomical sweeps; Taubin smoothing; QEM",
+    "statistical_schematic": true,
+    "measured_replica": false,
+    "measurement_file": "morphometry.json",
+    "deterministic_seed": 124711,
+    "glb_sha256": "3f573f351ea52bb0d5d376bee9313738ba87302b82aba482b01b9a483bb3b4ff"
   },
-  {
-   "name_ko": "바깥둘레층판",
-   "name_en": "Outer circumferential lamellae",
-   "group": "lamellae",
-   "nodes": [
-    "outer_circumferential"
-   ],
-   "aliases_ko": [
-    "외환상층판",
-    "바깥 둘레 층판"
-   ],
-   "made": true,
-   "desc_ko": "치밀뼈 바깥을 한 바퀴 두르는 층판이에요."
+  "mesh_statistics": [
+    {
+      "node": "lamellar_matrix_0",
+      "triangles": 41034,
+      "bounds_um": [
+        [
+          -292.60419285258286,
+          -10.031679727962604,
+          -0.3396293555898069
+        ],
+        [
+          292.98644104779953,
+          121.1850139075008,
+          420.35578926459107
+        ]
+      ],
+      "color": "#C8AC7F"
+    },
+    {
+      "node": "lamellar_matrix_1",
+      "triangles": 40705,
+      "bounds_um": [
+        [
+          -298.71931260467545,
+          -10.014051140676337,
+          -0.3124877750200312
+        ],
+        [
+          298.98528045055286,
+          126.71264222889599,
+          420.2659618103891
+        ]
+      ],
+      "color": "#B59869"
+    },
+    {
+      "node": "사이층판__generated_2",
+      "triangles": 59186,
+      "bounds_um": [
+        [
+          -310.25332135196766,
+          -9.81180785897115,
+          -0.38451582469835444
+        ],
+        [
+          310.4170423669759,
+          135.40205265756924,
+          386.5465552017031
+        ]
+      ],
+      "color": "#E8DFC8"
+    },
+    {
+      "node": "중심관__generated_3",
+      "triangles": 8527,
+      "bounds_um": [
+        [
+          -237.4070696594585,
+          -52.473396418193374,
+          -1.9557041762417668
+        ],
+        [
+          242.44482371564686,
+          67.35776131365176,
+          372.4058070997592
+        ]
+      ],
+      "color": "#CFE0E6"
+    },
+    {
+      "node": "동맥 가지__generated_4",
+      "triangles": 4012,
+      "bounds_um": [
+        [
+          -220.61329676952798,
+          -23.15444316371218,
+          -0.4201913182056103
+        ],
+        [
+          202.5638250732658,
+          37.91516300332561,
+          370.51754556416853
+        ]
+      ],
+      "color": "#C8322B"
+    },
+    {
+      "node": "정맥 가지__generated_5",
+      "triangles": 4012,
+      "bounds_um": [
+        [
+          -199.68271053585664,
+          -21.212747829895747,
+          -0.52523914775702
+        ],
+        [
+          227.58726020134372,
+          43.98708147668614,
+          370.6469319552107
+        ]
+      ],
+      "color": "#3B5AA8"
+    },
+    {
+      "node": "신경섬유__generated_6",
+      "triangles": 3009,
+      "bounds_um": [
+        [
+          -203.50852615885842,
+          -28.810178622957373,
+          -0.11285393105947605
+        ],
+        [
+          207.59469144543593,
+          19.51657541758602,
+          370.12378925178217
+        ]
+      ],
+      "color": "#F0D050"
+    },
+    {
+      "node": "뼈세포__generated_7",
+      "triangles": 21616,
+      "bounds_um": [
+        [
+          -272.5408437840384,
+          -35.72985842258869,
+          27.861625463066417
+        ],
+        [
+          237.87946528078947,
+          -15.446354835887917,
+          355.17038977307027
+        ]
+      ],
+      "color": "#B9786A"
+    },
+    {
+      "node": "뼈모세관__generated_8",
+      "triangles": 19372,
+      "bounds_um": [
+        [
+          -284.15891690696714,
+          -42.319179111947825,
+          19.356855998092783
+        ],
+        [
+          252.05797851256006,
+          -8.881826535274332,
+          363.80471375922775
+        ]
+      ],
+      "color": "#B9786A"
+    },
+    {
+      "node": "관통관__generated_9",
+      "triangles": 3516,
+      "bounds_um": [
+        [
+          -205.16688461657537,
+          -44.53728588749918,
+          163.91104785286888
+        ],
+        [
+          208.48731878510728,
+          24.86196640386767,
+          259.2122559913695
+        ]
+      ],
+      "color": "#CFE0E6"
+    }
+  ],
+  "bytes": 3137120,
+  "bone_statistics": {
+    "canal_diameter_um": 72.85,
+    "canal_spacing_um": 200.0143,
+    "osteon_count": 3,
+    "lamella_display_spacing_um": 6,
+    "lacuna_long_axis_um": 15,
+    "canaliculus_anatomical_diameter_um": 0.3,
+    "canaliculus_display_diameter_um": 1.2,
+    "matrix_is_one_sdf_volume": true
   },
-  {
-   "name_ko": "동심층판",
-   "name_en": "Concentric lamellae (osteon)",
-   "group": "osteon",
-   "nodes": [
-    "osteon_1",
-    "osteon_2",
-    "osteon_3",
-    "osteon_4",
-    "osteon_5",
-    "osteon_6",
-    "osteon_7",
-    "osteon_8"
-   ],
-   "aliases_ko": [
-    "뼈단위 층판",
-    "하버스층판",
-    "골단위"
-   ],
-   "made": true,
-   "desc_ko": "중심관을 둘러 나이테처럼 겹친 층판이에요. 한 뼈단위(하버스계)를 이뤄요."
-  },
-  {
-   "name_ko": "사이층판",
-   "name_en": "Interstitial lamellae",
-   "group": "lamellae",
-   "nodes": [
-    "interstitial"
-   ],
-   "aliases_ko": [
-    "간질층판",
-    "사이 층판"
-   ],
-   "made": true,
-   "desc_ko": "뼈단위 사이를 메운, 예전 뼈단위의 남은 조각이에요."
-  },
-  {
-   "name_ko": "속둘레층판",
-   "name_en": "Inner circumferential lamellae",
-   "group": "lamellae",
-   "nodes": [
-    "inner_circumferential"
-   ],
-   "aliases_ko": [
-    "내환상층판"
-   ],
-   "made": true,
-   "desc_ko": "치밀뼈 안쪽(골수안 쪽)을 두르는 층판이에요."
-  },
-  {
-   "name_ko": "뼈속막",
-   "name_en": "Endosteum",
-   "group": "periosteum",
-   "nodes": [
-    "endosteum"
-   ],
-   "aliases_ko": [
-    "골내막"
-   ],
-   "made": true,
-   "desc_ko": "골수안 쪽 뼈 면을 덮는 얇은 세포층이에요."
-  },
-  {
-   "name_ko": "해면뼈",
-   "name_en": "Spongy (trabecular) bone",
-   "group": "spongy",
-   "nodes": [
-    "spongy_bone"
-   ],
-   "aliases_ko": [
-    "뼈잔기둥",
-    "골소주",
-    "해면골"
-   ],
-   "made": true,
-   "desc_ko": "뼈잔기둥이 그물처럼 얽힌 뼈예요. 사이 공간에 골수가 차요."
-  },
-  {
-   "name_ko": "중심관",
-   "name_en": "Central (Haversian) canal",
-   "group": "canal",
-   "nodes": [
-    "central_canals"
-   ],
-   "aliases_ko": [
-    "하버스관"
-   ],
-   "made": true,
-   "desc_ko": "뼈단위 가운데 세로로 난 관이에요. 혈관과 신경이 지나가요."
-  },
-  {
-   "name_ko": "관통관",
-   "name_en": "Perforating (Volkmann) canal",
-   "group": "canal",
-   "nodes": [
-    "perforating_canals"
-   ],
-   "aliases_ko": [
-    "폴크만관"
-   ],
-   "made": true,
-   "desc_ko": "중심관끼리, 또는 뼈막·골수안과 중심관을 가로로 잇는 관이에요."
-  },
-  {
-   "name_ko": "뼈세포",
-   "name_en": "Osteocytes in lacunae",
-   "group": "cell",
-   "nodes": [
-    "osteocytes"
-   ],
-   "aliases_ko": [
-    "골세포",
-    "뼈방",
-    "골소강"
-   ],
-   "made": true,
-   "desc_ko": "층판 사이 뼈방에 들어 있는 세포예요."
-  },
-  {
-   "name_ko": "뼈모세관",
-   "name_en": "Canaliculi",
-   "group": "cell",
-   "nodes": [
-    "canaliculi"
-   ],
-   "aliases_ko": [
-    "골세관",
-    "뼈세관"
-   ],
-   "made": true,
-   "desc_ko": "뼈방에서 사방으로 뻗은 아주 가는 관이에요. 뼈세포 돌기가 들어 있어 영양과 신호를 나눠요."
-  },
-  {
-   "name_ko": "동맥 가지",
-   "name_en": "Arterioles and capillaries",
-   "group": "vessel",
-   "nodes": [
-    "arteries"
-   ],
-   "aliases_ko": [
-    "뼈막 동맥",
-    "중심관 동맥"
-   ],
-   "made": true,
-   "desc_ko": "뼈막과 관통관을 거쳐 중심관으로 들어가는 혈관이에요."
-  },
-  {
-   "name_ko": "정맥 가지",
-   "name_en": "Venules",
-   "group": "vessel",
-   "nodes": [
-    "veins"
-   ],
-   "aliases_ko": [
-    "뼈막 정맥",
-    "중심관 정맥"
-   ],
-   "made": true,
-   "desc_ko": "중심관에서 피를 모아 나오는 혈관이에요."
-  },
-  {
-   "name_ko": "신경섬유",
-   "name_en": "Nerve fibres",
-   "group": "vessel",
-   "nodes": [
-    "nerves"
-   ],
-   "aliases_ko": [
-    "신경"
-   ],
-   "made": true,
-   "desc_ko": "혈관을 따라 중심관으로 들어가는 신경이에요."
-  },
-  {
-   "name_ko": "관통섬유",
-   "name_en": "Perforating (Sharpey's) fibres",
-   "group": "periosteum",
-   "nodes": [
-    "sharpey"
-   ],
-   "aliases_ko": [
-    "샤피섬유"
-   ],
-   "made": true,
-   "desc_ko": "뼈막 섬유가 바깥 층판 속으로 박혀 뼈막을 붙잡는 섬유예요."
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "axes": "Local schematic XYZ, Z proximal/up except septum (Z membrane normal); not registered donor anatomical axes.",
+  "validation_scope_ko": "3차 최종 GLB: 실제 v7·Chromium WebGL2 로딩, 전체 정점의 첫 화면 포함, 부위별 선택·강조·투명화, 6MB·노드·법선 검사 통과. 해부학적 전문가 확정 분할을 뜻하지 않음. REPORT3.md 참조.",
+  "framing_ko": "v7의 전체 상자 맞춤 뒤 실제 정점 투영이 10% 여백에 들어오도록 첫 화면 거리 배율 보정. 4:3 검수 기준.",
+  "validation3": {
+    "actual_v7_webgl": true,
+    "viewport": [
+      640,
+      480
+    ],
+    "report": "../micro-review3/REPORT3.md",
+    "screenshots": "../micro-review3/review3/index.html",
+    "geometry_sha256": "3f573f351ea52bb0d5d376bee9313738ba87302b82aba482b01b9a483bb3b4ff"
   }
- ],
- "scale": "1 m = 5 mm (뼈단위 지름 약 200 µm -> 0.04 m, 중심관 지름 약 50 µm -> 0.0096 m, 뼈방 길이 약 24 µm). 층판 한 장은 약 12 µm 로 실제(3~7 µm)보다 두껍게, 뼈모세관 굵기는 약 2.5 µm 로 크게 그림.",
- "notes": "긴뼈 몸통 벽 한 조각. 뼈단위 8개(층판 6장씩), 앞쪽으로 안쪽 층판일수록 더 나오게(망원경 모양) 해 고리가 보이게 함. 세 번째 뼈단위(앞줄 가운데 오른쪽)는 앞부분 1/4 을 도려냄. 뼈세포·뼈모세관은 읽기 좋게 성기게 넣음. 시멘트선은 뼈단위와 사이층판 사이 얇은 틈으로만 나타냄. 골수·뼈모세포·뼈파괴세포는 없음."
 }

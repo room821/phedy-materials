@@ -1738,5 +1738,29 @@
       "id": "kidney-nephron-proportional-3d",
       "label": "실제 비율"
     }
-  ]
+  ],
+  "view": {
+    "target": [
+      "보먼주머니",
+      "토리",
+      "들세동맥",
+      "날세동맥"
+    ],
+    "distance": 2,
+    "ghost": [
+      "보먼주머니"
+    ],
+    "ghostOpacity": 0.18,
+    "from": [
+      0.1,
+      -0.04,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "fit": "tight"
+  }
 }

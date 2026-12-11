@@ -1,177 +1,393 @@
 {
- "id": "hub-placenta-3d",
- "version": 1,
- "title_ko": "태반(융모막판·바닥판·표면 혈관·양막·탯줄과 배꼽혈관, Visible Human 여성 실측, 자기 좌표 실제 크기)",
- "file": "hub-placenta.glb",
- "units": "m",
- "axes": "자기 좌표(몸 좌표 아님). 원점=태반 원반(융모막판+바닥판) 상자 가운데. +Z=태아쪽(융모막판·탯줄이 나오는 쪽), -Z=어머니쪽(바닥판, 자궁벽에 붙는 면). +Y=원본 어머니 몸의 위쪽을 원반 면에 비춘 방향, +X=그에 직각(원본 어머니 왼쪽에 가까움)",
- "source": "HuBMAP 기준 장기 VH_F_Placenta(Visible Human 여성 임신 몸의 태반 분할, 실측 모양). 태반 원반 가운데를 원점에 두고, 원반 면이 X-Y 면·태아쪽(융모막판) 면이 +Z 를 보게 돌림(배율 1)",
- "license": "CC BY 4.0",
- "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human female), CC BY 4.0 / 돌리기·줄이기·이름 room821",
- "coords": "own",
- "scale": "실제 크기(m). 태반 원반 지름 약 198 x 219 mm, 상자 두께 51 mm(원반이 휘어서), 실제 원반 두께(바닥판 어머니쪽 면~융모막판 태아쪽 면)는 가운데·가장자리 모두 약 38~45 mm. 양막 조각이 원반보다 조금 넓다. 탯줄은 태반에 붙는 쪽 약 5~6 cm 만 있고, 붙는 자리는 원반 가운데에서 아래(-Y)로 약 3 cm 비낀 곳(x=+11 mm, y=-30 mm)",
- "orig_orientation": {
-  "disc_normal_in_mother": [
-   -0.033,
-   -0.406,
-   0.913
+  "id": "hub-placenta-3d",
+  "version": 1,
+  "title_ko": "태반 · 참조 융모막판·바닥판·표면 혈관·배꼽혈관",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "자기 좌표(m): +Z 태아면, -Z 모체면, +Y 원래 몸 위쪽의 원반면 투영. 회전행렬은 modifications 참조.",
+  "source": "HuBMAP HRA 공식 참조 장기. 원본 설명·DOI·파일·SHA-256은 sources에 기록. 의료 일러스트레이터가 실측 자료를 참고해 만든 참조 장기이며 모든 세부가 원시 영상의 직접 분할인 것은 아님.",
+  "license": "CC BY 4.0",
+  "credit": "HuBMAP Human Reference Atlas / Heidi Schlehlein · CC BY 4.0 · 표시색·경량화·시점 수정",
+  "coords": "own",
+  "stats": [
+    {
+      "node": "VH_F_umbilical_vein",
+      "faces_source": 10160,
+      "faces": 10160,
+      "vertices": 5082,
+      "bounds_m": [
+        [
+          0.0020634982268523915,
+          -0.04355736608993688,
+          0.022282050157946057
+        ],
+        [
+          0.01748939911996212,
+          -0.01605270879004997,
+          0.10452544952637684
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_F_umbilical_artery_2",
+      "faces_source": 12420,
+      "faces": 12420,
+      "vertices": 6212,
+      "bounds_m": [
+        [
+          -0.0009551551228029996,
+          -0.040203710220411026,
+          0.02281678236459768
+        ],
+        [
+          0.018743309811121267,
+          -0.009181123127281171,
+          0.09352391665824607
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_F_umbilical_artery_1",
+      "faces_source": 10647,
+      "faces": 10643,
+      "vertices": 5337,
+      "bounds_m": [
+        [
+          -0.0004462904139086246,
+          -0.04248729978930457,
+          0.025737290336597857
+        ],
+        [
+          0.01984221212062438,
+          -0.016893092966940304,
+          0.10075539043230132
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_F_umbilical_cord",
+      "faces_source": 30426,
+      "faces": 17000,
+      "vertices": 8491,
+      "bounds_m": [
+        [
+          -0.002071349285735066,
+          -0.04686814630009398,
+          0.026236709589154087
+        ],
+        [
+          0.021268496154018504,
+          -0.016198442877376384,
+          0.10474174194171428
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_F_amnion",
+      "faces_source": 14642,
+      "faces": 14642,
+      "vertices": 7323,
+      "bounds_m": [
+        [
+          -0.11870694260319749,
+          -0.13097941787247103,
+          0.005680183893313505
+        ],
+        [
+          0.13215509108957327,
+          0.12149996036873806,
+          0.04131352102079956
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_F_placenta_vessels",
+      "faces_source": 75578,
+      "faces": 48000,
+      "vertices": 24008,
+      "bounds_m": [
+        [
+          -0.08759819629707154,
+          -0.07005575612847109,
+          0.010683983372338909
+        ],
+        [
+          0.07673306476601648,
+          0.08228235826770305,
+          0.028355209836393832
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_F_chorionic_plate",
+      "faces_source": 17219,
+      "faces": 17219,
+      "vertices": 8727,
+      "bounds_m": [
+        [
+          -0.09818916405900535,
+          -0.10605480470395492,
+          0.007690875997912586
+        ],
+        [
+          0.09728480153762119,
+          0.10802963337935761,
+          0.02472310337997706
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_F_basal_plate",
+      "faces_source": 17273,
+      "faces": 17273,
+      "vertices": 8754,
+      "bounds_m": [
+        [
+          -0.09882438247481844,
+          -0.10917049835033171,
+          -0.0260880397888991
+        ],
+        [
+          0.09883971221126814,
+          0.11013199033888627,
+          0.008910081701704597
+        ]
+      ],
+      "watertight": false
+    }
   ],
-  "tilt_from_front_deg": 24.1,
-  "note": "원본(어머니 몸 좌표, Y 위·+Z 앞)에서 원반은 자궁 뒤벽 쪽에 붙어 있고 태아쪽 면이 앞(조금 아래)을 본다. 원반 면은 이마면에서 약 24도 기울었다"
- },
- "views": {
-  "fetal_surface": [
-   0,
-   0,
-   1
+  "parts": [
+    {
+      "name_ko": "배꼽정맥",
+      "name_en": "umbilical vein",
+      "group": "umbilical_vessel",
+      "nodes": [
+        "VH_F_umbilical_vein"
+      ],
+      "aliases_ko": [
+        "탯줄정맥",
+        "제대정맥",
+        "제정맥"
+      ],
+      "made": false,
+      "key": "배꼽정맥",
+      "source_ids": [
+        "placenta-full-term-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#526fa0"
+    },
+    {
+      "name_ko": "배꼽동맥",
+      "name_en": "umbilical artery",
+      "group": "umbilical_vessel",
+      "nodes": [
+        "VH_F_umbilical_artery_2",
+        "VH_F_umbilical_artery_1"
+      ],
+      "aliases_ko": [
+        "탯줄동맥",
+        "제대동맥",
+        "제동맥"
+      ],
+      "made": false,
+      "key": "배꼽동맥",
+      "source_ids": [
+        "placenta-full-term-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#ad4052"
+    },
+    {
+      "name_ko": "탯줄",
+      "name_en": "umbilical cord",
+      "group": "cord",
+      "nodes": [
+        "VH_F_umbilical_cord"
+      ],
+      "aliases_ko": [
+        "제대",
+        "배꼽줄"
+      ],
+      "made": false,
+      "key": "탯줄",
+      "source_ids": [
+        "placenta-full-term-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#e7d8c4",
+      "display_alpha": 0.2
+    },
+    {
+      "name_ko": "양막",
+      "name_en": "amnion",
+      "group": "membrane",
+      "nodes": [
+        "VH_F_amnion"
+      ],
+      "aliases_ko": [
+        "양막낭",
+        "태아막"
+      ],
+      "made": false,
+      "key": "양막",
+      "source_ids": [
+        "placenta-full-term-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#e9e1cd",
+      "display_alpha": 0.1
+    },
+    {
+      "name_ko": "융모막판 혈관",
+      "name_en": "chorionic vessels (branches of umbilical arteries and vein)",
+      "group": "chorionic_vessel",
+      "nodes": [
+        "VH_F_placenta_vessels"
+      ],
+      "aliases_ko": [
+        "융모막혈관",
+        "태반 표면 혈관",
+        "태반 혈관",
+        "태반"
+      ],
+      "made": false,
+      "key": "융모막판 혈관",
+      "source_ids": [
+        "placenta-full-term-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#9e3c4b"
+    },
+    {
+      "name_ko": "융모막판",
+      "name_en": "chorionic plate (fetal surface of placenta)",
+      "group": "placenta",
+      "nodes": [
+        "VH_F_chorionic_plate"
+      ],
+      "aliases_ko": [
+        "태아쪽 면",
+        "태반 태아면",
+        "융모막",
+        "태반"
+      ],
+      "made": false,
+      "key": "융모막판",
+      "source_ids": [
+        "placenta-full-term-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#c58b90",
+      "display_alpha": 0.5
+    },
+    {
+      "name_ko": "바닥판",
+      "name_en": "basal plate (maternal surface of placenta)",
+      "group": "placenta",
+      "nodes": [
+        "VH_F_basal_plate"
+      ],
+      "aliases_ko": [
+        "기저판",
+        "탈락막판",
+        "어머니쪽 면",
+        "태반 모체면",
+        "태반 실질",
+        "태반"
+      ],
+      "made": false,
+      "key": "바닥판",
+      "source_ids": [
+        "placenta-full-term-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#864a55"
+    }
   ],
-  "maternal_surface": [
-   0,
-   0,
-   -1
+  "catalog_id": "placenta-3d",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "sources": [
+    {
+      "id": "placenta-full-term-female",
+      "title": "3D Reference Organ for Placenta, Full Term, Female",
+      "authors": [
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM593.ZRJH.644",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/placenta-full-term-female/v1.1/raw/3d-vh-f-placenta-full-term.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/placenta-full-term-female/v1.1/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Schlehlein, Heidi. 2024. \"3D Reference Organ for Placenta, Full Term, Female v1.1.\" https://doi.org/10.48539/HBM593.ZRJH.644. Accessed on June 15, 2024.",
+      "description": "This reference organ, Placenta-full-term-female (https://humanatlas.io/3d-reference-library) was created using a\nsculpted model of the placenta, partly informed by MRI data from the Department of Obstetrics, Gynecology, and\nReproductive Sciences, Division of Maternal-Fetal Medicine at UC San Diego Health. *Human Microscopic Anatomy* (Krstić\n1991) and Mannelli et al. 2015 were consulted.\n\n**Bibliography:**\n\n* Krstić, Radivoj V. 1991. *Human Microscopic Anatomy*. Berlin, Heidelberg: Springer. https://doi.org/10.1007/978-3-662-02676-2.\n* Mannelli, Chiara, Francesca Ietta, Anna Maria Avanzati, Dariusz Skarzynski, and Luana Paulesu. 2015. “Biological Tools to Study the Effects of Environmental Contaminants at the Feto–Maternal Interface.” *Dose-Response* 13 (4): 1559325815611902. https://doi.org/10.1177/1559325815611902.",
+      "sha256": "32381ebb2b2369e8e83c2b1e5f94cb1cafccf1e1e23439f80bada482ab9e57ef"
+    }
   ],
-  "section": {
-   "normal": [
-    1,
-    0,
-    0
-   ],
-   "note": "v.clip({ part: \"바닥판\", normal: [1, 0, 0] }) 후 v.focus(\"바닥판\", { from: [1, 0, 0] })"
-  }
- },
- "stats": {
-  "배꼽정맥": {
-   "faces_src": 10160,
-   "faces": 10160
+  "view": {
+    "target": [
+      "융모막판",
+      "바닥판",
+      "융모막판 혈관",
+      "탯줄"
+    ],
+    "fit": "tight",
+    "from": [
+      0.1,
+      0.3,
+      1
+    ],
+    "distance": 1.12,
+    "hide": [
+      "양막"
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ]
   },
-  "배꼽동맥": {
-   "faces_src": 23067,
-   "faces": 23067
-  },
-  "탯줄": {
-   "faces_src": 30426,
-   "faces": 30426
-  },
-  "양막": {
-   "faces_src": 14642,
-   "faces": 14642
-  },
-  "융모막판 혈관": {
-   "faces_src": 75578,
-   "faces": 60000
-  },
-  "융모막판": {
-   "faces_src": 17219,
-   "faces": 17219
-  },
-  "바닥판": {
-   "faces_src": 17273,
-   "faces": 17273
-  }
- },
- "parts": [
-  {
-   "name_ko": "배꼽정맥",
-   "name_en": "umbilical vein",
-   "group": "umbilical_vessel",
-   "nodes": [
-    "VH_F_umbilical_vein"
-   ],
-   "aliases_ko": [
-    "탯줄정맥",
-    "제대정맥",
-    "제정맥"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "배꼽동맥",
-   "name_en": "umbilical artery",
-   "group": "umbilical_vessel",
-   "nodes": [
-    "VH_F_umbilical_artery_2",
-    "VH_F_umbilical_artery_1"
-   ],
-   "aliases_ko": [
-    "탯줄동맥",
-    "제대동맥",
-    "제동맥"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "탯줄",
-   "name_en": "umbilical cord",
-   "group": "cord",
-   "nodes": [
-    "VH_F_umbilical_cord"
-   ],
-   "aliases_ko": [
-    "제대",
-    "배꼽줄"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "양막",
-   "name_en": "amnion",
-   "group": "membrane",
-   "nodes": [
-    "VH_F_amnion"
-   ],
-   "aliases_ko": [
-    "양막낭",
-    "태아막"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "융모막판 혈관",
-   "name_en": "chorionic vessels (branches of umbilical arteries and vein)",
-   "group": "chorionic_vessel",
-   "nodes": [
-    "VH_F_placenta_vessels"
-   ],
-   "aliases_ko": [
-    "융모막혈관",
-    "태반 표면 혈관",
-    "태반 혈관",
-    "태반"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "융모막판",
-   "name_en": "chorionic plate (fetal surface of placenta)",
-   "group": "placenta",
-   "nodes": [
-    "VH_F_chorionic_plate"
-   ],
-   "aliases_ko": [
-    "태아쪽 면",
-    "태반 태아면",
-    "융모막",
-    "태반"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "바닥판",
-   "name_en": "basal plate (maternal surface of placenta)",
-   "group": "placenta",
-   "nodes": [
-    "VH_F_basal_plate"
-   ],
-   "aliases_ko": [
-    "기저판",
-    "탈락막판",
-    "어머니쪽 면",
-    "태반 모체면",
-    "태반 실질",
-    "태반엽",
-    "태반"
-   ],
-   "made": false
-  }
- ]
+  "modifications": [
+    "원본 판의 PCA 법선이 +Z(태아쪽), 원래 +Y의 투영이 위를 향하는 강체변환. 배율 1.",
+    {
+      "world_to_presentation": [
+        [
+          0.9999991043830628,
+          0.0,
+          0.0013383695575679123,
+          0.019441147708417695
+        ],
+        [
+          -0.0005495559781941435,
+          0.9118083602665146,
+          0.4106156501356432,
+          -0.2488564401513474
+        ],
+        [
+          -0.0012203365517166184,
+          -0.41061601789030355,
+          0.9118075436355035,
+          -0.05516471208843725
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "양막을 숨기고 탯줄 외막과 융모막판을 투명하게 해 원본 표면 혈관을 드러냄."
+  ],
+  "limitations_ko": [
+    "원본에 개별 태반엽·융모나무 분할이 없음. 바닥판을 태반엽 분할로 대체하지 않음.",
+    "얕은 표면 요철만 포함된 참조 장기라 생체 표본의 모든 태반엽 골이 재현되지는 않음."
+  ]
 }

@@ -1,659 +1,1919 @@
 {
- "id": "eye-3d",
- "version": 1,
- "title_ko": "눈알 속 구조(세 층·방수 길·결막 23부위, Visible Human 실측 왼눈을 몸 좌표에 맞춤, 오른눈은 거울상)",
- "file": "eye.glb",
- "units": "m",
- "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
- "source": "HuBMAP 기준 장기(VH 남성 왼눈)를 BodyParts3D 왼눈알(공막·각막) 자리에 같은 배율·ICP(강체)로 맞춤. 원본은 시각신경원판이 중심오목 아래(3 mm)에 있어 결막을 뺀 눈알을 시각축 둘레로 -110도 돌려 원판을 코쪽에 둠. 오른눈은 왼눈을 몸 가운데면(x=0)에 비춘 거울상(실측 아님)",
- "license": "CC BY 4.0",
- "credit": "HuBMAP CCF 3D Reference Object Library v1.2 (Visible Human male), CC BY 4.0 / 몸 좌표 맞춤 room821",
- "parts": [
-  {
-   "name_ko": "왼쪽 공막",
-   "name_en": "left sclera",
-   "group": "tunic_fibrous",
-   "nodes": [
-    "VH_M_sclera_L"
-   ],
-   "aliases_ko": [
-    "공막",
-    "흰자위"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 공막",
-   "name_en": "right sclera",
-   "group": "tunic_fibrous",
-   "nodes": [
-    "VH_M_sclera_L_mirR"
-   ],
-   "aliases_ko": [
-    "공막",
-    "흰자위"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 망막",
-   "name_en": "left retina",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_retina_L"
-   ],
-   "aliases_ko": [
-    "망막"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 망막",
-   "name_en": "right retina",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_retina_L_mirR"
-   ],
-   "aliases_ko": [
-    "망막"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 시각신경원판",
-   "name_en": "left optic nerve head",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_optic_disc_L"
-   ],
-   "aliases_ko": [
-    "시각신경원판",
-    "시신경유두",
-    "시신경원판",
-    "맹점"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 시각신경원판",
-   "name_en": "right optic nerve head",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_optic_disc_L_mirR"
-   ],
-   "aliases_ko": [
-    "시각신경원판",
-    "시신경유두",
-    "시신경원판",
-    "맹점"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 황반",
-   "name_en": "left macula lutea",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_macula_lutea_L"
-   ],
-   "aliases_ko": [
-    "황반",
-    "노른자위반점"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 황반",
-   "name_en": "right macula lutea",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_macula_lutea_L_mirR"
-   ],
-   "aliases_ko": [
-    "황반",
-    "노른자위반점"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 중심오목",
-   "name_en": "left fovea centralis",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_fovea_L"
-   ],
-   "aliases_ko": [
-    "중심오목",
-    "중심와"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 중심오목",
-   "name_en": "right fovea centralis",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_fovea_L_mirR"
-   ],
-   "aliases_ko": [
-    "중심오목",
-    "중심와"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 섬모체돌기",
-   "name_en": "left ciliary processes",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_ciliary_processes_L"
-   ],
-   "aliases_ko": [
-    "섬모체돌기",
-    "모양체돌기"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 섬모체돌기",
-   "name_en": "right ciliary processes",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_ciliary_processes_L_mirR"
-   ],
-   "aliases_ko": [
-    "섬모체돌기",
-    "모양체돌기"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 섬모체띠",
-   "name_en": "left ciliary zonule",
-   "group": "media",
-   "nodes": [
-    "VH_M_suspensory_ligament_of_lens_L"
-   ],
-   "aliases_ko": [
-    "섬모체띠",
-    "수정체걸이인대",
-    "진대",
-    "소대"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 섬모체띠",
-   "name_en": "right ciliary zonule",
-   "group": "media",
-   "nodes": [
-    "VH_M_suspensory_ligament_of_lens_L_mirR"
-   ],
-   "aliases_ko": [
-    "섬모체띠",
-    "수정체걸이인대",
-    "진대",
-    "소대"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 유리체",
-   "name_en": "left vitreous body",
-   "group": "media",
-   "nodes": [
-    "VH_M_vitreous_humor_L"
-   ],
-   "aliases_ko": [
-    "유리체"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 유리체",
-   "name_en": "right vitreous body",
-   "group": "media",
-   "nodes": [
-    "VH_M_vitreous_humor_L_mirR"
-   ],
-   "aliases_ko": [
-    "유리체"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 수정체",
-   "name_en": "left lens",
-   "group": "media",
-   "nodes": [
-    "VH_M_lens_L"
-   ],
-   "aliases_ko": [
-    "수정체"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 수정체",
-   "name_en": "right lens",
-   "group": "media",
-   "nodes": [
-    "VH_M_lens_L_mirR"
-   ],
-   "aliases_ko": [
-    "수정체"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 홍채",
-   "name_en": "left iris",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_iris_L"
-   ],
-   "aliases_ko": [
-    "홍채"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 홍채",
-   "name_en": "right iris",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_iris_L_mirR"
-   ],
-   "aliases_ko": [
-    "홍채"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 맥락막",
-   "name_en": "left choroid",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_optic_choroid_L"
-   ],
-   "aliases_ko": [
-    "맥락막"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 맥락막",
-   "name_en": "right choroid",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_optic_choroid_L_mirR"
-   ],
-   "aliases_ko": [
-    "맥락막"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 공막정맥굴",
-   "name_en": "left scleral venous sinus Schlemm canal",
-   "group": "drainage",
-   "nodes": [
-    "VH_M_schlemms_canal_L"
-   ],
-   "aliases_ko": [
-    "공막정맥굴",
-    "슐렘관"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 공막정맥굴",
-   "name_en": "right scleral venous sinus Schlemm canal",
-   "group": "drainage",
-   "nodes": [
-    "VH_M_schlemms_canal_L_mirR"
-   ],
-   "aliases_ko": [
-    "공막정맥굴",
-    "슐렘관"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 방수",
-   "name_en": "left aqueous humor",
-   "group": "media",
-   "nodes": [
-    "VH_M_aqueous_humor_L"
-   ],
-   "aliases_ko": [
-    "방수",
-    "안방수"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 방수",
-   "name_en": "right aqueous humor",
-   "group": "media",
-   "nodes": [
-    "VH_M_aqueous_humor_L_mirR"
-   ],
-   "aliases_ko": [
-    "방수",
-    "안방수"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 섬유주",
-   "name_en": "left trabecular meshwork",
-   "group": "drainage",
-   "nodes": [
-    "VH_M_trabecular_meshwork_L"
-   ],
-   "aliases_ko": [
-    "섬유주",
-    "잔기둥그물",
-    "소주망"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 섬유주",
-   "name_en": "right trabecular meshwork",
-   "group": "drainage",
-   "nodes": [
-    "VH_M_trabecular_meshwork_L_mirR"
-   ],
-   "aliases_ko": [
-    "섬유주",
-    "잔기둥그물",
-    "소주망"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 섬모체",
-   "name_en": "left ciliary body",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_ciliary_body_L"
-   ],
-   "aliases_ko": [
-    "섬모체",
-    "모양체"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 섬모체",
-   "name_en": "right ciliary body",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_ciliary_body_L_mirR"
-   ],
-   "aliases_ko": [
-    "섬모체",
-    "모양체"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 섬모체근",
-   "name_en": "left ciliary muscle",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_ciliary_muscle_L"
-   ],
-   "aliases_ko": [
-    "섬모체근",
-    "모양체근"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 섬모체근",
-   "name_en": "right ciliary muscle",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_ciliary_muscle_L_mirR"
-   ],
-   "aliases_ko": [
-    "섬모체근",
-    "모양체근"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 각막",
-   "name_en": "left cornea",
-   "group": "tunic_fibrous",
-   "nodes": [
-    "VH_M_cornea_L"
-   ],
-   "aliases_ko": [
-    "각막"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 각막",
-   "name_en": "right cornea",
-   "group": "tunic_fibrous",
-   "nodes": [
-    "VH_M_cornea_L_mirR"
-   ],
-   "aliases_ko": [
-    "각막"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 동공",
-   "name_en": "left pupil margin",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_pupil_L"
-   ],
-   "aliases_ko": [
-    "동공",
-    "동공 가장자리"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 동공",
-   "name_en": "right pupil margin",
-   "group": "tunic_vascular",
-   "nodes": [
-    "VH_M_pupil_L_mirR"
-   ],
-   "aliases_ko": [
-    "동공",
-    "동공 가장자리"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 각막공막이음부",
-   "name_en": "left corneoscleral junction limbus",
-   "group": "tunic_fibrous",
-   "nodes": [
-    "VH_M_corneo_scleral_junction_L"
-   ],
-   "aliases_ko": [
-    "각막윤부",
-    "윤부",
-    "각막공막이음부"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 각막공막이음부",
-   "name_en": "right corneoscleral junction limbus",
-   "group": "tunic_fibrous",
-   "nodes": [
-    "VH_M_corneo_scleral_junction_L_mirR"
-   ],
-   "aliases_ko": [
-    "각막윤부",
-    "윤부",
-    "각막공막이음부"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 톱니둘레",
-   "name_en": "left ora serrata",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_ora_serrata_of_retina_L"
-   ],
-   "aliases_ko": [
-    "톱니둘레",
-    "거치연"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 톱니둘레",
-   "name_en": "right ora serrata",
-   "group": "tunic_neural",
-   "nodes": [
-    "VH_M_ora_serrata_of_retina_L_mirR"
-   ],
-   "aliases_ko": [
-    "톱니둘레",
-    "거치연"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 아래눈꺼풀결막",
-   "name_en": "left palpebral conjunctiva lower eyelid",
-   "group": "conjunctiva",
-   "nodes": [
-    "VH_M_palpebral_conjunctiva_of_lower_eyelid_L"
-   ],
-   "aliases_ko": [
-    "눈꺼풀결막",
-    "검결막"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 아래눈꺼풀결막",
-   "name_en": "right palpebral conjunctiva lower eyelid",
-   "group": "conjunctiva",
-   "nodes": [
-    "VH_M_palpebral_conjunctiva_of_lower_eyelid_L_mirR"
-   ],
-   "aliases_ko": [
-    "눈꺼풀결막",
-    "검결막"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 위눈꺼풀결막",
-   "name_en": "left palpebral conjunctiva upper eyelid",
-   "group": "conjunctiva",
-   "nodes": [
-    "VH_M_palpebral_conjunctiva_of_upper_eyelid_L"
-   ],
-   "aliases_ko": [
-    "눈꺼풀결막",
-    "검결막"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 위눈꺼풀결막",
-   "name_en": "right palpebral conjunctiva upper eyelid",
-   "group": "conjunctiva",
-   "nodes": [
-    "VH_M_palpebral_conjunctiva_of_upper_eyelid_L_mirR"
-   ],
-   "aliases_ko": [
-    "눈꺼풀결막",
-    "검결막"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  },
-  {
-   "name_ko": "왼쪽 눈알결막",
-   "name_en": "left bulbar conjunctiva",
-   "group": "conjunctiva",
-   "nodes": [
-    "VH_M_bulbar_conjunctiva_L"
-   ],
-   "aliases_ko": [
-    "눈알결막",
-    "구결막"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 눈알결막",
-   "name_en": "right bulbar conjunctiva",
-   "group": "conjunctiva",
-   "nodes": [
-    "VH_M_bulbar_conjunctiva_L_mirR"
-   ],
-   "aliases_ko": [
-    "눈알결막",
-    "구결막"
-   ],
-   "made": false,
-   "note": "거울상(왼눈을 x=0 면에 비춤, 실측 아님)"
-  }
- ],
- "eye_centers_m": {
-  "left": [
-   0.0293,
-   1.5179,
-   0.1506
+  "id": "eye-3d",
+  "version": 1,
+  "title_ko": "눈알 · 좌우 공식 참조 원본과 왼눈 내부 단면",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "공식 HRA 좌표(m): +Y 위, +Z 앞, +X 환자 왼쪽. 자체 원점/회전은 modifications에 기록. 기존 BodyParts3D 몸 좌표와 호환되지 않음.",
+  "source": "HuBMAP HRA 공식 참조 장기. 원본 설명·DOI·파일·SHA-256은 sources에 기록. 의료 일러스트레이터가 실측 자료를 참고해 만든 참조 장기이며 모든 세부가 원시 영상의 직접 분할인 것은 아님.",
+  "license": "CC BY 4.0",
+  "credit": "HuBMAP Human Reference Atlas / Heidi Schlehlein, Kristen Browne · CC BY 4.0 · 표시색·경량화·시점 수정",
+  "parts": [
+    {
+      "name_ko": "왼쪽 공막",
+      "name_en": "left sclera",
+      "group": "tunic_fibrous",
+      "nodes": [
+        "VH_M_sclera_L"
+      ],
+      "aliases_ko": [
+        "공막",
+        "흰자위"
+      ],
+      "made": false,
+      "key": "왼쪽 공막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e5d9c3"
+    },
+    {
+      "name_ko": "오른쪽 공막",
+      "name_en": "right sclera",
+      "group": "tunic_fibrous",
+      "nodes": [
+        "VH_M_sclera_R"
+      ],
+      "aliases_ko": [
+        "공막",
+        "흰자위"
+      ],
+      "made": false,
+      "key": "오른쪽 공막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e5d9c3"
+    },
+    {
+      "name_ko": "왼쪽 망막",
+      "name_en": "left retina",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_retina_L"
+      ],
+      "aliases_ko": [
+        "망막"
+      ],
+      "made": false,
+      "key": "왼쪽 망막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e2a06e"
+    },
+    {
+      "name_ko": "오른쪽 망막",
+      "name_en": "right retina",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_retina_R"
+      ],
+      "aliases_ko": [
+        "망막"
+      ],
+      "made": false,
+      "key": "오른쪽 망막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e2a06e"
+    },
+    {
+      "name_ko": "왼쪽 시각신경원판",
+      "name_en": "left optic nerve head",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_optic_disc_L"
+      ],
+      "aliases_ko": [
+        "시각신경원판",
+        "시신경유두",
+        "시신경원판",
+        "맹점"
+      ],
+      "made": false,
+      "key": "왼쪽 시각신경원판",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#eedcbc"
+    },
+    {
+      "name_ko": "오른쪽 시각신경원판",
+      "name_en": "right optic nerve head",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_optic_disc_R"
+      ],
+      "aliases_ko": [
+        "시각신경원판",
+        "시신경유두",
+        "시신경원판",
+        "맹점"
+      ],
+      "made": false,
+      "key": "오른쪽 시각신경원판",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#eedcbc"
+    },
+    {
+      "name_ko": "왼쪽 황반",
+      "name_en": "left macula lutea",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_macula_lutea_L"
+      ],
+      "aliases_ko": [
+        "황반",
+        "노른자위반점"
+      ],
+      "made": false,
+      "key": "왼쪽 황반",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#d3b164"
+    },
+    {
+      "name_ko": "오른쪽 황반",
+      "name_en": "right macula lutea",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_macula_lutea_R"
+      ],
+      "aliases_ko": [
+        "황반",
+        "노른자위반점"
+      ],
+      "made": false,
+      "key": "오른쪽 황반",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#d3b164"
+    },
+    {
+      "name_ko": "왼쪽 중심오목",
+      "name_en": "left fovea centralis",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_fovea_L"
+      ],
+      "aliases_ko": [
+        "중심오목",
+        "중심와"
+      ],
+      "made": false,
+      "key": "왼쪽 중심오목",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e9c956"
+    },
+    {
+      "name_ko": "오른쪽 중심오목",
+      "name_en": "right fovea centralis",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_fovea_R"
+      ],
+      "aliases_ko": [
+        "중심오목",
+        "중심와"
+      ],
+      "made": false,
+      "key": "오른쪽 중심오목",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e9c956"
+    },
+    {
+      "name_ko": "왼쪽 섬모체돌기",
+      "name_en": "left ciliary processes",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_ciliary_processes_L"
+      ],
+      "aliases_ko": [
+        "섬모체돌기",
+        "모양체돌기"
+      ],
+      "made": false,
+      "key": "왼쪽 섬모체돌기",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b88076"
+    },
+    {
+      "name_ko": "오른쪽 섬모체돌기",
+      "name_en": "right ciliary processes",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_ciliary_processes_R"
+      ],
+      "aliases_ko": [
+        "섬모체돌기",
+        "모양체돌기"
+      ],
+      "made": false,
+      "key": "오른쪽 섬모체돌기",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b88076"
+    },
+    {
+      "name_ko": "왼쪽 섬모체띠",
+      "name_en": "left ciliary zonule",
+      "group": "media",
+      "nodes": [
+        "VH_M_suspensory_ligament_of_lens_L"
+      ],
+      "aliases_ko": [
+        "섬모체띠",
+        "수정체걸이인대",
+        "진대",
+        "소대"
+      ],
+      "made": false,
+      "key": "왼쪽 섬모체띠",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#adcbd4",
+      "display_alpha": 0.7
+    },
+    {
+      "name_ko": "오른쪽 섬모체띠",
+      "name_en": "right ciliary zonule",
+      "group": "media",
+      "nodes": [
+        "VH_M_suspensory_ligament_of_lens_R"
+      ],
+      "aliases_ko": [
+        "섬모체띠",
+        "수정체걸이인대",
+        "진대",
+        "소대"
+      ],
+      "made": false,
+      "key": "오른쪽 섬모체띠",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#adcbd4",
+      "display_alpha": 0.7
+    },
+    {
+      "name_ko": "왼쪽 유리체",
+      "name_en": "left vitreous body",
+      "group": "media",
+      "nodes": [
+        "VH_M_vitreous_humor_L"
+      ],
+      "aliases_ko": [
+        "유리체"
+      ],
+      "made": false,
+      "key": "왼쪽 유리체",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#bedadd",
+      "display_alpha": 0.08
+    },
+    {
+      "name_ko": "오른쪽 유리체",
+      "name_en": "right vitreous body",
+      "group": "media",
+      "nodes": [
+        "VH_M_vitreous_humor_R"
+      ],
+      "aliases_ko": [
+        "유리체"
+      ],
+      "made": false,
+      "key": "오른쪽 유리체",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#bedadd",
+      "display_alpha": 0.08
+    },
+    {
+      "name_ko": "왼쪽 수정체",
+      "name_en": "left lens",
+      "group": "media",
+      "nodes": [
+        "VH_M_lens_L"
+      ],
+      "aliases_ko": [
+        "수정체"
+      ],
+      "made": false,
+      "key": "왼쪽 수정체",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#adcbd4",
+      "display_alpha": 0.7
+    },
+    {
+      "name_ko": "오른쪽 수정체",
+      "name_en": "right lens",
+      "group": "media",
+      "nodes": [
+        "VH_M_lens_R"
+      ],
+      "aliases_ko": [
+        "수정체"
+      ],
+      "made": false,
+      "key": "오른쪽 수정체",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#adcbd4",
+      "display_alpha": 0.7
+    },
+    {
+      "name_ko": "왼쪽 홍채",
+      "name_en": "left iris",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_iris_L"
+      ],
+      "aliases_ko": [
+        "홍채"
+      ],
+      "made": false,
+      "key": "왼쪽 홍채",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#746958"
+    },
+    {
+      "name_ko": "오른쪽 홍채",
+      "name_en": "right iris",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_iris_R"
+      ],
+      "aliases_ko": [
+        "홍채"
+      ],
+      "made": false,
+      "key": "오른쪽 홍채",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#746958"
+    },
+    {
+      "name_ko": "왼쪽 맥락막",
+      "name_en": "left choroid",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_optic_choroid_L"
+      ],
+      "aliases_ko": [
+        "맥락막"
+      ],
+      "made": false,
+      "key": "왼쪽 맥락막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#7b4b4d"
+    },
+    {
+      "name_ko": "오른쪽 맥락막",
+      "name_en": "right choroid",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_optic_choroid_R"
+      ],
+      "aliases_ko": [
+        "맥락막"
+      ],
+      "made": false,
+      "key": "오른쪽 맥락막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#7b4b4d"
+    },
+    {
+      "name_ko": "왼쪽 공막정맥굴",
+      "name_en": "left scleral venous sinus Schlemm canal",
+      "group": "drainage",
+      "nodes": [
+        "VH_M_schlemms_canal_L"
+      ],
+      "aliases_ko": [
+        "공막정맥굴",
+        "슐렘관"
+      ],
+      "made": false,
+      "key": "왼쪽 공막정맥굴",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#5e89a1"
+    },
+    {
+      "name_ko": "오른쪽 공막정맥굴",
+      "name_en": "right scleral venous sinus Schlemm canal",
+      "group": "drainage",
+      "nodes": [
+        "VH_M_schlemms_canal_R"
+      ],
+      "aliases_ko": [
+        "공막정맥굴",
+        "슐렘관"
+      ],
+      "made": false,
+      "key": "오른쪽 공막정맥굴",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#5e89a1"
+    },
+    {
+      "name_ko": "왼쪽 방수",
+      "name_en": "left aqueous humor",
+      "group": "media",
+      "nodes": [
+        "VH_M_aqueous_humor_L"
+      ],
+      "aliases_ko": [
+        "방수",
+        "안방수"
+      ],
+      "made": false,
+      "key": "왼쪽 방수",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#bedadd",
+      "display_alpha": 0.08
+    },
+    {
+      "name_ko": "오른쪽 방수",
+      "name_en": "right aqueous humor",
+      "group": "media",
+      "nodes": [
+        "VH_M_aqueous_humor_R"
+      ],
+      "aliases_ko": [
+        "방수",
+        "안방수"
+      ],
+      "made": false,
+      "key": "오른쪽 방수",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#bedadd",
+      "display_alpha": 0.08
+    },
+    {
+      "name_ko": "왼쪽 섬유주",
+      "name_en": "left trabecular meshwork",
+      "group": "drainage",
+      "nodes": [
+        "VH_M_trabecular_meshwork_L"
+      ],
+      "aliases_ko": [
+        "섬유주",
+        "잔기둥그물",
+        "소주망"
+      ],
+      "made": false,
+      "key": "왼쪽 섬유주",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "오른쪽 섬유주",
+      "name_en": "right trabecular meshwork",
+      "group": "drainage",
+      "nodes": [
+        "VH_M_trabecular_meshwork_R"
+      ],
+      "aliases_ko": [
+        "섬유주",
+        "잔기둥그물",
+        "소주망"
+      ],
+      "made": false,
+      "key": "오른쪽 섬유주",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "왼쪽 섬모체",
+      "name_en": "left ciliary body",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_ciliary_body_L"
+      ],
+      "aliases_ko": [
+        "섬모체",
+        "모양체"
+      ],
+      "made": false,
+      "key": "왼쪽 섬모체",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "오른쪽 섬모체",
+      "name_en": "right ciliary body",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_ciliary_body_R"
+      ],
+      "aliases_ko": [
+        "섬모체",
+        "모양체"
+      ],
+      "made": false,
+      "key": "오른쪽 섬모체",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "왼쪽 섬모체근",
+      "name_en": "left ciliary muscle",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_ciliary_muscle_L"
+      ],
+      "aliases_ko": [
+        "섬모체근",
+        "모양체근"
+      ],
+      "made": false,
+      "key": "왼쪽 섬모체근",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#a95865"
+    },
+    {
+      "name_ko": "오른쪽 섬모체근",
+      "name_en": "right ciliary muscle",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_ciliary_muscle_R"
+      ],
+      "aliases_ko": [
+        "섬모체근",
+        "모양체근"
+      ],
+      "made": false,
+      "key": "오른쪽 섬모체근",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#a95865"
+    },
+    {
+      "name_ko": "왼쪽 각막",
+      "name_en": "left cornea",
+      "group": "tunic_fibrous",
+      "nodes": [
+        "VH_M_cornea_L"
+      ],
+      "aliases_ko": [
+        "각막"
+      ],
+      "made": false,
+      "key": "왼쪽 각막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b7d8db",
+      "display_alpha": 0.22
+    },
+    {
+      "name_ko": "오른쪽 각막",
+      "name_en": "right cornea",
+      "group": "tunic_fibrous",
+      "nodes": [
+        "VH_M_cornea_R"
+      ],
+      "aliases_ko": [
+        "각막"
+      ],
+      "made": false,
+      "key": "오른쪽 각막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b7d8db",
+      "display_alpha": 0.22
+    },
+    {
+      "name_ko": "왼쪽 동공",
+      "name_en": "left pupil margin",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_pupil_L"
+      ],
+      "aliases_ko": [
+        "동공",
+        "동공 가장자리"
+      ],
+      "made": false,
+      "key": "왼쪽 동공",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#30262c"
+    },
+    {
+      "name_ko": "오른쪽 동공",
+      "name_en": "right pupil margin",
+      "group": "tunic_vascular",
+      "nodes": [
+        "VH_M_pupil_R"
+      ],
+      "aliases_ko": [
+        "동공",
+        "동공 가장자리"
+      ],
+      "made": false,
+      "key": "오른쪽 동공",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#30262c"
+    },
+    {
+      "name_ko": "왼쪽 각막공막이음부",
+      "name_en": "left corneoscleral junction limbus",
+      "group": "tunic_fibrous",
+      "nodes": [
+        "VH_M_corneo_scleral_junction_L"
+      ],
+      "aliases_ko": [
+        "각막윤부",
+        "윤부",
+        "각막공막이음부"
+      ],
+      "made": false,
+      "key": "왼쪽 각막공막이음부",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e5d9c3"
+    },
+    {
+      "name_ko": "오른쪽 각막공막이음부",
+      "name_en": "right corneoscleral junction limbus",
+      "group": "tunic_fibrous",
+      "nodes": [
+        "VH_M_corneo_scleral_junction_R"
+      ],
+      "aliases_ko": [
+        "각막윤부",
+        "윤부",
+        "각막공막이음부"
+      ],
+      "made": false,
+      "key": "오른쪽 각막공막이음부",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e5d9c3"
+    },
+    {
+      "name_ko": "왼쪽 톱니둘레",
+      "name_en": "left ora serrata",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_ora_serrata_of_retina_L"
+      ],
+      "aliases_ko": [
+        "톱니둘레",
+        "거치연"
+      ],
+      "made": false,
+      "key": "왼쪽 톱니둘레",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e2a06e"
+    },
+    {
+      "name_ko": "오른쪽 톱니둘레",
+      "name_en": "right ora serrata",
+      "group": "tunic_neural",
+      "nodes": [
+        "VH_M_ora_serrata_of_retina_R"
+      ],
+      "aliases_ko": [
+        "톱니둘레",
+        "거치연"
+      ],
+      "made": false,
+      "key": "오른쪽 톱니둘레",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#e2a06e"
+    },
+    {
+      "name_ko": "왼쪽 아래눈꺼풀결막",
+      "name_en": "left palpebral conjunctiva lower eyelid",
+      "group": "conjunctiva",
+      "nodes": [
+        "VH_M_palpebral_conjunctiva_of_lower_eyelid_L"
+      ],
+      "aliases_ko": [
+        "눈꺼풀결막",
+        "검결막"
+      ],
+      "made": false,
+      "key": "왼쪽 아래눈꺼풀결막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "오른쪽 아래눈꺼풀결막",
+      "name_en": "right palpebral conjunctiva lower eyelid",
+      "group": "conjunctiva",
+      "nodes": [
+        "VH_M_palpebral_conjunctiva_of_lower_eyelid_R"
+      ],
+      "aliases_ko": [
+        "눈꺼풀결막",
+        "검결막"
+      ],
+      "made": false,
+      "key": "오른쪽 아래눈꺼풀결막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "왼쪽 위눈꺼풀결막",
+      "name_en": "left palpebral conjunctiva upper eyelid",
+      "group": "conjunctiva",
+      "nodes": [
+        "VH_M_palpebral_conjunctiva_of_upper_eyelid_L"
+      ],
+      "aliases_ko": [
+        "눈꺼풀결막",
+        "검결막"
+      ],
+      "made": false,
+      "key": "왼쪽 위눈꺼풀결막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "오른쪽 위눈꺼풀결막",
+      "name_en": "right palpebral conjunctiva upper eyelid",
+      "group": "conjunctiva",
+      "nodes": [
+        "VH_M_palpebral_conjunctiva_of_upper_eyelid_R"
+      ],
+      "aliases_ko": [
+        "눈꺼풀결막",
+        "검결막"
+      ],
+      "made": false,
+      "key": "오른쪽 위눈꺼풀결막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "왼쪽 눈알결막",
+      "name_en": "left bulbar conjunctiva",
+      "group": "conjunctiva",
+      "nodes": [
+        "VH_M_bulbar_conjunctiva_L"
+      ],
+      "aliases_ko": [
+        "눈알결막",
+        "구결막"
+      ],
+      "made": false,
+      "key": "왼쪽 눈알결막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    },
+    {
+      "name_ko": "오른쪽 눈알결막",
+      "name_en": "right bulbar conjunctiva",
+      "group": "conjunctiva",
+      "nodes": [
+        "VH_M_bulbar_conjunctiva_R"
+      ],
+      "aliases_ko": [
+        "눈알결막",
+        "구결막"
+      ],
+      "made": false,
+      "key": "오른쪽 눈알결막",
+      "source_ids": [
+        "eye-male-left",
+        "eye-male-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b47579"
+    }
   ],
-  "right": [
-   -0.0293,
-   1.5179,
-   0.1506
+  "catalog_id": "eyeball-3d",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "sources": [
+    {
+      "id": "eye-male-left",
+      "title": "3D Reference Organ for Eye, Male, Left",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM769.RWTZ.963",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/eye-male-left/v1.3/raw/3d-vh-m-eye-l.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/eye-male-left/v1.3/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen,\tand Heidi Schlehlein.\t 2024.\t\"3D Reference Organ for Eye, Male, Left v1.3.\"\t https://doi.org/10.48539/HBM769.RWTZ.963.\tAccessed June 15, 2024.",
+      "description": "This reference organ, Left-eye-male (https://humanatlas.io/3d-reference-library) was created using data from the\nVisible Human Male, provided by the National Library of Medicine (Spitzer et al. 1996; Ackerman 1998). In version\nv1.3, the long posterior ciliary artery was added, as well as a more detailed iris. The position of the optic nerve\nalso moved, and was made twice as thick. The muscle thickness was decreased and the position of the muscles was\nshifted. The levator palpebrae superioris muscle was removed as it was not deemed necessary to the eye model. The\ninferior oblique muscle was rotated more parallel to the plane of the cornea.\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Spitzer, V., M. J. Ackerman, A. L. Scherzinger, and D. Whitlock. 1996. “The Visible Human Male: A Technical Report.” *Journal of the American Medical Informatics Association* 3 (2): 118–30. https://doi.org/10.1136/jamia.1996.96236280.",
+      "sha256": "a918173575ed1b6dbf3d90344a144940b7f055590f40e119de0ad43abee50c64"
+    },
+    {
+      "id": "eye-male-right",
+      "title": "3D Reference Organ for Eye, Male, Right",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM272.VPJG.573",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/eye-male-right/v1.3/raw/3d-vh-m-eye-r.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/eye-male-right/v1.3/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen,\tand Heidi Schlehlein.\t 2024.\t\"3D Reference Organ for Eye, Male, Right v1.3.\"\t https://doi.org/10.48539/HBM272.VPJG.573.\tAccessed June 15, 2024.",
+      "description": "This reference organ, Right-eye-male (https://humanatlas.io/3d-reference-library) was created using data from the\nVisible Human Male, provided by the National Library of Medicine (Spitzer et al. 1996; Ackerman 1998). In version\nv1.3, the long posterior ciliary artery was added, as well as a more detailed iris. The position of the optic nerve\nwas also moved and made twice as thick. Muscle thickness was decreased and the positions of the muscles were shifted.\nThe levator palpebrae superioris muscle was removed as it was not deemed necessary to the eye model. The inferior\noblique muscle was rotated more parallel to the plane of the cornea.\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Spitzer, V., M. J. Ackerman, A. L. Scherzinger, and D. Whitlock. 1996. “The Visible Human Male: A Technical Report.” *Journal of the American Medical Informatics Association* 3 (2): 118–30. https://doi.org/10.1136/jamia.1996.96236280.",
+      "sha256": "1a6ecc528e98e0bddb8e2905e4ddb799eb471383f7274dbb9bdd1676b06be73b"
+    }
+  ],
+  "view": {
+    "target": "왼쪽",
+    "fit": "tight",
+    "from": [
+      -1,
+      0.2,
+      0.5
+    ],
+    "distance": 1.12,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "hide": [
+      "오른쪽 공막",
+      "오른쪽 망막",
+      "오른쪽 시각신경원판",
+      "오른쪽 황반",
+      "오른쪽 중심오목",
+      "오른쪽 섬모체돌기",
+      "오른쪽 섬모체띠",
+      "왼쪽 유리체",
+      "오른쪽 유리체",
+      "오른쪽 수정체",
+      "오른쪽 홍채",
+      "오른쪽 맥락막",
+      "오른쪽 공막정맥굴",
+      "왼쪽 방수",
+      "오른쪽 방수",
+      "오른쪽 섬유주",
+      "오른쪽 섬모체",
+      "오른쪽 섬모체근",
+      "오른쪽 각막",
+      "오른쪽 동공",
+      "오른쪽 각막공막이음부",
+      "오른쪽 톱니둘레",
+      "왼쪽 아래눈꺼풀결막",
+      "오른쪽 아래눈꺼풀결막",
+      "왼쪽 위눈꺼풀결막",
+      "오른쪽 위눈꺼풀결막",
+      "왼쪽 눈알결막",
+      "오른쪽 눈알결막"
+    ],
+    "clip": {
+      "part": "왼쪽 공막",
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "offset": 0,
+      "fill": true
+    }
+  },
+  "coords": "own",
+  "modifications": [
+    "공식 v1.3 좌우 원본을 각각 사용. 로컬 오른눈 거울 복제를 제거. 원본 한 쌍의 좌표·실제 크기 유지, 중심 [0.0009044837206602097, 0.8105626702308655, 0.08418570086359978] m만 이동.",
+    "왼눈 시상 표시단면. 결막·유리체·방수를 처음에 숨겨 얇은 실제 원본 층·수정체·섬모체 구조를 보이게 함."
+  ],
+  "limitations_ko": [
+    "HRA 참조 장기는 실측 자료 기반 의료 일러스트레이션이며 현재 출처에 없는 망막 10층의 조직학적 경계를 새로 만들지 않음.",
+    "공식 좌우 파일의 유사한 형상도 독립된 두 표본 측정을 뜻하지 않음."
+  ],
+  "stats": [
+    {
+      "node": "VH_M_sclera_L",
+      "faces_source": 12192,
+      "faces": 5500,
+      "vertices": 2750,
+      "bounds_m": [
+        [
+          0.02334749129764515,
+          -0.012508342543472795,
+          -0.012939000013839004
+        ],
+        [
+          0.04780101217329502,
+          0.011907286715949128,
+          0.009583626601755565
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_optic_choroid_L",
+      "faces_source": 12100,
+      "faces": 5500,
+      "vertices": 2750,
+      "bounds_m": [
+        [
+          0.024355298278064933,
+          -0.011491954326629639,
+          -0.011850636452436447
+        ],
+        [
+          0.046739986437455514,
+          0.010831952095031738,
+          0.007290069013834
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_pupil_L",
+      "faces_source": 960,
+      "faces": 960,
+      "vertices": 482,
+      "bounds_m": [
+        [
+          0.034465184435248375,
+          -0.0018053650856018066,
+          0.008982289582490921
+        ],
+        [
+          0.0376655962318182,
+          0.0013946890830993652,
+          0.009126443415880203
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_ciliary_processes_L",
+      "faces_source": 25536,
+      "faces": 5500,
+      "vertices": 3096,
+      "bounds_m": [
+        [
+          0.029627864828698138,
+          -0.006372470989431274,
+          0.006395589681097545
+        ],
+        [
+          0.0425443041952526,
+          0.006550469091777059,
+          0.007787270881757226
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_suspensory_ligament_of_lens_L",
+      "faces_source": 10456,
+      "faces": 5456,
+      "vertices": 3040,
+      "bounds_m": [
+        [
+          0.028703749179840088,
+          -0.0073416829109191895,
+          0.006082054227590561
+        ],
+        [
+          0.04348689131438732,
+          0.007449984550476074,
+          0.007758015141490636
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_ora_serrata_of_retina_L",
+      "faces_source": 13326,
+      "faces": 5498,
+      "vertices": 2829,
+      "bounds_m": [
+        [
+          0.028475282544948695,
+          -0.007581347946925172,
+          0.0060650520218021794
+        ],
+        [
+          0.04370131101605089,
+          0.007648894316244454,
+          0.006950978189706802
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_corneo_scleral_junction_L",
+      "faces_source": 4928,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          0.030136706307530403,
+          -0.006075921852431081,
+          0.008279163390398026
+        ],
+        [
+          0.04233165847814761,
+          0.006186415845033404,
+          0.009636461411642776
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_lens_L",
+      "faces_source": 1684,
+      "faces": 1684,
+      "vertices": 844,
+      "bounds_m": [
+        [
+          0.032180821523070335,
+          -0.004145920276641846,
+          0.0053042881190776825
+        ],
+        [
+          0.03990230895578861,
+          0.0037674307823181152,
+          0.009095553308725357
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_schlemms_canal_L",
+      "faces_source": 25232,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          0.030854023822996367,
+          -0.005472791356948269,
+          0.008005021639472119
+        ],
+        [
+          0.04143177218545139,
+          0.005099268006681691,
+          0.008500216258552944
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_aqueous_humor_L",
+      "faces_source": 5697,
+      "faces": 3000,
+      "vertices": 1503,
+      "bounds_m": [
+        [
+          0.03103392543369697,
+          -0.005413472652435303,
+          0.0077409956936381205
+        ],
+        [
+          0.041073916477706,
+          0.00528923973309458,
+          0.010953042376175072
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_ciliary_body_L",
+      "faces_source": 15886,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          0.02854472298573098,
+          -0.007504168132639197,
+          0.005997489337930096
+        ],
+        [
+          0.0435633150755883,
+          0.007512365691647957,
+          0.0081238234928671
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_ciliary_muscle_L",
+      "faces_source": 54614,
+      "faces": 4998,
+      "vertices": 2579,
+      "bounds_m": [
+        [
+          0.02870008596363272,
+          -0.007576626656901916,
+          0.006272942757302027
+        ],
+        [
+          0.04358896218381646,
+          0.007319139998584217,
+          0.008249186974853556
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_trabecular_meshwork_L",
+      "faces_source": 24552,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          0.030636687545528195,
+          -0.005520503372742908,
+          0.007800880379240834
+        ],
+        [
+          0.041575750931580994,
+          0.0053452206059568744,
+          0.008491303553734593
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_iris_L",
+      "faces_source": 32829,
+      "faces": 5498,
+      "vertices": 2750,
+      "bounds_m": [
+        [
+          0.03081295093939668,
+          -0.005434457254218939,
+          0.007679221937328434
+        ],
+        [
+          0.04128403161279467,
+          0.0050556472544327795,
+          0.008992532029074234
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_bulbar_conjunctiva_L",
+      "faces_source": 16062,
+      "faces": 2999,
+      "vertices": 1510,
+      "bounds_m": [
+        [
+          0.027462127529988167,
+          -0.009047079025277936,
+          0.007212524568154733
+        ],
+        [
+          0.04495895467698574,
+          0.008311991328347288,
+          0.009610980620803962
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_cornea_L",
+      "faces_source": 9788,
+      "faces": 3000,
+      "vertices": 1502,
+      "bounds_m": [
+        [
+          0.030155380011810652,
+          -0.0061030568767183185,
+          0.00834873722537247
+        ],
+        [
+          0.04232119762761201,
+          0.0061984236298329495,
+          0.012101673737538749
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_vitreous_humor_L",
+      "faces_source": 37464,
+      "faces": 3000,
+      "vertices": 1502,
+      "bounds_m": [
+        [
+          0.02539047800932334,
+          -0.010782062609675172,
+          -0.011256533560490941
+        ],
+        [
+          0.04645384612597923,
+          0.010336822077177944,
+          0.006965412821448262
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_palpebral_conjunctiva_of_lower_eyelid_L",
+      "faces_source": 8694,
+      "faces": 3000,
+      "vertices": 1528,
+      "bounds_m": [
+        [
+          0.027246062643826008,
+          -0.009143471717834473,
+          0.007755640894174576
+        ],
+        [
+          0.04505648650228977,
+          0.0002498626708984375,
+          0.012805238366127014
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_palpebral_conjunctiva_of_upper_eyelid_L",
+      "faces_source": 8984,
+      "faces": 2999,
+      "vertices": 1526,
+      "bounds_m": [
+        [
+          0.02745019644498825,
+          -5.733966827392578e-05,
+          0.0076880790293216705
+        ],
+        [
+          0.04485869221389294,
+          0.008200088494045715,
+          0.012641195207834244
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_retina_L",
+      "faces_source": 10778,
+      "faces": 5500,
+      "vertices": 2750,
+      "bounds_m": [
+        [
+          0.024508577285429288,
+          -0.011331415358060103,
+          -0.011649403721094131
+        ],
+        [
+          0.0464379940392935,
+          0.010687846706887357,
+          0.006774293744063527
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_optic_disc_L",
+      "faces_source": 12418,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          0.030753220399060827,
+          -0.001627662409726181,
+          -0.011367358859092014
+        ],
+        [
+          0.03316350181550567,
+          0.001039063742643225,
+          -0.0101136125742975
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_macula_lutea_L",
+      "faces_source": 2224,
+      "faces": 2224,
+      "vertices": 1112,
+      "bounds_m": [
+        [
+          0.033462660387158394,
+          -0.0027484893798828125,
+          -0.011314760893583298
+        ],
+        [
+          0.037348547950387,
+          0.0010471343994140625,
+          -0.010633733123540878
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_fovea_L",
+      "faces_source": 226,
+      "faces": 226,
+      "vertices": 115,
+      "bounds_m": [
+        [
+          0.035065675154328346,
+          -0.0011709332466125488,
+          -0.011358965188264847
+        ],
+        [
+          0.036147208884358406,
+          -0.00013011693954467773,
+          -0.010883476585149765
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_vitreous_humor_R",
+      "faces_source": 37464,
+      "faces": 3000,
+      "vertices": 1502,
+      "bounds_m": [
+        [
+          -0.046483432781698114,
+          -0.010207979116306349,
+          -0.011150643451893105
+        ],
+        [
+          -0.025351422279452907,
+          0.010937859850818592,
+          0.007088490269225744
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_cornea_R",
+      "faces_source": 9788,
+      "faces": 3000,
+      "vertices": 1502,
+      "bounds_m": [
+        [
+          -0.042318937071535806,
+          -0.005494478099722209,
+          0.00846750731870562
+        ],
+        [
+          -0.030155403539538383,
+          0.006774711915281829,
+          0.012225205986561643
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_bulbar_conjunctiva_R",
+      "faces_source": 16062,
+      "faces": 2999,
+      "vertices": 1508,
+      "bounds_m": [
+        [
+          -0.04496334306895733,
+          -0.008462755301112141,
+          0.007321100682020187
+        ],
+        [
+          -0.027459098027357794,
+          0.008891614311540095,
+          0.009730642384682527
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_iris_R",
+      "faces_source": 32829,
+      "faces": 5498,
+      "vertices": 2760,
+      "bounds_m": [
+        [
+          -0.04129227586847197,
+          -0.004863744494469269,
+          0.00781255850544846
+        ],
+        [
+          -0.030811054411457938,
+          0.005659956439192055,
+          0.009116344107331422
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_trabecular_meshwork_R",
+      "faces_source": 24552,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          -0.04157918085237048,
+          -0.0049240198789669625,
+          0.00792288374710098
+        ],
+        [
+          -0.030628380073679656,
+          0.005945670770824622,
+          0.008614819726950862
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_ciliary_body_R",
+      "faces_source": 15886,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          -0.04356668681304961,
+          -0.006890781096059274,
+          0.006125134266304499
+        ],
+        [
+          -0.028538419046159984,
+          0.00809517621051369,
+          0.008248104758288799
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_ciliary_muscle_R",
+      "faces_source": 54614,
+      "faces": 4998,
+      "vertices": 2579,
+      "bounds_m": [
+        [
+          -0.04358391379419075,
+          -0.0069918913284939006,
+          0.006398018724228651
+        ],
+        [
+          -0.028704271516670845,
+          0.00791474160691853,
+          0.008393892721788643
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_aqueous_humor_R",
+      "faces_source": 5697,
+      "faces": 3000,
+      "vertices": 1503,
+      "bounds_m": [
+        [
+          -0.0410819227907611,
+          -0.004793036047463031,
+          0.007862936666145017
+        ],
+        [
+          -0.03105529883409173,
+          0.00587842060093284,
+          0.011075373739004135
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_schlemms_canal_R",
+      "faces_source": 25232,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          -0.04143121761037389,
+          -0.004871859714183947,
+          0.00813011551015292
+        ],
+        [
+          -0.030853840775752865,
+          0.005697386866388934,
+          0.00862499917569961
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_lens_R",
+      "faces_source": 1684,
+      "faces": 1684,
+      "vertices": 844,
+      "bounds_m": [
+        [
+          -0.03990231268107891,
+          -0.0035492777824401855,
+          0.005428042262792587
+        ],
+        [
+          -0.032180825248360634,
+          0.004364073276519775,
+          0.009219292551279068
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_corneo_scleral_junction_R",
+      "faces_source": 4928,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          -0.042348862241333725,
+          -0.005474660079103079,
+          0.008402910083532333
+        ],
+        [
+          -0.030136708170175552,
+          0.006789637689399588,
+          0.009759377187905222
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_ora_serrata_of_retina_R",
+      "faces_source": 13326,
+      "faces": 5498,
+      "vertices": 2829,
+      "bounds_m": [
+        [
+          -0.04370085815755538,
+          -0.006990066929704522,
+          0.00618312033251906
+        ],
+        [
+          -0.028473520652369102,
+          0.008247254903610834,
+          0.007067284272218311
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_suspensory_ligament_of_lens_R",
+      "faces_source": 10456,
+      "faces": 5484,
+      "vertices": 3062,
+      "bounds_m": [
+        [
+          -0.04348689131438732,
+          -0.006745100021362305,
+          0.006205800920724869
+        ],
+        [
+          -0.028703751042485237,
+          0.008046627044677734,
+          0.007893340974106712
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_ciliary_processes_R",
+      "faces_source": 25536,
+      "faces": 5500,
+      "vertices": 3098,
+      "bounds_m": [
+        [
+          -0.042561633804997015,
+          -0.005771129515280954,
+          0.006481012500371563
+        ],
+        [
+          -0.029600881908121712,
+          0.007120797332719224,
+          0.007919955050445909
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_pupil_R",
+      "faces_source": 960,
+      "faces": 960,
+      "vertices": 482,
+      "bounds_m": [
+        [
+          -0.0376655962318182,
+          -0.0012087225914001465,
+          0.009106028825044632
+        ],
+        [
+          -0.034465184435248375,
+          0.0019913315773010254,
+          0.009250197559595108
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_optic_choroid_R",
+      "faces_source": 12100,
+      "faces": 5500,
+      "vertices": 2750,
+      "bounds_m": [
+        [
+          -0.04675107847570688,
+          -0.010907873794571856,
+          -0.011725757617328157
+        ],
+        [
+          -0.024365097490762544,
+          0.011429114461629822,
+          0.0074158541179819935
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_sclera_R",
+      "faces_source": 12192,
+      "faces": 5500,
+      "vertices": 2750,
+      "bounds_m": [
+        [
+          -0.047807023221940435,
+          -0.011921532375706199,
+          -0.012815304175471018
+        ],
+        [
+          -0.023337113997661488,
+          0.012504160404205322,
+          0.009711103671385644
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_palpebral_conjunctiva_of_lower_eyelid_R",
+      "faces_source": 8694,
+      "faces": 2999,
+      "vertices": 1524,
+      "bounds_m": [
+        [
+          -0.04493990819901228,
+          -0.008546829223632812,
+          0.007880250611398897
+        ],
+        [
+          -0.027246066369116306,
+          0.0008358359336853027,
+          0.012928597629070282
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_palpebral_conjunctiva_of_upper_eyelid_R",
+      "faces_source": 8984,
+      "faces": 3000,
+      "vertices": 1528,
+      "bounds_m": [
+        [
+          -0.04485869221389294,
+          0.0005385279655456543,
+          0.007841754704713821
+        ],
+        [
+          -0.02747208997607231,
+          0.008790446269041482,
+          0.012757448719867392
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_retina_R",
+      "faces_source": 10778,
+      "faces": 5500,
+      "vertices": 2750,
+      "bounds_m": [
+        [
+          -0.0464323703199625,
+          -0.010729040190164126,
+          -0.011537375419986754
+        ],
+        [
+          -0.02454212573940251,
+          0.01130115831909412,
+          0.0068910654082131335
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_optic_disc_R",
+      "faces_source": 12418,
+      "faces": 3000,
+      "vertices": 1500,
+      "bounds_m": [
+        [
+          -0.03316175222112854,
+          -0.001031636338051268,
+          -0.01124036544087156
+        ],
+        [
+          -0.03075203045237569,
+          0.0016369214640745075,
+          -0.009989161775087631
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_macula_lutea_R",
+      "faces_source": 2224,
+      "faces": 2224,
+      "vertices": 1112,
+      "bounds_m": [
+        [
+          -0.03755977191030979,
+          -0.0019448399543762207,
+          -0.011219318956136703
+        ],
+        [
+          -0.03367388807237148,
+          0.0018507838249206543,
+          -0.010538291186094284
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_fovea_R",
+      "faces_source": 226,
+      "faces": 226,
+      "vertices": 115,
+      "bounds_m": [
+        [
+          -0.036147212609648705,
+          -0.0005742907524108887,
+          -0.011235225945711136
+        ],
+        [
+          -0.035065675154328346,
+          0.0004665255546569824,
+          -0.010759729892015457
+        ]
+      ],
+      "watertight": true
+    }
   ]
- },
- "optic_axis": {
-  "left": [
-   0,
-   0,
-   1
-  ],
-  "right": [
-   0,
-   0,
-   1
-  ],
-  "note": "시각축은 거의 +Z(몸 앞). 시상 단면: v.clip({ part: \"왼쪽 수정체\", normal: [-1, 0, 0] }), 수평 단면: normal [0, 1, 0]"
- }
 }

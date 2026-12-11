@@ -1,185 +1,504 @@
 {
- "id": "alveoli-3d",
- "version": 1,
- "title_ko": "폐포",
- "file": "alveoli.glb",
- "units": "m",
- "axes": "Y=위(종말세기관지 쪽), 아래로 갈수록 말단. +Z=앞(잘라 연 폐포 쪽)",
- "source": "조직학 교과서(Ross, Junqueira) 표준 치수로 만든 모형",
- "license": "CC BY 4.0",
- "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
- "parts": [
-  {
-   "name_ko": "폐포관",
-   "name_en": "Alveolar duct",
-   "group": "acinus",
-   "nodes": [
-    "alveolar_duct_1",
-    "alveolar_duct_2"
-   ],
-   "aliases_ko": [
-    "허파꽈리관"
-   ],
-   "made": true,
-   "desc_ko": "벽이 거의 폐포 입구로만 된 관이에요. 입구 사이에 작은 민무늬근 혹이 있어요."
+  "id": "alveoli-3d",
+  "version": 1,
+  "title_ko": "종말기도에서 꽈리주머니까지 · 공유벽 절단",
+  "requested_id": "alveoli-3d",
+  "revision": "remake-micro-human-review-3",
+  "file": "model.glb",
+  "units": "m",
+  "unit_um": 1000000,
+  "meters_per_unit": 1,
+  "status": "schematic",
+  "status_ko": "실측 통계 제약 · 유기적 도식",
+  "made": true,
+  "parts": [
+    {
+      "name_ko": "폐포관",
+      "name_en": "Alveolar duct",
+      "group": "acinus",
+      "nodes": [
+        "폐포관__generated_0"
+      ],
+      "aliases_ko": [
+        "허파꽈리관"
+      ],
+      "made": true,
+      "desc_ko": "벽이 거의 폐포 입구로만 된 관이에요. 입구 사이에 작은 민무늬근 혹이 있어요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#E9A5A0",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "폐포주머니",
+      "name_en": "Alveolar sac",
+      "group": "acinus",
+      "nodes": [
+        "폐포주머니__generated_1"
+      ],
+      "aliases_ko": [
+        "허파꽈리주머니"
+      ],
+      "made": true,
+      "desc_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#E9A5A0",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "폐포(잘라 연 것)",
+      "name_en": "Alveolus (opened)",
+      "group": "acinus",
+      "nodes": [
+        "폐포(잘라 연 것)__generated_2"
+      ],
+      "aliases_ko": [
+        "허파꽈리",
+        "표시 폐포"
+      ],
+      "made": true,
+      "desc_ko": "앞쪽을 잘라 안쪽 세포를 보이게 한 폐포 하나예요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#E9A5A0",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "호흡세기관지",
+      "name_en": "Respiratory bronchiole",
+      "group": "airway",
+      "nodes": [
+        "호흡세기관지__generated_4"
+      ],
+      "aliases_ko": [
+        "호흡기세기관지"
+      ],
+      "made": true,
+      "desc_ko": "벽 군데군데 폐포가 돋아 기체 교환이 시작되는 세기관지예요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#E9A5A0",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "종말세기관지",
+      "name_en": "Terminal bronchiole",
+      "group": "airway",
+      "nodes": [
+        "종말세기관지__generated_3"
+      ],
+      "aliases_ko": [
+        "말단세기관지"
+      ],
+      "made": true,
+      "desc_ko": "공기만 나르는 마지막 세기관지예요. 벽에 폐포가 없어요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#E9A5A0",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "민무늬근",
+      "name_en": "Smooth muscle",
+      "group": "airway",
+      "nodes": [
+        "민무늬근__generated_11"
+      ],
+      "aliases_ko": [
+        "평활근",
+        "기관지 민무늬근"
+      ],
+      "made": true,
+      "desc_ko": "세기관지 벽을 나선으로 감는 근육이에요. 폐포관에서는 입구 테두리에만 남아요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#B5463C",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "폐포 모세혈관",
+      "name_en": "Alveolar capillary network",
+      "group": "vessel",
+      "nodes": [
+        "폐포 모세혈관__generated_5"
+      ],
+      "aliases_ko": [
+        "폐포모세혈관",
+        "허파꽈리 모세혈관"
+      ],
+      "made": true,
+      "desc_ko": "폐포 벽 속을 그물처럼 덮는 모세혈관이에요. 여기서 기체 교환이 일어나요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#C8322B",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "폐동맥 세동맥",
+      "name_en": "Pulmonary arteriole",
+      "group": "vessel",
+      "nodes": [
+        "폐동맥 세동맥__generated_6"
+      ],
+      "aliases_ko": [
+        "허파동맥 가지",
+        "폐소동맥"
+      ],
+      "made": true,
+      "desc_ko": "기도를 따라 내려와 모세혈관에 정맥혈(산소 적은 피)을 주는 폐동맥 가지예요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#3B5AA8",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "폐정맥 세정맥",
+      "name_en": "Pulmonary venule",
+      "group": "vessel",
+      "nodes": [
+        "폐정맥 세정맥__generated_7"
+      ],
+      "aliases_ko": [
+        "허파정맥 가지",
+        "폐소정맥"
+      ],
+      "made": true,
+      "desc_ko": "모세혈관에서 산소를 받은 피를 모아 주변 사이막으로 나가는 폐정맥 가지예요.",
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
+      "color": "#C8322B",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "제1형 폐포세포",
+      "name_en": "Type I pneumocytes (alveolar cells)",
+      "group": "cell",
+      "nodes": [],
+      "aliases_ko": [
+        "1형 폐포세포",
+        "편평 폐포세포",
+        "제1형 허파꽈리세포"
+      ],
+      "made": true,
+      "desc_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다.",
+      "anatomical_identity": "schematic",
+      "status": "not_available",
+      "evidence_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다.",
+      "color": "#E39A9C",
+      "display_alpha": 1,
+      "omitted_reason_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다."
+    },
+    {
+      "name_ko": "제2형 폐포세포",
+      "name_en": "Type II pneumocytes (surfactant-secreting)",
+      "group": "cell",
+      "nodes": [],
+      "aliases_ko": [
+        "2형 폐포세포",
+        "큰 폐포세포",
+        "계면활성제 분비세포"
+      ],
+      "made": true,
+      "desc_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다.",
+      "anatomical_identity": "schematic",
+      "status": "not_available",
+      "evidence_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다.",
+      "color": "#E39A9C",
+      "display_alpha": 1,
+      "omitted_reason_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다."
+    },
+    {
+      "name_ko": "폐포대식세포",
+      "name_en": "Alveolar macrophage (dust cell)",
+      "group": "cell",
+      "nodes": [],
+      "aliases_ko": [
+        "먼지세포",
+        "허파꽈리 대식세포"
+      ],
+      "made": true,
+      "desc_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다.",
+      "anatomical_identity": "schematic",
+      "status": "not_available",
+      "evidence_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다.",
+      "color": "#B9786A",
+      "display_alpha": 1,
+      "omitted_reason_ko": "사람 폐포세포의 검증된 전체 세포 분할 좌표를 확보하지 못해 임의 blob 형상을 3차에서 제거했다. 세포 이름은 호환성을 위해 유지한다."
+    }
+  ],
+  "view": {
+    "from": [
+      0.35,
+      -1,
+      0.6
+    ],
+    "target": "all",
+    "fit": "tight",
+    "distance": 0.7692635597569852,
+    "up": [
+      0,
+      0,
+      1
+    ]
   },
-  {
-   "name_ko": "폐포주머니",
-   "name_en": "Alveolar sac",
-   "group": "acinus",
-   "nodes": [
-    "alveolar_sac_ad1_sac0",
-    "alveolar_sac_ad1_sac1",
-    "alveolar_sac_ad2_sac0",
-    "alveolar_sac_ad2_sac1"
-   ],
-   "aliases_ko": [
-    "허파꽈리주머니"
-   ],
-   "made": true,
-   "desc_ko": "폐포관 끝에 폐포들이 포도송이처럼 모인 주머니예요."
+  "license": "CC BY 4.0",
+  "credit": "Generated schematic: remake-micro (2026), CC BY 4.0. Numerical constraints: Human Organ Atlas / HiP-CT / ESRF (CC BY 4.0), Ostergaard et al. (Zenodo 7743859, CC BY 4.0). Generated geometry; display colors distinguish structures.",
+  "sources": [
+    {
+      "title": "HOA HiP-CT human lung lower basal zoom",
+      "doi": "10.15151/ESRF-DC-572191782",
+      "url": "https://doi.org/10.15151/ESRF-DC-572191782",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "literature": [
+    {
+      "title": "Litzlbauer et al. Synchrotron-Based Micro-CT Imaging of the Human Lung Acinus, 2010",
+      "doi": "10.1002/ar.21161",
+      "url": "https://doi.org/10.1002/ar.21161",
+      "use": "numerical measurements only; no coordinates or figures copied"
+    },
+    {
+      "title": "Schmid et al. Inference of alveolar capillary network connectivity from blood flow dynamics, 2024",
+      "doi": "10.1152/ajplung.00025.2024",
+      "url": "https://doi.org/10.1152/ajplung.00025.2024",
+      "use": "numerical Table 1 and Table 2 only; no meshes, coordinates or figures copied"
+    },
+    {
+      "title": "Vasilescu et al. Comprehensive stereological assessment of the human lung using multiresolution computed tomography",
+      "doi": "10.1152/japplphysiol.00803.2019",
+      "url": "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00803.2019",
+      "use": "Numerical terminal bronchiolar lumen and 60±20 μm wall thickness only; no image/coordinates copied"
+    },
+    {
+      "title": "Fractal analysis of concurrently prepared latex rubber casts of the bronchial and vascular systems of the human lung",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7574555/",
+      "use": "Numerical smallest measured cast airway / vascular diameter ratio 1 mm : 0.5–0.8 mm only. Scaled ratio is an educational assumption."
+    }
+  ],
+  "limitations_ko": [
+    "실측 꽈리 공간 후보 지름 172/225/287 μm를 참고한 불규칙 Voronoi 공유벽 도식. 스캔 조각을 복제하지 않았다.",
+    "사람 micro-CT 세대별 평균 가지 수·길이·각도로 제약했다. 통계적 대표 모형이며 특정 표본의 연결 지도는 아니다.",
+    "앞쪽 창을 제거해 공통 기도 내강과 꽈리벽을 보인다. 벽은 표시를 위해 두껍게 했고 모세혈관은 선택한 벽 패치에만 표시했다.",
+    "3차: 세기관지 벽은 평균 내경 약 0.5 mm, 벽 두께 약 0.06 mm 문헌 수치에 맞춘 곡면이다. 길이방향 점막 주름과 얇은 불완전 평활근 띠를 표시하며 연골은 없다. 주름 수·위상은 교육용 생성 가정이다.",
+    "혈관은 기존 두 가는 선을 제거하고 기도 분기와 동행·주변 배수 가지로 교체했다. 1 mm 기도 대 0.5–0.8 mm 말초 혈관의 실측 비율을 적용, 뿌리 지름 264/300 μm에서 세대별 감소. 스캔 추적 혈관은 아니다."
+  ],
+  "geometry_provenance": {
+    "method": "implicit fields / irregular Voronoi shared walls / curvature-continuous anatomical sweeps; Taubin smoothing; QEM",
+    "statistical_schematic": true,
+    "measured_replica": false,
+    "measurement_file": "morphometry.json",
+    "deterministic_seed": 124711,
+    "glb_sha256": "4109e441dd8661038e43db2b8925221eaa855cc8de360f25dc797ebc73b3bffa",
+    "revision3_source_snapshot_sha256": "6b09877e9cd21de3671a443409accd67124a4ff1131b6d7274bb1e19dbf67cf8"
   },
-  {
-   "name_ko": "폐포(잘라 연 것)",
-   "name_en": "Alveolus (opened)",
-   "group": "acinus",
-   "nodes": [
-    "alveolus_cut"
-   ],
-   "aliases_ko": [
-    "허파꽈리",
-    "표시 폐포"
-   ],
-   "made": true,
-   "desc_ko": "앞쪽을 잘라 안쪽 세포를 보이게 한 폐포 하나예요."
+  "mesh_statistics": [
+    {
+      "node": "폐포관__generated_0",
+      "triangles": 17769,
+      "bounds_um": [
+        [
+          -234.87114231102169,
+          -28.017006115987897,
+          -1821.3132862001657
+        ],
+        [
+          1089.1978163272142,
+          641.4370145648718,
+          -314.76971344091
+        ]
+      ],
+      "color": "#E9A5A0"
+    },
+    {
+      "node": "폐포주머니__generated_1",
+      "triangles": 90606,
+      "bounds_um": [
+        [
+          -687.8574495203793,
+          -648.0648298747838,
+          -2564.3969420343637
+        ],
+        [
+          2025.2144895493984,
+          1512.3164048418403,
+          -139.26926476415247
+        ]
+      ],
+      "color": "#E9A5A0"
+    },
+    {
+      "node": "폐포(잘라 연 것)__generated_2",
+      "triangles": 77,
+      "bounds_um": [
+        [
+          69.66114597162232,
+          44.5479599875398,
+          -1084.0611066669226
+        ],
+        [
+          291.7351957876235,
+          256.39330851845443,
+          -935.9836694784462
+        ]
+      ],
+      "color": "#E9A5A0"
+    },
+    {
+      "node": "폐포 모세혈관__generated_5",
+      "triangles": 13332,
+      "bounds_um": [
+        [
+          811.0372582450509,
+          -15.759851521579549,
+          -1057.9093359410763
+        ],
+        [
+          923.4739118255675,
+          51.93941615289077,
+          -987.1592046692967
+        ]
+      ],
+      "color": "#C8322B"
+    },
+    {
+      "node": "종말세기관지__generated_3",
+      "triangles": 25993,
+      "bounds_um": [
+        [
+          -332.9357407605781,
+          -299.49374401894056,
+          -808.9345435866325
+        ],
+        [
+          319.2162656584449,
+          364.69570321055704,
+          450.1667409513713
+        ]
+      ],
+      "color": "#E9A5A0"
+    },
+    {
+      "node": "호흡세기관지__generated_4",
+      "triangles": 17482,
+      "bounds_um": [
+        [
+          -511.19058227539057,
+          -206.5190304675782,
+          -1173.9187829575817
+        ],
+        [
+          728.0356765562638,
+          565.1024780273436,
+          -352.90054321289057
+        ]
+      ],
+      "color": "#E9A5A0"
+    },
+    {
+      "node": "민무늬근__generated_11",
+      "triangles": 2452,
+      "bounds_um": [
+        [
+          -337.62772084637714,
+          -240.32079871660778,
+          -494.1552040691094
+        ],
+        [
+          307.96437031683837,
+          369.7581959544147,
+          442.0358732006218
+        ]
+      ],
+      "color": "#B5463C"
+    },
+    {
+      "node": "폐동맥 세동맥__generated_6",
+      "triangles": 24000,
+      "bounds_um": [
+        [
+          -22.31602199299232,
+          -92.88120418563938,
+          -2149.463054256227
+        ],
+        [
+          1856.4570419427962,
+          1308.6997858690393,
+          450.0824808568558
+        ]
+      ],
+      "color": "#3B5AA8"
+    },
+    {
+      "node": "폐정맥 세정맥__generated_7",
+      "triangles": 24000,
+      "bounds_um": [
+        [
+          -592.2705763537109,
+          -28.252296201429882,
+          -2160.5466311944638
+        ],
+        [
+          1307.638026009632,
+          1393.8604908066895,
+          450.0588091202376
+        ]
+      ],
+      "color": "#C8322B"
+    }
+  ],
+  "bytes": 3052348,
+  "generation_statistics": {
+    "alveolar_seed_count": 575,
+    "guard_air_cells": 907,
+    "voxel_um": 12,
+    "display_wall_halfthickness_um": 10.2,
+    "shared_voronoi_walls": true,
+    "alveolar_poisson_min_spacing_um": 134.88558,
+    "airway_generations": 4,
+    "airway_branch_counts": [
+      1,
+      1,
+      2,
+      4
+    ]
   },
-  {
-   "name_ko": "호흡세기관지",
-   "name_en": "Respiratory bronchiole",
-   "group": "airway",
-   "nodes": [
-    "respiratory_bronchiole"
-   ],
-   "aliases_ko": [
-    "호흡기세기관지"
-   ],
-   "made": true,
-   "desc_ko": "벽 군데군데 폐포가 돋아 기체 교환이 시작되는 세기관지예요."
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "axes": "Local schematic XYZ, Z proximal/up except septum (Z membrane normal); not registered donor anatomical axes.",
+  "validation_scope_ko": "3차 최종 GLB: 실제 v7·Chromium WebGL2 로딩, 전체 정점의 첫 화면 포함, 부위별 선택·강조·투명화, 6MB·노드·법선 검사 통과. 해부학적 전문가 확정 분할을 뜻하지 않음. REPORT3.md 참조.",
+  "framing_ko": "실제 정점 원근 투영으로 4:3 화면의 3.5% 여백에 맞춤. geometry 좌표 비율은 유지.",
+  "revision3_airway_statistics": {
+    "terminal_outer_diameter_um": 620,
+    "nominal_lumen_diameter_um": 500,
+    "wall_thickness_um": 53,
+    "fold_depth_um": 32,
+    "fold_count_display_assumption": 6,
+    "arterial_root_diameter_um": 264,
+    "venous_root_diameter_um": 300,
+    "vascular_generation_radius_factor": [
+      0.79,
+      0.8
+    ],
+    "cartilage": false
   },
-  {
-   "name_ko": "종말세기관지",
-   "name_en": "Terminal bronchiole",
-   "group": "airway",
-   "nodes": [
-    "terminal_bronchiole"
-   ],
-   "aliases_ko": [
-    "말단세기관지"
-   ],
-   "made": true,
-   "desc_ko": "공기만 나르는 마지막 세기관지예요. 벽에 폐포가 없어요."
-  },
-  {
-   "name_ko": "민무늬근",
-   "name_en": "Smooth muscle",
-   "group": "airway",
-   "nodes": [
-    "smooth_muscle"
-   ],
-   "aliases_ko": [
-    "평활근",
-    "기관지 민무늬근"
-   ],
-   "made": true,
-   "desc_ko": "세기관지 벽을 나선으로 감는 근육이에요. 폐포관에서는 입구 테두리에만 남아요."
-  },
-  {
-   "name_ko": "폐포 모세혈관",
-   "name_en": "Alveolar capillary network",
-   "group": "vessel",
-   "nodes": [
-    "alveolar_capillaries"
-   ],
-   "aliases_ko": [
-    "폐포모세혈관",
-    "허파꽈리 모세혈관"
-   ],
-   "made": true,
-   "desc_ko": "폐포 벽 속을 그물처럼 덮는 모세혈관이에요. 여기서 기체 교환이 일어나요."
-  },
-  {
-   "name_ko": "폐동맥 세동맥",
-   "name_en": "Pulmonary arteriole",
-   "group": "vessel",
-   "nodes": [
-    "pulmonary_arteriole"
-   ],
-   "aliases_ko": [
-    "허파동맥 가지",
-    "폐소동맥"
-   ],
-   "made": true,
-   "desc_ko": "기도를 따라 내려와 모세혈관에 정맥혈(산소 적은 피)을 주는 폐동맥 가지예요."
-  },
-  {
-   "name_ko": "폐정맥 세정맥",
-   "name_en": "Pulmonary venule",
-   "group": "vessel",
-   "nodes": [
-    "pulmonary_venule"
-   ],
-   "aliases_ko": [
-    "허파정맥 가지",
-    "폐소정맥"
-   ],
-   "made": true,
-   "desc_ko": "모세혈관에서 산소를 받은 피를 모아 주변 사이막으로 나가는 폐정맥 가지예요."
-  },
-  {
-   "name_ko": "제1형 폐포세포",
-   "name_en": "Type I pneumocytes (alveolar cells)",
-   "group": "cell",
-   "nodes": [
-    "type1_pneumocytes"
-   ],
-   "aliases_ko": [
-    "1형 폐포세포",
-    "편평 폐포세포",
-    "제1형 허파꽈리세포"
-   ],
-   "made": true,
-   "desc_ko": "폐포 겉면 대부분(약 95%)을 덮는 아주 얇은 편평세포예요."
-  },
-  {
-   "name_ko": "제2형 폐포세포",
-   "name_en": "Type II pneumocytes (surfactant-secreting)",
-   "group": "cell",
-   "nodes": [
-    "type2_pneumocytes"
-   ],
-   "aliases_ko": [
-    "2형 폐포세포",
-    "큰 폐포세포",
-    "계면활성제 분비세포"
-   ],
-   "made": true,
-   "desc_ko": "둥근 세포로 표면활성제를 내고, 제1형 세포가 다치면 새로 만들어요."
-  },
-  {
-   "name_ko": "폐포대식세포",
-   "name_en": "Alveolar macrophage (dust cell)",
-   "group": "cell",
-   "nodes": [
-    "alveolar_macrophage"
-   ],
-   "aliases_ko": [
-    "먼지세포",
-    "허파꽈리 대식세포"
-   ],
-   "made": true,
-   "desc_ko": "폐포 안을 돌아다니며 먼지와 세균을 먹는 세포예요."
+  "validation3": {
+    "actual_v7_webgl": true,
+    "viewport": [
+      640,
+      480
+    ],
+    "report": "../micro-review3/REPORT3.md",
+    "screenshots": "../micro-review3/review3/index.html",
+    "geometry_sha256": "4109e441dd8661038e43db2b8925221eaa855cc8de360f25dc797ebc73b3bffa"
   }
- ],
- "scale": "1 m = 6 mm (폐포 지름 약 200 µm -> 0.033 m, 종말세기관지 바깥지름 약 360 µm -> 0.06 m). 폐포 사이 벽은 약 18 µm 로 실제(5~15 µm)보다 두껍게, 모세혈관 지름은 약 10 µm.",
- "notes": "세엽(acinus) 일부만: 종말세기관지 1, 호흡세기관지 1(세대 하나로 줄임), 폐포관 2, 폐포주머니 4. 폐포 사이 벽(사이막)은 이웃 폐포가 나눠 쓰도록 만들었고 속은 비어 있어 clip 으로 자르면 공기 길이 이어져 보임. 모세혈관 그물은 표시 폐포가 있는 주머니와 그 폐포관 끝쪽 폐포 겉에만 얹었음(실제는 모든 사이막 안). 색: 폐동맥 가지는 정맥혈이라 kind=vein(파랑), 폐정맥 가지는 동맥혈이라 kind=artery(빨강)."
 }

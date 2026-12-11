@@ -1025,5 +1025,31 @@
   "sinus": 16.9,
   "cortex_incl_columns": 131.5,
   "pyramids": 19.3
+ },
+ "view": {
+  "target": "all",
+  "hide": [
+   "왼콩팥 콩팥굴 지방"
+  ],
+  "clip": {
+   "normal": [
+    0.303,
+    0.164,
+    0.939
+   ],
+   "fill": true
+  },
+  "from": [
+   0.303,
+   0.164,
+   0.939
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "fit": "tight",
+  "distance": 1.08
  }
 }

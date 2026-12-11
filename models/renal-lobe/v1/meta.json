@@ -1,50 +1,39 @@
 {
   "id": "renal-lobe",
   "version": 1,
-  "revision": "kidney-pair-review3",
-  "title_ko": "콩팥엽 · 단일 피라미드의 세로 반절단",
-  "file": "renal-lobe.glb",
-  "units": "um",
-  "unit_um": 1,
-  "meters_per_unit": 1e-06,
-  "default_scene": "whole",
+  "title_ko": "콩팥엽 · 속질 결을 드러낸 절단",
+  "requested_id": "renal-lobe-3d",
+  "revision": "remake-micro-human-review-3",
+  "file": "model.glb",
+  "units": "m",
+  "unit_um": 1000000,
+  "meters_per_unit": 1,
+  "status": "schematic",
+  "status_ko": "실측 통계 제약 · 유기적 도식",
+  "made": true,
   "parts": [
     {
       "structure_id": "kidney.pyramid",
-      "node": "kidney.pyramid",
       "name_ko": "콩팥피라미드",
       "name_en": "Renal pyramid",
-      "color": "#D39B96",
       "color_rgb": [
         211,
         155,
         150
       ],
-      "display_alpha": 1,
+      "display_alpha": 0.38,
       "made": true,
-      "anatomical_identity": "schematic",
-      "evidence_ko": "Gray1127 single pyramid: broad cortical base superior, narrow papillary tip inferior. Half longitudinal cone, not radial petals.",
+      "anatomical_identity": "tentative",
+      "evidence_ko": "3차 몸통은 HOA kidney-real-3d label 11의 3D 분할 표면과 PCA 중심 단면 곡선에서 가져왔다. watershed 추정 구획이며 확정된 해부학 피라미드가 아니다. 몸통에 원뿔 반지름 공식을 사용하지 않았다.",
       "nodes": [
-        "kidney.pyramid"
+        "콩팥피라미드__generated_0"
       ],
       "group": "pyramid",
-      "bounds": [
-        [
-          -7500.0,
-          0.0,
-          -7500.0
-        ],
-        [
-          7500.0,
-          14000.0,
-          9.18485099360515e-13
-        ]
-      ],
-      "closed": true
+      "status": "schematic",
+      "desc_ko": "3차 몸통은 HOA kidney-real-3d label 11의 3D 분할 표면과 PCA 중심 단면 곡선에서 가져왔다. watershed 추정 구획이며 확정된 해부학 피라미드가 아니다. 몸통에 원뿔 반지름 공식을 사용하지 않았다."
     },
     {
       "structure_id": "kidney.cortex",
-      "node": "kidney.cortex",
       "name_ko": "겉질",
       "name_en": "Renal cortex",
       "color": "#AB685C",
@@ -56,28 +45,16 @@
       "display_alpha": 1,
       "made": true,
       "anatomical_identity": "schematic",
-      "evidence_ko": "Gray1127 cortical cap continuously covers entire pyramid base and columns; 4.3mm representative thickness.",
+      "evidence_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다.",
       "nodes": [
-        "kidney.cortex"
+        "겉질__generated_1"
       ],
       "group": "cortex",
-      "bounds": [
-        [
-          -9200.0,
-          14000.0,
-          -9200.0
-        ],
-        [
-          9200.0,
-          18300.0,
-          1.126675055215565e-12
-        ]
-      ],
-      "closed": true
+      "status": "schematic",
+      "desc_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다."
     },
     {
       "structure_id": "kidney.column",
-      "node": "kidney.column__-1",
       "name_ko": "콩팥기둥",
       "name_en": "Renal column",
       "color": "#DAB19B",
@@ -89,28 +66,16 @@
       "display_alpha": 1,
       "made": true,
       "anatomical_identity": "schematic",
-      "evidence_ko": "Adjacent half-columns are continuous cortical bands at the lateral pyramid edges, joined to cortical cap. Flat front is the common longitudinal cut, no separate petals.",
+      "evidence_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다.",
       "nodes": [
-        "kidney.column__-1"
+        "콩팥기둥__generated_2"
       ],
       "group": "column",
-      "bounds": [
-        [
-          -9200.0,
-          1800.0,
-          -4500.0
-        ],
-        [
-          -1805.0,
-          14000.0,
-          0.0
-        ]
-      ],
-      "closed": true
+      "status": "schematic",
+      "desc_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다."
     },
     {
       "structure_id": "kidney.column",
-      "node": "kidney.column__1",
       "name_ko": "콩팥기둥",
       "name_en": "Renal column",
       "color": "#DAB19B",
@@ -122,28 +87,16 @@
       "display_alpha": 1,
       "made": true,
       "anatomical_identity": "schematic",
-      "evidence_ko": "Adjacent half-columns are continuous cortical bands at the lateral pyramid edges, joined to cortical cap. Flat front is the common longitudinal cut, no separate petals.",
+      "evidence_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다.",
       "nodes": [
-        "kidney.column__1"
+        "콩팥기둥__generated_3"
       ],
       "group": "column",
-      "bounds": [
-        [
-          1805.0,
-          1800.0,
-          -4500.0
-        ],
-        [
-          9200.0,
-          14000.0,
-          0.0
-        ]
-      ],
-      "closed": true
+      "status": "schematic",
+      "desc_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다."
     },
     {
       "structure_id": "kidney.papilla",
-      "node": "kidney.papilla",
       "name_ko": "콩팥유두",
       "name_en": "Renal papilla",
       "color": "#D27D55",
@@ -154,29 +107,17 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "anatomical_identity": "schematic",
-      "evidence_ko": "Rounded papillary tip enters the minor calyx while leaving a peripapillary lumen.",
+      "anatomical_identity": "tentative",
+      "evidence_ko": "3차 몸통은 HOA kidney-real-3d label 11의 3D 분할 표면과 PCA 중심 단면 곡선에서 가져왔다. watershed 추정 구획이며 확정된 해부학 피라미드가 아니다. 몸통에 원뿔 반지름 공식을 사용하지 않았다.",
       "nodes": [
-        "kidney.papilla"
+        "콩팥유두__generated_5"
       ],
       "group": "papilla",
-      "bounds": [
-        [
-          -900.0,
-          -1300.0,
-          -900.0
-        ],
-        [
-          900.0,
-          100.0,
-          1.1021821192326178e-13
-        ]
-      ],
-      "closed": true
+      "status": "schematic",
+      "desc_ko": "3차 몸통은 HOA kidney-real-3d label 11의 3D 분할 표면과 PCA 중심 단면 곡선에서 가져왔다. watershed 추정 구획이며 확정된 해부학 피라미드가 아니다. 몸통에 원뿔 반지름 공식을 사용하지 않았다."
     },
     {
       "structure_id": "kidney.minor_calyx",
-      "node": "kidney.minor_calyx",
       "name_ko": "작은콩팥잔",
       "name_en": "Minor calyx",
       "color": "#E4BC4C",
@@ -188,31 +129,18 @@
       "display_alpha": 1,
       "made": true,
       "anatomical_identity": "schematic",
-      "evidence_ko": "Longitudinal half of an open cup wall, free gap surrounds papilla; outlet inferior. 260um educational wall.",
+      "evidence_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다.",
       "nodes": [
-        "kidney.minor_calyx"
+        "작은콩팥잔__generated_6"
       ],
       "group": "minor_calyx",
-      "bounds": [
-        [
-          -1600.0,
-          -4000.0,
-          -1600.0
-        ],
-        [
-          1600.0,
-          450.0,
-          0.0
-        ]
-      ],
-      "closed": false
+      "status": "schematic",
+      "desc_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다."
     },
     {
       "structure_id": "kidney.pyramid",
-      "node": "kidney.pyramid__striations",
       "name_ko": "콩팥피라미드",
       "name_en": "Renal pyramid",
-      "color": "#9C605E",
       "color_rgb": [
         156,
         96,
@@ -221,1133 +149,324 @@
       "display_alpha": 1,
       "made": true,
       "anatomical_identity": "schematic",
-      "evidence_ko": "Gray1127 convergent medullary striation directions, representative visual strokes; not segmented collecting ducts.",
+      "evidence_ko": "속질 앞 절단면은 내부를 보기 위해 불투명도 0.38로 표시한다. 속질선은 3D 가지를 가진 세관 다발의 희소 대표 표시다. 표면 줄무늬 텍스처는 없으며, 각 다발의 위치·굵기는 보기용 생성 가정이다. 개별 세관의 실측 경로 또는 실제 개수로 해석하지 않는다.",
       "preserve_detail_color": true,
       "nodes": [
-        "kidney.pyramid__striations"
+        "콩팥피라미드__generated_4"
       ],
       "group": "pyramid",
-      "bounds": [
-        [
-          -6995.652223487838,
-          239.87647961386838,
-          25.081415712957906
-        ],
-        [
-          6995.652223487838,
-          13920.123520386132,
-          64.9185842870421
-        ]
+      "status": "schematic",
+      "desc_ko": "속질 앞 절단면은 내부를 보기 위해 불투명도 0.38로 표시한다. 속질선은 3D 가지를 가진 세관 다발의 희소 대표 표시다. 표면 줄무늬 텍스처는 없으며, 각 다발의 위치·굵기는 보기용 생성 가정이다. 개별 세관의 실측 경로 또는 실제 개수로 해석하지 않는다."
+    },
+    {
+      "name_ko": "활꼴혈관",
+      "name_en": "Arcuate vessels",
+      "group": "vessel",
+      "nodes": [
+        "活꼴혈관__revision3_0",
+        "活꼴혈관__revision3_1"
       ],
-      "closed": false
+      "made": true,
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다.",
+      "display_alpha": 1,
+      "desc_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다."
+    },
+    {
+      "name_ko": "소엽사이혈관",
+      "name_en": "Interlobular vessels",
+      "group": "vessel",
+      "nodes": [
+        "소엽사이혈관__generated_8"
+      ],
+      "color": "#A8566F",
+      "made": true,
+      "anatomical_identity": "schematic",
+      "status": "schematic",
+      "evidence_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다.",
+      "display_alpha": 1,
+      "desc_ko": "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다."
     }
   ],
-  "mesh_statistics": [
-    {
-      "node": "kidney.pyramid",
-      "vertices": 1482,
-      "triangles": 2960,
-      "watertight": true
-    },
-    {
-      "node": "kidney.cortex",
-      "vertices": 1667,
-      "triangles": 3330,
-      "watertight": true
-    },
-    {
-      "node": "kidney.column__-1",
-      "vertices": 200,
-      "triangles": 396,
-      "watertight": true
-    },
-    {
-      "node": "kidney.column__1",
-      "vertices": 200,
-      "triangles": 396,
-      "watertight": true
-    },
-    {
-      "node": "kidney.papilla",
-      "vertices": 742,
-      "triangles": 1480,
-      "watertight": true
-    },
-    {
-      "node": "kidney.minor_calyx",
-      "vertices": 3770,
-      "triangles": 7532,
-      "watertight": false
-    },
-    {
-      "node": "kidney.pyramid__striations",
-      "vertices": 9000,
-      "triangles": 17700,
-      "watertight": false
-    }
-  ],
-  "structure_registry": "../../codex/kidney-pair/out-data/kidney-structures/data.json",
-  "license": "CC BY 4.0",
-  "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
-  "optimization3": {
-    "bytes": 484060,
-    "triangles": 33794,
-    "glb_extensions": [
-      "KHR_mesh_quantization"
-    ]
-  },
-  "review": {
-    "directory": "../../codex/kidney-pair/review3"
-  },
-  "source": "Gray Anatomy1918 fig1127 pyramid/cortex/column/calyx proportions; fig1128 radial striations",
-  "credit": "Gray Anatomy1918 public domain; educational reconstruction",
-  "reference_geometry": {
-    "plate": "ref/Kidney_section_vertical.png",
-    "donor_specific": false,
-    "pyramid_height_um": 14000.0,
-    "base_diameter_um": 15000.0,
-    "cortical_cap_um": 4300
-  },
-  "scale_policy_ko": "Gray1918 비례의 대표 크기: 피라미드 높이14mm·밑면15mm·겉질4.3mm. 공여자 실측이 아님.",
-  "limitations_ko": [
-    "하나의 피라미드와 겉질 모자·양옆 반쪽 기둥·유두를 감싼 작은잔을 같은 평면에서 세로 반절단했다.",
-    "피라미드 줄무늬는 집합관 방향을 설명하는 시각 기호이며 개별 세관 분할이 아니다."
-  ],
-  "bounds": [
-    [
-      -9200.0,
-      -4000.0,
-      -9200.0
+  "view": {
+    "from": [
+      0.62,
+      -1,
+      0.3
     ],
-    [
-      9200.0,
-      18300.0,
-      64.9185842870421
-    ]
-  ],
-  "dimensions_from_mesh": {
-    "extents_um": [
-      18400.0,
-      22300.0,
-      9264.918584287043
-    ],
-    "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
-  },
-  "views": {
-    "focus_organ": {
-      "name_ko": "콩팥",
-      "structure_id": "kidney.organ",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_cortex": {
-      "name_ko": "겉질",
-      "structure_id": "kidney.cortex",
-      "resolved": true,
-      "status_ko": "참조 표면·교과서 관계 기반 도식",
-      "show": [
-        "kidney.cortex"
-      ],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [
-        {
-          "nodes": [
-            "kidney.cortex"
-          ],
-          "color": "#AB685C",
-          "opacity": 1
-        }
-      ],
-      "aggregate": false
-    },
-    "focus_medulla": {
-      "name_ko": "속질",
-      "structure_id": "kidney.medulla",
-      "resolved": true,
-      "status_ko": "참조 표면·교과서 관계 기반 도식 · 하위 구조를 함께 강조",
-      "show": [
-        "kidney.pyramid",
-        "kidney.pyramid__striations"
-      ],
-      "ghost": [
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [
-        {
-          "nodes": [
-            "kidney.pyramid"
-          ],
-          "color": "#D39B96",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.pyramid__striations"
-          ],
-          "color": "#9C605E",
-          "opacity": 1
-        }
-      ],
-      "aggregate": true
-    },
-    "focus_pyramid": {
-      "name_ko": "콩팥피라미드",
-      "structure_id": "kidney.pyramid",
-      "resolved": true,
-      "status_ko": "참조 표면·교과서 관계 기반 도식",
-      "show": [
-        "kidney.pyramid",
-        "kidney.pyramid__striations"
-      ],
-      "ghost": [
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [
-        {
-          "nodes": [
-            "kidney.pyramid"
-          ],
-          "color": "#D39B96",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.pyramid__striations"
-          ],
-          "color": "#9C605E",
-          "opacity": 1
-        }
-      ],
-      "aggregate": false
-    },
-    "focus_papilla": {
-      "name_ko": "콩팥유두",
-      "structure_id": "kidney.papilla",
-      "resolved": true,
-      "status_ko": "참조 표면·교과서 관계 기반 도식",
-      "show": [
-        "kidney.papilla"
-      ],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [
-        {
-          "nodes": [
-            "kidney.papilla"
-          ],
-          "color": "#D27D55",
-          "opacity": 1
-        }
-      ],
-      "aggregate": false
-    },
-    "focus_minor_calyx": {
-      "name_ko": "작은콩팥잔",
-      "structure_id": "kidney.minor_calyx",
-      "resolved": true,
-      "status_ko": "참조 표면·교과서 관계 기반 도식",
-      "show": [
-        "kidney.minor_calyx"
-      ],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [
-        {
-          "nodes": [
-            "kidney.minor_calyx"
-          ],
-          "color": "#E4BC4C",
-          "opacity": 1
-        }
-      ],
-      "aggregate": false
-    },
-    "focus_major_calyx": {
-      "name_ko": "큰콩팥잔",
-      "structure_id": "kidney.major_calyx",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_pelvis": {
-      "name_ko": "콩팥깔때기",
-      "structure_id": "kidney.pelvis",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_column": {
-      "name_ko": "콩팥기둥",
-      "structure_id": "kidney.column",
-      "resolved": true,
-      "status_ko": "참조 표면·교과서 관계 기반 도식",
-      "show": [
-        "kidney.column__-1",
-        "kidney.column__1"
-      ],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [
-        {
-          "nodes": [
-            "kidney.column__-1"
-          ],
-          "color": "#DAB19B",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.column__1"
-          ],
-          "color": "#DAB19B",
-          "opacity": 1
-        }
-      ],
-      "aggregate": false
-    },
-    "focus_lobe": {
-      "name_ko": "콩팥엽",
-      "structure_id": "kidney.lobe",
-      "resolved": true,
-      "status_ko": "한 피라미드·겉질 모자·양옆 반쪽 기둥·유두·열린 작은잔",
-      "show": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost": [],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [
-        {
-          "nodes": [
-            "kidney.pyramid"
-          ],
-          "color": "#D39B96",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.cortex"
-          ],
-          "color": "#AB685C",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.column__-1"
-          ],
-          "color": "#DAB19B",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.column__1"
-          ],
-          "color": "#DAB19B",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.papilla"
-          ],
-          "color": "#D27D55",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.minor_calyx"
-          ],
-          "color": "#E4BC4C",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.pyramid__striations"
-          ],
-          "color": "#9C605E",
-          "opacity": 1
-        }
-      ],
-      "aggregate": true
-    },
-    "focus_lobule": {
-      "name_ko": "콩팥소엽",
-      "structure_id": "kidney.lobule",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_medullary_ray": {
-      "name_ko": "속질살",
-      "structure_id": "kidney.medullary_ray",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_nephron": {
-      "name_ko": "콩팥단위",
-      "structure_id": "kidney.nephron",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_corpuscle": {
-      "name_ko": "콩팥소체",
-      "structure_id": "kidney.corpuscle",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_glomerulus": {
-      "name_ko": "토리",
-      "structure_id": "kidney.glomerulus",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_bowman": {
-      "name_ko": "보먼주머니",
-      "structure_id": "kidney.bowman",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_proximal": {
-      "name_ko": "근위세관",
-      "structure_id": "kidney.proximal",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_henle": {
-      "name_ko": "헨레고리",
-      "structure_id": "kidney.henle",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_distal": {
-      "name_ko": "원위세관",
-      "structure_id": "kidney.distal",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_collecting": {
-      "name_ko": "집합관",
-      "structure_id": "kidney.collecting",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_capillary": {
-      "name_ko": "토리 모세혈관",
-      "structure_id": "kidney.capillary",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_renal_artery": {
-      "name_ko": "콩팥동맥",
-      "structure_id": "kidney.renal_artery",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_interlobar": {
-      "name_ko": "엽사이동맥",
-      "structure_id": "kidney.interlobar",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_arcuate": {
-      "name_ko": "활꼴동맥",
-      "structure_id": "kidney.arcuate",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_interlobular": {
-      "name_ko": "소엽사이동맥",
-      "structure_id": "kidney.interlobular",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_afferent": {
-      "name_ko": "들세동맥",
-      "structure_id": "kidney.afferent",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_efferent": {
-      "name_ko": "날세동맥",
-      "structure_id": "kidney.efferent",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_vessel": {
-      "name_ko": "혈관 후보",
-      "structure_id": "kidney.vessel",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_tubule": {
-      "name_ko": "세관",
-      "structure_id": "kidney.tubule",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_lumen": {
-      "name_ko": "세관 내강",
-      "structure_id": "kidney.lumen",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_sinus": {
-      "name_ko": "콩팥굴 저신호 공간",
-      "structure_id": "kidney.sinus",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_podocyte": {
-      "name_ko": "발세포",
-      "structure_id": "kidney.podocyte",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_mesangium": {
-      "name_ko": "토리사이 조직",
-      "structure_id": "kidney.mesangium",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_context": {
-      "name_ko": "주변 관찰 조직",
-      "structure_id": "kidney.context",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_ureter": {
-      "name_ko": "요관",
-      "structure_id": "kidney.ureter",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "focus_renal_vein": {
-      "name_ko": "콩팥정맥",
-      "structure_id": "kidney.renal_vein",
-      "resolved": false,
-      "status_ko": "이 단계에서 별도 표시하지 않음",
-      "show": [],
-      "ghost": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [],
-      "aggregate": false
-    },
-    "all": {
-      "name_ko": "전체 구성",
-      "structure_id": null,
-      "resolved": true,
-      "status_ko": "공통 식별색 · 전체 구성",
-      "show": [
-        "kidney.pyramid",
-        "kidney.cortex",
-        "kidney.column__-1",
-        "kidney.column__1",
-        "kidney.papilla",
-        "kidney.minor_calyx",
-        "kidney.pyramid__striations"
-      ],
-      "ghost": [],
-      "ghost_color": "#B5BDC5",
-      "ghost_opacity": 0.13,
-      "highlight": [
-        {
-          "nodes": [
-            "kidney.pyramid"
-          ],
-          "color": "#D39B96",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.cortex"
-          ],
-          "color": "#AB685C",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.column__-1"
-          ],
-          "color": "#DAB19B",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.column__1"
-          ],
-          "color": "#DAB19B",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.papilla"
-          ],
-          "color": "#D27D55",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.minor_calyx"
-          ],
-          "color": "#E4BC4C",
-          "opacity": 1
-        },
-        {
-          "nodes": [
-            "kidney.pyramid__striations"
-          ],
-          "color": "#9C605E",
-          "opacity": 1
-        }
-      ]
-    }
-  },
-  "default_view": "all",
-  "scale_bar": {
-    "coordinate_units": "um",
-    "um_per_coordinate": 1,
-    "reference_plane": "camera target",
-    "conversion": "native distance * unit_um -> μm -> mm/μm label"
-  },
-  "child_links": [
-    {
-      "parent": "renal-lobe",
-      "child": "kidney-nephron-diagram-3d",
-      "structure_id": "kidney.glomerulus",
-      "anchor": [
-        0.0,
-        7150.0,
-        -4567.540707856479
-      ],
-      "parent_units": "um",
-      "child_units": "um",
-      "unit_um": 1,
-      "parent_unit_um": 1,
-      "local_origin": [
-        -496.6762550050347,
-        264.0730928448106,
-        133.6842169985175
-      ],
-      "basis_parent": [
-        [
-          1.0,
-          0.0,
-          0.0
-        ],
-        [
-          0.0,
-          1.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          1.0
-        ]
-      ],
-      "status": "reference_location",
-      "registered": false,
-      "semantics_ko": "참조 모형 단계 연결. 확대 후 원래 크기를 유지하며 표본 간 실측 정합이 아님."
-    }
-  ],
-  "parent_links": [
-    {
-      "parent": "kidney-organ-diagram-3d",
-      "child": "renal-lobe",
-      "structure_id": "kidney.pyramid",
-      "anchor": [
-        -2056.048828125,
-        1972.998046875,
-        -3172.0927145016044
-      ],
-      "parent_units": "um",
-      "child_units": "um",
-      "unit_um": 1,
-      "parent_unit_um": 1,
-      "local_origin": [
-        0.0,
-        7150.0,
-        -4567.540707856479
-      ],
-      "basis_parent": [
-        [
-          1.0,
-          0.0,
-          0.0
-        ],
-        [
-          0.0,
-          1.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          1.0
-        ]
-      ],
-      "status": "reference_location",
-      "registered": false,
-      "semantics_ko": "참조 모형 단계 연결. 확대 후 원래 크기를 유지하며 표본 간 실측 정합이 아님."
-    }
-  ],
-  "camera": {
-    "direction": [
-      0.06,
-      0.02,
-      1
-    ],
+    "target": "all",
+    "fit": "tight",
+    "distance": 0.8926145978205582,
     "up": [
       0,
-      1,
-      0
+      0,
+      1
     ]
+  },
+  "license": "CC BY 4.0",
+  "credit": "Generated schematic: remake-micro (2026), CC BY 4.0. Numerical constraints: Human Organ Atlas / HiP-CT / ESRF (CC BY 4.0), Ostergaard et al. (Zenodo 7743859, CC BY 4.0). Generated geometry; display colors distinguish structures.",
+  "sources": [
+    {
+      "title": "HOA HiP-CT human kidney complete organ",
+      "doi": "10.15151/ESRF-DC-572182553",
+      "url": "https://doi.org/10.15151/ESRF-DC-572182553",
+      "license": "CC BY 4.0"
+    },
+    {
+      "title": "HOA HiP-CT kidney central column",
+      "doi": "10.15151/ESRF-DC-572174012",
+      "url": "https://doi.org/10.15151/ESRF-DC-572174012",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "literature": [
+    {
+      "title": "Applicability of the glomerular size distribution coefficient in assessing human glomerular volume",
+      "doi": "10.1111/j.1469-7580.2007.00715.x",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2375741/",
+      "use": "numerical human glomerular diameter distribution only, selected 210 um"
+    }
+  ],
+  "limitations_ko": [
+    "kidney-real watershed 후보 구획의 PCA 크기 중 하위 10%인 높이 18.6 mm·폭 15.6 mm를 대표 치수로 사용했다. 확정 피라미드 경계를 복제한 것이 아니다.",
+    "속질은 하나의 유기적 암시 곡면이며 표면 결은 유두로 수렴하는 약한 요철이다. 원뿔·원통 조립이나 격자 줄무늬를 쓰지 않았다.",
+    "겉질 모자·기둥과 유두·열린 작은잔, 겉질속질 경계의 활꼴혈관과 위로 뻗는 소엽사이혈관은 교육용 생성이다.",
+    "3차 몸통은 HOA kidney-real-3d label 11의 3D 분할 표면과 PCA 중심 단면 곡선에서 가져왔다. watershed 추정 구획이며 확정된 해부학 피라미드가 아니다. 몸통에 원뿔 반지름 공식을 사용하지 않았다.",
+    "renal-lobe-real-3d는 현재 약 0.83 mm 겉질 토리 조각으로, 전체 피라미드 윤곽이 없다. 몸통 근거로 잘못 사용하지 않았다.",
+    "겉질은 실측 몸통 경계를 팽창해 모자와 양옆 기둥이 이어지도록 만든 교육용 보완이다. 궁상동정맥은 추출한 굽은 위쪽 경계를 따르며, 작은잔은 실측 아래쪽 윤곽을 감싸는 열린 껍질이다. 이 추가 구조는 분할 실측이 아니다.",
+    "속질 앞 절단면은 내부를 보기 위해 불투명도 0.38로 표시한다. 속질선은 3D 가지를 가진 세관 다발의 희소 대표 표시다. 표면 줄무늬 텍스처는 없으며, 각 다발의 위치·굵기는 보기용 생성 가정이다. 개별 세관의 실측 경로 또는 실제 개수로 해석하지 않는다."
+  ],
+  "geometry_provenance": {
+    "method": "implicit fields / irregular Voronoi shared walls / curvature-continuous anatomical sweeps; Taubin smoothing; QEM",
+    "statistical_schematic": true,
+    "measured_replica": false,
+    "measurement_file": "morphometry.json",
+    "deterministic_seed": 124711,
+    "glb_sha256": "e12f67ba972646db6cc3b57db9e2bdfb4e2a32e64083f8228856dd7cbef16610",
+    "revision3_source_snapshot_sha256": "c35b10bf470a05dca3e5f67bbc0af8d0fb9ae388690241cc790f470a26cbac4b"
+  },
+  "mesh_statistics": [
+    {
+      "node": "콩팥피라미드__generated_0",
+      "triangles": 36337,
+      "bounds_um": [
+        [
+          -5434.694047833075,
+          -10.022188409131388,
+          1545.7058905047782
+        ],
+        [
+          5883.957501226689,
+          4854.9106051597155,
+          17021.20268999058
+        ]
+      ],
+      "color": "#D39B96"
+    },
+    {
+      "node": "콩팥유두__generated_5",
+      "triangles": 895,
+      "bounds_um": [
+        [
+          -189.42278174658102,
+          -9.116344066517202,
+          371.9056764373814
+        ],
+        [
+          2719.574473799542,
+          1258.349409227966,
+          1652.9583529911356
+        ]
+      ],
+      "color": "#D27D55"
+    },
+    {
+      "node": "겉질__generated_1",
+      "triangles": 15884,
+      "bounds_um": [
+        [
+          -7116.860925440523,
+          -2.5688422225653085,
+          10732.778063576712
+        ],
+        [
+          7152.915216041224,
+          6108.70498126392,
+          19479.10926242389
+        ]
+      ],
+      "color": "#AB685C"
+    },
+    {
+      "node": "콩팥기둥__generated_2",
+      "triangles": 9322,
+      "bounds_um": [
+        [
+          -7919.879707362472,
+          -3.428696266320003,
+          2199.2694433666093
+        ],
+        [
+          228.13276597333257,
+          7154.67022421051,
+          11295.135198609334
+        ]
+      ],
+      "color": "#DAB19B"
+    },
+    {
+      "node": "콩팥기둥__generated_3",
+      "triangles": 9794,
+      "bounds_um": [
+        [
+          -278.595450037546,
+          -2.2537840944632985,
+          2198.705259534974
+        ],
+        [
+          8272.341177331826,
+          5362.873685331338,
+          11375.13629398491
+        ]
+      ],
+      "color": "#DAB19B"
+    },
+    {
+      "node": "活꼴혈관__revision3_0",
+      "triangles": 3892,
+      "bounds_um": [
+        [
+          -5247.694356199807,
+          -338.06314372218554,
+          12759.831843014957
+        ],
+        [
+          5790.642686940407,
+          -21.936856277814424,
+          17767.444831993063
+        ]
+      ],
+      "color": "#C55465"
+    },
+    {
+      "node": "活꼴혈관__revision3_1",
+      "triangles": 3892,
+      "bounds_um": [
+        [
+          -5262.5353481152215,
+          -599.0512546003099,
+          12953.263582909149
+        ],
+        [
+          5818.937515392804,
+          -180.94874539969004,
+          18043.591216955818
+        ]
+      ],
+      "color": "#3B5AA8"
+    },
+    {
+      "node": "소엽사이혈관__generated_8",
+      "triangles": 2100,
+      "bounds_um": [
+        [
+          -4271.419905332616,
+          -292.87273634331535,
+          14044.195014744615
+        ],
+        [
+          4880.5814815416525,
+          -37.65347326751006,
+          18940.035585013382
+        ]
+      ],
+      "color": "#A8566F"
+    },
+    {
+      "node": "콩팥피라미드__generated_4",
+      "triangles": 49533,
+      "bounds_um": [
+        [
+          -4083.999610964017,
+          -50.54325726996093,
+          1387.3086231090513
+        ],
+        [
+          4563.7853328300225,
+          577.8543573450246,
+          17210.668316256044
+        ]
+      ],
+      "color": "#9C605E"
+    },
+    {
+      "node": "작은콩팥잔__generated_6",
+      "triangles": 22120,
+      "bounds_um": [
+        [
+          -1548.1511565542548,
+          -12.569261147127795,
+          -3169.6471042985777
+        ],
+        [
+          3778.45094934457,
+          1931.3448785673463,
+          2040.8793668060737
+        ]
+      ],
+      "color": "#E4BC4C"
+    }
+  ],
+  "bytes": 2178132,
+  "lobe_statistics": {
+    "body_source": "../real-scan/cache2/kidney-real-3d.npy label 11",
+    "source_voxel_um": 200.6,
+    "source_candidate_height_um": 17914.681297875795,
+    "source_candidate_width_um": 12021.4901116264,
+    "source_basis_zyx_to_xyz": [
+      [
+        0.1878432104456568,
+        0.6143103389124862,
+        -0.7663796290316539
+      ],
+      [
+        0.5860315490922026,
+        0.5560678178645112,
+        0.5893688195043866
+      ],
+      [
+        0.7882144072256366,
+        -0.5598315723863985,
+        -0.2555516754030598
+      ]
+    ],
+    "source_origin_zyx_um": [
+      20218.26860285485,
+      33080.89811118664,
+      51081.728719438084
+    ],
+    "surface_resample_um": 145.0,
+    "cortical_shell_display_thickness_um": 2100,
+    "medullary_bundle_diameter_display_um": [
+      80,
+      140
+    ],
+    "body_method": "voxel segmentation signed distance, half-section; no cone radius formula",
+    "individual_tubule_replica": false
+  },
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "axes": "Local schematic XYZ, Z proximal/up except septum (Z membrane normal); not registered donor anatomical axes.",
+  "validation_scope_ko": "3차 최종 GLB: 실제 v7·Chromium WebGL2 로딩, 전체 정점의 첫 화면 포함, 부위별 선택·강조·투명화, 6MB·노드·법선 검사 통과. 해부학적 전문가 확정 분할을 뜻하지 않음. REPORT3.md 참조.",
+  "framing_ko": "실제 정점 원근 투영으로 4:3 화면의 3.5% 여백에 맞춤. geometry 좌표 비율은 유지.",
+  "validation3": {
+    "actual_v7_webgl": true,
+    "viewport": [
+      640,
+      480
+    ],
+    "report": "../micro-review3/REPORT3.md",
+    "screenshots": "../micro-review3/review3/index.html",
+    "geometry_sha256": "e12f67ba972646db6cc3b57db9e2bdfb4e2a32e64083f8228856dd7cbef16610"
   }
 }

@@ -1,2270 +1,19 @@
 {
   "id": "lung-respiratory-unit-3d",
   "version": 5,
-  "revision": "lung-pair-3",
-  "title_ko": "호흡세기관지 → 세 갈래 컵 관벽 → 말단 주머니 송이",
-  "file": "lung-respiratory-unit.glb",
-  "units": "um",
-  "unit_um": 1,
-  "coordinate_system": "local_micrometre",
-  "axes": "X=가로, Y=근위(공기는 -Y로), Z=앞; zoom.basis_parent로 부모에 배치",
-  "source": "Cited anatomy; directly constructed textbook schematic, not measured tissue",
-  "sources": {
-    "lobule": {
-      "title": "Webb, Thin-Section CT of the Secondary Pulmonary Lobule (2006)",
-      "url": "https://doi.org/10.1148/radiol.2392041968",
-      "evidence": "Secondary lobule: septal boundary, central bronchiole and artery, peripheral pulmonary veins."
-    },
-    "consensus": {
-      "title": "Illustrated Brazilian consensus of terms and fundamental patterns in chest CT scans (2010)",
-      "url": "https://www.scielo.br/scielo.php?pid=S1806-37132010000100016&script=sci_arttext&tlng=en",
-      "evidence": "Secondary lobule 1.0–2.5 cm, polyhedral, containing multiple acini; central airway and artery."
-    },
-    "microct": {
-      "title": "Litzlbauer et al., Synchrotron-based Micro-CT Imaging of the Human Lung Acinus (2010)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3483640/",
-      "evidence": "Acinar airway inner diameter approximately 500 to 300 um from proximal to distal. Branch lengths here are illustrative."
-    },
-    "histology": {
-      "title": "University of Leeds Histology Guide, Respiratory portion",
-      "url": "https://histology.leeds.ac.uk/home/respiratory/respiratory/",
-      "evidence": "Terminal bronchiole → respiratory bronchiole with isolated alveoli → alveolar duct → alveolar sac; adjacent pulmonary capillaries."
-    },
-    "standard": {
-      "title": "ATS/ERS Standards for Quantitative Assessment of Lung Structure (2010)",
-      "url": "https://doi.org/10.1164/rccm.200809-1522ST",
-      "evidence": "Approximate acinus diameter 5 mm; intra-acinar branching and alveolar entrance rings."
-    },
-    "existing": {
-      "title": "Supplied repository index.json and original meta/GLB files",
-      "url": "../../../repo/index.json",
-      "evidence": "Immutable source models, scale and canonical catalog IDs resolved from index."
-    },
-    "gray974": {
-      "title": "Gray Anatomy (1918), figure 974",
-      "url": "../../codex/ladder-lung/ref/Gray974.png",
-      "license": "Public domain",
-      "evidence": "Alveolar walls form a continuous, tightly packed field around branching air passages, bounded by septa."
-    },
-    "gray975": {
-      "title": "Gray Anatomy (1918), figure 975",
-      "url": "../../codex/ladder-lung/ref/Gray975.png",
-      "license": "Public domain",
-      "evidence": "Respiratory bronchiole, alveolar ducts and terminal sac clusters; arterial tree beside airway and peripheral venous drainage."
-    },
-    "hubmap": {
-      "title": "HuBMAP CCF 3D Reference Object Library v1.2, VH_M_Lung",
-      "url": "https://humanatlas.io/3d-reference-library",
-      "license": "CC BY 4.0",
-      "evidence": "Supplied ref/VH_M_Lung.glb is the body-scale anatomical reference. Existing lungs-3d source segment is reused without synthesizing a replacement organ."
-    }
-  },
-  "license": "CC BY 4.0",
-  "credit": "room821 phedy-materials / ladder-lung, constructed textbook schematic after Gray Anatomy 1918, figs. 974–975 (public domain); organ context: HuBMAP CCF 3D Reference Object Library v1.2, VH_M_Lung (CC BY 4.0).",
+  "title_ko": "허파세엽 · 가지와 공유 꽈리벽 절단",
+  "requested_id": "lung-respiratory-unit-3d",
+  "revision": "remake-micro-statistical-2",
+  "file": "model.glb",
+  "units": "m",
+  "unit_um": 1000000,
+  "meters_per_unit": 1,
+  "status": "schematic",
+  "status_ko": "실측 통계 제약 · 유기적 도식",
   "made": true,
-  "dimensions": [
-    {
-      "name_ko": "도식 꽈리관 공통 통로 명목 지름",
-      "made_value": 330.7973372530752,
-      "unit": "um",
-      "status": "schematic"
-    },
-    {
-      "name_ko": "도식 컵 깊이",
-      "made_value": 130,
-      "unit": "um",
-      "status": "schematic"
-    }
-  ],
-  "limitations_ko": [
-    "Gray975의 분기·공통 통로·말단 주머니 관계를 표현한 교육용 도식이며 실측 표본이 아니다.",
-    "앞쪽 컵을 걷어내 내부 오목면을 보인다. 육각 분할·세 갈래·컵 크기·벽 두께는 표시용 근사다.",
-    "주머니의 구면 배치도 컵 면만 사용하며 꽉 찬 구가 아니다. 실제판 주머니는 못 가름.",
-    "선택 꽈리 6개는 같은 관벽 컵을 강조하는 겹침 면이다. 실제 watershed 방 12개와 일대일 대응하지 않는다."
-  ],
-  "level": 2,
-  "zoom": {
-    "parent": "lung-lobule-3d",
-    "part": "종말세기관지 2",
-    "parent_nodes": [
-      "lung.terminal_bronchiole__terminal_1"
-    ],
-    "anchor": [
-      4275,
-      -1850,
-      1300
-    ],
-    "normal": [
-      1,
-      0,
-      0
-    ],
-    "basis_parent": [
-      [
-        1.0,
-        0.0,
-        0.0
-      ],
-      [
-        0.0,
-        1.0,
-        0.0
-      ],
-      [
-        0.0,
-        0.0,
-        1.0
-      ]
-    ],
-    "local_origin": [
-      209.9141845703125,
-      1252.0,
-      -2.0
-    ],
-    "unit_um": 1,
-    "parent_unit_um": 1,
-    "anchor_kind": "inside_terminal_bronchiolar_wall",
-    "normal_kind": "outward_radial_direction",
-    "role": "representative_schematic_inset",
-    "registration_verified": false
-  },
-  "children": [
-    "lung-septum-diagram-3d"
-  ],
-  "child_links": [
-    {
-      "parent": "lung-respiratory-unit-3d",
-      "child": "lung-septum-diagram-3d",
-      "part": "허파꽈리",
-      "parent_nodes": [
-        "lung.alveolus__wall_cup_1"
-      ],
-      "anchor": [
-        -630.9359130859375,
-        -214.86014302571616,
-        -146.70355733235678
-      ],
-      "normal": [
-        0.7651952287684727,
-        -0.40555538470315483,
-        -0.5000010918070488
-      ],
-      "basis_parent": [
-        [
-          -0.5470049700521907,
-          0.33950231900263456,
-          0.7651952287684727
-        ],
-        [
-          0.0,
-          0.9140704731793254,
-          -0.40555538470315483
-        ],
-        [
-          -0.8371293584256867,
-          -0.2218408110640539,
-          -0.5000010918070488
-        ]
-      ],
-      "local_origin": [
-        0,
-        0,
-        7e-06
-      ],
-      "unit_um": 1000000,
-      "parent_unit_um": 1,
-      "role": "representative_detail_inset",
-      "anchor_kind": "centroid_on_open_schematic_wall_cup",
-      "registration_verified": false,
-      "note_ko": "새 열린 컵 관벽의 실제 삼각형 위 대표 확대 자리. 실측 정합 아님."
-    }
-  ],
-  "structure_registry": "../lung-structures/data.json",
-  "review": {
-    "revision": "lung-pair-3",
-    "index": "../../codex/lung-pair/review3/index.html",
-    "directory": "../../codex/lung-pair/review3",
-    "viewer": "../../codex/lung-pair/review3/lung-respiratory-unit-viewer.html"
-  },
-  "geometry_round2": {
-    "source_field": "../ladder-lung/airway-field.npz",
-    "sha256": "ec7cac742815b1f7173b2fbee30f685cafa5a26e1202adbe40e88aceb1709463",
-    "continuous_material_wall": true,
-    "partition": "face centroid Y; no part boundary caps",
-    "reference": "../ladder-lung/ref/Gray975.png"
-  },
-  "default_scene": "whole",
-  "views": {
-    "focus_organ": {
-      "structure_id": "lung.organ",
-      "name_ko": "허파",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_lobe": {
-      "structure_id": "lung.lobe",
-      "name_ko": "허파엽",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_bronchus": {
-      "structure_id": "lung.bronchus",
-      "name_ko": "기관지",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_bronchiole": {
-      "structure_id": "lung.bronchiole",
-      "name_ko": "세기관지",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_terminal_bronchiole": {
-      "structure_id": "lung.terminal_bronchiole",
-      "name_ko": "종말세기관지",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_respiratory_bronchiole": {
-      "structure_id": "lung.respiratory_bronchiole",
-      "name_ko": "호흡세기관지",
-      "show": [
-        "lung.respiratory_bronchiole__three_open_outlets"
-      ],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [
-        {
-          "nodes": [
-            "lung.respiratory_bronchiole__three_open_outlets"
-          ],
-          "color": "#E77441"
-        }
-      ],
-      "camera_fit": "whole_plate",
-      "resolved": true,
-      "status_ko": "도식",
-      "context_surfaces": []
-    },
-    "focus_alveolar_duct": {
-      "structure_id": "lung.alveolar_duct",
-      "name_ko": "허파꽈리관",
-      "show": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_duct__cup_wall_3"
-      ],
-      "ghost": [
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [
-        {
-          "nodes": [
-            "lung.alveolar_duct__cup_wall_1"
-          ],
-          "color": "#249FAD"
-        },
-        {
-          "nodes": [
-            "lung.alveolar_duct__cup_wall_2"
-          ],
-          "color": "#249FAD"
-        },
-        {
-          "nodes": [
-            "lung.alveolar_duct__cup_wall_3"
-          ],
-          "color": "#249FAD"
-        }
-      ],
-      "camera_fit": "whole_plate",
-      "resolved": true,
-      "status_ko": "도식",
-      "context_surfaces": []
-    },
-    "focus_alveolar_sac": {
-      "structure_id": "lung.alveolar_sac",
-      "name_ko": "허파꽈리주머니",
-      "show": [
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_sac__terminal_cluster_3"
-      ],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [
-        {
-          "nodes": [
-            "lung.alveolar_sac__terminal_cluster_1"
-          ],
-          "color": "#9772CB"
-        },
-        {
-          "nodes": [
-            "lung.alveolar_sac__terminal_cluster_2"
-          ],
-          "color": "#9772CB"
-        },
-        {
-          "nodes": [
-            "lung.alveolar_sac__terminal_cluster_3"
-          ],
-          "color": "#9772CB"
-        }
-      ],
-      "camera_fit": "whole_plate",
-      "resolved": true,
-      "status_ko": "도식",
-      "context_surfaces": []
-    },
-    "focus_alveolus": {
-      "structure_id": "lung.alveolus",
-      "name_ko": "허파꽈리",
-      "show": [
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6"
-      ],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [
-        {
-          "nodes": [
-            "lung.alveolus__wall_cup_1"
-          ],
-          "color": "#E4B83E"
-        },
-        {
-          "nodes": [
-            "lung.alveolus__wall_cup_2"
-          ],
-          "color": "#E4B83E"
-        },
-        {
-          "nodes": [
-            "lung.alveolus__wall_cup_3"
-          ],
-          "color": "#E4B83E"
-        },
-        {
-          "nodes": [
-            "lung.alveolus__wall_cup_4"
-          ],
-          "color": "#E4B83E"
-        },
-        {
-          "nodes": [
-            "lung.alveolus__wall_cup_5"
-          ],
-          "color": "#E4B83E"
-        },
-        {
-          "nodes": [
-            "lung.alveolus__wall_cup_6"
-          ],
-          "color": "#E4B83E"
-        }
-      ],
-      "camera_fit": "whole_plate",
-      "resolved": true,
-      "status_ko": "도식",
-      "context_surfaces": []
-    },
-    "focus_pore_of_kohn": {
-      "structure_id": "lung.pore_of_kohn",
-      "name_ko": "콘공(허파꽈리 구멍)",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_pulmonary_artery": {
-      "structure_id": "lung.pulmonary_artery",
-      "name_ko": "허파동맥 가지",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_pulmonary_vein": {
-      "structure_id": "lung.pulmonary_vein",
-      "name_ko": "허파정맥 가지",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_blood_vessel": {
-      "structure_id": "lung.blood_vessel",
-      "name_ko": "혈관",
-      "show": [
-        "lung.blood_vessel"
-      ],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [
-        {
-          "nodes": [
-            "lung.blood_vessel"
-          ],
-          "color": "#C54A68"
-        }
-      ],
-      "camera_fit": "whole_plate",
-      "resolved": true,
-      "status_ko": "도식",
-      "context_surfaces": []
-    },
-    "focus_bronchiolar_wall": {
-      "structure_id": "lung.bronchiolar_wall",
-      "name_ko": "세기관지 벽",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_capillary": {
-      "structure_id": "lung.capillary",
-      "name_ko": "모세혈관",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_interlobular_septum": {
-      "structure_id": "lung.interlobular_septum",
-      "name_ko": "소엽사이막",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_pleura": {
-      "structure_id": "lung.pleura",
-      "name_ko": "가슴막",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_lobule": {
-      "structure_id": "lung.lobule",
-      "name_ko": "허파소엽",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_acinus": {
-      "structure_id": "lung.acinus",
-      "name_ko": "허파세엽",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_alveolar_septum": {
-      "structure_id": "lung.alveolar_septum",
-      "name_ko": "허파꽈리 사이막",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_type_i_pneumocyte": {
-      "structure_id": "lung.type_i_pneumocyte",
-      "name_ko": "1형 허파꽈리세포",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_type_ii_pneumocyte": {
-      "structure_id": "lung.type_ii_pneumocyte",
-      "name_ko": "2형 허파꽈리세포",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_smooth_muscle": {
-      "structure_id": "lung.smooth_muscle",
-      "name_ko": "민무늬근",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_lymphatic": {
-      "structure_id": "lung.lymphatic",
-      "name_ko": "림프관",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_hilum": {
-      "structure_id": "lung.hilum",
-      "name_ko": "허파문",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    },
-    "focus_lower_lobe_basal": {
-      "structure_id": "lung.lower_lobe_basal",
-      "name_ko": "아래엽 기저부",
-      "show": [],
-      "ghost": [
-        "lung.alveolar_duct__cup_wall_1",
-        "lung.alveolar_sac__terminal_cluster_1",
-        "lung.alveolar_duct__cup_wall_2",
-        "lung.alveolar_sac__terminal_cluster_2",
-        "lung.alveolar_duct__cup_wall_3",
-        "lung.alveolar_sac__terminal_cluster_3",
-        "lung.respiratory_bronchiole__three_open_outlets",
-        "lung.alveolus__wall_cup_1",
-        "lung.alveolus__wall_cup_2",
-        "lung.alveolus__wall_cup_3",
-        "lung.alveolus__wall_cup_4",
-        "lung.alveolus__wall_cup_5",
-        "lung.alveolus__wall_cup_6",
-        "lung.blood_vessel"
-      ],
-      "ghost_color": "#B4BBC3",
-      "ghost_opacity": 0.12,
-      "highlight": [],
-      "camera_fit": "whole_plate",
-      "resolved": false,
-      "status_ko": "못 가름",
-      "context_surfaces": []
-    }
-  },
-  "default_view": "focus_alveolus",
-  "selection_behavior": {
-    "mode": "highlight_with_ghost_context",
-    "adapter": "../../codex/lung-pair/review3/context-view.js",
-    "viewer": "model-viewer/v7",
-    "on_pick": "structure group highlight; remaining same-plate geometry gray transparent; fit whole plate"
-  },
-  "geometry_round3": {
-    "reference": "../ladder-lung/ref/Gray975.png",
-    "duct_branch_count": 3,
-    "duct_base_cylinder_count": 0,
-    "duct_attached_sphere_count": 0,
-    "cup_wall_count": 72,
-    "cup_depth_um": 130,
-    "front_cutaway": true,
-    "construction": "shared polygon-mouth open cups; no cylinder beneath duct cups",
-    "cup_records": [
-      {
-        "branch": 1,
-        "row": 0,
-        "column": 2,
-        "mouth_center": [
-          -273.43750484903575,
-          -27.078122430011064,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          -173.96194977805914,
-          -79.80016661762869,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 0,
-        "column": 3,
-        "mouth_center": [
-          -400.00000000000006,
-          40.00000000000003,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          -400.00000000000006,
-          40.00000000000004,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 0,
-        "column": 4,
-        "mouth_center": [
-          -526.5624951509642,
-          107.07812243001104,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          -626.0380502219408,
-          159.80016661762863,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 1,
-        "column": 1,
-        "mouth_center": [
-          -324.10226425813335,
-          -169.99107907882416,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          -209.23778726210173,
-          -230.8692518867209,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 1,
-        "column": 2,
-        "mouth_center": [
-          -397.17315490285324,
-          -131.2635070371226,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          -339.74091640483744,
-          -161.70259344107097,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 1,
-        "column": 3,
-        "mouth_center": [
-          -543.314936192293,
-          -53.80836295371949,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          -600.7471746903088,
-          -23.36927654977113,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 1,
-        "column": 4,
-        "mouth_center": [
-          -616.3858268370129,
-          -15.080790912017918,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          -731.2503038330445,
-          45.79738189587883,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 2,
-        "column": 2,
-        "mouth_center": [
-          -413.925595944182,
-          -292.1499924208531,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          -314.4500408732054,
-          -344.87203660847075,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 2,
-        "column": 3,
-        "mouth_center": [
-          -540.4880910951463,
-          -225.07186999084203,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          -540.4880910951464,
-          -225.071869990842,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 2,
-        "column": 4,
-        "mouth_center": [
-          -667.0505862461105,
-          -157.99374756083103,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          -766.5261413170871,
-          -105.27170337321343,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 3,
-        "column": 1,
-        "mouth_center": [
-          -464.59035535327973,
-          -435.0629490696662,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          -349.7258783572481,
-          -495.941121877563,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 3,
-        "column": 2,
-        "mouth_center": [
-          -537.6612459979997,
-          -396.3353770279646,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          -480.2290074999838,
-          -426.77446343191303,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 3,
-        "column": 3,
-        "mouth_center": [
-          -683.8030272874394,
-          -318.88023294456156,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          -741.2352657854551,
-          -288.4411465406132,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 3,
-        "column": 4,
-        "mouth_center": [
-          -756.8739179321593,
-          -280.15266090285996,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          -871.7383949281909,
-          -219.27448809496323,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 4,
-        "column": 2,
-        "mouth_center": [
-          -554.4136870393284,
-          -557.2218624116952,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          -454.9381319683517,
-          -609.9439065993129,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 4,
-        "column": 3,
-        "mouth_center": [
-          -680.9761821902925,
-          -490.1437399816841,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          -680.9761821902927,
-          -490.14373998168406,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 4,
-        "column": 4,
-        "mouth_center": [
-          -807.5386773412567,
-          -423.0656175516731,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          -907.0142324122334,
-          -370.3435733640555,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 5,
-        "column": 1,
-        "mouth_center": [
-          -605.078446448426,
-          -700.1348190605082,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          -490.2139694523944,
-          -761.012991868405,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 5,
-        "column": 2,
-        "mouth_center": [
-          -678.149337093146,
-          -661.4072470188067,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          -620.7170985951301,
-          -691.846333422755,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 5,
-        "column": 3,
-        "mouth_center": [
-          -824.2911183825856,
-          -583.9521029354036,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          -881.7233568806014,
-          -553.5130165314553,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 5,
-        "column": 4,
-        "mouth_center": [
-          -897.3620090273056,
-          -545.2245308937021,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          -1012.2264860233372,
-          -484.34635808580526,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 6,
-        "column": 2,
-        "mouth_center": [
-          -694.9017781344746,
-          -822.2937324025372,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          -595.4262230634981,
-          -875.0157765901549,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 6,
-        "column": 3,
-        "mouth_center": [
-          -821.4642732854389,
-          -755.2156099725262,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          -821.464273285439,
-          -755.2156099725262,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 1,
-        "row": 6,
-        "column": 4,
-        "mouth_center": [
-          -948.0267684364031,
-          -688.1374875425151,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          -1047.5023235073797,
-          -635.4154433548975,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 0,
-        "column": 2,
-        "mouth_center": [
-          143.2394487827058,
-          -100.0,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          255.82275127468287,
-          -100.0,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 0,
-        "column": 3,
-        "mouth_center": [
-          -5.319626904893913e-14,
-          -100.0,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          -9.50074579405317e-14,
-          -100.0,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 0,
-        "column": 4,
-        "mouth_center": [
-          -143.23944878270575,
-          -100.0,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          -255.82275127468276,
-          -100.0,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 1,
-        "column": 1,
-        "mouth_center": [
-          165.3986686265376,
-          -250.0,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          295.39866862653764,
-          -250.0,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 1,
-        "column": 2,
-        "mouth_center": [
-          82.69933431326879,
-          -250.0,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          147.6993343132688,
-          -250.0,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 1,
-        "column": 3,
-        "mouth_center": [
-          -82.69933431326876,
-          -250.0,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          -147.69933431326876,
-          -250.0,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 1,
-        "column": 4,
-        "mouth_center": [
-          -165.3986686265376,
-          -250.0,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          -295.39866862653764,
-          -250.0,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 2,
-        "column": 2,
-        "mouth_center": [
-          143.2394487827058,
-          -400.0,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          255.82275127468287,
-          -400.0,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 2,
-        "column": 3,
-        "mouth_center": [
-          -5.319626904893913e-14,
-          -400.0,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          -9.50074579405317e-14,
-          -400.0,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 2,
-        "column": 4,
-        "mouth_center": [
-          -143.23944878270575,
-          -400.0,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          -255.82275127468276,
-          -400.0,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 3,
-        "column": 1,
-        "mouth_center": [
-          165.3986686265376,
-          -550.0,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          295.39866862653764,
-          -550.0,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 3,
-        "column": 2,
-        "mouth_center": [
-          82.69933431326879,
-          -550.0,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          147.6993343132688,
-          -550.0,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 3,
-        "column": 3,
-        "mouth_center": [
-          -82.69933431326876,
-          -550.0,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          -147.69933431326876,
-          -550.0,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 3,
-        "column": 4,
-        "mouth_center": [
-          -165.3986686265376,
-          -550.0,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          -295.39866862653764,
-          -550.0,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 4,
-        "column": 2,
-        "mouth_center": [
-          143.2394487827058,
-          -700.0,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          255.82275127468287,
-          -700.0,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 4,
-        "column": 3,
-        "mouth_center": [
-          -5.319626904893913e-14,
-          -700.0,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          -9.50074579405317e-14,
-          -700.0,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 4,
-        "column": 4,
-        "mouth_center": [
-          -143.23944878270575,
-          -700.0,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          -255.82275127468276,
-          -700.0,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 5,
-        "column": 1,
-        "mouth_center": [
-          165.3986686265376,
-          -850.0,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          295.39866862653764,
-          -850.0,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 5,
-        "column": 2,
-        "mouth_center": [
-          82.69933431326879,
-          -850.0,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          147.6993343132688,
-          -850.0,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 5,
-        "column": 3,
-        "mouth_center": [
-          -82.69933431326876,
-          -850.0,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          -147.69933431326876,
-          -850.0,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 5,
-        "column": 4,
-        "mouth_center": [
-          -165.3986686265376,
-          -850.0,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          -295.39866862653764,
-          -850.0,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 6,
-        "column": 2,
-        "mouth_center": [
-          143.2394487827058,
-          -1000.0,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          255.82275127468287,
-          -1000.0,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 6,
-        "column": 3,
-        "mouth_center": [
-          -5.319626904893913e-14,
-          -1000.0,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          -9.50074579405317e-14,
-          -1000.0,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 2,
-        "row": 6,
-        "column": 4,
-        "mouth_center": [
-          -143.23944878270575,
-          -1000.0,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          -255.82275127468276,
-          -1000.0,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 0,
-        "column": 2,
-        "mouth_center": [
-          526.5624951509642,
-          107.07812243001106,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          626.0380502219409,
-          159.8001666176287,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 0,
-        "column": 3,
-        "mouth_center": [
-          399.99999999999994,
-          39.99999999999997,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          399.99999999999994,
-          39.99999999999996,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 0,
-        "column": 4,
-        "mouth_center": [
-          273.4375048490358,
-          -27.078122430011035,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          173.96194977805922,
-          -79.80016661762863,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 1,
-        "column": 1,
-        "mouth_center": [
-          616.3858268370129,
-          -15.080790912017918,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          731.2503038330445,
-          45.79738189587883,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 1,
-        "column": 2,
-        "mouth_center": [
-          543.3149361922931,
-          -53.808362953719474,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          600.7471746903088,
-          -23.3692765497711,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 1,
-        "column": 3,
-        "mouth_center": [
-          397.1731549028533,
-          -131.26350703712257,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          339.7409164048375,
-          -161.70259344107092,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 1,
-        "column": 4,
-        "mouth_center": [
-          324.10226425813335,
-          -169.99107907882416,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          209.23778726210173,
-          -230.8692518867209,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 2,
-        "column": 2,
-        "mouth_center": [
-          667.0505862461105,
-          -157.993747560831,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          766.5261413170872,
-          -105.27170337321337,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 2,
-        "column": 3,
-        "mouth_center": [
-          540.4880910951463,
-          -225.0718699908421,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          540.4880910951462,
-          -225.07186999084212,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 2,
-        "column": 4,
-        "mouth_center": [
-          413.9255959441821,
-          -292.1499924208531,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          314.45004087320547,
-          -344.8720366084707,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 3,
-        "column": 1,
-        "mouth_center": [
-          756.8739179321593,
-          -280.15266090285996,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          871.7383949281909,
-          -219.27448809496323,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 3,
-        "column": 2,
-        "mouth_center": [
-          683.8030272874394,
-          -318.88023294456156,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          741.2352657854552,
-          -288.44114654061315,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 3,
-        "column": 3,
-        "mouth_center": [
-          537.6612459979997,
-          -396.3353770279646,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          480.2290074999839,
-          -426.774463431913,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 3,
-        "column": 4,
-        "mouth_center": [
-          464.59035535327973,
-          -435.0629490696662,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          349.7258783572481,
-          -495.941121877563,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 4,
-        "column": 2,
-        "mouth_center": [
-          807.5386773412567,
-          -423.0656175516731,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          907.0142324122335,
-          -370.34357336405543,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 4,
-        "column": 3,
-        "mouth_center": [
-          680.9761821902925,
-          -490.1437399816841,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          680.9761821902924,
-          -490.1437399816842,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 4,
-        "column": 4,
-        "mouth_center": [
-          554.4136870393284,
-          -557.2218624116952,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          454.93813196835174,
-          -609.9439065993128,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 5,
-        "column": 1,
-        "mouth_center": [
-          897.3620090273056,
-          -545.2245308937021,
-          -2.6598134524469566e-14
-        ],
-        "bowl_center": [
-          1012.2264860233372,
-          -484.34635808580526,
-          -4.750372897026585e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 5,
-        "column": 2,
-        "mouth_center": [
-          824.2911183825856,
-          -583.9521029354036,
-          -143.2394487827058
-        ],
-        "bowl_center": [
-          881.7233568806015,
-          -553.5130165314553,
-          -255.82275127468287
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 5,
-        "column": 3,
-        "mouth_center": [
-          678.149337093146,
-          -661.4072470188067,
-          -143.23944878270584
-        ],
-        "bowl_center": [
-          620.7170985951302,
-          -691.846333422755,
-          -255.8227512746829
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 5,
-        "column": 4,
-        "mouth_center": [
-          605.078446448426,
-          -700.1348190605082,
-          -3.038324251750845e-14
-        ],
-        "bowl_center": [
-          490.2139694523944,
-          -761.012991868405,
-          -5.426385510088184e-14
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 6,
-        "column": 2,
-        "mouth_center": [
-          948.0267684364032,
-          -688.1374875425151,
-          -82.69933431326878
-        ],
-        "bowl_center": [
-          1047.5023235073797,
-          -635.4154433548974,
-          -147.69933431326876
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 6,
-        "column": 3,
-        "mouth_center": [
-          821.4642732854389,
-          -755.2156099725262,
-          -165.3986686265376
-        ],
-        "bowl_center": [
-          821.4642732854388,
-          -755.2156099725262,
-          -295.39866862653764
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      },
-      {
-        "branch": 3,
-        "row": 6,
-        "column": 4,
-        "mouth_center": [
-          694.9017781344747,
-          -822.2937324025372,
-          -82.69933431326888
-        ],
-        "bowl_center": [
-          595.4262230634981,
-          -875.0157765901548,
-          -147.69933431326896
-        ],
-        "depth_um": 130,
-        "shared_hexagonal_rims": true
-      }
-    ]
-  },
   "parts": [
     {
       "structure_id": "lung.alveolar_duct",
-      "node": "lung.alveolar_duct__cup_wall_1",
       "name_ko": "허파꽈리관",
       "name_en": "Pulmonary alveolar duct",
       "color_rgb": [
@@ -2274,33 +23,21 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "evidence_ko": "Gray975 기반 설명 도식. 육각 입구를 공유하는 열린 컵의 안·바깥 면만 연결한 관벽. 원통 기저·구 부착 없음. 관 앞쪽 컵을 제거하여 공통 통로와 안쪽 오목면 노출.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "alveolar_cups_form_wall",
       "cup_count": 24,
       "branch": 1,
       "nodes": [
-        "lung.alveolar_duct__cup_wall_1"
+        "허파꽈리관__generated_0"
       ],
-      "bounds": [
-        [
-          -1080.6613333867654,
-          -929.6629499035641,
-          -307.39866862653764
-        ],
-        [
-          -140.8029398986735,
-          214.4473399310379,
-          106.26299344889085
-        ]
-      ],
-      "closed": true,
       "group": "alveolar_duct",
-      "kind": "alveolar_duct"
+      "kind": "alveolar_duct",
+      "status": "schematic",
+      "color": "#249FAD"
     },
     {
       "structure_id": "lung.alveolar_sac",
-      "node": "lung.alveolar_sac__terminal_cluster_1",
       "name_ko": "허파꽈리주머니",
       "name_en": "Alveolar sac",
       "color_rgb": [
@@ -2310,33 +47,21 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "evidence_ko": "각 꽈리관 끝 공통 뜰의 벽을 여러 열린 컵으로 둘러싼 주머니 송이. 근위 입구와 앞쪽 절개는 열려 있다.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "common_atrium_cup_cluster",
       "branch": 1,
       "cup_count": 18,
       "nodes": [
-        "lung.alveolar_sac__terminal_cluster_1"
+        "허파꽈리주머니__generated_3"
       ],
-      "bounds": [
-        [
-          -1189.0253824631739,
-          -1180.9158159682524,
-          -302.0
-        ],
-        [
-          -630.6223116060623,
-          -694.3185853669379,
-          138.1659202801407
-        ]
-      ],
-      "closed": true,
       "group": "alveolar_sac",
-      "kind": "alveolar_sac"
+      "kind": "alveolar_sac",
+      "status": "schematic",
+      "color": "#9772CB"
     },
     {
       "structure_id": "lung.alveolar_duct",
-      "node": "lung.alveolar_duct__cup_wall_2",
       "name_ko": "허파꽈리관",
       "name_en": "Pulmonary alveolar duct",
       "color_rgb": [
@@ -2346,33 +71,21 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "evidence_ko": "Gray975 기반 설명 도식. 육각 입구를 공유하는 열린 컵의 안·바깥 면만 연결한 관벽. 원통 기저·구 부착 없음. 관 앞쪽 컵을 제거하여 공통 통로와 안쪽 오목면 노출.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "alveolar_cups_form_wall",
       "cup_count": 24,
       "branch": 2,
       "nodes": [
-        "lung.alveolar_duct__cup_wall_2"
+        "허파꽈리관__generated_1"
       ],
-      "bounds": [
-        [
-          -307.39866862653764,
-          -1100.0,
-          -307.39866862653764
-        ],
-        [
-          307.39866862653764,
-          0.0,
-          106.26299344889085
-        ]
-      ],
-      "closed": true,
       "group": "alveolar_duct",
-      "kind": "alveolar_duct"
+      "kind": "alveolar_duct",
+      "status": "schematic",
+      "color": "#249FAD"
     },
     {
       "structure_id": "lung.alveolar_sac",
-      "node": "lung.alveolar_sac__terminal_cluster_2",
       "name_ko": "허파꽈리주머니",
       "name_en": "Alveolar sac",
       "color_rgb": [
@@ -2382,33 +95,21 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "evidence_ko": "각 꽈리관 끝 공통 뜰의 벽을 여러 열린 컵으로 둘러싼 주머니 송이. 근위 입구와 앞쪽 절개는 열려 있다.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "common_atrium_cup_cluster",
       "branch": 2,
       "cup_count": 17,
       "nodes": [
-        "lung.alveolar_sac__terminal_cluster_2"
+        "허파꽈리주머니__generated_4"
       ],
-      "bounds": [
-        [
-          -302.0,
-          -1442.0,
-          -302.0
-        ],
-        [
-          302.0,
-          -1062.4825439805513,
-          138.1659202801407
-        ]
-      ],
-      "closed": true,
       "group": "alveolar_sac",
-      "kind": "alveolar_sac"
+      "kind": "alveolar_sac",
+      "status": "schematic",
+      "color": "#9772CB"
     },
     {
       "structure_id": "lung.alveolar_duct",
-      "node": "lung.alveolar_duct__cup_wall_3",
       "name_ko": "허파꽈리관",
       "name_en": "Pulmonary alveolar duct",
       "color_rgb": [
@@ -2418,33 +119,21 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "evidence_ko": "Gray975 기반 설명 도식. 육각 입구를 공유하는 열린 컵의 안·바깥 면만 연결한 관벽. 원통 기저·구 부착 없음. 관 앞쪽 컵을 제거하여 공통 통로와 안쪽 오목면 노출.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "alveolar_cups_form_wall",
       "cup_count": 24,
       "branch": 3,
       "nodes": [
-        "lung.alveolar_duct__cup_wall_3"
+        "허파꽈리관__generated_2"
       ],
-      "bounds": [
-        [
-          140.80293989867357,
-          -929.6629499035641,
-          -307.39866862653764
-        ],
-        [
-          1080.6613333867654,
-          214.44733993103796,
-          106.26299344889085
-        ]
-      ],
-      "closed": true,
       "group": "alveolar_duct",
-      "kind": "alveolar_duct"
+      "kind": "alveolar_duct",
+      "status": "schematic",
+      "color": "#249FAD"
     },
     {
       "structure_id": "lung.alveolar_sac",
-      "node": "lung.alveolar_sac__terminal_cluster_3",
       "name_ko": "허파꽈리주머니",
       "name_en": "Alveolar sac",
       "color_rgb": [
@@ -2454,33 +143,21 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "evidence_ko": "각 꽈리관 끝 공통 뜰의 벽을 여러 열린 컵으로 둘러싼 주머니 송이. 근위 입구와 앞쪽 절개는 열려 있다.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "common_atrium_cup_cluster",
       "branch": 3,
       "cup_count": 18,
       "nodes": [
-        "lung.alveolar_sac__terminal_cluster_3"
+        "허파꽈리주머니__generated_5"
       ],
-      "bounds": [
-        [
-          630.6223116060623,
-          -1180.9158159682524,
-          -302.0
-        ],
-        [
-          1189.0253824631739,
-          -694.3185853669379,
-          138.1659202801407
-        ]
-      ],
-      "closed": true,
       "group": "alveolar_sac",
-      "kind": "alveolar_sac"
+      "kind": "alveolar_sac",
+      "status": "schematic",
+      "color": "#9772CB"
     },
     {
       "structure_id": "lung.respiratory_bronchiole",
-      "node": "lung.respiratory_bronchiole__three_open_outlets",
       "name_ko": "호흡세기관지",
       "name_en": "Respiratory bronchiole",
       "color_rgb": [
@@ -2490,31 +167,19 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "evidence_ko": "근위 열린 호흡세기관지의 세 갈래 내강. 원통형 면은 근위부에만 있고 꽈리관 구간에는 없다.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "proximal_branched_wall",
       "nodes": [
-        "lung.respiratory_bronchiole__three_open_outlets"
+        "호흡세기관지__generated_6"
       ],
-      "bounds": [
-        [
-          -543.8790893554688,
-          -60.0,
-          -227.96490478515625
-        ],
-        [
-          538.66943359375,
-          1392.0,
-          34.95281982421875
-        ]
-      ],
-      "closed": false,
       "group": "respiratory_bronchiole",
-      "kind": "respiratory_bronchiole"
+      "kind": "respiratory_bronchiole",
+      "status": "schematic",
+      "color": "#E77441"
     },
     {
       "structure_id": "lung.alveolus",
-      "node": "lung.alveolus__wall_cup_1",
       "name_ko": "허파꽈리",
       "name_en": "Alveolus of lung",
       "color_rgb": [
@@ -2522,33 +187,21 @@
         184,
         62
       ],
-      "display_alpha": 0.7,
+      "display_alpha": 1,
       "made": true,
-      "evidence_ko": "관벽을 이루는 열린 허파꽈리 컵 1개. 관벽의 같은 면과 제자리에서 겹쳐 강조한다. 실측 공기공간 아님.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "representative_wall_cup",
       "nodes": [
-        "lung.alveolus__wall_cup_1"
+        "허파꽈리__generated_7"
       ],
-      "bounds": [
-        [
-          -655.452406040492,
-          -314.5949341684374,
-          -307.39866862653764
-        ],
-        [
-          -425.52377614980065,
-          -135.54880581324667,
-          -143.23944878270578
-        ]
-      ],
-      "closed": true,
       "group": "alveolus",
-      "kind": "alveolus"
+      "kind": "alveolus",
+      "status": "schematic",
+      "color": "#E4B83E"
     },
     {
       "structure_id": "lung.alveolus",
-      "node": "lung.alveolus__wall_cup_2",
       "name_ko": "허파꽈리",
       "name_en": "Alveolus of lung",
       "color_rgb": [
@@ -2556,33 +209,21 @@
         184,
         62
       ],
-      "display_alpha": 0.7,
+      "display_alpha": 1,
       "made": true,
-      "evidence_ko": "관벽을 이루는 열린 허파꽈리 컵 1개. 관벽의 같은 면과 제자리에서 겹쳐 강조한다. 실측 공기공간 아님.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "representative_wall_cup",
       "nodes": [
-        "lung.alveolus__wall_cup_2"
+        "허파꽈리__generated_8"
       ],
-      "bounds": [
-        [
-          -953.172988158859,
-          -672.3093929323509,
-          -282.03166015804544
-        ],
-        [
-          -727.8055458886747,
-          -487.5154422322194,
-          -82.69933431326888
-        ]
-      ],
-      "closed": true,
       "group": "alveolus",
-      "kind": "alveolus"
+      "kind": "alveolus",
+      "status": "schematic",
+      "color": "#E4B83E"
     },
     {
       "structure_id": "lung.alveolus",
-      "node": "lung.alveolus__wall_cup_3",
       "name_ko": "허파꽈리",
       "name_en": "Alveolus of lung",
       "color_rgb": [
@@ -2590,33 +231,21 @@
         184,
         62
       ],
-      "display_alpha": 0.7,
+      "display_alpha": 1,
       "made": true,
-      "evidence_ko": "관벽을 이루는 열린 허파꽈리 컵 1개. 관벽의 같은 면과 제자리에서 겹쳐 강조한다. 실측 공기공간 아님.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "representative_wall_cup",
       "nodes": [
-        "lung.alveolus__wall_cup_3"
+        "허파꽈리__generated_9"
       ],
-      "bounds": [
-        [
-          -106.26299344889091,
-          -500.0,
-          -307.39866862653764
-        ],
-        [
-          106.26299344889085,
-          -300.0,
-          -143.23944878270578
-        ]
-      ],
-      "closed": true,
       "group": "alveolus",
-      "kind": "alveolus"
+      "kind": "alveolus",
+      "status": "schematic",
+      "color": "#E4B83E"
     },
     {
       "structure_id": "lung.alveolus",
-      "node": "lung.alveolus__wall_cup_4",
       "name_ko": "허파꽈리",
       "name_en": "Alveolus of lung",
       "color_rgb": [
@@ -2624,33 +253,21 @@
         184,
         62
       ],
-      "display_alpha": 0.7,
+      "display_alpha": 1,
       "made": true,
-      "evidence_ko": "관벽을 이루는 열린 허파꽈리 컵 1개. 관벽의 같은 면과 제자리에서 겹쳐 강조한다. 실측 공기공간 아님.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "representative_wall_cup",
       "nodes": [
-        "lung.alveolus__wall_cup_4"
+        "허파꽈리__generated_10"
       ],
-      "bounds": [
-        [
-          -210.01377830054608,
-          -950.0,
-          -282.03166015804544
-        ],
-        [
-          1.0050590574946131e-13,
-          -750.0,
-          -82.69933431326888
-        ]
-      ],
-      "closed": true,
       "group": "alveolus",
-      "kind": "alveolus"
+      "kind": "alveolus",
+      "status": "schematic",
+      "color": "#E4B83E"
     },
     {
       "structure_id": "lung.alveolus",
-      "node": "lung.alveolus__wall_cup_5",
       "name_ko": "허파꽈리",
       "name_en": "Alveolus of lung",
       "color_rgb": [
@@ -2658,33 +275,21 @@
         184,
         62
       ],
-      "display_alpha": 0.7,
+      "display_alpha": 1,
       "made": true,
-      "evidence_ko": "관벽을 이루는 열린 허파꽈리 컵 1개. 관벽의 같은 면과 제자리에서 겹쳐 강조한다. 실측 공기공간 아님.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "representative_wall_cup",
       "nodes": [
-        "lung.alveolus__wall_cup_5"
+        "허파꽈리__generated_11"
       ],
-      "bounds": [
-        [
-          425.5237761498007,
-          -314.5949341684375,
-          -307.39866862653764
-        ],
-        [
-          655.452406040492,
-          -135.54880581324664,
-          -143.23944878270578
-        ]
-      ],
-      "closed": true,
       "group": "alveolus",
-      "kind": "alveolus"
+      "kind": "alveolus",
+      "status": "schematic",
+      "color": "#E4B83E"
     },
     {
       "structure_id": "lung.alveolus",
-      "node": "lung.alveolus__wall_cup_6",
       "name_ko": "허파꽈리",
       "name_en": "Alveolus of lung",
       "color_rgb": [
@@ -2692,33 +297,21 @@
         184,
         62
       ],
-      "display_alpha": 0.7,
+      "display_alpha": 1,
       "made": true,
-      "evidence_ko": "관벽을 이루는 열린 허파꽈리 컵 1개. 관벽의 같은 면과 제자리에서 겹쳐 강조한다. 실측 공기공간 아님.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "role": "representative_wall_cup",
       "nodes": [
-        "lung.alveolus__wall_cup_6"
+        "허파꽈리__generated_12"
       ],
-      "bounds": [
-        [
-          549.2674673168724,
-          -757.8439077219908,
-          -282.03166015804544
-        ],
-        [
-          774.634909587057,
-          -573.0499570218594,
-          -82.69933431326888
-        ]
-      ],
-      "closed": true,
       "group": "alveolus",
-      "kind": "alveolus"
+      "kind": "alveolus",
+      "status": "schematic",
+      "color": "#E4B83E"
     },
     {
       "structure_id": "lung.blood_vessel",
-      "node": "lung.blood_vessel",
       "name_ko": "혈관",
       "name_en": "Blood vessel",
       "color_rgb": [
@@ -2728,145 +321,344 @@
       ],
       "display_alpha": 1,
       "made": true,
-      "evidence_ko": "관 옆을 지나는 설명용 혈관 가지. 동맥·정맥 계통과 미세혈관은 그리지 않음.",
+      "evidence_ko": "실측 통계와 문헌 형태계측을 제약으로 새로 생성한 교육용 도식. 표본 좌표의 복제가 아님.",
       "anatomical_identity": "schematic",
       "nodes": [
-        "lung.blood_vessel"
+        "혈관__generated_13"
       ],
-      "bounds": [
-        [
-          -597.1512522398593,
-          -1150.0,
-          -178.0
-        ],
-        [
-          1233.3237402178802,
-          221.05617333398013,
-          -122.0
-        ]
-      ],
-      "closed": true,
       "group": "blood_vessel",
-      "kind": "blood_vessel"
+      "kind": "blood_vessel",
+      "status": "schematic",
+      "color": "#C54A68"
     }
   ],
-  "mesh_statistics": [
-    {
-      "node": "lung.alveolar_duct__cup_wall_1",
-      "triangles": 22192,
-      "vertices": 11098,
-      "watertight": true,
-      "winding_consistent": true
-    },
-    {
-      "node": "lung.alveolar_sac__terminal_cluster_1",
-      "triangles": 16016,
-      "vertices": 8010,
-      "watertight": true,
-      "winding_consistent": true
-    },
-    {
-      "node": "lung.alveolar_duct__cup_wall_2",
-      "triangles": 22192,
-      "vertices": 11098,
-      "watertight": true,
-      "winding_consistent": true
-    },
-    {
-      "node": "lung.alveolar_sac__terminal_cluster_2",
-      "triangles": 14944,
-      "vertices": 7474,
-      "watertight": true,
-      "winding_consistent": true
-    },
-    {
-      "node": "lung.alveolar_duct__cup_wall_3",
-      "triangles": 22192,
-      "vertices": 11098,
-      "watertight": true,
-      "winding_consistent": true
-    },
-    {
-      "node": "lung.alveolar_sac__terminal_cluster_3",
-      "triangles": 16016,
-      "vertices": 8010,
-      "watertight": true,
-      "winding_consistent": true
-    },
-    {
-      "node": "lung.respiratory_bronchiole__three_open_outlets",
-      "triangles": 47644,
-      "vertices": 24157,
-      "watertight": false,
-      "winding_consistent": true
-    },
-    {
-      "node": "lung.alveolus__wall_cup_1",
-      "triangles": 960,
-      "vertices": 482,
-      "watertight": true,
-      "winding_consistent": false
-    },
-    {
-      "node": "lung.alveolus__wall_cup_2",
-      "triangles": 960,
-      "vertices": 482,
-      "watertight": true,
-      "winding_consistent": false
-    },
-    {
-      "node": "lung.alveolus__wall_cup_3",
-      "triangles": 960,
-      "vertices": 482,
-      "watertight": true,
-      "winding_consistent": false
-    },
-    {
-      "node": "lung.alveolus__wall_cup_4",
-      "triangles": 960,
-      "vertices": 482,
-      "watertight": true,
-      "winding_consistent": false
-    },
-    {
-      "node": "lung.alveolus__wall_cup_5",
-      "triangles": 960,
-      "vertices": 482,
-      "watertight": true,
-      "winding_consistent": false
-    },
-    {
-      "node": "lung.alveolus__wall_cup_6",
-      "triangles": 960,
-      "vertices": 482,
-      "watertight": true,
-      "winding_consistent": false
-    },
-    {
-      "node": "lung.blood_vessel",
-      "triangles": 120,
-      "vertices": 66,
-      "watertight": true,
-      "winding_consistent": true
-    }
-  ],
-  "optimization3": {
-    "bytes": 2363200,
-    "glb_extensions": [
-      "KHR_mesh_quantization"
+  "view": {
+    "from": [
+      0.35,
+      -1,
+      0.6
+    ],
+    "target": "all",
+    "fit": "tight",
+    "distance": 0.6424496666957016,
+    "up": [
+      0,
+      0,
+      1
     ]
   },
-  "meters_per_unit": 1e-06,
-  "scale_bar": {
-    "coordinate_unit": "um",
-    "um_per_coordinate": 1,
-    "meters_per_coordinate": 1e-06,
-    "display_units": [
-      "mm",
-      "µm",
-      "nm"
+  "license": "CC BY 4.0",
+  "credit": "Generated schematic: remake-micro (2026), CC BY 4.0. Numerical constraints: Human Organ Atlas / HiP-CT / ESRF (CC BY 4.0), Ostergaard et al. (Zenodo 7743859, CC BY 4.0). Generated geometry; display colors distinguish structures.",
+  "sources": [
+    {
+      "title": "HOA HiP-CT human lung lower basal zoom",
+      "doi": "10.15151/ESRF-DC-572191782",
+      "url": "https://doi.org/10.15151/ESRF-DC-572191782",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "literature": [
+    {
+      "title": "Litzlbauer et al. Synchrotron-Based Micro-CT Imaging of the Human Lung Acinus, 2010",
+      "doi": "10.1002/ar.21161",
+      "url": "https://doi.org/10.1002/ar.21161",
+      "use": "numerical measurements only; no coordinates or figures copied"
+    },
+    {
+      "title": "Schmid et al. Inference of alveolar capillary network connectivity from blood flow dynamics, 2024",
+      "doi": "10.1152/ajplung.00025.2024",
+      "url": "https://doi.org/10.1152/ajplung.00025.2024",
+      "use": "numerical Table 1 and Table 2 only; no meshes, coordinates or figures copied"
+    }
+  ],
+  "limitations_ko": [
+    "실측 꽈리 공간 후보 지름 172/225/287 μm를 참고한 불규칙 Voronoi 공유벽 도식. 스캔 조각을 복제하지 않았다.",
+    "사람 micro-CT 세대별 평균 가지 수·길이·각도로 제약했다. 통계적 대표 모형이며 특정 표본의 연결 지도는 아니다.",
+    "앞쪽 창을 제거해 공통 기도 내강과 꽈리벽을 보인다. 벽은 표시를 위해 두껍게 했고 모세혈관은 선택한 벽 패치에만 표시했다."
+  ],
+  "geometry_provenance": {
+    "method": "implicit fields / irregular Voronoi shared walls / curvature-continuous anatomical sweeps; Taubin smoothing; QEM",
+    "statistical_schematic": true,
+    "measured_replica": false,
+    "measurement_file": "morphometry.json",
+    "deterministic_seed": 124711,
+    "glb_sha256": "92c5a70c6d7a38075b4f7ef73d68e6dc02722092489af6db2461604bc91bad7e"
+  },
+  "mesh_statistics": [
+    {
+      "node": "허파꽈리관__generated_0",
+      "triangles": 40174,
+      "bounds_um": [
+        [
+          -3170.6597942730923,
+          -948.6679150207428,
+          -3874.087124814255
+        ],
+        [
+          -752.5557570249996,
+          2857.0600429554797,
+          193.28706501981196
+        ]
+      ],
+      "color": "#249FAD"
+    },
+    {
+      "node": "허파꽈리관__generated_1",
+      "triangles": 40174,
+      "bounds_um": [
+        [
+          -927.1167705704468,
+          -33.91471989531692,
+          -3590.113406863454
+        ],
+        [
+          1314.9645839607526,
+          2116.0147633153774,
+          -132.41761393457227
+        ]
+      ],
+      "color": "#249FAD"
+    },
+    {
+      "node": "허파꽈리관__generated_2",
+      "triangles": 40173,
+      "bounds_um": [
+        [
+          1164.0000466602246,
+          -30.784808149217724,
+          -3530.004894119561
+        ],
+        [
+          3371.59612162496,
+          1915.7739459131715,
+          -500.57829291749886
+        ]
+      ],
+      "color": "#249FAD"
+    },
+    {
+      "node": "허파꽈리주머니__generated_3",
+      "triangles": 23158,
+      "bounds_um": [
+        [
+          -3026.9066205611016,
+          13.343164458766068,
+          -3755.603833465155
+        ],
+        [
+          -1329.091250531317,
+          3035.033134187476,
+          -1675.3607580693858
+        ]
+      ],
+      "color": "#9772CB"
+    },
+    {
+      "node": "허파꽈리주머니__generated_4",
+      "triangles": 23159,
+      "bounds_um": [
+        [
+          -1449.0772162289518,
+          -2566.7255315771254,
+          -3998.22252436085
+        ],
+        [
+          1385.6824255055838,
+          2943.6768410713066,
+          816.1660976217422
+        ]
+      ],
+      "color": "#9772CB"
+    },
+    {
+      "node": "허파꽈리주머니__generated_5",
+      "triangles": 23158,
+      "bounds_um": [
+        [
+          1232.3216688481841,
+          -2189.3690756997757,
+          -4044.68027039933
+        ],
+        [
+          3153.3784035605977,
+          1122.3413707046097,
+          329.225753590747
+        ]
+      ],
+      "color": "#9772CB"
+    },
+    {
+      "node": "호흡세기관지__generated_6",
+      "triangles": 2494,
+      "bounds_um": [
+        [
+          -328.6312291161173,
+          -336.65444095645637,
+          -667.4119915900244
+        ],
+        [
+          378.03064724349656,
+          330.73533421855666,
+          568.083967171184
+        ]
+      ],
+      "color": "#E77441"
+    },
+    {
+      "node": "허파꽈리__generated_7",
+      "triangles": 87,
+      "bounds_um": [
+        [
+          -3168.821698031503,
+          -726.6508314767323,
+          -520.3497365200076
+        ],
+        [
+          -2991.315473112736,
+          -390.85930300497546,
+          -140.04325121447778
+        ]
+      ],
+      "color": "#E4B83E"
+    },
+    {
+      "node": "허파꽈리__generated_8",
+      "triangles": 124,
+      "bounds_um": [
+        [
+          -2910.8529613714036,
+          579.1798670348264,
+          -2877.342351731431
+        ],
+        [
+          -2575.2917333212954,
+          932.3826377042959,
+          -2565.681850612936
+        ]
+      ],
+      "color": "#E4B83E"
+    },
+    {
+      "node": "허파꽈리__generated_9",
+      "triangles": 102,
+      "bounds_um": [
+        [
+          -2749.1607808544522,
+          -213.19147090974172,
+          -308.307738351695
+        ],
+        [
+          -2396.077495297849,
+          137.7681057771602,
+          47.632646684902056
+        ]
+      ],
+      "color": "#E4B83E"
+    },
+    {
+      "node": "허파꽈리__generated_10",
+      "triangles": 115,
+      "bounds_um": [
+        [
+          -2561.5939588995043,
+          434.1559782694791,
+          -2901.207175552937
+        ],
+        [
+          -2215.9478920295605,
+          807.4552229657432,
+          -2544.73482547755
+        ]
+      ],
+      "color": "#E4B83E"
+    },
+    {
+      "node": "허파꽈리__generated_11",
+      "triangles": 103,
+      "bounds_um": [
+        [
+          -2392.433659694332,
+          869.2103610918094,
+          -1967.4769490431086
+        ],
+        [
+          -2071.3260151087516,
+          1155.2181804591928,
+          -1604.3999517487573
+        ]
+      ],
+      "color": "#E4B83E"
+    },
+    {
+      "node": "허파꽈리__generated_12",
+      "triangles": 113,
+      "bounds_um": [
+        [
+          -2362.329074454183,
+          1616.6550995091156,
+          -2789.42292905686
+        ],
+        [
+          -2033.8384647399855,
+          1975.6001921643597,
+          -2485.5367806482136
+        ]
+      ],
+      "color": "#E4B83E"
+    },
+    {
+      "node": "혈관__generated_13",
+      "triangles": 11948,
+      "bounds_um": [
+        [
+          16.888681609963044,
+          -4.5795867921726625,
+          -2713.7157522054777
+        ],
+        [
+          131.51171751708023,
+          63.39430364604824,
+          -2639.253376172323
+        ]
+      ],
+      "color": "#C54A68"
+    }
+  ],
+  "bytes": 2908656,
+  "generation_statistics": {
+    "alveolar_seed_count": 4535,
+    "guard_air_cells": 3472,
+    "voxel_um": 20,
+    "display_wall_halfthickness_um": 17.0,
+    "shared_voronoi_walls": true,
+    "alveolar_poisson_min_spacing_um": 125.89320800000002,
+    "airway_generations": 11,
+    "airway_branch_counts": [
+      1,
+      2,
+      4,
+      6,
+      9,
+      14,
+      16,
+      14,
+      12,
+      8,
+      4
+    ]
+  },
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "axes": "Local schematic XYZ, Z proximal/up except septum (Z membrane normal); not registered donor anatomical axes.",
+  "validation_scope_ko": "3차 최종 GLB: 실제 v7·Chromium WebGL2 로딩, 전체 정점의 첫 화면 포함, 부위별 선택·강조·투명화, 6MB·노드·법선 검사 통과. 해부학적 전문가 확정 분할을 뜻하지 않음. REPORT3.md 참조.",
+  "framing_ko": "v7의 전체 상자 맞춤 뒤 실제 정점 투영이 10% 여백에 들어오도록 첫 화면 거리 배율 보정. 4:3 검수 기준.",
+  "validation3": {
+    "actual_v7_webgl": true,
+    "viewport": [
+      640,
+      480
     ],
-    "reference_plane": "camera target plane",
-    "schematic": true
+    "report": "../micro-review3/REPORT3.md",
+    "screenshots": "../micro-review3/review3/index.html",
+    "geometry_sha256": "92c5a70c6d7a38075b4f7ef73d68e6dc02722092489af6db2461604bc91bad7e"
   }
 }

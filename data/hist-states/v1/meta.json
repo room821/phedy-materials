@@ -1,0 +1,79 @@
+{
+  "id": "hist-states",
+  "version": "1",
+  "name_ko": "왕조·국가·일본 시대",
+  "created": "2026-12-11",
+  "license": {
+    "wikidata_facts": "CC0-1.0",
+    "original_selection_and_code": "CC-BY-4.0",
+    "credit": "역사 기준판 / phedy, 2026",
+    "third_party_prose_or_images": "none"
+  },
+  "sources": [
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "license": "CC0-1.0",
+      "role": "Q identifiers, labels, coordinates, statements and qualifiers",
+      "local_snapshot": "sources/wikidata/"
+    },
+    {
+      "id": "nikh",
+      "url": "https://contents.history.go.kr/front/tg/main.do",
+      "license": "factual-reference-only",
+      "role": "숫자·고유명·링크 대조. 본문·사진·표 표현은 수록하지 않음."
+    },
+    {
+      "id": "wikipedia-facts",
+      "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Korea",
+      "license": "factual-reference-only",
+      "role": "이름·재위·날짜의 사실만 다시 기록. CC BY-SA 본문·이미지·표 양식 복제 없음."
+    },
+    {
+      "id": "natural-earth",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "license": "Public Domain",
+      "role": "현행 지도 배경. 역사 영토 아님."
+    }
+  ],
+  "fields": {
+    "id": "로컬 안정 ID; 외부 표준 번호 아님",
+    "qid": "실제 확인된 Wikidata Q번호",
+    "qid_relation": "equivalent=동일 개체; subject/topic=대상·주제만 연결; coordinate-of-entity=그 개체의 좌표",
+    "external_ids": "Wikidata Q번호. 공식 기관 식별자는 확인된 링크만 사용",
+    "parent_id": "1차 탐색 부모. 포함·정통성·인과관계 단정 아님",
+    "child_ids": "1차 부모의 역참조",
+    "time": "start/end, 역사식 BCE 음수·CE 양수(0년 없음); null=미상, open_end=존속 중",
+    "year": "출처의 연도. precision<9이면 null, 범위는 earliest/latest",
+    "calendar_model": "Wikidata 달력 원본 URI; null은 연도만 대조한 사실",
+    "approximate": "경·전승·세기 정밀도 여부",
+    "wikidata_times": "출처별 대안 날짜와 원래 정밀도·역법",
+    "reigns": "복위·국가별 재위를 별도 구간으로 보존",
+    "wikidata_reigns": "P39 직위 한정자의 원본 시작·끝; 직위가 다르면 재위와 단순 동치 아님",
+    "temple_name_ko": "자료에서 묘호로 구별된 값만. 시호·왕호와 혼용 안 함",
+    "personal_names_ko": "확인된 개인 이름 변형, 없으면 빈 배열",
+    "capitals": "P36의 수도 Q와 장소 id; validity 없는 수도는 시점을 확정하지 않음",
+    "coordinates": "[경도,위도], WGS84 대표점. null=확인 안 됨",
+    "geo_refs": "현대 geo-world·geo-korea 기준 id 문맥; 역사 영유권 아님",
+    "field_sources": "필드별 원출처 링크",
+    "date_evidence": "확인한 날짜 근거의 종류. 공식 페이지 숫자 대조는 독립적인 사료 판독이 아님",
+    "related_state_ids": "Wikidata의 참여·국가·사건 대상 연결",
+    "context_state_ids": "편집한 교과 맥락. 사건 당시 법적 관할 또는 참여를 보증하지 않음",
+    "related_person_qids": "P710·P112에서 사람으로 확인된 Q",
+    "period_ids": "겹치는 시대 탐색 연결",
+    "unit_ko": "자체 교과 단원 주제; 국가 성취기준 번호 아님",
+    "location_note": "대표점·결측의 해석",
+    "edges": "관계 유형을 가진 사다리 연결; 다중 부모를 단일 영토 계승으로 읽지 않음"
+  },
+  "year_convention": "음수=BCE, 양수=CE, 0년 없음; 음력 월일·양력 월일을 임의 환산하지 않음. 시대 경계는 편집 규칙.",
+  "counts": {
+    "states": 156,
+    "succession_edges": 114
+  },
+  "data_sha256": "f51c6413e8d1f30a1113c0604cb51582d9bba53f894fa3b795ab135b0e145b82",
+  "limitations": [
+    "미확인 연도·좌표·묘호는 null 또는 빈 배열.",
+    "Q subject/topic를 독립 사건·시대 Q로 표시하면 안 됨.",
+    "정확한 국경선·역사 행정구역 도형·왕의 체류 위치는 제공하지 않음."
+  ]
+}

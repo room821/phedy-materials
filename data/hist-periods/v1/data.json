@@ -1,0 +1,1768 @@
+{
+  "id": "hist-periods",
+  "version": "1",
+  "date": "2026-12-11",
+  "periods": [
+    {
+      "id": "period:kr-prehistory",
+      "qid": "Q702092",
+      "qid_relation": "equivalent",
+      "name_ko": "선사 시대",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [],
+      "time": {
+        "start": {
+          "year": -700000,
+          "earliest": -700000,
+          "latest": -700000,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": true
+        },
+        "end": {
+          "year": -2333,
+          "earliest": -2333,
+          "latest": -2333,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "approximate",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q702092"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q702092"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [],
+      "external_ids": {
+        "wikidata": "Q702092"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-gojoseon",
+      "qid": "Q28405",
+      "qid_relation": "equivalent",
+      "name_ko": "고조선·여러 나라",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "event:Q4495612:-108",
+        "state:buyeo",
+        "state:byeonhan",
+        "state:dongye",
+        "state:eastern-buyeo",
+        "state:gojoseon",
+        "state:jin",
+        "state:jinhan",
+        "state:mahan",
+        "state:northern-buyeo",
+        "state:okjeo",
+        "state:tamna",
+        "state:wiman-joseon"
+      ],
+      "time": {
+        "start": {
+          "year": -2333,
+          "earliest": -2333,
+          "latest": -2333,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": true
+        },
+        "end": {
+          "year": -57,
+          "earliest": -57,
+          "latest": -57,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "traditional",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q28405"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q28405"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P571",
+          "value": {
+            "year": -2333,
+            "earliest": -2333,
+            "latest": -2333,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "-2333-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28405"
+        },
+        {
+          "property": "P576",
+          "value": {
+            "year": -108,
+            "earliest": -108,
+            "latest": -108,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "-0108-01-01T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28405"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q28405"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-three",
+      "qid": "Q165292",
+      "qid_relation": "topic",
+      "name_ko": "삼국·가야",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "event:Q12584915:554",
+        "event:Q12594927:675",
+        "event:Q483652:475",
+        "event:Q494625:512",
+        "event:Q701376:313",
+        "event:Q704633:244",
+        "event:Q709894:527",
+        "state:ara-gaya",
+        "state:baekje",
+        "state:bihwa-gaya",
+        "state:bodeok",
+        "state:daegaya",
+        "state:gaya",
+        "state:geumgwan-gaya",
+        "state:goguryeo",
+        "state:goryeong-gaya",
+        "state:seongsan-gaya",
+        "state:silla",
+        "state:sogaya"
+      ],
+      "time": {
+        "start": {
+          "year": -57,
+          "earliest": -57,
+          "latest": -57,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 676,
+          "earliest": 676,
+          "latest": 676,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "editorial",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q165292"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q165292"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": -18,
+            "earliest": -18,
+            "latest": -18,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "-0018-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q165292"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": 660,
+            "earliest": 660,
+            "latest": 660,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+0660-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q165292"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q165292"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-north-south",
+      "qid": "Q702639",
+      "qid_relation": "topic",
+      "name_ko": "남북국 시대",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "event:Q18707699:676",
+        "event:Q21071508:682",
+        "state:balhae",
+        "state:later-baekje",
+        "state:taebong"
+      ],
+      "time": {
+        "start": {
+          "year": 676,
+          "earliest": 676,
+          "latest": 676,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 935,
+          "earliest": 935,
+          "latest": 935,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "editorial",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q702639"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q702639"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": 698,
+            "earliest": 698,
+            "latest": 698,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+0698-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q702639"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": 926,
+            "earliest": 926,
+            "latest": 926,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+0926-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q702639"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q702639"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-later-three",
+      "qid": "Q698268",
+      "qid_relation": "equivalent",
+      "name_ko": "후삼국 시대",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [],
+      "time": {
+        "start": {
+          "year": 892,
+          "earliest": 892,
+          "latest": 892,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 936,
+          "earliest": 936,
+          "latest": 936,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "conventional",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q698268"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q698268"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": 892,
+            "earliest": 892,
+            "latest": 892,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+0892-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q698268"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": 936,
+            "earliest": 936,
+            "latest": 936,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+0936-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q698268"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q698268"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-goryeo",
+      "qid": "Q28208",
+      "qid_relation": "equivalent",
+      "name_ko": "고려 시대",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "state:goryeo"
+      ],
+      "time": {
+        "start": {
+          "year": 918,
+          "earliest": 918,
+          "latest": 918,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 1392,
+          "earliest": 1392,
+          "latest": 1392,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "conventional",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q28208"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q28208"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P571",
+          "value": {
+            "year": 918,
+            "earliest": 918,
+            "latest": 918,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+0918-01-01T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28208"
+        },
+        {
+          "property": "P580",
+          "value": {
+            "year": 918,
+            "earliest": 918,
+            "latest": 918,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+0918-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28208"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": 1392,
+            "earliest": 1392,
+            "latest": 1392,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1392-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28208"
+        },
+        {
+          "property": "P576",
+          "value": {
+            "year": 1392,
+            "earliest": 1392,
+            "latest": 1392,
+            "month": 8,
+            "day": 5,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1392-08-05T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28208"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q28208"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-joseon",
+      "qid": "Q28179",
+      "qid_relation": "topic",
+      "name_ko": "조선 시대",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "state:joseon"
+      ],
+      "time": {
+        "start": {
+          "year": 1392,
+          "earliest": 1392,
+          "latest": 1392,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 1876,
+          "earliest": 1876,
+          "latest": 1876,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "editorial",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q28179"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q28179"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P571",
+          "value": {
+            "year": 1392,
+            "earliest": 1392,
+            "latest": 1392,
+            "month": 8,
+            "day": 5,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1392-08-05T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28179"
+        },
+        {
+          "property": "P576",
+          "value": {
+            "year": 1897,
+            "earliest": 1897,
+            "latest": 1897,
+            "month": 10,
+            "day": 12,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1897-10-12T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28179"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q28179"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-opening",
+      "qid": "Q28233",
+      "qid_relation": "topic",
+      "name_ko": "개항기·대한제국",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "state:korean-empire"
+      ],
+      "time": {
+        "start": {
+          "year": 1876,
+          "earliest": 1876,
+          "latest": 1876,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 1910,
+          "earliest": 1910,
+          "latest": 1910,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "editorial",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q28233"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q28233"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P571",
+          "value": {
+            "year": 1897,
+            "earliest": 1897,
+            "latest": 1897,
+            "month": 10,
+            "day": 12,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1897-10-12T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28233"
+        },
+        {
+          "property": "P576",
+          "value": {
+            "year": 1910,
+            "earliest": 1910,
+            "latest": 1910,
+            "month": 8,
+            "day": 29,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1910-08-29T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q28233"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q28233"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-colonial",
+      "qid": "Q503585",
+      "qid_relation": "equivalent",
+      "name_ko": "일제 강점기",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "event:Q106234557:1910",
+        "event:Q11245860:1920",
+        "event:Q11265337:1919",
+        "event:Q11268479:1921",
+        "event:Q11271105:1912",
+        "event:Q11286597:1923",
+        "event:Q11517864:1933",
+        "event:Q11663966:1931",
+        "event:Q12580571:1919",
+        "event:Q12586341:1927",
+        "event:Q12589574:1926",
+        "event:Q28700164:1932",
+        "event:Q482525:1919",
+        "event:Q483766:1911",
+        "event:Q491240:1932",
+        "event:Q623533:1927",
+        "event:Q626667:1922",
+        "state:provisional-korea"
+      ],
+      "time": {
+        "start": {
+          "year": 1910,
+          "earliest": 1910,
+          "latest": 1910,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 1945,
+          "earliest": 1945,
+          "latest": 1945,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "conventional",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q503585"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q503585"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P571",
+          "value": {
+            "year": 1910,
+            "earliest": 1910,
+            "latest": 1910,
+            "month": 8,
+            "day": 29,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1910-08-29T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q503585"
+        },
+        {
+          "property": "P576",
+          "value": {
+            "year": 1945,
+            "earliest": 1945,
+            "latest": 1945,
+            "month": 9,
+            "day": 12,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1945-09-12T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q503585"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q503585"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-liberation",
+      "qid": "Q484104",
+      "qid_relation": "topic",
+      "name_ko": "광복·정부 수립기",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "event:Q12596055:1946",
+        "event:Q12615905:1946",
+        "event:Q5047947:1945",
+        "event:Q7865409:1947"
+      ],
+      "time": {
+        "start": {
+          "year": 1945,
+          "earliest": 1945,
+          "latest": 1945,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 1948,
+          "earliest": 1948,
+          "latest": 1948,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "editorial",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q484104"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q484104"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P571",
+          "value": {
+            "year": 1945,
+            "earliest": 1945,
+            "latest": 1945,
+            "month": 9,
+            "day": 12,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1945-09-12T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q484104"
+        },
+        {
+          "property": "P576",
+          "value": {
+            "year": 1948,
+            "earliest": 1948,
+            "latest": 1948,
+            "month": 8,
+            "day": 15,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1948-08-15T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q484104"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q484104"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:kr-republic",
+      "qid": "Q884",
+      "qid_relation": "equivalent",
+      "name_ko": "대한민국",
+      "lane": "한국",
+      "kind": "period",
+      "parent_id": "root:korea",
+      "child_ids": [
+        "state:north-korea",
+        "state:south-korea"
+      ],
+      "time": {
+        "start": {
+          "year": 1948,
+          "earliest": 1948,
+          "latest": 1948,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": null,
+        "boundary_kind": "open",
+        "open_end": true
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q884"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q884"
+        ]
+      },
+      "note": "존속 중. 끝 연도를 임의로 정하지 않음.",
+      "wikidata_times": [
+        {
+          "property": "P571",
+          "value": {
+            "year": 1948,
+            "earliest": 1948,
+            "latest": 1948,
+            "month": 8,
+            "day": 15,
+            "precision": 11,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1948-08-15T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q884"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q884"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:world-ancient",
+      "qid": "Q41493",
+      "qid_relation": "equivalent",
+      "name_ko": "고대 문명",
+      "lane": "세계",
+      "kind": "period",
+      "parent_id": "root:world",
+      "child_ids": [
+        "event:Q187979:-3100",
+        "state:akkad",
+        "state:assyria",
+        "state:babylon",
+        "state:egypt",
+        "state:hittite",
+        "state:jomon",
+        "state:kush",
+        "state:macedon",
+        "state:shang",
+        "state:western-zhou",
+        "state:xia"
+      ],
+      "time": {
+        "start": {
+          "year": -3500,
+          "earliest": -3500,
+          "latest": -3500,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": true
+        },
+        "end": {
+          "year": -800,
+          "earliest": -800,
+          "latest": -800,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "approximate",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q41493"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q41493"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": null,
+            "earliest": -4000,
+            "latest": -3001,
+            "month": null,
+            "day": null,
+            "precision": 6,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "-3200-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q41493"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": null,
+            "earliest": 401,
+            "latest": 500,
+            "month": null,
+            "day": null,
+            "precision": 7,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+0500-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q41493"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q41493"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:world-classical",
+      "qid": "Q486761",
+      "qid_relation": "equivalent",
+      "name_ko": "고전 시대",
+      "lane": "세계",
+      "kind": "period",
+      "parent_id": "root:world",
+      "child_ids": [
+        "event:Q1025466:-44",
+        "event:Q180764:313",
+        "event:Q194378:-73",
+        "event:Q223767:-508",
+        "event:Q7209:-202",
+        "state:achaemenid",
+        "state:byzantine",
+        "state:cheng-han",
+        "state:eastern-han",
+        "state:eastern-jin",
+        "state:eastern-zhou",
+        "state:former-liang",
+        "state:former-qin",
+        "state:former-yan",
+        "state:gupta",
+        "state:han-zhao",
+        "state:kofun",
+        "state:later-liang-16",
+        "state:later-qin",
+        "state:later-yan",
+        "state:later-zhao",
+        "state:liu-song",
+        "state:maurya",
+        "state:northern-liang",
+        "state:northern-wei",
+        "state:northern-yan",
+        "state:parthian",
+        "state:qin",
+        "state:roman-republic",
+        "state:rome",
+        "state:sasanian",
+        "state:shu",
+        "state:southern-liang",
+        "state:southern-yan",
+        "state:wei",
+        "state:western-han",
+        "state:western-jin",
+        "state:western-liang",
+        "state:western-qin",
+        "state:wu",
+        "state:xia-16",
+        "state:xin",
+        "state:yayoi"
+      ],
+      "time": {
+        "start": {
+          "year": -800,
+          "earliest": -800,
+          "latest": -800,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 476,
+          "earliest": 476,
+          "latest": 476,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "conventional",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q486761"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q486761"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": null,
+            "earliest": -800,
+            "latest": -701,
+            "month": null,
+            "day": null,
+            "precision": 7,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "-0799-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q486761"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": null,
+            "earliest": 201,
+            "latest": 300,
+            "month": null,
+            "day": null,
+            "precision": 7,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+0300-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q486761"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q486761"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:world-medieval",
+      "qid": "Q12554",
+      "qid_relation": "equivalent",
+      "name_ko": "중세",
+      "lane": "세계",
+      "kind": "period",
+      "parent_id": "root:world",
+      "child_ids": [
+        "event:Q12519:1215",
+        "event:Q12551:1337",
+        "event:Q131482:622",
+        "event:Q134840:843",
+        "event:Q200485:1066",
+        "event:Q3044:800",
+        "event:Q42005:1347",
+        "event:Q498871:1381",
+        "event:Q51649:1096",
+        "event:Q608613:476",
+        "state:abbasid",
+        "state:asuka",
+        "state:aztec",
+        "state:carolingian",
+        "state:chen",
+        "state:chu-10",
+        "state:delhi",
+        "state:eastern-wei",
+        "state:former-shu",
+        "state:heian",
+        "state:holy-roman",
+        "state:inca",
+        "state:jin-jurchen",
+        "state:jingnan",
+        "state:kamakura",
+        "state:khmer",
+        "state:later-han",
+        "state:later-jin",
+        "state:later-liang",
+        "state:later-shu",
+        "state:later-tang",
+        "state:later-zhou",
+        "state:liang",
+        "state:liao",
+        "state:mali",
+        "state:min-10",
+        "state:ming",
+        "state:mongol",
+        "state:muromachi",
+        "state:nanboku",
+        "state:nara",
+        "state:northern-han",
+        "state:northern-qi",
+        "state:northern-zhou",
+        "state:ottoman",
+        "state:portuguese",
+        "state:rashidun",
+        "state:song",
+        "state:southern-han",
+        "state:southern-qi",
+        "state:southern-tang",
+        "state:sui",
+        "state:tang",
+        "state:timurid",
+        "state:umayyad",
+        "state:western-wei",
+        "state:western-xia",
+        "state:wu-10",
+        "state:wuyue",
+        "state:yuan"
+      ],
+      "time": {
+        "start": {
+          "year": 476,
+          "earliest": 476,
+          "latest": 476,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 1453,
+          "earliest": 1453,
+          "latest": 1453,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "conventional",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q12554"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q12554"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": 476,
+            "earliest": 476,
+            "latest": 476,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+0476-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q12554"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": 1520,
+            "earliest": 1520,
+            "latest": 1520,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1520-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q12554"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": null,
+            "earliest": 1500,
+            "latest": 1509,
+            "month": null,
+            "day": null,
+            "precision": 8,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1500-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q12554"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": 1492,
+            "earliest": 1492,
+            "latest": 1492,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1492-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q12554"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": 1453,
+            "earliest": 1453,
+            "latest": 1453,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1453-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q12554"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": 1517,
+            "earliest": 1517,
+            "latest": 1517,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1517-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q12554"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q12554"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:world-early-modern",
+      "qid": "Q5308718",
+      "qid_relation": "topic",
+      "name_ko": "근세",
+      "lane": "세계",
+      "kind": "period",
+      "parent_id": "root:world",
+      "child_ids": [
+        "event:Q1225170:1519",
+        "event:Q127912:1776",
+        "event:Q150995:1648",
+        "event:Q157506:1517",
+        "event:Q158075:1455",
+        "event:Q179684:1588",
+        "event:Q18578423:1492",
+        "event:Q189508:1688",
+        "event:Q205921:1687",
+        "event:Q219447:1689",
+        "event:Q2269:1760",
+        "event:Q392226:1534",
+        "event:Q80330:1642",
+        "event:Q845981:1543",
+        "event:Q951383:1498",
+        "state:azuchi",
+        "state:british",
+        "state:edo",
+        "state:mughal",
+        "state:qing",
+        "state:russian",
+        "state:safavid",
+        "state:sengoku",
+        "state:songhai",
+        "state:spanish"
+      ],
+      "time": {
+        "start": {
+          "year": 1453,
+          "earliest": 1453,
+          "latest": 1453,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 1789,
+          "earliest": 1789,
+          "latest": 1789,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "editorial",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q5308718"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q5308718"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": null,
+            "earliest": 1401,
+            "latest": 1500,
+            "month": null,
+            "day": null,
+            "precision": 7,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985786",
+            "raw": "+1500-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q5308718"
+        },
+        {
+          "property": "P582",
+          "value": {
+            "year": null,
+            "earliest": 1701,
+            "latest": 1800,
+            "month": null,
+            "day": null,
+            "precision": 7,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1800-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q5308718"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q5308718"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:world-modern",
+      "qid": "Q6495391",
+      "qid_relation": "topic",
+      "name_ko": "근대",
+      "lane": "세계",
+      "kind": "period",
+      "parent_id": "root:world",
+      "child_ids": [
+        "event:Q133132:1871",
+        "event:Q154705:1871",
+        "event:Q172579:1861",
+        "event:Q214028:1830",
+        "event:Q238262:1842",
+        "event:Q3588:1848",
+        "event:Q46362:1814",
+        "event:Q6534:1789",
+        "event:Q689128:1791",
+        "event:Q8676:1861",
+        "event:Q973118:1804",
+        "state:austria-hungary",
+        "state:austrian",
+        "state:french",
+        "state:german",
+        "state:japan-empire",
+        "state:meiji",
+        "state:republic-china",
+        "state:taisho"
+      ],
+      "time": {
+        "start": {
+          "year": 1789,
+          "earliest": 1789,
+          "latest": 1789,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": {
+          "year": 1914,
+          "earliest": 1914,
+          "latest": 1914,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "boundary_kind": "editorial",
+        "open_end": false
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q6495391"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q6495391"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": null,
+            "earliest": 1701,
+            "latest": 1800,
+            "month": null,
+            "day": null,
+            "precision": 7,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1800-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q6495391"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q6495391"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "period:world-contemporary",
+      "qid": "Q186075",
+      "qid_relation": "topic",
+      "name_ko": "현대",
+      "lane": "세계",
+      "kind": "period",
+      "parent_id": "root:world",
+      "child_ids": [
+        "event:Q1065:1945",
+        "event:Q126065:1979",
+        "event:Q162401:1968",
+        "event:Q1661579:1947",
+        "event:Q171375:1947",
+        "event:Q199820:1919",
+        "event:Q208191:1955",
+        "event:Q316817:1973",
+        "event:Q38130:1920",
+        "event:Q42976:1917",
+        "event:Q43653:1969",
+        "event:Q458:1993",
+        "event:Q49101:1956",
+        "event:Q56039:1990",
+        "event:Q69163529:1989",
+        "event:Q7813:1948",
+        "event:Q957012:1994",
+        "state:heisei",
+        "state:japan",
+        "state:prc",
+        "state:reiwa",
+        "state:showa",
+        "state:soviet"
+      ],
+      "time": {
+        "start": {
+          "year": 1914,
+          "earliest": 1914,
+          "latest": 1914,
+          "month": null,
+          "day": null,
+          "precision": 9,
+          "calendar_model": null,
+          "approximate": false
+        },
+        "end": null,
+        "boundary_kind": "editorial",
+        "open_end": true
+      },
+      "field_sources": {
+        "name_ko": [
+          "https://contents.history.go.kr/front/tg/main.do",
+          "https://www.wikidata.org/wiki/Q186075"
+        ],
+        "time": [
+          "https://www.wikidata.org/wiki/Q186075"
+        ]
+      },
+      "note": "학습용 경계. 시대 구분은 지역·학설에 따라 겹치며 보편적 국경이나 확정 연대가 아니다. 2333 BCE는 건국 전승.",
+      "wikidata_times": [
+        {
+          "property": "P580",
+          "value": {
+            "year": 1945,
+            "earliest": 1945,
+            "latest": 1945,
+            "month": null,
+            "day": null,
+            "precision": 9,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1945-00-00T00:00:00Z",
+            "approximate": false,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q186075"
+        },
+        {
+          "property": "P580",
+          "value": {
+            "year": null,
+            "earliest": 1801,
+            "latest": 1900,
+            "month": null,
+            "day": null,
+            "precision": 7,
+            "calendar_model": "http://www.wikidata.org/entity/Q1985727",
+            "raw": "+1900-00-00T00:00:00Z",
+            "approximate": true,
+            "before": 0,
+            "after": 0
+          },
+          "source_url": "https://www.wikidata.org/wiki/Q186075"
+        }
+      ],
+      "external_ids": {
+        "wikidata": "Q186075"
+      },
+      "source_snapshot_date": "2026-12-11"
+    }
+  ],
+  "roots": [
+    {
+      "id": "root:korea",
+      "qid": "Q18097",
+      "qid_relation": "topic",
+      "name_ko": "한국사",
+      "kind": "root",
+      "parent_id": null,
+      "child_ids": [
+        "period:kr-prehistory",
+        "period:kr-gojoseon",
+        "period:kr-three",
+        "period:kr-north-south",
+        "period:kr-later-three",
+        "period:kr-goryeo",
+        "period:kr-joseon",
+        "period:kr-opening",
+        "period:kr-colonial",
+        "period:kr-liberation",
+        "period:kr-republic"
+      ],
+      "time": {
+        "start": null,
+        "end": null,
+        "open_end": true
+      },
+      "external_ids": {
+        "wikidata": "Q18097"
+      },
+      "source_snapshot_date": "2026-12-11"
+    },
+    {
+      "id": "root:world",
+      "qid": "Q2",
+      "qid_relation": "topic",
+      "name_ko": "세계사",
+      "kind": "root",
+      "parent_id": null,
+      "child_ids": [
+        "period:world-ancient",
+        "period:world-classical",
+        "period:world-medieval",
+        "period:world-early-modern",
+        "period:world-modern",
+        "period:world-contemporary"
+      ],
+      "time": {
+        "start": null,
+        "end": null,
+        "open_end": true
+      },
+      "external_ids": {
+        "wikidata": "Q2"
+      },
+      "source_snapshot_date": "2026-12-11"
+    }
+  ]
+}

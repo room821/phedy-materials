@@ -22,7 +22,9 @@
     "목분절",
     "목척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#D2AC39",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 C2분절",
@@ -37,7 +39,9 @@
     "목분절",
     "목척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F6D970",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 C3분절",
@@ -52,7 +56,9 @@
     "목분절",
     "목척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#D2AC39",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 C4분절",
@@ -67,7 +73,9 @@
     "목분절",
     "목척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F6D970",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 C5분절",
@@ -82,7 +90,9 @@
     "목분절",
     "목척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#D2AC39",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 C6분절",
@@ -97,7 +107,9 @@
     "목분절",
     "목척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F6D970",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 C7분절",
@@ -112,7 +124,9 @@
     "목분절",
     "목척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#D2AC39",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 C8분절",
@@ -127,7 +141,9 @@
     "목분절",
     "목척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F6D970",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T1분절",
@@ -142,7 +158,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C97636",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T2분절",
@@ -157,7 +175,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F4B775",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T3분절",
@@ -172,7 +192,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C97636",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T4분절",
@@ -187,7 +209,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F4B775",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T5분절",
@@ -202,7 +226,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C97636",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T6분절",
@@ -217,7 +243,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F4B775",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T7분절",
@@ -232,7 +260,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C97636",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T8분절",
@@ -247,7 +277,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F4B775",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T9분절",
@@ -262,7 +294,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C97636",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T10분절",
@@ -277,7 +311,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F4B775",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T11분절",
@@ -292,7 +328,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C97636",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 T12분절",
@@ -307,7 +345,9 @@
     "가슴분절",
     "가슴척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#F4B775",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 L1분절",
@@ -322,7 +362,9 @@
     "허리분절",
     "허리척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#518B78",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 L2분절",
@@ -337,7 +379,9 @@
     "허리분절",
     "허리척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#99C7AD",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 L3분절",
@@ -352,7 +396,9 @@
     "허리분절",
     "허리척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#518B78",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 L4분절",
@@ -367,7 +413,9 @@
     "허리분절",
     "허리척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#99C7AD",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 L5분절",
@@ -382,7 +430,9 @@
     "허리분절",
     "허리척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#518B78",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 S1분절",
@@ -397,7 +447,9 @@
     "엉치분절",
     "엉치척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C9AFDE",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 S2분절",
@@ -412,7 +464,9 @@
     "엉치분절",
     "엉치척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#8A72AD",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 S3분절",
@@ -427,7 +481,9 @@
     "엉치분절",
     "엉치척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C9AFDE",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 S4분절",
@@ -442,7 +498,9 @@
     "엉치분절",
     "엉치척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#8A72AD",
+   "display_alpha": 1
   },
   {
    "name_ko": "척수 S5분절",
@@ -457,7 +515,9 @@
     "엉치분절",
     "엉치척수"
    ],
-   "made": false
+   "made": false,
+   "color": "#C9AFDE",
+   "display_alpha": 1
   }
  ],
  "segment_levels": {
@@ -776,5 +836,20 @@
   ]
  },
  "vertebral_bodies_note": "C1 은 고리 전체, C2 는 치아돌기를 뺀 몸통 아래쪽만 잡혀 위 목 높이 대응은 손으로 고침",
- "canal_fit": "척주관 가운데 줄: skeleton(BodyParts3D) 척추뼈 단면(3 mm 간격)의 정중 구멍 중심을 부드럽게 이은 줄. 척수 꼭짓점이 뼈 속에 든 것 0%"
+ "canal_fit": "척주관 가운데 줄: skeleton(BodyParts3D) 척추뼈 단면(3 mm 간격)의 정중 구멍 중심을 부드럽게 이은 줄. 척수 꼭짓점이 뼈 속에 든 것 0%",
+ "view": {
+  "target": "all",
+  "from": [
+   0,
+   0,
+   1
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "fit": "tight",
+  "distance": 1.08
+ }
 }

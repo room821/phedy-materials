@@ -1,0 +1,2947 @@
+{
+  "id": "liver-sinusoid-diagram-3d",
+  "version": 1,
+  "revision": "liver-pair-human-review-3",
+  "title_ko": "간세포 정리판 · 두 간판과 사이 굴 공간",
+  "file": "liver-sinusoid-diagram.glb",
+  "units": "um",
+  "unit_um": 1,
+  "meters_per_unit": 1e-06,
+  "default_scene": "whole",
+  "parts": [
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__cell98",
+      "name_ko": "간세포 98 · 추정 외형 정리",
+      "name_en": "Hepatocyte",
+      "color": "#DEB289",
+      "color_rgb": [
+        222,
+        178,
+        137
+      ],
+      "display_alpha": 0.42,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance98; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 98,
+        "boundary_inferred": true,
+        "mask_sha256": "9701647b0e5ddebf4cd565b4350fd2d5dd51c5490eeea8a3ba86670a15e0ec10",
+        "rotation": [
+          [
+            0.03144226847219937,
+            0.9993790107563375,
+            0.01590523853974683
+          ],
+          [
+            0.9145230936039755,
+            -0.035186350634677,
+            0.4030005359723828
+          ],
+          [
+            0.40330992427454143,
+            0.0018744569073946766,
+            -0.9150615232829791
+          ]
+        ],
+        "source_centroid_um": [
+          28.708189052069425,
+          43.1094344459279,
+          38.06294045393859
+        ],
+        "translation_um": [
+          -10.25,
+          9.148434346493948,
+          0.0
+        ],
+        "uniform_scale": 1
+      },
+      "nodes": [
+        "liver.hepatocyte__cell98"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          -19.545350985831643,
+          1.734803560158218,
+          -9.421943061300578
+        ],
+        [
+          -1.186596406572411,
+          16.411041394669013,
+          8.069003543199372
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__nucleus98",
+      "name_ko": "핵 · 세포98",
+      "name_en": "Hepatocyte",
+      "color": "#8E7DBC",
+      "color_rgb": [
+        142,
+        125,
+        188
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance98; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline. Internal registered nucleus; same cell rigid transform. Ten largest intersecting mitochondrial instances retained for diagram clarity; smaller mitochondria and ER omitted.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 98,
+        "boundary_inferred": true,
+        "mask_sha256": "9701647b0e5ddebf4cd565b4350fd2d5dd51c5490eeea8a3ba86670a15e0ec10",
+        "rotation": [
+          [
+            0.03144226847219937,
+            0.9993790107563375,
+            0.01590523853974683
+          ],
+          [
+            0.9145230936039755,
+            -0.035186350634677,
+            0.4030005359723828
+          ],
+          [
+            0.40330992427454143,
+            0.0018744569073946766,
+            -0.9150615232829791
+          ]
+        ],
+        "source_centroid_um": [
+          28.708189052069425,
+          43.1094344459279,
+          38.06294045393859
+        ],
+        "translation_um": [
+          -10.25,
+          9.148434346493948,
+          0.0
+        ],
+        "uniform_scale": 1,
+        "mitochondrial_instance_ids": [],
+        "layer": "nucleus_seg/s3",
+        "working_voxel_nm": 128
+      },
+      "nodes": [
+        "liver.hepatocyte__nucleus98"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          -14.503231629421762,
+          4.367952537034071,
+          -5.1203196073502655
+        ],
+        [
+          -5.946331582023284,
+          13.878417085532366,
+          4.692324908628393
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__mitochondria98",
+      "name_ko": "미토콘드리아 · 세포98",
+      "name_en": "Hepatocyte",
+      "color": "#B86540",
+      "color_rgb": [
+        184,
+        101,
+        64
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance98; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline. Internal registered mitochondria; same cell rigid transform. Ten largest intersecting mitochondrial instances retained for diagram clarity; smaller mitochondria and ER omitted.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 98,
+        "boundary_inferred": true,
+        "mask_sha256": "9701647b0e5ddebf4cd565b4350fd2d5dd51c5490eeea8a3ba86670a15e0ec10",
+        "rotation": [
+          [
+            0.03144226847219937,
+            0.9993790107563375,
+            0.01590523853974683
+          ],
+          [
+            0.9145230936039755,
+            -0.035186350634677,
+            0.4030005359723828
+          ],
+          [
+            0.40330992427454143,
+            0.0018744569073946766,
+            -0.9150615232829791
+          ]
+        ],
+        "source_centroid_um": [
+          28.708189052069425,
+          43.1094344459279,
+          38.06294045393859
+        ],
+        "translation_um": [
+          -10.25,
+          9.148434346493948,
+          0.0
+        ],
+        "uniform_scale": 1,
+        "mitochondrial_instance_ids": [
+          15619,
+          79179,
+          61469,
+          35640,
+          58022,
+          35643,
+          19903,
+          55785,
+          1626,
+          79169
+        ],
+        "layer": "mito_seg/s3",
+        "working_voxel_nm": 128
+      },
+      "nodes": [
+        "liver.hepatocyte__mitochondria98"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          -17.20579337806737,
+          3.3626667064339975,
+          -7.386877485101714
+        ],
+        [
+          -4.775191434936183,
+          15.515644988323988,
+          7.596327193170121
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__cell127",
+      "name_ko": "간세포 127 · 추정 외형 정리",
+      "name_en": "Hepatocyte",
+      "color": "#DEB289",
+      "color_rgb": [
+        222,
+        178,
+        137
+      ],
+      "display_alpha": 0.42,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance127; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 127,
+        "boundary_inferred": true,
+        "mask_sha256": "222159382ef0af746caa2ffbdb7186d6af093685d75cebf5503cc736a6187651",
+        "rotation": [
+          [
+            0.46454498235388064,
+            0.7777733910448104,
+            -0.423398761869339
+          ],
+          [
+            0.8772752925458894,
+            -0.46940181003990467,
+            0.10024969735508107
+          ],
+          [
+            -0.1207725981270449,
+            -0.41800776657128974,
+            -0.9003796347251116
+          ]
+        ],
+        "source_centroid_um": [
+          20.281998617396837,
+          56.12999308698417,
+          39.624417214331146
+        ],
+        "translation_um": [
+          10.25,
+          10.076100842622486,
+          0.0
+        ],
+        "uniform_scale": 1
+      },
+      "nodes": [
+        "liver.hepatocyte__cell127"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          0.6445519827322741,
+          2.3343422207476268,
+          -8.641147593730237
+        ],
+        [
+          19.6550329598169,
+          18.698213561725066,
+          9.28237722772578
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__nucleus127",
+      "name_ko": "핵 · 세포127",
+      "name_en": "Hepatocyte",
+      "color": "#8E7DBC",
+      "color_rgb": [
+        142,
+        125,
+        188
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance127; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline. Internal registered nucleus; same cell rigid transform. Ten largest intersecting mitochondrial instances retained for diagram clarity; smaller mitochondria and ER omitted.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 127,
+        "boundary_inferred": true,
+        "mask_sha256": "222159382ef0af746caa2ffbdb7186d6af093685d75cebf5503cc736a6187651",
+        "rotation": [
+          [
+            0.46454498235388064,
+            0.7777733910448104,
+            -0.423398761869339
+          ],
+          [
+            0.8772752925458894,
+            -0.46940181003990467,
+            0.10024969735508107
+          ],
+          [
+            -0.1207725981270449,
+            -0.41800776657128974,
+            -0.9003796347251116
+          ]
+        ],
+        "source_centroid_um": [
+          20.281998617396837,
+          56.12999308698417,
+          39.624417214331146
+        ],
+        "translation_um": [
+          10.25,
+          10.076100842622486,
+          0.0
+        ],
+        "uniform_scale": 1,
+        "mitochondrial_instance_ids": [],
+        "layer": "nucleus_seg/s3",
+        "working_voxel_nm": 128
+      },
+      "nodes": [
+        "liver.hepatocyte__nucleus127"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          6.323479342091366,
+          5.487356544882703,
+          -5.568180130721393
+        ],
+        [
+          15.474229038036306,
+          14.721367042110547,
+          4.100647492228044
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__mitochondria127",
+      "name_ko": "미토콘드리아 · 세포127",
+      "name_en": "Hepatocyte",
+      "color": "#B86540",
+      "color_rgb": [
+        184,
+        101,
+        64
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance127; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline. Internal registered mitochondria; same cell rigid transform. Ten largest intersecting mitochondrial instances retained for diagram clarity; smaller mitochondria and ER omitted.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 127,
+        "boundary_inferred": true,
+        "mask_sha256": "222159382ef0af746caa2ffbdb7186d6af093685d75cebf5503cc736a6187651",
+        "rotation": [
+          [
+            0.46454498235388064,
+            0.7777733910448104,
+            -0.423398761869339
+          ],
+          [
+            0.8772752925458894,
+            -0.46940181003990467,
+            0.10024969735508107
+          ],
+          [
+            -0.1207725981270449,
+            -0.41800776657128974,
+            -0.9003796347251116
+          ]
+        ],
+        "source_centroid_um": [
+          20.281998617396837,
+          56.12999308698417,
+          39.624417214331146
+        ],
+        "translation_um": [
+          10.25,
+          10.076100842622486,
+          0.0
+        ],
+        "uniform_scale": 1,
+        "mitochondrial_instance_ids": [
+          41237,
+          32794,
+          32793,
+          74510,
+          60792,
+          15997,
+          19294,
+          78004,
+          19292,
+          67810
+        ],
+        "layer": "mito_seg/s3",
+        "working_voxel_nm": 128
+      },
+      "nodes": [
+        "liver.hepatocyte__mitochondria127"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          4.136714835745267,
+          3.927520576524352,
+          -7.675690577577369
+        ],
+        [
+          17.781316257425793,
+          15.104163958820497,
+          6.711585252544867
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__cell141",
+      "name_ko": "간세포 141 · 추정 외형 정리",
+      "name_en": "Hepatocyte",
+      "color": "#DEB289",
+      "color_rgb": [
+        222,
+        178,
+        137
+      ],
+      "display_alpha": 0.42,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance141; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 141,
+        "boundary_inferred": true,
+        "mask_sha256": "e55e7a9ded5e490c2cde3152752ef6f1d50771b7461ac2559b2577e7237be71c",
+        "rotation": [
+          [
+            -0.12234212713914966,
+            0.9869143393824118,
+            0.10503566369784212
+          ],
+          [
+            0.3356949201025863,
+            -0.058445059399014905,
+            0.9401558890147764
+          ],
+          [
+            0.9339921437273367,
+            0.15028061003743523,
+            -0.3241518374194258
+          ]
+        ],
+        "source_centroid_um": [
+          43.24485412690269,
+          44.66939101761587,
+          48.63241988028049
+        ],
+        "translation_um": [
+          -10.25,
+          -10.823425529049738,
+          0.0
+        ],
+        "uniform_scale": 1
+      },
+      "nodes": [
+        "liver.hepatocyte__cell141"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          -19.835697510527606,
+          -19.14511733733035,
+          -9.112088913820276
+        ],
+        [
+          -1.4090646643335738,
+          -2.2825647436689387,
+          9.193224810794064
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__nucleus141",
+      "name_ko": "핵 · 세포141",
+      "name_en": "Hepatocyte",
+      "color": "#8E7DBC",
+      "color_rgb": [
+        142,
+        125,
+        188
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance141; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline. Internal registered nucleus; same cell rigid transform. Ten largest intersecting mitochondrial instances retained for diagram clarity; smaller mitochondria and ER omitted.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 141,
+        "boundary_inferred": true,
+        "mask_sha256": "e55e7a9ded5e490c2cde3152752ef6f1d50771b7461ac2559b2577e7237be71c",
+        "rotation": [
+          [
+            -0.12234212713914966,
+            0.9869143393824118,
+            0.10503566369784212
+          ],
+          [
+            0.3356949201025863,
+            -0.058445059399014905,
+            0.9401558890147764
+          ],
+          [
+            0.9339921437273367,
+            0.15028061003743523,
+            -0.3241518374194258
+          ]
+        ],
+        "source_centroid_um": [
+          43.24485412690269,
+          44.66939101761587,
+          48.63241988028049
+        ],
+        "translation_um": [
+          -10.25,
+          -10.823425529049738,
+          0.0
+        ],
+        "uniform_scale": 1,
+        "mitochondrial_instance_ids": [],
+        "layer": "nucleus_seg/s3",
+        "working_voxel_nm": 128
+      },
+      "nodes": [
+        "liver.hepatocyte__nucleus141"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          -14.627947569304059,
+          -16.30080136338133,
+          -5.427809749439599
+        ],
+        [
+          -6.180621072536857,
+          -6.385862555569516,
+          4.584167376147428
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__mitochondria141",
+      "name_ko": "미토콘드리아 · 세포141",
+      "name_en": "Hepatocyte",
+      "color": "#B86540",
+      "color_rgb": [
+        184,
+        101,
+        64
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance141; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline. Internal registered mitochondria; same cell rigid transform. Ten largest intersecting mitochondrial instances retained for diagram clarity; smaller mitochondria and ER omitted.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 141,
+        "boundary_inferred": true,
+        "mask_sha256": "e55e7a9ded5e490c2cde3152752ef6f1d50771b7461ac2559b2577e7237be71c",
+        "rotation": [
+          [
+            -0.12234212713914966,
+            0.9869143393824118,
+            0.10503566369784212
+          ],
+          [
+            0.3356949201025863,
+            -0.058445059399014905,
+            0.9401558890147764
+          ],
+          [
+            0.9339921437273367,
+            0.15028061003743523,
+            -0.3241518374194258
+          ]
+        ],
+        "source_centroid_um": [
+          43.24485412690269,
+          44.66939101761587,
+          48.63241988028049
+        ],
+        "translation_um": [
+          -10.25,
+          -10.823425529049738,
+          0.0
+        ],
+        "uniform_scale": 1,
+        "mitochondrial_instance_ids": [
+          20005,
+          5962,
+          74781,
+          52821,
+          33071,
+          50246,
+          74785,
+          8103,
+          1038,
+          16613
+        ],
+        "layer": "mito_seg/s3",
+        "working_voxel_nm": 128
+      },
+      "nodes": [
+        "liver.hepatocyte__mitochondria141"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          -17.34910507338185,
+          -18.306836843313548,
+          -8.428403752127869
+        ],
+        [
+          -2.727238853322418,
+          -4.943338848796383,
+          4.144802604266943
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__cell89",
+      "name_ko": "간세포 89 · 추정 외형 정리",
+      "name_en": "Hepatocyte",
+      "color": "#DEB289",
+      "color_rgb": [
+        222,
+        178,
+        137
+      ],
+      "display_alpha": 0.42,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance89; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 89,
+        "boundary_inferred": true,
+        "mask_sha256": "495ace52663e53cee41504cf8cacd80551b417ba5254d68d0d7927f725b4ccab",
+        "rotation": [
+          [
+            -0.3578121349166785,
+            0.1702502111139996,
+            0.9181423319518637
+          ],
+          [
+            -0.36871402654102114,
+            -0.9291031057804814,
+            0.028589953846947087
+          ],
+          [
+            0.8579163378431929,
+            -0.3283021237285891,
+            0.39521800669633245
+          ]
+        ],
+        "source_centroid_um": [
+          39.74293175412936,
+          32.14275651956763,
+          28.479413506474977
+        ],
+        "translation_um": [
+          10.25,
+          -9.434533414931924,
+          0.0
+        ],
+        "uniform_scale": 1
+      },
+      "nodes": [
+        "liver.hepatocyte__cell89"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          -0.09759630246126605,
+          -16.37264485630435,
+          -8.617572101792055
+        ],
+        [
+          20.46916858642534,
+          -1.1560532270573596,
+          9.436537295183452
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__nucleus89",
+      "name_ko": "핵 · 세포89",
+      "name_en": "Hepatocyte",
+      "color": "#8E7DBC",
+      "color_rgb": [
+        142,
+        125,
+        188
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance89; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline. Internal registered nucleus; same cell rigid transform. Ten largest intersecting mitochondrial instances retained for diagram clarity; smaller mitochondria and ER omitted.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 89,
+        "boundary_inferred": true,
+        "mask_sha256": "495ace52663e53cee41504cf8cacd80551b417ba5254d68d0d7927f725b4ccab",
+        "rotation": [
+          [
+            -0.3578121349166785,
+            0.1702502111139996,
+            0.9181423319518637
+          ],
+          [
+            -0.36871402654102114,
+            -0.9291031057804814,
+            0.028589953846947087
+          ],
+          [
+            0.8579163378431929,
+            -0.3283021237285891,
+            0.39521800669633245
+          ]
+        ],
+        "source_centroid_um": [
+          39.74293175412936,
+          32.14275651956763,
+          28.479413506474977
+        ],
+        "translation_um": [
+          10.25,
+          -9.434533414931924,
+          0.0
+        ],
+        "uniform_scale": 1,
+        "mitochondrial_instance_ids": [],
+        "layer": "nucleus_seg/s3",
+        "working_voxel_nm": 128
+      },
+      "nodes": [
+        "liver.hepatocyte__nucleus89"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          6.540683019252427,
+          -14.005874636355475,
+          -2.021365211339064
+        ],
+        [
+          14.464268146135517,
+          -6.259188098155016,
+          5.1879818036725185
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.hepatocyte",
+      "node": "liver.hepatocyte__mitochondria89",
+      "name_ko": "미토콘드리아 · 세포89",
+      "name_en": "Hepatocyte",
+      "color": "#B86540",
+      "color_rgb": [
+        184,
+        101,
+        64
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "COSEM jrc_mus-liver nucleus instance89; PM/ECS-seeded inferred cell boundary. Measured unique cell surface rigidly rotated and translated into a one-cell-thick teaching row. No cell clones, no manufactured cell outline. Internal registered mitochondria; same cell rigid transform. Ten largest intersecting mitochondrial instances retained for diagram clarity; smaller mitochondria and ER omitted.",
+      "source": {
+        "dataset": "jrc_mus-liver",
+        "instance_id": 89,
+        "boundary_inferred": true,
+        "mask_sha256": "495ace52663e53cee41504cf8cacd80551b417ba5254d68d0d7927f725b4ccab",
+        "rotation": [
+          [
+            -0.3578121349166785,
+            0.1702502111139996,
+            0.9181423319518637
+          ],
+          [
+            -0.36871402654102114,
+            -0.9291031057804814,
+            0.028589953846947087
+          ],
+          [
+            0.8579163378431929,
+            -0.3283021237285891,
+            0.39521800669633245
+          ]
+        ],
+        "source_centroid_um": [
+          39.74293175412936,
+          32.14275651956763,
+          28.479413506474977
+        ],
+        "translation_um": [
+          10.25,
+          -9.434533414931924,
+          0.0
+        ],
+        "uniform_scale": 1,
+        "mitochondrial_instance_ids": [
+          58423,
+          24391,
+          38111,
+          83425,
+          15611,
+          1772,
+          79221,
+          41609,
+          53338,
+          48444
+        ],
+        "layer": "mito_seg/s3",
+        "working_voxel_nm": 128
+      },
+      "nodes": [
+        "liver.hepatocyte__mitochondria89"
+      ],
+      "group": "hepatocyte",
+      "bounds": [
+        [
+          3.2812757262923595,
+          -14.704078035534272,
+          -5.218108668052914
+        ],
+        [
+          18.647115000185444,
+          -3.0614155287098903,
+          8.933054984431907
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.sinusoid",
+      "node": "liver.sinusoid__position_only",
+      "name_ko": "굴모세혈관 자리 · 내피 분할 없음",
+      "name_en": "Hepatic sinusoid",
+      "color": "#82BACD",
+      "color_rgb": [
+        130,
+        186,
+        205
+      ],
+      "display_alpha": 0.1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Calculated open tube marking the sinusoidal space between two reorganized hepatocyte rows. Width from local bright-ECS candidate EDT. No measured endothelium or fenestrae.",
+      "role": "position_only",
+      "source": {
+        "calculated": true,
+        "width_um": 3.4346004134396773
+      },
+      "nodes": [
+        "liver.sinusoid__position_only"
+      ],
+      "group": "sinusoid",
+      "bounds": [
+        [
+          -33.0,
+          -1.7173002067198386,
+          -1.7173002067198386
+        ],
+        [
+          33.0,
+          1.7173002067198386,
+          1.7173002067198386
+        ]
+      ],
+      "closed": true
+    },
+    {
+      "structure_id": "liver.canaliculus",
+      "node": "liver.canaliculus__position0_1",
+      "name_ko": "쓸개모세관 자리 · 계산",
+      "name_en": "Bile canaliculus",
+      "color": "#A3B947",
+      "color_rgb": [
+        163,
+        185,
+        71
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Educational canalicular location between apposed hepatocytes within the same plate row; calculated interface seam, NOT observed canalicular segmentation.",
+      "role": "position_only",
+      "source": {
+        "calculated": true,
+        "neighbour_nucleus_ids": [
+          98,
+          127
+        ],
+        "display_diameter_um": 0.7
+      },
+      "nodes": [
+        "liver.canaliculus__position0_1"
+      ],
+      "group": "canaliculus",
+      "bounds": [
+        [
+          -1.3866133127687614,
+          8.185402969562354,
+          -3.3546274141102903
+        ],
+        [
+          1.0410295327347803,
+          11.58938135863736,
+          3.046539716372367
+        ]
+      ],
+      "closed": false
+    },
+    {
+      "structure_id": "liver.canaliculus",
+      "node": "liver.canaliculus__position2_3",
+      "name_ko": "쓸개모세관 자리 · 계산",
+      "name_en": "Bile canaliculus",
+      "color": "#A3B947",
+      "color_rgb": [
+        163,
+        185,
+        71
+      ],
+      "display_alpha": 1,
+      "made": true,
+      "anatomical_identity": "schematic",
+      "evidence_ko": "Educational canalicular location between apposed hepatocytes within the same plate row; calculated interface seam, NOT observed canalicular segmentation.",
+      "role": "position_only",
+      "source": {
+        "calculated": true,
+        "neighbour_nucleus_ids": [
+          141,
+          89
+        ],
+        "display_diameter_um": 0.7
+      },
+      "nodes": [
+        "liver.canaliculus__position2_3"
+      ],
+      "group": "canaliculus",
+      "bounds": [
+        [
+          -1.5478990724200041,
+          -13.90955604371808,
+          -3.0674922174430406
+        ],
+        [
+          0.23398100237864933,
+          -8.124496890783602,
+          2.9557709437904816
+        ]
+      ],
+      "closed": false
+    }
+  ],
+  "mesh_statistics": [
+    {
+      "node": "liver.hepatocyte__cell98",
+      "vertices": 1975,
+      "triangles": 3857,
+      "watertight": false
+    },
+    {
+      "node": "liver.hepatocyte__nucleus98",
+      "vertices": 1102,
+      "triangles": 2200,
+      "watertight": true
+    },
+    {
+      "node": "liver.hepatocyte__mitochondria98",
+      "vertices": 3270,
+      "triangles": 6500,
+      "watertight": false
+    },
+    {
+      "node": "liver.hepatocyte__cell127",
+      "vertices": 2079,
+      "triangles": 4068,
+      "watertight": false
+    },
+    {
+      "node": "liver.hepatocyte__nucleus127",
+      "vertices": 1102,
+      "triangles": 2200,
+      "watertight": true
+    },
+    {
+      "node": "liver.hepatocyte__mitochondria127",
+      "vertices": 3263,
+      "triangles": 6500,
+      "watertight": true
+    },
+    {
+      "node": "liver.hepatocyte__cell141",
+      "vertices": 2056,
+      "triangles": 4017,
+      "watertight": false
+    },
+    {
+      "node": "liver.hepatocyte__nucleus141",
+      "vertices": 1102,
+      "triangles": 2200,
+      "watertight": true
+    },
+    {
+      "node": "liver.hepatocyte__mitochondria141",
+      "vertices": 3261,
+      "triangles": 6500,
+      "watertight": false
+    },
+    {
+      "node": "liver.hepatocyte__cell89",
+      "vertices": 2099,
+      "triangles": 4096,
+      "watertight": false
+    },
+    {
+      "node": "liver.hepatocyte__nucleus89",
+      "vertices": 1102,
+      "triangles": 2200,
+      "watertight": false
+    },
+    {
+      "node": "liver.hepatocyte__mitochondria89",
+      "vertices": 3261,
+      "triangles": 6500,
+      "watertight": false
+    },
+    {
+      "node": "liver.sinusoid__position_only",
+      "vertices": 5120,
+      "triangles": 10240,
+      "watertight": true
+    },
+    {
+      "node": "liver.canaliculus__position0_1",
+      "vertices": 300,
+      "triangles": 580,
+      "watertight": false
+    },
+    {
+      "node": "liver.canaliculus__position2_3",
+      "vertices": 300,
+      "triangles": 580,
+      "watertight": false
+    }
+  ],
+  "structure_registry": "../liver-structures/data.json",
+  "license": "CC BY 4.0",
+  "color_ko": "해부학 식별용 공통색, 조직의 실측 색 아님.",
+  "optimization": {
+    "bytes": 897428,
+    "triangles": 62238,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "review": {
+    "directory": "../../codex/liver-pair/review3"
+  },
+  "source": "OpenOrganelle / Janelia COSEM jrc_mus-liver four distinct PM/ECS boundary estimates and registered organelle segmentations; reorganized teaching layout",
+  "credit": "Janelia Research Campus COSEM / OpenOrganelle CC BY 4.0; Heinrich et al. DOI10.1038/s41586-021-03977-3",
+  "doi": "10.1038/s41586-021-03977-3",
+  "dataset_page": "https://openorganelle.janelia.org/datasets/jrc_mus-liver",
+  "default_camera": {
+    "from_xyz": [
+      0.04,
+      0.06,
+      1
+    ],
+    "up_xyz": [
+      0,
+      1,
+      0
+    ]
+  },
+  "cell_selection": [
+    {
+      "dataset": "jrc_mus-liver",
+      "instance_id": 98,
+      "boundary_inferred": true,
+      "mask_sha256": "9701647b0e5ddebf4cd565b4350fd2d5dd51c5490eeea8a3ba86670a15e0ec10",
+      "rotation": [
+        [
+          0.03144226847219937,
+          0.9993790107563375,
+          0.01590523853974683
+        ],
+        [
+          0.9145230936039755,
+          -0.035186350634677,
+          0.4030005359723828
+        ],
+        [
+          0.40330992427454143,
+          0.0018744569073946766,
+          -0.9150615232829791
+        ]
+      ],
+      "source_centroid_um": [
+        28.708189052069425,
+        43.1094344459279,
+        38.06294045393859
+      ],
+      "translation_um": [
+        -10.25,
+        9.148434346493948,
+        0.0
+      ],
+      "uniform_scale": 1,
+      "row": 0,
+      "source_caliper_um": [
+        14.862268279548218,
+        18.82720526396421,
+        18.4309970133846
+      ],
+      "display_caliper_um": [
+        18.358754579259234,
+        14.676237834510795,
+        18.465282003874393
+      ]
+    },
+    {
+      "dataset": "jrc_mus-liver",
+      "instance_id": 127,
+      "boundary_inferred": true,
+      "mask_sha256": "222159382ef0af746caa2ffbdb7186d6af093685d75cebf5503cc736a6187651",
+      "rotation": [
+        [
+          0.46454498235388064,
+          0.7777733910448104,
+          -0.423398761869339
+        ],
+        [
+          0.8772752925458894,
+          -0.46940181003990467,
+          0.10024969735508107
+        ],
+        [
+          -0.1207725981270449,
+          -0.41800776657128974,
+          -0.9003796347251116
+        ]
+      ],
+      "source_centroid_um": [
+        20.281998617396837,
+        56.12999308698417,
+        39.624417214331146
+      ],
+      "translation_um": [
+        10.25,
+        10.076100842622486,
+        0.0
+      ],
+      "uniform_scale": 1,
+      "row": 0,
+      "source_caliper_um": [
+        16.717601271805293,
+        18.11597273926749,
+        19.174417279052925
+      ],
+      "display_caliper_um": [
+        19.010480977084626,
+        16.614033185597847,
+        17.923524821456017
+      ]
+    },
+    {
+      "dataset": "jrc_mus-liver",
+      "instance_id": 141,
+      "boundary_inferred": true,
+      "mask_sha256": "e55e7a9ded5e490c2cde3152752ef6f1d50771b7461ac2559b2577e7237be71c",
+      "rotation": [
+        [
+          -0.12234212713914966,
+          0.9869143393824118,
+          0.10503566369784212
+        ],
+        [
+          0.3356949201025863,
+          -0.058445059399014905,
+          0.9401558890147764
+        ],
+        [
+          0.9339921437273367,
+          0.15028061003743523,
+          -0.3241518374194258
+        ]
+      ],
+      "source_centroid_um": [
+        43.24485412690269,
+        44.66939101761587,
+        48.63241988028049
+      ],
+      "translation_um": [
+        -10.25,
+        -10.823425529049738,
+        0.0
+      ],
+      "uniform_scale": 1,
+      "row": 1,
+      "source_caliper_um": [
+        18.212250644659797,
+        18.549366847329278,
+        18.422953104273446
+      ],
+      "display_caliper_um": [
+        18.426632846194032,
+        18.01561034491271,
+        18.30531372461434
+      ]
+    },
+    {
+      "dataset": "jrc_mus-liver",
+      "instance_id": 89,
+      "boundary_inferred": true,
+      "mask_sha256": "495ace52663e53cee41504cf8cacd80551b417ba5254d68d0d7927f725b4ccab",
+      "rotation": [
+        [
+          -0.3578121349166785,
+          0.1702502111139996,
+          0.9181423319518637
+        ],
+        [
+          -0.36871402654102114,
+          -0.9291031057804814,
+          0.028589953846947087
+        ],
+        [
+          0.8579163378431929,
+          -0.3283021237285891,
+          0.39521800669633245
+        ]
+      ],
+      "source_centroid_um": [
+        39.74293175412936,
+        32.14275651956763,
+        28.479413506474977
+      ],
+      "translation_um": [
+        10.25,
+        -9.434533414931924,
+        0.0
+      ],
+      "uniform_scale": 1,
+      "row": 1,
+      "source_caliper_um": [
+        15.434466416424169,
+        18.532311422565094,
+        20.87576296268552
+      ],
+      "display_caliper_um": [
+        20.566764888886606,
+        15.35080135535598,
+        18.054109396975505
+      ]
+    }
+  ],
+  "local_measurements": {
+    "method": "Four nucleus-seeded PM/ECS boundary estimates: minimum PCA caliper; bright ECS candidate skeleton: 2x EDT radius. 256nm grid. Local morphology estimate, not endothelial segmentation or a population normal.",
+    "cell_thickness_um": 16.076033844114733,
+    "lumen_candidate_width_um": 3.4346004134396773,
+    "plate_to_lumen_ratio": 4.680612563024453,
+    "cell_calipers_um": [
+      14.862268279548218,
+      16.717601271805293,
+      18.212250644659797,
+      15.434466416424169
+    ],
+    "lumen_width_quantiles_um": [
+      2.172232031805074,
+      3.4346004134396773,
+      5.514408762505732
+    ],
+    "skeleton_samples": 20230,
+    "source": "jrc_mus-liver",
+    "working_voxel_um": 0.256
+  },
+  "sources": [
+    {
+      "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_mus-liver/jrc_mus-liver.n5/labels/nucleus_seg/s3/",
+      "attrs": {
+        "blockSize": [
+          199,
+          100,
+          70
+        ],
+        "compression": {
+          "blocksize": 0,
+          "clevel": 9,
+          "cname": "zstd",
+          "shuffle": 2,
+          "type": "blosc"
+        },
+        "dataType": "uint8",
+        "dimensions": [
+          796,
+          796,
+          558
+        ],
+        "pixelResolution": {
+          "dimensions": [
+            128.0,
+            128.0,
+            128.0
+          ],
+          "unit": "nm"
+        },
+        "transform": {
+          "axes": [
+            "z",
+            "y",
+            "x"
+          ],
+          "order": "C",
+          "scale": [
+            128.0,
+            128.0,
+            128.0
+          ],
+          "translate": [
+            56.0,
+            56.0,
+            56.0
+          ],
+          "units": [
+            "nm",
+            "nm",
+            "nm"
+          ]
+        }
+      },
+      "roi_xyz": [
+        [
+          80,
+          420
+        ],
+        [
+          180,
+          520
+        ],
+        [
+          140,
+          480
+        ]
+      ],
+      "shape": [
+        340,
+        340,
+        340
+      ],
+      "sha256": "6cbc2e9d3f3a26a22179688bb8a2f494ff83906f54d47643a278416807f24416"
+    },
+    {
+      "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_mus-liver/jrc_mus-liver.n5/labels/ecs_seg/s4/",
+      "attrs": {
+        "blockSize": [
+          256,
+          256,
+          256
+        ],
+        "compression": {
+          "blocksize": 0,
+          "clevel": 5,
+          "cname": "lz4",
+          "shuffle": 1,
+          "type": "blosc"
+        },
+        "dataType": "uint8",
+        "dimensions": [
+          1593,
+          1591,
+          1116
+        ],
+        "pixelResolution": {
+          "dimensions": [
+            64.0,
+            64.0,
+            64.0
+          ],
+          "unit": "nm"
+        },
+        "transform": {
+          "axes": [
+            "z",
+            "y",
+            "x"
+          ],
+          "order": "C",
+          "scale": [
+            64.0,
+            64.0,
+            64.0
+          ],
+          "translate": [
+            30.0,
+            30.0,
+            30.0
+          ],
+          "units": [
+            "nm",
+            "nm",
+            "nm"
+          ]
+        }
+      },
+      "roi_xyz": [
+        [
+          160,
+          840
+        ],
+        [
+          360,
+          1040
+        ],
+        [
+          280,
+          960
+        ]
+      ],
+      "shape": [
+        680,
+        680,
+        680
+      ],
+      "sha256": "3d2f1932d010344dbb1f2ce177fa0b468bdc5b9fc693751e129e9222aee4ec7a"
+    },
+    {
+      "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_mus-liver/jrc_mus-liver.n5/labels/mito_seg/s3/",
+      "attrs": {
+        "blockSize": [
+          64,
+          64,
+          64
+        ],
+        "compression": {
+          "blocksize": 0,
+          "clevel": 9,
+          "cname": "zstd",
+          "shuffle": 2,
+          "type": "blosc"
+        },
+        "dataType": "uint32",
+        "dimensions": [
+          796,
+          795,
+          558
+        ],
+        "pixelResolution": {
+          "dimensions": [
+            128.0,
+            128.0,
+            128.0
+          ],
+          "unit": "nm"
+        },
+        "transform": {
+          "axes": [
+            "z",
+            "y",
+            "x"
+          ],
+          "order": "C",
+          "scale": [
+            128.0,
+            128.0,
+            128.0
+          ],
+          "translate": [
+            56.0,
+            56.0,
+            56.0
+          ],
+          "units": [
+            "nm",
+            "nm",
+            "nm"
+          ]
+        }
+      },
+      "roi_xyz": [
+        [
+          80,
+          420
+        ],
+        [
+          180,
+          520
+        ],
+        [
+          140,
+          480
+        ]
+      ],
+      "shape": [
+        340,
+        340,
+        340
+      ],
+      "sha256": "5bdc5c6af08023e3bbc8e1a41a19424f607f8073bcfb642509925b7cc745b2c7"
+    },
+    {
+      "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_mus-liver/jrc_mus-liver.n5/labels/er_seg/s5/",
+      "attrs": {
+        "blockSize": [
+          256,
+          256,
+          256
+        ],
+        "compression": {
+          "blocksize": 0,
+          "clevel": 9,
+          "cname": "zstd",
+          "shuffle": 2,
+          "type": "blosc"
+        },
+        "dataType": "uint16",
+        "dimensions": [
+          796,
+          795,
+          558
+        ],
+        "pixelResolution": {
+          "dimensions": [
+            128.0,
+            128.0,
+            128.0
+          ],
+          "unit": "nm"
+        },
+        "transform": {
+          "axes": [
+            "z",
+            "y",
+            "x"
+          ],
+          "order": "C",
+          "scale": [
+            128.0,
+            128.0,
+            128.0
+          ],
+          "translate": [
+            62.0,
+            62.0,
+            62.0
+          ],
+          "units": [
+            "nm",
+            "nm",
+            "nm"
+          ]
+        }
+      },
+      "roi_xyz": [
+        [
+          80,
+          420
+        ],
+        [
+          180,
+          520
+        ],
+        [
+          140,
+          480
+        ]
+      ],
+      "shape": [
+        340,
+        340,
+        340
+      ],
+      "sha256": "b5bbe60c9584d4894b3375eae116331a094bfc3689bae27b8f485d1c36560b4b"
+    },
+    {
+      "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_mus-liver/jrc_mus-liver.zarr/recon-1/em/fibsem-uint8/s4/",
+      "roi_xyz": [
+        [
+          80,
+          420
+        ],
+        [
+          180,
+          520
+        ],
+        [
+          140,
+          480
+        ]
+      ],
+      "voxel_nm": 128,
+      "translation_nm": 60,
+      "sha256": "5ad2310b2821c66453055402c639af902ec1d6971cd7fa2d458b7ae1fab86d86"
+    },
+    {
+      "url": "https://janelia-cosem-datasets.s3.amazonaws.com/jrc_mus-liver/jrc_mus-liver.n5/labels/pm_seg/s5/",
+      "attrs": {
+        "blockSize": [
+          256,
+          256,
+          256
+        ],
+        "compression": {
+          "blocksize": 0,
+          "clevel": 9,
+          "cname": "zstd",
+          "shuffle": 2,
+          "type": "blosc"
+        },
+        "dataType": "uint8",
+        "dimensions": [
+          796,
+          795,
+          558
+        ],
+        "pixelResolution": {
+          "dimensions": [
+            128.0,
+            128.0,
+            128.0
+          ],
+          "unit": "nm"
+        },
+        "transform": {
+          "axes": [
+            "z",
+            "y",
+            "x"
+          ],
+          "order": "C",
+          "scale": [
+            128.0,
+            128.0,
+            128.0
+          ],
+          "translate": [
+            62.0,
+            62.0,
+            62.0
+          ],
+          "units": [
+            "nm",
+            "nm",
+            "nm"
+          ]
+        }
+      },
+      "roi_xyz": [
+        [
+          80,
+          420
+        ],
+        [
+          180,
+          520
+        ],
+        [
+          140,
+          480
+        ]
+      ],
+      "shape": [
+        340,
+        340,
+        340
+      ],
+      "sha256": "5b58e824047313a5e144dafc8d35b7a6cc8535784205071733769b3c3cc1fe2b"
+    }
+  ],
+  "layout": {
+    "rows": 2,
+    "cells_per_row": 2,
+    "all_instances_unique": true,
+    "one_cell_thick": true,
+    "sinusoid": "calculated position only",
+    "canaliculi": "calculated same-row interface positions"
+  },
+  "limitations_ko": [
+    "생쥐 간 실측을 재배치한 교육용 정리판. 사실판의 원위치 조직 배치와 다르며 사람 공여자와 정합되지 않는다.",
+    "4개의 서로 다른 핵 인스턴스 주변에서 PM/ECS 경계를 추정했다. 수작업 확정 간세포 인스턴스·세포형 주석이 아니다.",
+    "소기관은 각 세포와 같은 강체 변환. 외형은 ¼ 절단.128nm/256nm 작업격자이며 초미세 구조를 합성하지 않았다.",
+    "굴은 옅은 관 모양 자리만 표시. 내피·창·쿠퍼세포 분할은 없다. 녹색 쓸개모세관은 같은 줄 세포 사이의 계산한 자리이며 관강 실측이 아니다.",
+    "가독성를 위해 세포별 미토콘드리아 인스턴스 중 부피 상위10개만 표시했다. ER와 작은 소기관은 생략했다. 녹색 자리는 분할이 아니다."
+  ],
+  "bounds": [
+    [
+      -33.0,
+      -19.14511733733035,
+      -9.421943061300578
+    ],
+    [
+      33.0,
+      18.698213561725066,
+      9.436537295183452
+    ]
+  ],
+  "dimensions_from_mesh": {
+    "extents_um": [
+      66.0,
+      37.84333089905542,
+      18.85848035648403
+    ],
+    "meaning_ko": "표시 전체 범위. 정상치나 세관 경로 길이가 아님."
+  },
+  "views": {
+    "focus_organ": {
+      "structure_id": "liver.organ",
+      "show": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost": [],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#B57563",
+      "preserve_component_colors": true,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_left_lobe": {
+      "structure_id": "liver.left_lobe",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D9AC71",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_right_lobe": {
+      "structure_id": "liver.right_lobe",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CC8C72",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_caudate_lobe": {
+      "structure_id": "liver.caudate_lobe",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#AC9BC8",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_quadrate_lobe": {
+      "structure_id": "liver.quadrate_lobe",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A8BE8C",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_porta": {
+      "structure_id": "liver.porta",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D4BC93",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_portal_vein": {
+      "structure_id": "liver.portal_vein",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9263B6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatic_artery": {
+      "structure_id": "liver.hepatic_artery",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CF4F50",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatic_duct": {
+      "structure_id": "liver.hepatic_duct",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#6FA85B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_hepatic_vein": {
+      "structure_id": "liver.hepatic_vein",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#4D87BE",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_lobule": {
+      "structure_id": "liver.lobule",
+      "show": [
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D29B77",
+      "preserve_component_colors": true,
+      "status_ko": "자리 표시(계산) · 실측 분할 아님",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_acinus": {
+      "structure_id": "liver.acinus",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#BD9F68",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_portal_tract": {
+      "structure_id": "liver.portal_tract",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D8C7A2",
+      "preserve_component_colors": true,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_portal_venule": {
+      "structure_id": "liver.portal_venule",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9263B6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_arteriole": {
+      "structure_id": "liver.arteriole",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#CF4F50",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_bile_duct": {
+      "structure_id": "liver.bile_duct",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#6FA85B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_central_vein": {
+      "structure_id": "liver.central_vein",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#4D87BE",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_plate": {
+      "structure_id": "liver.plate",
+      "show": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89"
+      ],
+      "ghost": [
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C58C6B",
+      "preserve_component_colors": true,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_sinusoid": {
+      "structure_id": "liver.sinusoid",
+      "show": [
+        "liver.sinusoid__position_only"
+      ],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#B95B7E",
+      "preserve_component_colors": false,
+      "status_ko": "자리 표시(계산) · 실측 분할 아님",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_canaliculus": {
+      "structure_id": "liver.canaliculus",
+      "show": [
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A3B947",
+      "preserve_component_colors": false,
+      "status_ko": "자리 표시(계산) · 실측 분할 아님",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_hepatocyte": {
+      "structure_id": "liver.hepatocyte",
+      "show": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89"
+      ],
+      "ghost": [
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#DCA780",
+      "preserve_component_colors": true,
+      "status_ko": "참조 도식",
+      "missing": false,
+      "context_in_place": true
+    },
+    "focus_kupffer": {
+      "structure_id": "liver.kupffer",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A66C9F",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_stellate": {
+      "structure_id": "liver.stellate",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D5AD4B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone1": {
+      "structure_id": "liver.zone1",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#E9C16B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone2": {
+      "structure_id": "liver.zone2",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#DDA07A",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_zone3": {
+      "structure_id": "liver.zone3",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#9D8FC6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_vessel": {
+      "structure_id": "liver.vessel",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#7BA6A9",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_context": {
+      "structure_id": "liver.context",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C5BCAF",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_1": {
+      "structure_id": "liver.segment_1",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A89BCD",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_2": {
+      "structure_id": "liver.segment_2",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D0B969",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_3": {
+      "structure_id": "liver.segment_3",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#8FB08B",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_4a": {
+      "structure_id": "liver.segment_4a",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#A9BADC",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_4b": {
+      "structure_id": "liver.segment_4b",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#8499C6",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_5": {
+      "structure_id": "liver.segment_5",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D69479",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_6": {
+      "structure_id": "liver.segment_6",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#C6A483",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_7": {
+      "structure_id": "liver.segment_7",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#AABF8A",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    },
+    "focus_segment_8": {
+      "structure_id": "liver.segment_8",
+      "show": [],
+      "ghost": [
+        "liver.hepatocyte__cell98",
+        "liver.hepatocyte__nucleus98",
+        "liver.hepatocyte__mitochondria98",
+        "liver.hepatocyte__cell127",
+        "liver.hepatocyte__nucleus127",
+        "liver.hepatocyte__mitochondria127",
+        "liver.hepatocyte__cell141",
+        "liver.hepatocyte__nucleus141",
+        "liver.hepatocyte__mitochondria141",
+        "liver.hepatocyte__cell89",
+        "liver.hepatocyte__nucleus89",
+        "liver.hepatocyte__mitochondria89",
+        "liver.sinusoid__position_only",
+        "liver.canaliculus__position0_1",
+        "liver.canaliculus__position2_3"
+      ],
+      "ghost_opacity": 0.12,
+      "highlight_color": "#D9B786",
+      "preserve_component_colors": false,
+      "status_ko": "못 가름",
+      "missing": true,
+      "context_in_place": true
+    }
+  },
+  "ontology_registry": "liver-structures",
+  "aliases_policy_ko": "엽 선택은 구역 합침 근사. 전체·소엽·문맥역·간세엽 집합은 하위 색을 유지. 단면 텍스처는 선택 후에도 유지.",
+  "organelle_selection": "Ten largest distinct intersecting mitochondrial instances per cell; ER omitted in diagram only.",
+  "scale_bar": {
+    "coordinate_units": "um",
+    "unit_um": 1,
+    "meters_per_unit": 1e-06,
+    "reference_plane": "camera target plane",
+    "conversion_ko": "거리(um) ×1 -> µm, 1000µm=1mm; 원근 기준면 눈금"
+  },
+  "unresolved_structures": [
+    {
+      "structure_id": "liver.left_lobe",
+      "name_ko": "왼엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.right_lobe",
+      "name_ko": "오른엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.caudate_lobe",
+      "name_ko": "꼬리엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.quadrate_lobe",
+      "name_ko": "네모엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.porta",
+      "name_ko": "간문",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.portal_vein",
+      "name_ko": "간문맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.hepatic_artery",
+      "name_ko": "고유간동맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.hepatic_duct",
+      "name_ko": "온간관",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.hepatic_vein",
+      "name_ko": "간정맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.acinus",
+      "name_ko": "간세엽",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.portal_tract",
+      "name_ko": "문맥역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.portal_venule",
+      "name_ko": "소엽사이문맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.arteriole",
+      "name_ko": "소엽사이동맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.bile_duct",
+      "name_ko": "소엽사이담관",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.central_vein",
+      "name_ko": "중심정맥",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.kupffer",
+      "name_ko": "쿠퍼세포",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.stellate",
+      "name_ko": "간별세포",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.zone1",
+      "name_ko": "간세엽 1구역(문맥주위)",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.zone2",
+      "name_ko": "간세엽 2구역(중간)",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.zone3",
+      "name_ko": "간세엽 3구역(중심정맥주위)",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.vessel",
+      "name_ko": "정체 미확정 관강",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.context",
+      "name_ko": "주변 관찰 조직",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_1",
+      "name_ko": "쿠이노 1구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_2",
+      "name_ko": "쿠이노 2구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_3",
+      "name_ko": "쿠이노 3구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_4a",
+      "name_ko": "쿠이노 4a구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_4b",
+      "name_ko": "쿠이노 4b구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_5",
+      "name_ko": "쿠이노 5구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_6",
+      "name_ko": "쿠이노 6구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_7",
+      "name_ko": "쿠이노 7구역",
+      "status_ko": "개별 메시 없음"
+    },
+    {
+      "structure_id": "liver.segment_8",
+      "name_ko": "쿠이노 8구역",
+      "status_ko": "개별 메시 없음"
+    }
+  ],
+  "zoom": {
+    "parent": "liver-lobule-diagram-3d",
+    "children": [
+      {
+        "parent": "liver-sinusoid-diagram-3d",
+        "child": "liver-sinusoid-real-3d",
+        "parent_anchor_xyz_um": [
+          0,
+          0,
+          0
+        ],
+        "child_bounds_in_parent_um": null,
+        "registration_status": "same-specimen-different-teaching-layout",
+        "note_ko": "같은 COSEM 표본의 서로 다른 세포들을 두 줄로 재배치. 사실판 원위치와 일치하지 않음."
+      }
+    ]
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "id": "liver-structures",
+  "version": 1,
+  "levels": [
+    "간·엽·쿠이노 구역·간문",
+    "간소엽·간세엽",
+    "문맥역·중심정맥",
+    "간판·굴모세혈관·쓸개모세관",
+    "세포"
+  ],
+  "structures": [
+    {
+      "id": "liver.organ",
+      "name_ko": "간",
+      "name_en": "Liver",
+      "color": "#B57563",
+      "color_rgb": [
+        181,
+        117,
+        99
+      ],
+      "parent_id": null,
+      "level": 0,
+      "uberon": "UBERON:0002107",
+      "fma": "FMA:7197",
+      "ontology_label": "liver",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.left_lobe",
+      "name_ko": "왼엽",
+      "name_en": "Left lobe of liver",
+      "color": "#D9AC71",
+      "color_rgb": [
+        217,
+        172,
+        113
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": "UBERON:0001115",
+      "fma": "FMA:13363",
+      "ontology_label": "left lobe of liver",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.right_lobe",
+      "name_ko": "오른엽",
+      "name_en": "Right lobe of liver",
+      "color": "#CC8C72",
+      "color_rgb": [
+        204,
+        140,
+        114
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": "UBERON:0001114",
+      "fma": "FMA:13362",
+      "ontology_label": "right lobe of liver",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.caudate_lobe",
+      "name_ko": "꼬리엽",
+      "name_en": "Caudate lobe of liver",
+      "color": "#AC9BC8",
+      "color_rgb": [
+        172,
+        155,
+        200
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": "UBERON:0001117",
+      "fma": "FMA:13365",
+      "ontology_label": "caudate lobe of liver",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.quadrate_lobe",
+      "name_ko": "네모엽",
+      "name_en": "Quadrate lobe of liver",
+      "color": "#A8BE8C",
+      "color_rgb": [
+        168,
+        190,
+        140
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": "UBERON:0001116",
+      "fma": "FMA:13364",
+      "ontology_label": "quadrate lobe of liver",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.porta",
+      "name_ko": "간문",
+      "name_en": "Porta hepatis",
+      "color": "#D4BC93",
+      "color_rgb": [
+        212,
+        188,
+        147
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.portal_vein",
+      "name_ko": "간문맥",
+      "name_en": "Hepatic portal vein",
+      "color": "#9263B6",
+      "color_rgb": [
+        146,
+        99,
+        182
+      ],
+      "parent_id": "liver.porta",
+      "level": 0,
+      "uberon": "UBERON:0001639",
+      "fma": "FMA:50735",
+      "ontology_label": "hepatic portal vein",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.hepatic_artery",
+      "name_ko": "고유간동맥",
+      "name_en": "Hepatic artery proper",
+      "color": "#CF4F50",
+      "color_rgb": [
+        207,
+        79,
+        80
+      ],
+      "parent_id": "liver.porta",
+      "level": 0,
+      "uberon": "UBERON:0015480",
+      "fma": "FMA:14772",
+      "ontology_label": "proper hepatic artery",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.hepatic_duct",
+      "name_ko": "온간관",
+      "name_en": "Common hepatic duct",
+      "color": "#6FA85B",
+      "color_rgb": [
+        111,
+        168,
+        91
+      ],
+      "parent_id": "liver.porta",
+      "level": 0,
+      "uberon": "UBERON:0001175",
+      "fma": "FMA:14668",
+      "ontology_label": "common hepatic duct",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.hepatic_vein",
+      "name_ko": "간정맥",
+      "name_en": "Hepatic vein",
+      "color": "#4D87BE",
+      "color_rgb": [
+        77,
+        135,
+        190
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": "UBERON:0001143",
+      "fma": "FMA:14337",
+      "ontology_label": "hepatic vein",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.lobule",
+      "name_ko": "간소엽",
+      "name_en": "Classical hepatic lobule",
+      "color": "#D29B77",
+      "color_rgb": [
+        210,
+        155,
+        119
+      ],
+      "parent_id": "liver.organ",
+      "level": 1,
+      "uberon": "UBERON:0004647",
+      "fma": "FMA:14471",
+      "ontology_label": "liver lobule",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.acinus",
+      "name_ko": "간세엽",
+      "name_en": "Hepatic acinus of Rappaport",
+      "color": "#BD9F68",
+      "color_rgb": [
+        189,
+        159,
+        104
+      ],
+      "parent_id": "liver.organ",
+      "level": 1,
+      "uberon": "UBERON:0001172",
+      "fma": "FMA:14654",
+      "ontology_label": "hepatic acinus",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.portal_tract",
+      "name_ko": "문맥역",
+      "name_en": "Portal tract",
+      "color": "#D8C7A2",
+      "color_rgb": [
+        216,
+        199,
+        162
+      ],
+      "parent_id": "liver.lobule",
+      "level": 2,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.portal_venule",
+      "name_ko": "소엽사이문맥",
+      "name_en": "Interlobular portal vein",
+      "color": "#9263B6",
+      "color_rgb": [
+        146,
+        99,
+        182
+      ],
+      "parent_id": "liver.portal_tract",
+      "level": 2,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.arteriole",
+      "name_ko": "소엽사이동맥",
+      "name_en": "Interlobular hepatic artery",
+      "color": "#CF4F50",
+      "color_rgb": [
+        207,
+        79,
+        80
+      ],
+      "parent_id": "liver.portal_tract",
+      "level": 2,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.bile_duct",
+      "name_ko": "소엽사이담관",
+      "name_en": "Interlobular bile duct",
+      "color": "#6FA85B",
+      "color_rgb": [
+        111,
+        168,
+        91
+      ],
+      "parent_id": "liver.portal_tract",
+      "level": 2,
+      "uberon": "UBERON:0001246",
+      "fma": "FMA:15767",
+      "ontology_label": "interlobular bile duct",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.central_vein",
+      "name_ko": "중심정맥",
+      "name_en": "Central vein of liver",
+      "color": "#4D87BE",
+      "color_rgb": [
+        77,
+        135,
+        190
+      ],
+      "parent_id": "liver.lobule",
+      "level": 2,
+      "uberon": "UBERON:0006841",
+      "fma": "FMA:17544",
+      "ontology_label": "central vein of liver",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.plate",
+      "name_ko": "간판",
+      "name_en": "Hepatic plate",
+      "color": "#C58C6B",
+      "color_rgb": [
+        197,
+        140,
+        107
+      ],
+      "parent_id": "liver.lobule",
+      "level": 3,
+      "uberon": "UBERON:0005452",
+      "fma": "FMA:14655",
+      "ontology_label": "hepatic cord",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.sinusoid",
+      "name_ko": "굴모세혈관",
+      "name_en": "Hepatic sinusoid",
+      "color": "#B95B7E",
+      "color_rgb": [
+        185,
+        91,
+        126
+      ],
+      "parent_id": "liver.lobule",
+      "level": 3,
+      "uberon": "UBERON:0001281",
+      "fma": "FMA:17543",
+      "ontology_label": "hepatic sinusoid",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.canaliculus",
+      "name_ko": "쓸개모세관",
+      "name_en": "Bile canaliculus",
+      "color": "#A3B947",
+      "color_rgb": [
+        163,
+        185,
+        71
+      ],
+      "parent_id": "liver.plate",
+      "level": 3,
+      "uberon": "UBERON:0001283",
+      "fma": "FMA:17547",
+      "ontology_label": "bile canaliculus",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.hepatocyte",
+      "name_ko": "간세포",
+      "name_en": "Hepatocyte",
+      "color": "#DCA780",
+      "color_rgb": [
+        220,
+        167,
+        128
+      ],
+      "parent_id": "liver.plate",
+      "level": 4,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.kupffer",
+      "name_ko": "쿠퍼세포",
+      "name_en": "Kupffer cell",
+      "color": "#A66C9F",
+      "color_rgb": [
+        166,
+        108,
+        159
+      ],
+      "parent_id": "liver.sinusoid",
+      "level": 4,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.stellate",
+      "name_ko": "간별세포",
+      "name_en": "Hepatic stellate cell",
+      "color": "#D5AD4B",
+      "color_rgb": [
+        213,
+        173,
+        75
+      ],
+      "parent_id": "liver.lobule",
+      "level": 4,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.zone1",
+      "name_ko": "간세엽 1구역(문맥주위)",
+      "name_en": "Acinar zone 1 periportal",
+      "color": "#E9C16B",
+      "color_rgb": [
+        233,
+        193,
+        107
+      ],
+      "parent_id": "liver.acinus",
+      "level": 1,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.zone2",
+      "name_ko": "간세엽 2구역(중간)",
+      "name_en": "Acinar zone 2 intermediate",
+      "color": "#DDA07A",
+      "color_rgb": [
+        221,
+        160,
+        122
+      ],
+      "parent_id": "liver.acinus",
+      "level": 1,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.zone3",
+      "name_ko": "간세엽 3구역(중심정맥주위)",
+      "name_en": "Acinar zone 3 pericentral",
+      "color": "#9D8FC6",
+      "color_rgb": [
+        157,
+        143,
+        198
+      ],
+      "parent_id": "liver.acinus",
+      "level": 1,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.vessel",
+      "name_ko": "정체 미확정 관강",
+      "name_en": "Unclassified vascular lumen",
+      "color": "#7BA6A9",
+      "color_rgb": [
+        123,
+        166,
+        169
+      ],
+      "parent_id": "liver.organ",
+      "level": 2,
+      "uberon": "UBERON:0001981",
+      "fma": "FMA:50722",
+      "ontology_label": "blood vessel",
+      "ontology_source": "https://raw.githubusercontent.com/obophenotype/uberon/master/uberon.obo",
+      "ontology_status": "verified_primary_ontology"
+    },
+    {
+      "id": "liver.context",
+      "name_ko": "주변 관찰 조직",
+      "name_en": "Observed tissue context",
+      "color": "#C5BCAF",
+      "color_rgb": [
+        197,
+        188,
+        175
+      ],
+      "parent_id": "liver.organ",
+      "level": 3,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_1",
+      "name_ko": "쿠이노 1구역",
+      "name_en": "Couinaud segment 1",
+      "color": "#A89BCD",
+      "color_rgb": [
+        168,
+        155,
+        205
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_2",
+      "name_ko": "쿠이노 2구역",
+      "name_en": "Couinaud segment 2",
+      "color": "#D0B969",
+      "color_rgb": [
+        208,
+        185,
+        105
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_3",
+      "name_ko": "쿠이노 3구역",
+      "name_en": "Couinaud segment 3",
+      "color": "#8FB08B",
+      "color_rgb": [
+        143,
+        176,
+        139
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_4a",
+      "name_ko": "쿠이노 4a구역",
+      "name_en": "Couinaud segment 4a",
+      "color": "#A9BADC",
+      "color_rgb": [
+        169,
+        186,
+        220
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_4b",
+      "name_ko": "쿠이노 4b구역",
+      "name_en": "Couinaud segment 4b",
+      "color": "#8499C6",
+      "color_rgb": [
+        132,
+        153,
+        198
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_5",
+      "name_ko": "쿠이노 5구역",
+      "name_en": "Couinaud segment 5",
+      "color": "#D69479",
+      "color_rgb": [
+        214,
+        148,
+        121
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_6",
+      "name_ko": "쿠이노 6구역",
+      "name_en": "Couinaud segment 6",
+      "color": "#C6A483",
+      "color_rgb": [
+        198,
+        164,
+        131
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_7",
+      "name_ko": "쿠이노 7구역",
+      "name_en": "Couinaud segment 7",
+      "color": "#AABF8A",
+      "color_rgb": [
+        170,
+        191,
+        138
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    },
+    {
+      "id": "liver.segment_8",
+      "name_ko": "쿠이노 8구역",
+      "name_en": "Couinaud segment 8",
+      "color": "#D9B786",
+      "color_rgb": [
+        217,
+        183,
+        134
+      ],
+      "parent_id": "liver.organ",
+      "level": 0,
+      "uberon": null,
+      "fma": null,
+      "ontology_label": null,
+      "ontology_source": null,
+      "ontology_status": "not_assigned"
+    }
+  ],
+  "parent_semantics_ko": "탐색용 포함관계. 해부학적 엽과 기능적 구역은 동일하지 않다. 4구역은 기능적 왼간에 속하며 네모엽과 완전히 같지 않다.",
+  "blood_sequence": [
+    "liver.portal_vein",
+    "liver.portal_venule",
+    "liver.sinusoid",
+    "liver.central_vein",
+    "liver.hepatic_vein"
+  ],
+  "bile_sequence": [
+    "liver.canaliculus",
+    "liver.bile_duct",
+    "liver.hepatic_duct"
+  ]
+}

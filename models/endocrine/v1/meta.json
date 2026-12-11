@@ -1,479 +1,1336 @@
 {
- "id": "endocrine-3d",
- "version": 1,
- "title_ko": "내분비샘(갑상샘·부갑상샘·부신 속 층·뇌하수체·솔방울샘)",
- "file": "endocrine.glb",
- "units": "m",
- "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
- "source": "부신 겉모양·뇌하수체 겉모양·솔방울샘: BodyParts3D 실측(몸 좌표 그대로) / 갑상샘·부갑상샘·부신 속 층·뇌하수체 속 나눔: room821 이 교과서 크기·비율로 만든 근사(실측 아님)",
- "license": "CC BY 4.0",
- "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0 / 갑상샘·부갑상샘·속 구조 room821",
- "parts": [
-  {
-   "name_ko": "왼쪽 갑상샘엽",
-   "name_en": "left lobe of thyroid gland",
-   "group": "thyroid",
-   "nodes": [
-    "left_lobe_of_thyroid_gland"
-   ],
-   "aliases_ko": [
-    "갑상샘엽",
-    "갑상샘",
-    "갑상선",
-    "왼엽",
-    "갑상샘 왼엽"
-   ],
-   "made": true,
-   "credit": "room821",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "오른쪽 갑상샘엽",
-   "name_en": "right lobe of thyroid gland",
-   "group": "thyroid",
-   "nodes": [
-    "right_lobe_of_thyroid_gland"
-   ],
-   "aliases_ko": [
-    "갑상샘엽",
-    "갑상샘",
-    "갑상선",
-    "오른엽",
-    "갑상샘 오른엽"
-   ],
-   "made": true,
-   "credit": "room821",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "갑상샘잘록",
-   "name_en": "isthmus of thyroid gland",
-   "group": "thyroid",
-   "nodes": [
-    "isthmus_of_thyroid_gland"
-   ],
-   "aliases_ko": [
-    "잘록",
-    "협부",
-    "갑상선 협부",
-    "갑상샘"
-   ],
-   "made": true,
-   "credit": "room821",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "피라미드엽",
-   "name_en": "pyramidal lobe of thyroid gland",
-   "group": "thyroid",
-   "nodes": [
-    "pyramidal_lobe_of_thyroid_gland"
-   ],
-   "aliases_ko": [
-    "갑상샘 피라미드엽",
-    "추체엽",
-    "갑상샘"
-   ],
-   "made": true,
-   "credit": "room821",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "왼쪽 위부갑상샘",
-   "name_en": "left superior parathyroid gland",
-   "group": "parathyroid",
-   "nodes": [
-    "left_superior_parathyroid_gland"
-   ],
-   "aliases_ko": [
-    "부갑상샘",
-    "부갑상선",
-    "위부갑상샘"
-   ],
-   "made": true,
-   "credit": "room821",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "왼쪽 아래부갑상샘",
-   "name_en": "left inferior parathyroid gland",
-   "group": "parathyroid",
-   "nodes": [
-    "left_inferior_parathyroid_gland"
-   ],
-   "aliases_ko": [
-    "부갑상샘",
-    "부갑상선",
-    "아래부갑상샘"
-   ],
-   "made": true,
-   "credit": "room821",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "오른쪽 위부갑상샘",
-   "name_en": "right superior parathyroid gland",
-   "group": "parathyroid",
-   "nodes": [
-    "right_superior_parathyroid_gland"
-   ],
-   "aliases_ko": [
-    "부갑상샘",
-    "부갑상선",
-    "위부갑상샘"
-   ],
-   "made": true,
-   "credit": "room821",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "오른쪽 아래부갑상샘",
-   "name_en": "right inferior parathyroid gland",
-   "group": "parathyroid",
-   "nodes": [
-    "right_inferior_parathyroid_gland"
-   ],
-   "aliases_ko": [
-    "부갑상샘",
-    "부갑상선",
-    "아래부갑상샘"
-   ],
-   "made": true,
-   "credit": "room821",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "왼쪽 부신 토리층",
-   "name_en": "left zona glomerulosa of adrenal cortex",
-   "group": "adrenal",
-   "nodes": [
-    "left_adrenal_zg"
-   ],
-   "aliases_ko": [
-    "토리층",
-    "사구대",
-    "사구층",
-    "부신겉질",
-    "겉질"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "왼쪽 부신 다발층",
-   "name_en": "left zona fasciculata of adrenal cortex",
-   "group": "adrenal",
-   "nodes": [
-    "left_adrenal_zf"
-   ],
-   "aliases_ko": [
-    "다발층",
-    "속상대",
-    "속상층",
-    "부신겉질",
-    "겉질"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "왼쪽 부신 그물층",
-   "name_en": "left zona reticularis of adrenal cortex",
-   "group": "adrenal",
-   "nodes": [
-    "left_adrenal_zr"
-   ],
-   "aliases_ko": [
-    "그물층",
-    "망상대",
-    "망상층",
-    "부신겉질",
-    "겉질"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "왼쪽 부신 속질",
-   "name_en": "left adrenal medulla",
-   "group": "adrenal",
-   "nodes": [
-    "left_adrenal_med"
-   ],
-   "aliases_ko": [
-    "부신속질",
-    "속질",
-    "부신수질",
-    "수질"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "오른쪽 부신 토리층",
-   "name_en": "right zona glomerulosa of adrenal cortex",
-   "group": "adrenal",
-   "nodes": [
-    "right_adrenal_zg"
-   ],
-   "aliases_ko": [
-    "토리층",
-    "사구대",
-    "사구층",
-    "부신겉질",
-    "겉질"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "오른쪽 부신 다발층",
-   "name_en": "right zona fasciculata of adrenal cortex",
-   "group": "adrenal",
-   "nodes": [
-    "right_adrenal_zf"
-   ],
-   "aliases_ko": [
-    "다발층",
-    "속상대",
-    "속상층",
-    "부신겉질",
-    "겉질"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "오른쪽 부신 그물층",
-   "name_en": "right zona reticularis of adrenal cortex",
-   "group": "adrenal",
-   "nodes": [
-    "right_adrenal_zr"
-   ],
-   "aliases_ko": [
-    "그물층",
-    "망상대",
-    "망상층",
-    "부신겉질",
-    "겉질"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "오른쪽 부신 속질",
-   "name_en": "right adrenal medulla",
-   "group": "adrenal",
-   "nodes": [
-    "right_adrenal_med"
-   ],
-   "aliases_ko": [
-    "부신속질",
-    "속질",
-    "부신수질",
-    "수질"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "뇌하수체 앞엽",
-   "name_en": "anterior lobe (adenohypophysis) of pituitary gland, pars distalis",
-   "group": "pituitary",
-   "nodes": [
-    "pituitary_ant"
-   ],
-   "aliases_ko": [
-    "샘뇌하수체",
-    "뇌하수체 앞엽",
-    "먼쪽부",
-    "선하수체",
-    "전엽"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "뇌하수체 중간부",
-   "name_en": "pars intermedia of pituitary gland",
-   "group": "pituitary",
-   "nodes": [
-    "pituitary_inter"
-   ],
-   "aliases_ko": [
-    "뇌하수체 중간부",
-    "중간엽",
-    "중엽"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "뇌하수체 뒤엽",
-   "name_en": "posterior lobe (neurohypophysis) of pituitary gland, pars nervosa",
-   "group": "pituitary",
-   "nodes": [
-    "pituitary_post"
-   ],
-   "aliases_ko": [
-    "신경뇌하수체",
-    "뇌하수체 뒤엽",
-    "신경부",
-    "신경하수체",
-    "후엽"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "뇌하수체 깔때기줄기",
-   "name_en": "infundibulum (pituitary stalk)",
-   "group": "pituitary",
-   "nodes": [
-    "pituitary_stalk"
-   ],
-   "aliases_ko": [
-    "뇌하수체줄기",
-    "깔때기",
-    "누두",
-    "누두줄기",
-    "하수체줄기"
-   ],
-   "made": true,
-   "credit": "room821 (겉면은 BodyParts3D 실측, 속 나눔은 교과서 비율)",
-   "license": "CC BY 4.0",
-   "source_note": "직접 만듦(근사)"
-  },
-  {
-   "name_ko": "솔방울샘",
-   "name_en": "pineal gland (pineal body)",
-   "group": "pineal",
-   "nodes": [
-    "pineal_gland"
-   ],
-   "aliases_ko": [
-    "솔방울체",
-    "송과체",
-    "송과선",
-    "솔방울샘"
-   ],
-   "made": false,
-   "credit": "BodyParts3D, (c) DBCLS",
-   "license": "CC BY 4.0",
-   "source_note": "BodyParts3D 실측"
-  }
- ],
- "sections": {
-  "왼쪽 부신": {
-   "part": "왼쪽 부신",
-   "normal": [
-    0.779,
-    0.575,
-    -0.252
-   ],
-   "note": "부신 긴 축에 수직인 면: 겉질(토리층·다발층·그물층)이 속질을 감싼 가로 단면"
-  },
-  "오른쪽 부신": {
-   "part": "오른쪽 부신",
-   "normal": [
-    -0.549,
-    0.709,
-    -0.444
-   ],
-   "note": "부신 긴 축에 수직인 면: 겉질(토리층·다발층·그물층)이 속질을 감싼 가로 단면"
-  },
-  "뇌하수체": {
-   "part": "뇌하수체",
-   "normal": [
-    1,
-    0,
-    0
-   ],
-   "note": "정중시상 단면: 앞엽·중간부·뒤엽·깔때기줄기(환자 왼쪽 반을 걷어냄, from [1,0,0] 으로 본다)"
-  }
- },
- "measures": {
-  "thyroid_volumes_cm3": {
-   "L": 4.44,
-   "R": 4.89,
-   "I": 0.49,
-   "P": 0.05
-  },
-  "adrenal": {
-   "왼쪽 부신": {
-    "volumes_cm3": {
-     "토리층": 1.784,
-     "다발층": 5.925,
-     "그물층": 1.012,
-     "속질": 1.179
+  "id": "endocrine-3d",
+  "version": 1,
+  "title_ko": "내분비 기관(여성 참조 몸 윤곽·시상하부·솔방울샘·갑상샘·가슴샘·부신·이자·난소; 확보하지 못한 부위 명시)",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "HRA 여성 참조 좌표(m): +Y 위, +Z 앞, +X 환자 왼쪽. 기존 BodyParts3D 몸 좌표와 호환되지 않음.",
+  "source": "HRA 여성 공식 참조 장기 + CC BY 4.0 TotalSegmentator 원본 CT 분할. 좌표·복셀·변환·출처·한계 명시.",
+  "license": "CC BY 4.0",
+  "credit": "HuBMAP Human Reference Atlas, Kristen Browne & Heidi Schlehlein · Wasserthal et al., TotalSegmentator / University Hospital Basel · CC BY 4.0 · 단면 추출·경량화·서로 다른 표본의 강체 등록",
+  "parts": [
+    {
+      "name_ko": "왼쪽 갑상샘엽",
+      "name_en": "left lobe of thyroid gland",
+      "group": "thyroid",
+      "nodes": [],
+      "aliases_ko": [
+        "갑상샘엽",
+        "갑상샘",
+        "갑상선",
+        "왼엽",
+        "갑상샘 왼엽"
+      ],
+      "made": false,
+      "key": "왼쪽 갑상샘엽",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
     },
-    "cortex_thickness_mm": 4.31,
-    "long_axis": [
-     0.779,
-     0.575,
-     -0.252
-    ],
-    "thin_axis": [
-     0.163,
-     0.202,
-     0.966
-    ]
-   },
-   "오른쪽 부신": {
-    "volumes_cm3": {
-     "토리층": 0.972,
-     "다발층": 3.409,
-     "그물층": 0.587,
-     "속질": 0.667
+    {
+      "name_ko": "오른쪽 갑상샘엽",
+      "name_en": "right lobe of thyroid gland",
+      "group": "thyroid",
+      "nodes": [],
+      "aliases_ko": [
+        "갑상샘엽",
+        "갑상샘",
+        "갑상선",
+        "오른엽",
+        "갑상샘 오른엽"
+      ],
+      "made": false,
+      "key": "오른쪽 갑상샘엽",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
     },
-    "cortex_thickness_mm": 3.28,
-    "long_axis": [
-     -0.549,
-     0.709,
-     -0.444
+    {
+      "name_ko": "갑상샘잘록",
+      "name_en": "isthmus of thyroid gland",
+      "group": "thyroid",
+      "nodes": [],
+      "aliases_ko": [
+        "잘록",
+        "협부",
+        "갑상선 협부",
+        "갑상샘"
+      ],
+      "made": false,
+      "key": "갑상샘잘록",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "피라미드엽",
+      "name_en": "pyramidal lobe of thyroid gland",
+      "group": "thyroid",
+      "nodes": [],
+      "aliases_ko": [
+        "갑상샘 피라미드엽",
+        "추체엽",
+        "갑상샘"
+      ],
+      "made": false,
+      "key": "피라미드엽",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 위부갑상샘",
+      "name_en": "left superior parathyroid gland",
+      "group": "parathyroid",
+      "nodes": [],
+      "aliases_ko": [
+        "부갑상샘",
+        "부갑상선",
+        "위부갑상샘"
+      ],
+      "made": false,
+      "key": "왼쪽 위부갑상샘",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 아래부갑상샘",
+      "name_en": "left inferior parathyroid gland",
+      "group": "parathyroid",
+      "nodes": [],
+      "aliases_ko": [
+        "부갑상샘",
+        "부갑상선",
+        "아래부갑상샘"
+      ],
+      "made": false,
+      "key": "왼쪽 아래부갑상샘",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 위부갑상샘",
+      "name_en": "right superior parathyroid gland",
+      "group": "parathyroid",
+      "nodes": [],
+      "aliases_ko": [
+        "부갑상샘",
+        "부갑상선",
+        "위부갑상샘"
+      ],
+      "made": false,
+      "key": "오른쪽 위부갑상샘",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 아래부갑상샘",
+      "name_en": "right inferior parathyroid gland",
+      "group": "parathyroid",
+      "nodes": [],
+      "aliases_ko": [
+        "부갑상샘",
+        "부갑상선",
+        "아래부갑상샘"
+      ],
+      "made": false,
+      "key": "오른쪽 아래부갑상샘",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 부신 토리층",
+      "name_en": "left zona glomerulosa of adrenal cortex",
+      "group": "adrenal",
+      "nodes": [],
+      "aliases_ko": [
+        "토리층",
+        "사구대",
+        "사구층",
+        "부신겉질",
+        "겉질"
+      ],
+      "made": false,
+      "key": "왼쪽 부신 토리층",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 부신 다발층",
+      "name_en": "left zona fasciculata of adrenal cortex",
+      "group": "adrenal",
+      "nodes": [],
+      "aliases_ko": [
+        "다발층",
+        "속상대",
+        "속상층",
+        "부신겉질",
+        "겉질"
+      ],
+      "made": false,
+      "key": "왼쪽 부신 다발층",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 부신 그물층",
+      "name_en": "left zona reticularis of adrenal cortex",
+      "group": "adrenal",
+      "nodes": [],
+      "aliases_ko": [
+        "그물층",
+        "망상대",
+        "망상층",
+        "부신겉질",
+        "겉질"
+      ],
+      "made": false,
+      "key": "왼쪽 부신 그물층",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 부신 속질",
+      "name_en": "left adrenal medulla",
+      "group": "adrenal",
+      "nodes": [],
+      "aliases_ko": [
+        "부신속질",
+        "속질",
+        "부신수질",
+        "수질"
+      ],
+      "made": false,
+      "key": "왼쪽 부신 속질",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 부신 토리층",
+      "name_en": "right zona glomerulosa of adrenal cortex",
+      "group": "adrenal",
+      "nodes": [],
+      "aliases_ko": [
+        "토리층",
+        "사구대",
+        "사구층",
+        "부신겉질",
+        "겉질"
+      ],
+      "made": false,
+      "key": "오른쪽 부신 토리층",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 부신 다발층",
+      "name_en": "right zona fasciculata of adrenal cortex",
+      "group": "adrenal",
+      "nodes": [],
+      "aliases_ko": [
+        "다발층",
+        "속상대",
+        "속상층",
+        "부신겉질",
+        "겉질"
+      ],
+      "made": false,
+      "key": "오른쪽 부신 다발층",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 부신 그물층",
+      "name_en": "right zona reticularis of adrenal cortex",
+      "group": "adrenal",
+      "nodes": [],
+      "aliases_ko": [
+        "그물층",
+        "망상대",
+        "망상층",
+        "부신겉질",
+        "겉질"
+      ],
+      "made": false,
+      "key": "오른쪽 부신 그물층",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 부신 속질",
+      "name_en": "right adrenal medulla",
+      "group": "adrenal",
+      "nodes": [],
+      "aliases_ko": [
+        "부신속질",
+        "속질",
+        "부신수질",
+        "수질"
+      ],
+      "made": false,
+      "key": "오른쪽 부신 속질",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "뇌하수체 앞엽",
+      "name_en": "anterior lobe (adenohypophysis) of pituitary gland, pars distalis",
+      "group": "pituitary",
+      "nodes": [],
+      "aliases_ko": [
+        "샘뇌하수체",
+        "뇌하수체 앞엽",
+        "먼쪽부",
+        "선하수체",
+        "전엽"
+      ],
+      "made": false,
+      "key": "뇌하수체 앞엽",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "뇌하수체 중간부",
+      "name_en": "pars intermedia of pituitary gland",
+      "group": "pituitary",
+      "nodes": [],
+      "aliases_ko": [
+        "뇌하수체 중간부",
+        "중간엽",
+        "중엽"
+      ],
+      "made": false,
+      "key": "뇌하수체 중간부",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "뇌하수체 뒤엽",
+      "name_en": "posterior lobe (neurohypophysis) of pituitary gland, pars nervosa",
+      "group": "pituitary",
+      "nodes": [],
+      "aliases_ko": [
+        "신경뇌하수체",
+        "뇌하수체 뒤엽",
+        "신경부",
+        "신경하수체",
+        "후엽"
+      ],
+      "made": false,
+      "key": "뇌하수체 뒤엽",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "뇌하수체 깔때기줄기",
+      "name_en": "infundibulum (pituitary stalk)",
+      "group": "pituitary",
+      "nodes": [],
+      "aliases_ko": [
+        "뇌하수체줄기",
+        "깔때기",
+        "누두",
+        "누두줄기",
+        "하수체줄기"
+      ],
+      "made": false,
+      "key": "뇌하수체 깔때기줄기",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "솔방울샘",
+      "name_en": "pineal gland (pineal body)",
+      "group": "pineal",
+      "nodes": [
+        "Allen_pineal_body_R",
+        "Allen_pineal_body_L"
+      ],
+      "aliases_ko": [
+        "솔방울체",
+        "송과체",
+        "송과선",
+        "솔방울샘"
+      ],
+      "made": false,
+      "source_ids": [
+        "brain-female"
+      ],
+      "key": "솔방울샘",
+      "status": "reference_mesh",
+      "color": "#e1bc55"
+    },
+    {
+      "key": "시상하부",
+      "name_ko": "시상하부",
+      "name_en": "hypothalamus",
+      "group": "hypothalamus",
+      "nodes": [
+        "Allen_hypothalamus_R",
+        "Allen_hypothalamus_L"
+      ],
+      "made": false,
+      "source_ids": [
+        "brain-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#ba6eaa"
+    },
+    {
+      "key": "이자",
+      "name_ko": "이자",
+      "name_en": "pancreas",
+      "group": "pancreas",
+      "nodes": [
+        "VH_F_neck_of_pancreas",
+        "VH_F_head_of_pancreas",
+        "VH_F_ucinate_process1",
+        "VH_F_body_of_pancreas",
+        "VH_F_tail_of_pancreas"
+      ],
+      "made": false,
+      "source_ids": [
+        "pancreas-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#dfb565"
+    },
+    {
+      "key": "오른쪽 가슴샘엽",
+      "name_ko": "오른쪽 가슴샘엽",
+      "name_en": "right thymus lobe",
+      "group": "thymus",
+      "nodes": [
+        "VH_F_thymus_lobe_R"
+      ],
+      "made": false,
+      "source_ids": [
+        "thymus-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#c78f91"
+    },
+    {
+      "key": "왼쪽 가슴샘엽",
+      "name_ko": "왼쪽 가슴샘엽",
+      "name_en": "left thymus lobe",
+      "group": "thymus",
+      "nodes": [
+        "VH_F_thymus_lobe_L"
+      ],
+      "made": false,
+      "source_ids": [
+        "thymus-female"
+      ],
+      "status": "reference_mesh",
+      "color": "#c78f91"
+    },
+    {
+      "key": "왼쪽 난소",
+      "name_ko": "왼쪽 난소",
+      "name_en": "left ovary",
+      "group": "gonad",
+      "nodes": [
+        "VH_F_left_ovary"
+      ],
+      "made": false,
+      "source_ids": [
+        "ovary-female-left"
+      ],
+      "status": "reference_mesh",
+      "color": "#b779ad"
+    },
+    {
+      "key": "오른쪽 난소",
+      "name_ko": "오른쪽 난소",
+      "name_en": "right ovary",
+      "group": "gonad",
+      "nodes": [
+        "VH_F_right_ovary"
+      ],
+      "made": false,
+      "source_ids": [
+        "ovary-female-right"
+      ],
+      "status": "reference_mesh",
+      "color": "#b779ad"
+    },
+    {
+      "key": "갑상샘(전체)",
+      "name_ko": "갑상샘(전체)",
+      "name_en": "thyroid gland, whole CT segmentation",
+      "group": "thyroid_whole",
+      "nodes": [
+        "TS_s0004_thyroid_gland"
+      ],
+      "made": false,
+      "source_ids": [
+        "totalsegmentator"
+      ],
+      "status": "measured_ct_segmentation",
+      "color": "#aa5d70"
+    },
+    {
+      "key": "왼쪽 부신(전체)",
+      "name_ko": "왼쪽 부신(전체)",
+      "name_en": "left whole adrenal gland",
+      "group": "adrenal_whole",
+      "nodes": [
+        "TS_s0001_adrenal_gland_left"
+      ],
+      "made": false,
+      "source_ids": [
+        "totalsegmentator"
+      ],
+      "status": "measured_ct_segmentation",
+      "color": "#d78e4d"
+    },
+    {
+      "key": "오른쪽 부신(전체)",
+      "name_ko": "오른쪽 부신(전체)",
+      "name_en": "right whole adrenal gland",
+      "group": "adrenal_whole",
+      "nodes": [
+        "TS_s0001_adrenal_gland_right"
+      ],
+      "made": false,
+      "source_ids": [
+        "totalsegmentator"
+      ],
+      "status": "measured_ct_segmentation",
+      "color": "#d78e4d"
+    },
+    {
+      "key": "실측 머리·몸통 피부 윤곽",
+      "name_ko": "실측 머리·몸통 피부 윤곽",
+      "name_en": "female measured skin, cropped context",
+      "group": "context",
+      "nodes": [
+        "HRA_female_skin_context"
+      ],
+      "made": false,
+      "source_ids": [],
+      "status": "reference_mesh",
+      "color": "#9baeb0",
+      "display_alpha": 0.065
+    }
+  ],
+  "view": {
+    "target": "all",
+    "from": [
+      0.08,
+      0,
+      1
     ],
-    "thin_axis": [
-     -0.581,
-     0.058,
-     0.812
-    ]
-   }
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "fit": "tight",
+    "distance": 1.08,
+    "ghost": [
+      "실측 머리·몸통 피부 윤곽"
+    ],
+    "ghostOpacity": 0.065
   },
-  "pituitary_volumes_mm3": {
-   "앞엽": 425.9,
-   "중간부": 29.8,
-   "뒤엽": 136.6,
-   "깔때기줄기": 29.0
-  }
- }
+  "catalog_id": "endocrine-3d",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "sources": [
+    {
+      "id": "brain-female",
+      "title": "3D Reference Organ for Brain, Female",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM674.NTLM.353",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/brain-female/v1.4/raw/3d-allen-f-brain.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/brain-female/v1.4/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen,\tand Heidi Schlehlein.\t 2024.\t\"3D Reference Organ for Brain, Female v1.4.\"\t https://doi.org/10.48539/HBM674.NTLM.353.\tAccessed June 15, 2024.",
+      "description": "This reference organ, Brain-female (https://humanatlas.io/3d-reference-library) was created using data from the Allen\nbrain reference atlas (Ding et al. 2016). The 141 anatomical structures were mirrored to arrive at a whole human brain\n(as intended) and resized to fit the Visible Human Male and Female bodies (Spitzer et al. 1996; Ackerman 1998; Spitzer\nand Whitlock 2002). In version v1.3, an update in licensing occurred; this brain model is now licensed under Creative\nCommons Attribution 4.0 International (CC BY 4.0). Ding et al. 2016 was used to inform the creation of this model.\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Ding, Song-Lin, Joshua J. Royall, Susan M. Sunkin, Lydia Ng, Benjamin A.C. Facer, Phil Lesnar, Angie Guillozet-Bongaarts, et al. 2016. “Comprehensive Cellular-Resolution Atlas of the Adult Human Brain.” *Journal of Comparative Neurology* 524 (16): 3127–3481.\n* Spitzer, Victor M., and David G. Whitlock. 2002. “The Visible Human Dataset: The Anatomical Platform for Human Simulation.” *The Anatomical Record* 253 (2): 49–57. https://doi.org/10.1002/(SICI)1097-0185(199804)253:2<49::AID-AR8>3.0.CO;2-9.",
+      "sha256": "f20d87a347f8d5c6467439cba7db18f19307d29b2c3e0c2b6ddb7e9d49e1c1fc"
+    },
+    {
+      "id": "pancreas-female",
+      "title": "3D Reference Organ for Pancreas, Female",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM866.PNNZ.328",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/pancreas-female/v1.3/raw/3d-vh-f-pancreas.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/pancreas-female/v1.3/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Pancreas, Female v1.3.\" https://doi.org/10.48539/HBM866.PNNZ.328. Accessed on June 15, 2024.",
+      "description": "This reference organ, Pancreas-female (https://humanatlas.io/3d-reference-library) was created using data from the\nVisible Human Dataset, provided by the National Library of Medicine (Spitzer and Whitlock 2002). In version v1.3,\nadjustments were made from the previous version to make the neck region smaller, and the body and tail regions more\nequal in length.\n\n**Bibliography:**\n\n* Spitzer, Victor M., and David G. Whitlock. 2002. “The Visible Human Dataset: The Anatomical Platform for Human Simulation.” *The Anatomical Record* 253 (2): 49–57. https://doi.org/10.1002/(SICI)1097-0185(199804)253:2<49::AID-AR8>3.0.CO;2-9.",
+      "sha256": "553411dfc0391d305191a8f204c88e9fd3c05f7a2c7501023914728f294d8b4e"
+    },
+    {
+      "id": "thymus-female",
+      "title": "3D Reference Organ for Thymus, Female",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM962.VFVM.626",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/thymus-female/v1.3/raw/3d-vh-f-thymus.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/thymus-female/v1.3/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. *3D Reference Organ for Thymus, Female v1.3*. https://doi.org/10.48539/HBM962.VFVM.626. Accessed on June 15, 2024.",
+      "description": "This reference organ, Thymus-female was created using data from the Visible Human Dataset, provided by the National\nLibrary of Medicine (Spitzer and Whitlock 2002).\n\n**Bibliography:**\n\n* Spitzer, Victor M., and David G. Whitlock. 2002. “The Visible Human Dataset: The Anatomical Platform for Human Simulation.” *The Anatomical Record* 253 (2): 49–57. https://doi.org/10.1002/(SICI)1097-0185(199804)253:2<49::AID-AR8>3.0.CO;2-9.",
+      "sha256": "532d05c9f572c11c7bc6a92b12a66cd9ab6be5cd13dd04dd4b0d08b605f11930"
+    },
+    {
+      "id": "ovary-female-left",
+      "title": "3D Reference Organ for Ovary, Female, Left",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM695.KCXS.294",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ovary-female-left/v1.3/raw/3d-vh-f-ovary-l.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ovary-female-left/v1.3/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Ovary, Female, Left v1.3.\" https://doi.org/10.48539/HBM695.KCXS.294. Accessed on December 15, 2024.",
+      "description": "This reference organ, Left-ovary-female (https://humanatlas.io/3d-reference-library) was created using data from the\nVisible Human Dataset, provided by the National Library of Medicine (Spitzer and Whitlock 2002).\n\n**Bibliography:**\n\n* Spitzer, Victor M., and David G. Whitlock. 2002. “The Visible Human Dataset: The Anatomical Platform for Human Simulation.” *The Anatomical Record* 253 (2): 49–57. https://doi.org/10.1002/(SICI)1097-0185(199804)253:2<49::AID-AR8>3.0.CO;2-9.",
+      "sha256": "defd5cdc4b053b4e92193c5864bab2abae1807864ffde8bde7a7cb57f4736609"
+    },
+    {
+      "id": "ovary-female-right",
+      "title": "3D Reference Organ for Ovary, Female, Right",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM277.TVMB.676",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ovary-female-right/v1.3/raw/3d-vh-f-ovary-r.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ovary-female-right/v1.3/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Ovary, Female, Right v1.3.\" https://doi.org/10.48539/HBM277.TVMB.676. Accessed on December 15, 2024.",
+      "description": "This reference organ, Right-ovary-female (https://humanatlas.io/3d-reference-library) was created using data from the\nVisible Human Dataset, provided by the National Library of Medicine (Spitzer and Whitlock 2002).\n\n**Bibliography:**\n\n* Spitzer, Victor M., and David G. Whitlock. 2002. “The Visible Human Dataset: The Anatomical Platform for Human Simulation.” *The Anatomical Record* 253 (2): 49–57. https://doi.org/10.1002/(SICI)1097-0185(199804)253:2<49::AID-AR8>3.0.CO;2-9.",
+      "sha256": "381df741bf3d2511716e68db3ff70d94c0eda770d28a503af2d9fcb7b65113f8"
+    },
+    {
+      "id": "skin-female",
+      "title": "3D Reference Organ for Skin, Female",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM453.MVPL.398",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/skin-female/v1.5/raw/3d-vh-f-skin.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/skin-female/v1.5/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. *3D Reference Organ for Skin, Female v1.5*. https://doi.org/10.48539/HBM453.MVPL.398. Accessed on June 15, 2025.",
+      "description": "This reference organ, Skin-female (https://humanatlas.io/3d-reference-library) was created using data from the Visible\nHuman Dataset, provided by the National Library of Medicine (Spitzer and Whitlock 2002). In version v1.3, the torso of\nthe skin model was moved up from previous editions to incorporate the clavicles and other anatomy for the breast. It\nwas also adjusted to add space for the triceps surae and the ankle bones for the eventual addition of the triceps\nsurae muscles and landmark organs. In v2.3, the head was adjusted to be more like the original skin of the Visible\nHuman Female, to make space for the mouth 3D object and landmarks.\n\n**Bibliography:**\n\n* Spitzer, Victor M., and David G. Whitlock. 2002. “The Visible Human Dataset: The Anatomical Platform for Human Simulation.” *The Anatomical Record* 253 (2): 49–57. https://doi.org/10.1002/(SICI)1097-0185(199804)253:2<49::AID-AR8>3.0.CO;2-9.",
+      "sha256": "b7dc8b3e5bae070f22f2619b10194b012a6f3cf930836d251828d5893e69594c"
+    },
+    {
+      "id": "trachea-female",
+      "title": "3D Reference Organ for Trachea, Female",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM795.KFPV.358",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/trachea-female/v1.1/raw/3d-vh-f-trachea.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/trachea-female/v1.1/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. *3D Reference Organ for Trachea, Female v1.1*. https://doi.org/10.48539/HBM795.KFPV.358. Accessed on June 15, 2024.",
+      "description": "This reference organ, Trachea-female was created using data from the Visible Human Dataset, provided by the National\nLibrary of Medicine (Spitzer and Whitlock 2002).\n\n**Bibliography:**\n\n* Spitzer, Victor M., and David G. Whitlock. 2002. “The Visible Human Dataset: The Anatomical Platform for Human Simulation.” *The Anatomical Record* 253 (2): 49–57. https://doi.org/10.1002/(SICI)1097-0185(199804)253:2<49::AID-AR8>3.0.CO;2-9.",
+      "sha256": "3896867da7e9d9c6614deaba723ab180b479da85d81af9b0e6a4af4d104535fe"
+    },
+    {
+      "id": "totalsegmentator",
+      "title": "TotalSegmentator CT dataset v2.0.1, original masks s0004 and s0001",
+      "authors": [
+        "Jakob Wasserthal et al. / University Hospital Basel"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.10047292",
+      "url": "https://zenodo.org/api/records/10047292/files/Totalsegmentator_dataset_v201.zip/content",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "paper": "https://doi.org/10.1148/ryai.230024",
+      "checksum_archive": "md5:fe250e5718e0a3b5df4c4ea9d58a62fe",
+      "extraction": "HTTP Range of original archive; per-file ZIP CRC32 verified. Individual mask SHA-256 and voxel transforms in modifications/registration."
+    }
+  ],
+  "coords": "HRA_female_reference_m",
+  "modifications": [
+    "여성 HRA 뇌·가슴샘·이자·난소·피부의 공식 참조 좌표(m)를 사용. 기존 BodyParts3D 형상·좌표 미사용.",
+    "피부는 y=-0.06 m 아래와 x=±0.24 m 밖만 실제 표면을 평면 절단하여 잘라냄. 절단면을 채우거나 몸 모양을 재작성하지 않음.",
+    "갑상샘은 CT s0004 마스크의 0.5 등가면. 같은 CT 기관을 HRA 여성 기관에 강체 ICP로 등록.",
+    "부신은 CT s0001 좌우 마스크의 0.5 등가면. 같은 CT 이자를 HRA 여성 이자에 강체 ICP로 등록하고 동일 변환을 양쪽 부신에 적용.",
+    "서로 다른 표본의 비교 배치다. 샘 확대·구형화·내부 층 근사·비선형 형상변형 없음.",
+    {
+      "registration": {
+        "s0004/trachea": {
+          "affine": [
+            [
+              1.4974792003631592,
+              -0.0520559586584568,
+              0.06961309909820557,
+              -162.55699157714844
+            ],
+            [
+              0.05171649158000946,
+              1.4990841150283813,
+              0.00850234366953373,
+              13.123804092407227
+            ],
+            [
+              -0.06986565887928009,
+              -0.006087958812713623,
+              1.4983596801757812,
+              -11.584821701049805
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "axis_conversion": "(-RAS.x,RAS.z,RAS.y)/1000",
+          "mask_voxels": 8408,
+          "spacing_mm": [
+            1.4999998807907104,
+            1.5,
+            1.5
+          ],
+          "bounds_voxel": [
+            [
+              76,
+              62,
+              345
+            ],
+            [
+              131,
+              101,
+              417
+            ]
+          ],
+          "sha256": "de06f5523a4a5e2783f9a7a741f3cdd4a044810d7f1fcdcf234492d3add0841a",
+          "source_faces": 10500
+        },
+        "thyroid_registration": {
+          "matrix": [
+            [
+              0.988838528555577,
+              -0.13190542163975516,
+              0.06927715486428583,
+              0.06982134186156837
+            ],
+            [
+              0.14481330675165754,
+              0.9602329942700011,
+              -0.2387084055975577,
+              0.08046887020546668
+            ],
+            [
+              -0.03503527696053972,
+              0.24607632242317407,
+              0.9686170414105879,
+              -0.3268746166038378
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rms_vertex_distance_mm": 8.782255145266797,
+          "max_vertex_distance_mm": 38.80061611886561,
+          "scale": 1,
+          "meaning": "다른 표본의 장기 표면 점군을 이용한 강체 ICP 배치. 공통 개체의 실측 위치 아님. 배율·비선형 형상변형 없음."
+        },
+        "s0004/thyroid_gland": {
+          "affine": [
+            [
+              1.4974846839904785,
+              -0.052209723740816116,
+              0.0696103423833847,
+              -162.55699157714844
+            ],
+            [
+              0.05155886337161064,
+              1.4990791082382202,
+              0.008581877686083317,
+              13.123804092407227
+            ],
+            [
+              -0.06986502557992935,
+              -0.006001117639243603,
+              1.4983593225479126,
+              -11.584821701049805
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "axis_conversion": "(-RAS.x,RAS.z,RAS.y)/1000",
+          "mask_voxels": 3950,
+          "spacing_mm": [
+            1.4999998807907104,
+            1.5,
+            1.5
+          ],
+          "bounds_voxel": [
+            [
+              85,
+              86,
+              393
+            ],
+            [
+              112,
+              103,
+              424
+            ]
+          ],
+          "sha256": "734fbafaebeed85a1e5adbf2ce3fd32efb4959f44824a8ab863ca1f656522de1",
+          "source_faces": 5656
+        },
+        "s0001/pancreas": {
+          "affine": [
+            [
+              1.4967217445373535,
+              0.03470885753631592,
+              -0.09283820539712906,
+              -174.17213439941406
+            ],
+            [
+              -0.03464227914810181,
+              1.4995983839035034,
+              0.0021487807389348745,
+              25.581104278564453
+            ],
+            [
+              0.092863067984581,
+              7.835648102583193e-11,
+              1.4971226453781128,
+              0.4003039002418518
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "axis_conversion": "(-RAS.x,RAS.z,RAS.y)/1000",
+          "mask_voxels": 19540,
+          "spacing_mm": [
+            1.4999998807907104,
+            1.5,
+            1.4999998807907104
+          ],
+          "bounds_voxel": [
+            [
+              66,
+              70,
+              148
+            ],
+            [
+              150,
+              124,
+              200
+            ]
+          ],
+          "sha256": "359391545e3d96f40bbc028215f3ffbb3267138bf16b0e81e3fbd3393e8d62ab",
+          "source_faces": 20282
+        },
+        "adrenal_registration": {
+          "matrix": [
+            [
+              0.9414684413515897,
+              0.3352307151658067,
+              0.03546183227712742,
+              -0.09792592653903812
+            ],
+            [
+              -0.2535555381927277,
+              0.7735319351302563,
+              -0.5808252184482582,
+              0.1553741255322327
+            ],
+            [
+              -0.22214131311133128,
+              0.5378370691418378,
+              0.8132555097053515,
+              -0.3515569969378339
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rms_vertex_distance_mm": 4.848259589671336,
+          "max_vertex_distance_mm": 13.891379467259469,
+          "scale": 1,
+          "meaning": "다른 표본의 장기 표면 점군을 이용한 강체 ICP 배치. 공통 개체의 실측 위치 아님. 배율·비선형 형상변형 없음."
+        },
+        "s0001/adrenal_gland_left": {
+          "affine": [
+            [
+              1.4967217445373535,
+              0.03470885753631592,
+              -0.09283820539712906,
+              -174.17213439941406
+            ],
+            [
+              -0.03464227914810181,
+              1.4995983839035034,
+              0.0021487807389348745,
+              25.581104278564453
+            ],
+            [
+              0.092863067984581,
+              7.835648102583193e-11,
+              1.4971226453781128,
+              0.4003039002418518
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "axis_conversion": "(-RAS.x,RAS.z,RAS.y)/1000",
+          "mask_voxels": 1594,
+          "spacing_mm": [
+            1.4999998807907104,
+            1.5,
+            1.4999998807907104
+          ],
+          "bounds_voxel": [
+            [
+              99,
+              63,
+              179
+            ],
+            [
+              113,
+              88,
+              205
+            ]
+          ],
+          "sha256": "e239da1ba70b9474091451c64c76fd12f66242fd8c525ec42b5cac5c1ecd5557",
+          "source_faces": 3296
+        },
+        "s0001/adrenal_gland_right": {
+          "affine": [
+            [
+              1.4967217445373535,
+              0.03470885753631592,
+              -0.09283820539712906,
+              -174.17213439941406
+            ],
+            [
+              -0.03464227914810181,
+              1.4995983839035034,
+              0.0021487807389348745,
+              25.581104278564453
+            ],
+            [
+              0.092863067984581,
+              7.835648102583193e-11,
+              1.4971226453781128,
+              0.4003039002418518
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "axis_conversion": "(-RAS.x,RAS.z,RAS.y)/1000",
+          "mask_voxels": 1033,
+          "spacing_mm": [
+            1.4999998807907104,
+            1.5,
+            1.4999998807907104
+          ],
+          "bounds_voxel": [
+            [
+              139,
+              64,
+              187
+            ],
+            [
+              157,
+              88,
+              204
+            ]
+          ],
+          "sha256": "13ec0d7ab9ffd03fc9e6be4509877195278b5a2d0e3889dffd8aeb37f724318b",
+          "source_faces": 2644
+        }
+      }
+    }
+  ],
+  "limitations_ko": [
+    "뇌하수체·정상 부갑상샘 네 개의 허용 라이선스 실측 형상을 못 구함. 원래 부위 이름은 노드 없이 보존함.",
+    "갑상샘 마스크는 샘 전체다. 좌우엽·잘록·피라미드엽의 분할 경계, 부신 속층, 뇌하수체 내부를 임의로 나누지 않음.",
+    "솔방울샘·시상하부는 HRA/Allen 기반 참조 형상이다. 뇌의 나머지는 첫 화면에서 생략함.",
+    "CT 갑상샘과 부신은 다른 표본에서 추출하여 강체 등록한 비교 배치다. 한 사람에서 직접 함께 측정된 위치 관계가 아님.",
+    "피부는 여성 참조 몸의 머리·몸통 범위만 보여 준다. 난소는 원래 여성 원본 좌표에 있음."
+  ],
+  "stats": [
+    {
+      "node": "Allen_hypothalamus_R",
+      "faces_source": 150,
+      "faces": 150,
+      "vertices": 67,
+      "bounds_m": [
+        [
+          -0.005868922919034958,
+          0.7706812024116516,
+          -0.060332801192998886
+        ],
+        [
+          0.0002773991145659238,
+          0.7802484035491943,
+          -0.05475623533129692
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "Allen_hypothalamus_L",
+      "faces_source": 150,
+      "faces": 150,
+      "vertices": 67,
+      "bounds_m": [
+        [
+          -0.011325040832161903,
+          0.7707767486572266,
+          -0.060180697590112686
+        ],
+        [
+          -0.005398671608418226,
+          0.7803673148155212,
+          -0.05460479110479355
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "Allen_pineal_body_R",
+      "faces_source": 98,
+      "faces": 98,
+      "vertices": 51,
+      "bounds_m": [
+        [
+          -0.007099564652889967,
+          0.7770436406135559,
+          -0.08068323880434036
+        ],
+        [
+          -0.0036255738232284784,
+          0.7813225984573364,
+          -0.07315929979085922
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "Allen_pineal_body_L",
+      "faces_source": 98,
+      "faces": 98,
+      "vertices": 51,
+      "bounds_m": [
+        [
+          -0.008925276808440685,
+          0.7770394086837769,
+          -0.08066467195749283
+        ],
+        [
+          -0.005569699220359325,
+          0.7813728451728821,
+          -0.07312139868736267
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_F_neck_of_pancreas",
+      "faces_source": 738,
+      "faces": 738,
+      "vertices": 439,
+      "bounds_m": [
+        [
+          -0.020204180851578712,
+          0.25773757696151733,
+          -0.05289842560887337
+        ],
+        [
+          0.001298363320529461,
+          0.2817671000957489,
+          -0.03426116704940796
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_F_head_of_pancreas",
+      "faces_source": 3733,
+      "faces": 3720,
+      "vertices": 1934,
+      "bounds_m": [
+        [
+          -0.05395494028925896,
+          0.24867422878742218,
+          -0.07958701997995377
+        ],
+        [
+          -5.2518994380079675e-06,
+          0.2927190363407135,
+          -0.03920144960284233
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_F_ucinate_process1",
+      "faces_source": 831,
+      "faces": 831,
+      "vertices": 456,
+      "bounds_m": [
+        [
+          -0.040230631828308105,
+          0.23753882944583893,
+          -0.06941457837820053
+        ],
+        [
+          -0.0008083721622824669,
+          0.25932493805885315,
+          -0.04676628112792969
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_F_body_of_pancreas",
+      "faces_source": 3595,
+      "faces": 3595,
+      "vertices": 1869,
+      "bounds_m": [
+        [
+          -0.01057775504887104,
+          0.2518276274204254,
+          -0.07602794468402863
+        ],
+        [
+          0.05372413620352745,
+          0.29407721757888794,
+          -0.02771533839404583
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_F_tail_of_pancreas",
+      "faces_source": 3997,
+      "faces": 3997,
+      "vertices": 2034,
+      "bounds_m": [
+        [
+          0.0420064739882946,
+          0.24882270395755768,
+          -0.11208879202604294
+        ],
+        [
+          0.11807678639888763,
+          0.2882678806781769,
+          -0.04987296834588051
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_F_thymus_lobe_R",
+      "faces_source": 1720,
+      "faces": 1720,
+      "vertices": 862,
+      "bounds_m": [
+        [
+          -0.02065114863216877,
+          0.44433173537254333,
+          -0.04854824021458626
+        ],
+        [
+          0.01644360087811947,
+          0.5630601644515991,
+          0.0010746049229055643
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_F_thymus_lobe_L",
+      "faces_source": 2144,
+      "faces": 2144,
+      "vertices": 1074,
+      "bounds_m": [
+        [
+          -0.008102339692413807,
+          0.444137305021286,
+          -0.05041510984301567
+        ],
+        [
+          0.06538226455450058,
+          0.5677068829536438,
+          0.003347811521962285
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_F_left_ovary",
+      "faces_source": 424,
+      "faces": 424,
+      "vertices": 214,
+      "bounds_m": [
+        [
+          0.038216304033994675,
+          0.04897678270936012,
+          -0.0507369227707386
+        ],
+        [
+          0.05049369856715202,
+          0.07292377203702927,
+          -0.040202751755714417
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_F_right_ovary",
+      "faces_source": 410,
+      "faces": 410,
+      "vertices": 207,
+      "bounds_m": [
+        [
+          -0.0767170712351799,
+          0.04890891909599304,
+          -0.050816573202610016
+        ],
+        [
+          -0.06440738588571548,
+          0.07289581000804901,
+          -0.04018905386328697
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "TS_s0004_thyroid_gland",
+      "faces_source": 5656,
+      "faces": 5656,
+      "vertices": 2830,
+      "bounds_m": [
+        [
+          -0.029143567771941867,
+          0.5873865276364374,
+          -0.037026395147827906
+        ],
+        [
+          0.01446249499700996,
+          0.6300561648545233,
+          -0.0047075753854442515
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "TS_s0001_adrenal_gland_left",
+      "faces_source": 3296,
+      "faces": 3296,
+      "vertices": 1650,
+      "bounds_m": [
+        [
+          0.022505460029148577,
+          0.2725027908621547,
+          -0.09747330826809253
+        ],
+        [
+          0.05278230067909992,
+          0.3208559661102003,
+          -0.07006734829457784
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "TS_s0001_adrenal_gland_right",
+      "faces_source": 2644,
+      "faces": 2644,
+      "vertices": 1324,
+      "bounds_m": [
+        [
+          -0.03649388442894246,
+          0.3058326404883428,
+          -0.08029566731212018
+        ],
+        [
+          -0.005450911606527539,
+          0.3414903534883238,
+          -0.05225828488773815
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "HRA_female_skin_context",
+      "faces_source": 125709,
+      "faces": 45000,
+      "vertices": 23261,
+      "bounds_m": [
+        [
+          -0.24,
+          -0.06,
+          -0.2190689742565155
+        ],
+        [
+          0.24,
+          0.8651471206780842,
+          0.09490752761210379
+        ]
+      ],
+      "watertight": false
+    }
+  ]
 }

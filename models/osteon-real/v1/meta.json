@@ -1,0 +1,619 @@
+{
+  "id": "osteon-real-3d",
+  "requested_id": "osteon-real-3d",
+  "version": 2,
+  "revision": "remake-micro-real-preserved-2",
+  "title_ko": "피질뼈 관 망 · 사람 µCT 실측 일부",
+  "file": "model.glb",
+  "units": "m",
+  "unit_um": 1000000,
+  "meters_per_unit": 1,
+  "axes": "XYZ = source array x,y,z; source scan axes, donor anatomical axes unregistered",
+  "coordinate_system": "source_scan_metres",
+  "parts": [
+    {
+      "name_ko": "뼈막 섬유층",
+      "name_en": "Periosteum, fibrous layer",
+      "group": "periosteum",
+      "aliases_ko": [
+        "골막 섬유층"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "뼈막 속층",
+      "name_en": "Periosteum, osteogenic (cellular) layer",
+      "group": "periosteum",
+      "aliases_ko": [
+        "뼈형성층",
+        "골막 형성층",
+        "골막 세포층"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "바깥둘레층판",
+      "name_en": "Outer circumferential lamellae",
+      "group": "lamellae",
+      "aliases_ko": [
+        "외환상층판",
+        "바깥 둘레 층판"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "동심층판",
+      "name_en": "Concentric lamellae (osteon)",
+      "group": "osteon",
+      "aliases_ko": [
+        "뼈단위 층판",
+        "하버스층판",
+        "골단위"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "사이층판",
+      "name_en": "Interstitial lamellae",
+      "group": "lamellae",
+      "aliases_ko": [
+        "간질층판",
+        "사이 층판"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "속둘레층판",
+      "name_en": "Inner circumferential lamellae",
+      "group": "lamellae",
+      "aliases_ko": [
+        "내환상층판"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "뼈속막",
+      "name_en": "Endosteum",
+      "group": "periosteum",
+      "aliases_ko": [
+        "골내막"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "해면뼈",
+      "name_en": "Spongy (trabecular) bone",
+      "group": "spongy",
+      "aliases_ko": [
+        "뼈잔기둥",
+        "골소주",
+        "해면골"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "중심관",
+      "name_en": "Central (Haversian) canal",
+      "group": "canal",
+      "aliases_ko": [
+        "하버스관"
+      ],
+      "nodes": [
+        "central_canals"
+      ],
+      "made": false,
+      "status": "candidate",
+      "status_ko": "실측 형태 후보",
+      "evidence_ko": "사람 2.7µm 실측 관 공간. 스캔 Z에 대체로 평행한 국소 축 후보.",
+      "color": "#C6AA78",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "관통관",
+      "name_en": "Perforating (Volkmann) canal",
+      "group": "canal",
+      "aliases_ko": [
+        "폴크만관"
+      ],
+      "nodes": [
+        "perforating_canals"
+      ],
+      "made": false,
+      "status": "candidate",
+      "status_ko": "실측 형태 후보",
+      "evidence_ko": "사람 2.7µm 실측 관 공간. 국소 축이 스캔 Z와 기울어진 연결 후보.",
+      "color": "#579C9B",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "뼈세포",
+      "name_en": "Osteocytes in lacunae",
+      "group": "cell",
+      "aliases_ko": [
+        "골세포",
+        "뼈방",
+        "골소강"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "뼈모세관",
+      "name_en": "Canaliculi",
+      "group": "cell",
+      "aliases_ko": [
+        "골세관",
+        "뼈세관"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "동맥 가지",
+      "name_en": "Arterioles and capillaries",
+      "group": "vessel",
+      "aliases_ko": [
+        "뼈막 동맥",
+        "중심관 동맥"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "정맥 가지",
+      "name_en": "Venules",
+      "group": "vessel",
+      "aliases_ko": [
+        "뼈막 정맥",
+        "중심관 정맥"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "신경섬유",
+      "name_en": "Nerve fibres",
+      "group": "vessel",
+      "aliases_ko": [
+        "신경"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "name_ko": "관통섬유",
+      "name_en": "Perforating (Sharpey's) fibres",
+      "group": "periosteum",
+      "aliases_ko": [
+        "샤피섬유"
+      ],
+      "nodes": [],
+      "made": false,
+      "status": "unavailable",
+      "status_ko": "못 구함",
+      "evidence_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    }
+  ],
+  "made": false,
+  "license": "CC BY 4.0",
+  "color_ko": "구조를 구별하는 표시색. 실제 조직 색 아님.",
+  "geometry_provenance": {
+    "analytic_primitives": false,
+    "synthetic_connections": false,
+    "method": "measured segmentation → connected-component filtering → QEM → Taubin; open computational ROI cuts, no invented closure",
+    "glb_sha256": "8405f832d8775dadac24ae6d50b4ec11a56c84ae716cf5db26370aead7eb0371"
+  },
+  "status": "partial",
+  "status_ko": "부분 실측 · 전체 요구 미달",
+  "limitations_ko": [
+    "실측 저신호 관 공간의 표면이다. 공간 안의 동맥·정맥·신경을 구별한 것이 아님.",
+    "중심관/관통관 색은 국소 골격 방향에 따른 형태 후보. 스캔 Z와 평행한 축과 가로 연결을 분류했으며 해부학적 정답 주석이 없음.",
+    "뼈단위 경계·시멘트선·동심층판의 확정 3D 분할은 못 구함. 임의 동심 원통을 만들지 않음.",
+    "2.7µm에서 뼈세포방·미세균열·잡음의 안정된 구별과 세포 실체·뼈세관은 확인하지 못해 노드 없음.",
+    "열린 절단 끝은 ROI 경계다. 골수면/뼈막면으로 표시하지 않음."
+  ],
+  "original_meta_sha256": "01ef40ad89d30fa210e3c0e49f21f0f97f4eaaf8cd7b94c7c4606ca467df68e7",
+  "view": {
+    "from": [
+      0.6,
+      -1,
+      0.8
+    ],
+    "target": "all",
+    "fit": "tight",
+    "distance": 0.9615285988069555,
+    "up": [
+      0,
+      0,
+      1
+    ]
+  },
+  "source": "Correlative study of liquid in human bone by 3D neutron microscopy and lab-based X-ray µCT",
+  "doi": "10.5281/zenodo.7743859",
+  "credit": "Maja Østergaard, Estrid Buhl Naver, Delia Schüpbach et al., Correlative study of liquid in human bone by 3D neutron microscopy and lab-based X-ray µCT (2023), DOI 10.5281/zenodo.7743859, CC BY 4.0. Modified: X-ray ROI, canal segmentation, orientation colors and bounded Taubin by remake-micro.",
+  "sources": [
+    {
+      "title": "Correlative study of liquid in human bone by 3D neutron microscopy and lab-based X-ray µCT",
+      "url": "https://zenodo.org/records/7743859",
+      "doi": "10.5281/zenodo.7743859",
+      "creators": [
+        "Maja Østergaard",
+        "Estrid Buhl Naver",
+        "Delia Schüpbach",
+        "Anders Kaestner",
+        "Markus Strobl",
+        "Annemarie Brüel",
+        "Jesper Skovhus Thomsen",
+        "Henning Friis Poulsen",
+        "Luise Theil Kuhn",
+        "Henrik Birkedal"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "file_url": "https://zenodo.org/api/records/7743859/files/xray_data.tiff/content"
+    }
+  ],
+  "source_evidence": {
+    "raw_file": "xray_data.tiff",
+    "source_file_md5": "md5:6e6c56e1cd15ca8034372aa54fbc519e",
+    "roi_zyx": [
+      [
+        450,
+        750
+      ],
+      [
+        650,
+        1150
+      ],
+      [
+        650,
+        1250
+      ]
+    ],
+    "voxel_um": 2.7,
+    "native_crop_sha256": "66b00240b26aa714760d36ee7e8c5c8064f4d08f3c7152c4b8d0b40fcdb87526",
+    "fetch_manifest": "bone-fetch.json",
+    "threshold_otsu": 32746.3515625,
+    "signal_gaussian_sigma_vox": 0.8,
+    "mask_sha256": "85b2ce894549d927c76195cf7be31dbeb7c2458f5412a7ab6998cc1a2e767298",
+    "component_selection": [
+      {
+        "label": 1,
+        "voxels": 9135479,
+        "extents_zyx": [
+          299,
+          499,
+          599
+        ],
+        "sheet_ratio": 2.041493374808196,
+        "keep": true
+      },
+      {
+        "label": 2,
+        "voxels": 39755,
+        "extents_zyx": [
+          222,
+          27,
+          29
+        ],
+        "sheet_ratio": 1.317210634031739,
+        "keep": true
+      },
+      {
+        "label": 4,
+        "voxels": 1999193,
+        "extents_zyx": [
+          299,
+          167,
+          153
+        ],
+        "sheet_ratio": 1.116318446110685,
+        "keep": true
+      },
+      {
+        "label": 6,
+        "voxels": 593954,
+        "extents_zyx": [
+          299,
+          72,
+          72
+        ],
+        "sheet_ratio": 2.854418674602719,
+        "keep": true
+      },
+      {
+        "label": 7,
+        "voxels": 1227192,
+        "extents_zyx": [
+          299,
+          152,
+          169
+        ],
+        "sheet_ratio": 6.136882193743748,
+        "keep": true
+      },
+      {
+        "label": 13,
+        "voxels": 623066,
+        "extents_zyx": [
+          299,
+          66,
+          60
+        ],
+        "sheet_ratio": 1.2005706527109803,
+        "keep": true
+      },
+      {
+        "label": 16,
+        "voxels": 547589,
+        "extents_zyx": [
+          299,
+          139,
+          82
+        ],
+        "sheet_ratio": 10.070899310122396,
+        "keep": true
+      },
+      {
+        "label": 17,
+        "voxels": 511084,
+        "extents_zyx": [
+          299,
+          101,
+          40
+        ],
+        "sheet_ratio": 3.2267411521674765,
+        "keep": true
+      },
+      {
+        "label": 18,
+        "voxels": 516855,
+        "extents_zyx": [
+          299,
+          98,
+          61
+        ],
+        "sheet_ratio": 1.1054958171575513,
+        "keep": true
+      },
+      {
+        "label": 19,
+        "voxels": 280344,
+        "extents_zyx": [
+          299,
+          41,
+          35
+        ],
+        "sheet_ratio": 1.5470398820150246,
+        "keep": true
+      },
+      {
+        "label": 166,
+        "voxels": 2849,
+        "extents_zyx": [
+          107,
+          16,
+          31
+        ],
+        "sheet_ratio": 5.4000687444860205,
+        "keep": true
+      },
+      {
+        "label": 604,
+        "voxels": 34694,
+        "extents_zyx": [
+          160,
+          29,
+          29
+        ],
+        "sheet_ratio": 1.2608687715274502,
+        "keep": true
+      },
+      {
+        "label": 902,
+        "voxels": 6721,
+        "extents_zyx": [
+          86,
+          13,
+          28
+        ],
+        "sheet_ratio": 2.430163761267813,
+        "keep": true
+      }
+    ],
+    "skeleton_voxels": 15628,
+    "orientation_method": "Local skeleton PCA within 10vox; abs(dot(tangent,scan Z))<0.6 transverse. Boundaries are display classification, not histological canal class truth.",
+    "postprocess": {
+      "native_triangles": 3853229,
+      "triangles": 179995,
+      "vertices": 91111,
+      "taubin_iterations": 8,
+      "taubin_lambda": 0.4,
+      "taubin_nu": 0.41,
+      "smoothing_max_displacement_vox": 1,
+      "QEM_outlier_vertices_projected": 0,
+      "QEM_vertex_distance_p50_p95_max_vox": [
+        0.3495633357764906,
+        0.548837116103426,
+        0.756249961424053
+      ],
+      "processing_order": "native Taubin (bounded 1 voxel), QEM, project excursions >1.5 voxels to smoothed source surface"
+    }
+  },
+  "mesh_statistics": [
+    {
+      "node": "central_canals",
+      "triangles": 146600,
+      "vertices": 77066,
+      "bounds_m": [
+        [
+          0.0017549260646629807,
+          0.0017548281709516905,
+          0.0012149922146175412
+        ],
+        [
+          0.00336966466014743,
+          0.0030997204891252406,
+          0.0020196581612319177
+        ]
+      ],
+      "open_edges": 7854
+    },
+    {
+      "node": "perforating_canals",
+      "triangles": 33395,
+      "vertices": 19989,
+      "bounds_m": [
+        [
+          0.0017548965307213039,
+          0.001754891371858449,
+          0.0012148482993452577
+        ],
+        [
+          0.003369637752495567,
+          0.003089726349595139,
+          0.0020195578396718225
+        ]
+      ],
+      "open_edges": 6579
+    }
+  ],
+  "optimization3": {
+    "bytes": 3515180,
+    "glb_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "draco": false
+  },
+  "unresolved_parts": [
+    {
+      "key": "뼈막 섬유층",
+      "name_ko": "뼈막 섬유층",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "뼈막 속층",
+      "name_ko": "뼈막 속층",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "바깥둘레층판",
+      "name_ko": "바깥둘레층판",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "동심층판",
+      "name_ko": "동심층판",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "사이층판",
+      "name_ko": "사이층판",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "속둘레층판",
+      "name_ko": "속둘레층판",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "뼈속막",
+      "name_ko": "뼈속막",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "해면뼈",
+      "name_ko": "해면뼈",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "뼈세포",
+      "name_ko": "뼈세포",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "뼈모세관",
+      "name_ko": "뼈모세관",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "동맥 가지",
+      "name_ko": "동맥 가지",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "정맥 가지",
+      "name_ko": "정맥 가지",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "신경섬유",
+      "name_ko": "신경섬유",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    },
+    {
+      "key": "관통섬유",
+      "name_ko": "관통섬유",
+      "reason_ko": "이 스캔에서 해부학적 정체 또는 연결을 확인할 근거가 없음."
+    }
+  ],
+  "framing_ko": "v7의 전체 상자 맞춤 뒤 실제 정점 투영이 10% 여백에 들어오도록 첫 화면 거리 배율 보정. 4:3 검수 기준.",
+  "validation_scope_ko": "3차 최종 GLB: 실제 v7·Chromium WebGL2 로딩, 전체 정점의 첫 화면 포함, 부위별 선택·강조·투명화, 6MB·노드·법선 검사 통과. 해부학적 전문가 확정 분할을 뜻하지 않음. REPORT3.md 참조.",
+  "validation3": {
+    "actual_v7_webgl": true,
+    "viewport": [
+      640,
+      480
+    ],
+    "report": "../micro-review3/REPORT3.md",
+    "screenshots": "../micro-review3/review3/index.html",
+    "geometry_sha256": "8405f832d8775dadac24ae6d50b4ec11a56c84ae716cf5db26370aead7eb0371"
+  }
+}

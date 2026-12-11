@@ -1,796 +1,1162 @@
 {
- "id": "hub-larynx-thymus-3d",
- "version": 1,
- "title_ko": "후두(연골 7, Visible Human 실측)·후두 근육·인대(BodyParts3D)·후두 속공간 점막·성대주름·안뜰주름·탄력원뿔·네모막(만든 근사)·가슴샘(Visible Human 실측), 몸 좌표에 맞춤",
- "file": "hub-larynx-thymus.glb",
- "units": "m",
- "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
- "source": "후두 연골: HuBMAP 기준 장기(VH 남성 후두)를 BodyParts3D 방패·반지·모뿔연골에 고른 배율·ICP(닮음)로 맞춤, 모양은 실측 그대로. 후두 근육·인대·쐐기연골: BodyParts3D 메시를 맞춘 연골 쪽으로 부드럽게 옮김(목뿔뼈·기관은 고정). 후두 속공간 점막(후두안뜰·후두실·성문아래공간)·성대주름·안뜰주름·탄력원뿔·네모막(made: true): 원본 둘 다에 없어 room821 이 Gray 954 이마 단면 비율의 단면 윤곽을 성대인대를 따라 앞뒤로 쌓아 만든 근사. 이 속공간에 들어간 BodyParts3D 근육·인대 꼭짓점은 밖으로 밀어냄. 가슴샘: HuBMAP VH 남성 가슴샘(성인, 지방으로 바뀌어 작음)을 hub-lungs 와 같은 가슴 변환으로 놓고 큰혈관과 덜 겹치게 몇 mm 옮김",
- "license": "CC BY 4.0",
- "credit": "HuBMAP CCF 3D Reference Object Library (Visible Human male larynx·thymus), CC BY 4.0 / BodyParts3D 4.0 (DBCLS), CC BY 4.0 / 몸 좌표 맞춤·주름 근사 room821",
- "fit": {
-  "larynx_fit": {
-   "abs_scale": 0.758,
-   "thyroid cartilage_mm": [
-    1.6,
-    1.9
-   ],
-   "cricoid cartilage_mm": [
-    1.5,
-    1.1
-   ],
-   "left arytenoid cartilage_mm": [
-    2.5,
-    1.1
-   ],
-   "right arytenoid cartilage_mm": [
-    2.5,
-    1.1
-   ]
-  },
-  "soft_warp_mm": {
-   "mean": 0.77,
-   "p95": 2.77
-  },
-  "lumen": {
-   "vocal_fold_z_mm": [
-    101.8,
-    113.1
-   ],
-   "vestibular_above_vocal_mm": 3.4,
-   "soft_vertices_moved_out_of_lumen": {
-    "왼쪽 가쪽반지모뿔근": 744,
-    "오른쪽 가쪽반지모뿔근": 721,
-    "왼쪽 방패모뿔근": 2759,
-    "오른쪽 방패모뿔근": 1507,
-    "왼쪽 성대근": 85,
-    "오른쪽 성대근": 1,
-    "가로모뿔근": 497,
-    "왼쪽 빗모뿔근": 539,
-    "오른쪽 빗모뿔근": 673,
-    "왼쪽 모뿔후두덮개근": 312,
-    "오른쪽 모뿔후두덮개근": 105,
-    "왼쪽 성대인대": 220,
-    "오른쪽 성대인대": 35,
-    "반지방패인대": 120,
-    "목뿔후두덮개인대": 49,
-    "방패후두덮개인대": 274
-   }
-  },
-  "thymus_fit": {
-   "transform": "hub-lungs 가슴 변환(배율 0.974) + 평행이동 [0.0, -4.0, 6.0] mm",
-   "max_penetration_mm(lobe order)": {
-    "manubrium": [
-     0.9,
-     0.0
+  "id": "hub-larynx-thymus-3d",
+  "version": 1,
+  "title_ko": "후두 연골·기관·가슴샘 · 같은 남성 참조 좌표",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "공식 HRA 좌표(m): +Y 위, +Z 앞, +X 환자 왼쪽. 자체 원점/회전은 modifications에 기록. 기존 BodyParts3D 몸 좌표와 호환되지 않음.",
+  "source": "HuBMAP HRA 공식 참조 장기. 원본 설명·DOI·파일·SHA-256은 sources에 기록. 의료 일러스트레이터가 실측 자료를 참고해 만든 참조 장기이며 모든 세부가 원시 영상의 직접 분할인 것은 아님.",
+  "license": "CC BY 4.0",
+  "credit": "HuBMAP Human Reference Atlas / Heidi Schlehlein, Kristen Browne · CC BY 4.0 · 표시색·경량화·시점 수정",
+  "parts": [
+    {
+      "name_ko": "방패연골",
+      "name_en": "thyroid cartilage",
+      "group": "cartilage",
+      "nodes": [
+        "VH_M_thyroid_cartilage"
+      ],
+      "aliases_ko": [
+        "갑상연골",
+        "후두융기",
+        "방패"
+      ],
+      "made": false,
+      "key": "방패연골",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    },
+    {
+      "name_ko": "반지연골",
+      "name_en": "cricoid cartilage",
+      "group": "cartilage",
+      "nodes": [
+        "VH_M_cricoid_cartilage"
+      ],
+      "aliases_ko": [
+        "윤상연골"
+      ],
+      "made": false,
+      "key": "반지연골",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    },
+    {
+      "name_ko": "후두덮개연골",
+      "name_en": "epiglottic cartilage",
+      "group": "cartilage",
+      "nodes": [
+        "VH_M_epiglottic_cartilage"
+      ],
+      "aliases_ko": [
+        "후두개연골",
+        "후두덮개",
+        "후두개"
+      ],
+      "made": false,
+      "key": "후두덮개연골",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    },
+    {
+      "name_ko": "왼쪽 모뿔연골",
+      "name_en": "left arytenoid cartilage",
+      "group": "cartilage",
+      "nodes": [
+        "VH_M_arytenoid_cartilage_L"
+      ],
+      "aliases_ko": [
+        "모뿔연골",
+        "피열연골"
+      ],
+      "made": false,
+      "key": "왼쪽 모뿔연골",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    },
+    {
+      "name_ko": "오른쪽 모뿔연골",
+      "name_en": "right arytenoid cartilage",
+      "group": "cartilage",
+      "nodes": [
+        "VH_M_arytenoid_cartilage_R"
+      ],
+      "aliases_ko": [
+        "모뿔연골",
+        "피열연골"
+      ],
+      "made": false,
+      "key": "오른쪽 모뿔연골",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    },
+    {
+      "name_ko": "왼쪽 잔뿔연골",
+      "name_en": "left corniculate cartilage",
+      "group": "cartilage",
+      "nodes": [
+        "VH_M_corniculate_cartilage_L"
+      ],
+      "aliases_ko": [
+        "잔뿔연골",
+        "소각연골"
+      ],
+      "made": false,
+      "key": "왼쪽 잔뿔연골",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    },
+    {
+      "name_ko": "오른쪽 잔뿔연골",
+      "name_en": "right corniculate cartilage",
+      "group": "cartilage",
+      "nodes": [
+        "VH_M_corniculate_cartilage_R"
+      ],
+      "aliases_ko": [
+        "잔뿔연골",
+        "소각연골"
+      ],
+      "made": false,
+      "key": "오른쪽 잔뿔연골",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    },
+    {
+      "name_ko": "왼쪽 쐐기연골",
+      "name_en": "left cuneiform cartilage",
+      "group": "cartilage",
+      "nodes": [],
+      "aliases_ko": [
+        "쐐기연골",
+        "설상연골"
+      ],
+      "made": false,
+      "key": "왼쪽 쐐기연골",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 쐐기연골",
+      "name_en": "right cuneiform cartilage",
+      "group": "cartilage",
+      "nodes": [],
+      "aliases_ko": [
+        "쐐기연골",
+        "설상연골"
+      ],
+      "made": false,
+      "key": "오른쪽 쐐기연골",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 반지방패근",
+      "name_en": "left cricothyroid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "반지방패근",
+        "윤상갑상근"
+      ],
+      "made": false,
+      "key": "왼쪽 반지방패근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 반지방패근",
+      "name_en": "right cricothyroid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "반지방패근",
+        "윤상갑상근"
+      ],
+      "made": false,
+      "key": "오른쪽 반지방패근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 뒤반지모뿔근",
+      "name_en": "left posterior cricoarytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "뒤반지모뿔근",
+        "후윤상피열근"
+      ],
+      "made": false,
+      "key": "왼쪽 뒤반지모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 뒤반지모뿔근",
+      "name_en": "right posterior cricoarytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "뒤반지모뿔근",
+        "후윤상피열근"
+      ],
+      "made": false,
+      "key": "오른쪽 뒤반지모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 가쪽반지모뿔근",
+      "name_en": "left lateral cricoarytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "가쪽반지모뿔근",
+        "외측윤상피열근"
+      ],
+      "made": false,
+      "key": "왼쪽 가쪽반지모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 가쪽반지모뿔근",
+      "name_en": "right lateral cricoarytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "가쪽반지모뿔근",
+        "외측윤상피열근"
+      ],
+      "made": false,
+      "key": "오른쪽 가쪽반지모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 방패모뿔근",
+      "name_en": "left thyroarytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "방패모뿔근",
+        "갑상피열근"
+      ],
+      "made": false,
+      "key": "왼쪽 방패모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 방패모뿔근",
+      "name_en": "right thyroarytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "방패모뿔근",
+        "갑상피열근"
+      ],
+      "made": false,
+      "key": "오른쪽 방패모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 성대근",
+      "name_en": "left vocalis muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "성대근"
+      ],
+      "made": false,
+      "key": "왼쪽 성대근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 성대근",
+      "name_en": "right vocalis muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "성대근"
+      ],
+      "made": false,
+      "key": "오른쪽 성대근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "가로모뿔근",
+      "name_en": "transverse arytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "횡피열근",
+        "모뿔근"
+      ],
+      "made": false,
+      "key": "가로모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 빗모뿔근",
+      "name_en": "left oblique arytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "빗모뿔근",
+        "사피열근",
+        "모뿔근"
+      ],
+      "made": false,
+      "key": "왼쪽 빗모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 빗모뿔근",
+      "name_en": "right oblique arytenoid muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "빗모뿔근",
+        "사피열근",
+        "모뿔근"
+      ],
+      "made": false,
+      "key": "오른쪽 빗모뿔근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 모뿔후두덮개근",
+      "name_en": "left aryepiglottic muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "모뿔후두덮개근",
+        "피열후두개근"
+      ],
+      "made": false,
+      "key": "왼쪽 모뿔후두덮개근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 모뿔후두덮개근",
+      "name_en": "right aryepiglottic muscle",
+      "group": "muscle",
+      "nodes": [],
+      "aliases_ko": [
+        "모뿔후두덮개근",
+        "피열후두개근"
+      ],
+      "made": false,
+      "key": "오른쪽 모뿔후두덮개근",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 성대인대",
+      "name_en": "left vocal ligament",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "성대인대"
+      ],
+      "made": false,
+      "key": "왼쪽 성대인대",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 성대인대",
+      "name_en": "right vocal ligament",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "성대인대"
+      ],
+      "made": false,
+      "key": "오른쪽 성대인대",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "반지방패인대",
+      "name_en": "median cricothyroid ligament",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "정중반지방패인대",
+        "윤상갑상인대",
+        "반지방패막"
+      ],
+      "made": false,
+      "key": "반지방패인대",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 방패목뿔막",
+      "name_en": "left thyrohyoid membrane (ligament sheet)",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "방패목뿔막",
+        "갑상설골막"
+      ],
+      "made": false,
+      "key": "왼쪽 방패목뿔막",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 방패목뿔막",
+      "name_en": "right thyrohyoid membrane (ligament sheet)",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "방패목뿔막",
+        "갑상설골막"
+      ],
+      "made": false,
+      "key": "오른쪽 방패목뿔막",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "정중방패목뿔인대",
+      "name_en": "median thyrohyoid ligament",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "방패목뿔인대",
+        "정중갑상설골인대"
+      ],
+      "made": false,
+      "key": "정중방패목뿔인대",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 가쪽방패목뿔인대",
+      "name_en": "left lateral thyrohyoid ligament",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "가쪽방패목뿔인대",
+        "외측갑상설골인대"
+      ],
+      "made": false,
+      "key": "왼쪽 가쪽방패목뿔인대",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 가쪽방패목뿔인대",
+      "name_en": "right lateral thyrohyoid ligament",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "가쪽방패목뿔인대",
+        "외측갑상설골인대"
+      ],
+      "made": false,
+      "key": "오른쪽 가쪽방패목뿔인대",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "목뿔후두덮개인대",
+      "name_en": "hyoepiglottic ligament",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "설골후두개인대"
+      ],
+      "made": false,
+      "key": "목뿔후두덮개인대",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "방패후두덮개인대",
+      "name_en": "thyroepiglottic ligament",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "갑상후두개인대"
+      ],
+      "made": false,
+      "key": "방패후두덮개인대",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "후두안뜰 점막",
+      "name_en": "laryngeal vestibule mucosa (supraglottic)",
+      "group": "mucosa",
+      "nodes": [],
+      "aliases_ko": [
+        "후두안뜰",
+        "후두 점막",
+        "성문위"
+      ],
+      "made": false,
+      "key": "후두안뜰 점막",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 후두실",
+      "name_en": "left laryngeal sinus and saccule mucosa",
+      "group": "mucosa",
+      "nodes": [],
+      "aliases_ko": [
+        "후두실",
+        "후두실주머니",
+        "후두 점막",
+        "모르가니방"
+      ],
+      "made": false,
+      "key": "왼쪽 후두실",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 후두실",
+      "name_en": "right laryngeal sinus and saccule mucosa",
+      "group": "mucosa",
+      "nodes": [],
+      "aliases_ko": [
+        "후두실",
+        "후두실주머니",
+        "후두 점막",
+        "모르가니방"
+      ],
+      "made": false,
+      "key": "오른쪽 후두실",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "성문아래공간 점막",
+      "name_en": "infraglottic cavity mucosa (subglottic)",
+      "group": "mucosa",
+      "nodes": [],
+      "aliases_ko": [
+        "성문아래공간",
+        "성문하",
+        "후두 점막"
+      ],
+      "made": false,
+      "key": "성문아래공간 점막",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 성대주름",
+      "name_en": "left vocal fold (mucosa)",
+      "group": "fold",
+      "nodes": [],
+      "aliases_ko": [
+        "성대주름",
+        "성대",
+        "참성대"
+      ],
+      "made": false,
+      "key": "왼쪽 성대주름",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 성대주름",
+      "name_en": "right vocal fold (mucosa)",
+      "group": "fold",
+      "nodes": [],
+      "aliases_ko": [
+        "성대주름",
+        "성대",
+        "참성대"
+      ],
+      "made": false,
+      "key": "오른쪽 성대주름",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 안뜰주름",
+      "name_en": "left vestibular fold (mucosa)",
+      "group": "fold",
+      "nodes": [],
+      "aliases_ko": [
+        "안뜰주름",
+        "거짓성대",
+        "가성대",
+        "실주름",
+        "전정주름"
+      ],
+      "made": false,
+      "key": "왼쪽 안뜰주름",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 안뜰주름",
+      "name_en": "right vestibular fold (mucosa)",
+      "group": "fold",
+      "nodes": [],
+      "aliases_ko": [
+        "안뜰주름",
+        "거짓성대",
+        "가성대",
+        "실주름",
+        "전정주름"
+      ],
+      "made": false,
+      "key": "오른쪽 안뜰주름",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 탄력원뿔",
+      "name_en": "left conus elasticus (cricovocal membrane, elastic ligament)",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "탄력원뿔",
+        "반지성대막",
+        "윤상성대막"
+      ],
+      "made": false,
+      "key": "왼쪽 탄력원뿔",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 탄력원뿔",
+      "name_en": "right conus elasticus (cricovocal membrane, elastic ligament)",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "탄력원뿔",
+        "반지성대막",
+        "윤상성대막"
+      ],
+      "made": false,
+      "key": "오른쪽 탄력원뿔",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 네모막",
+      "name_en": "left quadrangular membrane (ligament sheet)",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "네모막",
+        "사각막"
+      ],
+      "made": false,
+      "key": "왼쪽 네모막",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "오른쪽 네모막",
+      "name_en": "right quadrangular membrane (ligament sheet)",
+      "group": "ligament",
+      "nodes": [],
+      "aliases_ko": [
+        "네모막",
+        "사각막"
+      ],
+      "made": false,
+      "key": "오른쪽 네모막",
+      "source_ids": [],
+      "status": "unavailable",
+      "note_ko": "못 구함: 허용 라이선스의 실측/참조 형상을 확보하지 못해 노드 없이 이름만 보존. 근사 형상은 제거함."
+    },
+    {
+      "name_ko": "왼쪽 가슴샘엽",
+      "name_en": "left lobe of thymus",
+      "group": "thymus",
+      "nodes": [
+        "VH_M_thymus_lobe_R"
+      ],
+      "aliases_ko": [
+        "가슴샘엽",
+        "가슴샘",
+        "흉선"
+      ],
+      "made": false,
+      "key": "왼쪽 가슴샘엽",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#c9858a"
+    },
+    {
+      "name_ko": "오른쪽 가슴샘엽",
+      "name_en": "right lobe of thymus",
+      "group": "thymus",
+      "nodes": [
+        "VH_M_thymus_lobe_L"
+      ],
+      "aliases_ko": [
+        "가슴샘엽",
+        "가슴샘",
+        "흉선"
+      ],
+      "made": false,
+      "key": "오른쪽 가슴샘엽",
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#c9858a"
+    },
+    {
+      "key": "기관",
+      "name_ko": "기관",
+      "name_en": "trachea",
+      "group": "airway",
+      "nodes": [
+        "VH_M_trachea"
+      ],
+      "made": false,
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#e0b4a4",
+      "display_alpha": 0.24
+    },
+    {
+      "key": "기관연골",
+      "name_ko": "기관연골",
+      "name_en": "tracheal cartilages",
+      "group": "cartilage",
+      "nodes": [
+        "VH_M_tracheal_cartilage"
+      ],
+      "made": false,
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    },
+    {
+      "key": "기관용골",
+      "name_ko": "기관용골",
+      "name_en": "carina of trachea",
+      "group": "airway",
+      "nodes": [
+        "VH_M_carina"
+      ],
+      "made": false,
+      "source_ids": [
+        "larynx-male",
+        "thymus-male",
+        "trachea-male"
+      ],
+      "status": "reference_mesh",
+      "color": "#b9d4cf"
+    }
+  ],
+  "view": {
+    "target": "all",
+    "fit": "tight",
+    "from": [
+      0.6,
+      0.1,
+      1
     ],
-    "arch of aorta": [
-     3.0,
-     0.0
-    ],
-    "left brachiocephalic vein": [
-     0.0,
-     5.2
-    ],
-    "volume_cm3": [
-     2.4,
-     3.8
+    "distance": 1.1,
+    "up": [
+      0,
+      1,
+      0
     ]
-   },
-   "lobe_order": [
-    "왼쪽 가슴샘엽",
-    "오른쪽 가슴샘엽"
-   ]
-  }
- },
- "parts": [
-  {
-   "name_ko": "방패연골",
-   "name_en": "thyroid cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "VH_M_thyroid_cartilage"
-   ],
-   "aliases_ko": [
-    "갑상연골",
-    "후두융기",
-    "방패"
-   ],
-   "made": false
   },
-  {
-   "name_ko": "반지연골",
-   "name_en": "cricoid cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "VH_M_cricoid_cartilage"
-   ],
-   "aliases_ko": [
-    "윤상연골"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "후두덮개연골",
-   "name_en": "epiglottic cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "VH_M_epiglottic_cartilage"
-   ],
-   "aliases_ko": [
-    "후두개연골",
-    "후두덮개",
-    "후두개"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "왼쪽 모뿔연골",
-   "name_en": "left arytenoid cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "VH_M_arytenoid_cartilage_L"
-   ],
-   "aliases_ko": [
-    "모뿔연골",
-    "피열연골"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 모뿔연골",
-   "name_en": "right arytenoid cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "VH_M_arytenoid_cartilage_R"
-   ],
-   "aliases_ko": [
-    "모뿔연골",
-    "피열연골"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "왼쪽 잔뿔연골",
-   "name_en": "left corniculate cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "VH_M_corniculate_cartilage_L"
-   ],
-   "aliases_ko": [
-    "잔뿔연골",
-    "소각연골"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "오른쪽 잔뿔연골",
-   "name_en": "right corniculate cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "VH_M_corniculate_cartilage_R"
-   ],
-   "aliases_ko": [
-    "잔뿔연골",
-    "소각연골"
-   ],
-   "made": false
-  },
-  {
-   "name_ko": "왼쪽 쐐기연골",
-   "name_en": "left cuneiform cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "BP_cuneiform_cartilage_L"
-   ],
-   "aliases_ko": [
-    "쐐기연골",
-    "설상연골"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 쐐기연골",
-   "name_en": "right cuneiform cartilage",
-   "group": "cartilage",
-   "nodes": [
-    "BP_cuneiform_cartilage_R"
-   ],
-   "aliases_ko": [
-    "쐐기연골",
-    "설상연골"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 반지방패근",
-   "name_en": "left cricothyroid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_cricothyroid_L"
-   ],
-   "aliases_ko": [
-    "반지방패근",
-    "윤상갑상근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 반지방패근",
-   "name_en": "right cricothyroid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_cricothyroid_R"
-   ],
-   "aliases_ko": [
-    "반지방패근",
-    "윤상갑상근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 뒤반지모뿔근",
-   "name_en": "left posterior cricoarytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_post_cricoarytenoid_L"
-   ],
-   "aliases_ko": [
-    "뒤반지모뿔근",
-    "후윤상피열근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 뒤반지모뿔근",
-   "name_en": "right posterior cricoarytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_post_cricoarytenoid_R"
-   ],
-   "aliases_ko": [
-    "뒤반지모뿔근",
-    "후윤상피열근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 가쪽반지모뿔근",
-   "name_en": "left lateral cricoarytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_lat_cricoarytenoid_L"
-   ],
-   "aliases_ko": [
-    "가쪽반지모뿔근",
-    "외측윤상피열근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 가쪽반지모뿔근",
-   "name_en": "right lateral cricoarytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_lat_cricoarytenoid_R"
-   ],
-   "aliases_ko": [
-    "가쪽반지모뿔근",
-    "외측윤상피열근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 방패모뿔근",
-   "name_en": "left thyroarytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_thyroarytenoid_L"
-   ],
-   "aliases_ko": [
-    "방패모뿔근",
-    "갑상피열근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 방패모뿔근",
-   "name_en": "right thyroarytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_thyroarytenoid_R"
-   ],
-   "aliases_ko": [
-    "방패모뿔근",
-    "갑상피열근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 성대근",
-   "name_en": "left vocalis muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_vocalis_L"
-   ],
-   "aliases_ko": [
-    "성대근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 성대근",
-   "name_en": "right vocalis muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_vocalis_R"
-   ],
-   "aliases_ko": [
-    "성대근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "가로모뿔근",
-   "name_en": "transverse arytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_transverse_arytenoid"
-   ],
-   "aliases_ko": [
-    "횡피열근",
-    "모뿔근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 빗모뿔근",
-   "name_en": "left oblique arytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_oblique_arytenoid_L"
-   ],
-   "aliases_ko": [
-    "빗모뿔근",
-    "사피열근",
-    "모뿔근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 빗모뿔근",
-   "name_en": "right oblique arytenoid muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_oblique_arytenoid_R"
-   ],
-   "aliases_ko": [
-    "빗모뿔근",
-    "사피열근",
-    "모뿔근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 모뿔후두덮개근",
-   "name_en": "left aryepiglottic muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_aryepiglottic_L"
-   ],
-   "aliases_ko": [
-    "모뿔후두덮개근",
-    "피열후두개근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 모뿔후두덮개근",
-   "name_en": "right aryepiglottic muscle",
-   "group": "muscle",
-   "nodes": [
-    "BP_aryepiglottic_R"
-   ],
-   "aliases_ko": [
-    "모뿔후두덮개근",
-    "피열후두개근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 성대인대",
-   "name_en": "left vocal ligament",
-   "group": "ligament",
-   "nodes": [
-    "BP_vocal_ligament_L"
-   ],
-   "aliases_ko": [
-    "성대인대"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 성대인대",
-   "name_en": "right vocal ligament",
-   "group": "ligament",
-   "nodes": [
-    "BP_vocal_ligament_R"
-   ],
-   "aliases_ko": [
-    "성대인대"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "반지방패인대",
-   "name_en": "median cricothyroid ligament",
-   "group": "ligament",
-   "nodes": [
-    "BP_median_cricothyroid_ligament"
-   ],
-   "aliases_ko": [
-    "정중반지방패인대",
-    "윤상갑상인대",
-    "반지방패막"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 방패목뿔막",
-   "name_en": "left thyrohyoid membrane (ligament sheet)",
-   "group": "ligament",
-   "nodes": [
-    "BP_thyrohyoid_membrane_L"
-   ],
-   "aliases_ko": [
-    "방패목뿔막",
-    "갑상설골막"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 방패목뿔막",
-   "name_en": "right thyrohyoid membrane (ligament sheet)",
-   "group": "ligament",
-   "nodes": [
-    "BP_thyrohyoid_membrane_R"
-   ],
-   "aliases_ko": [
-    "방패목뿔막",
-    "갑상설골막"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "정중방패목뿔인대",
-   "name_en": "median thyrohyoid ligament",
-   "group": "ligament",
-   "nodes": [
-    "BP_median_thyrohyoid_ligament"
-   ],
-   "aliases_ko": [
-    "방패목뿔인대",
-    "정중갑상설골인대"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "왼쪽 가쪽방패목뿔인대",
-   "name_en": "left lateral thyrohyoid ligament",
-   "group": "ligament",
-   "nodes": [
-    "BP_lat_thyrohyoid_ligament_L"
-   ],
-   "aliases_ko": [
-    "가쪽방패목뿔인대",
-    "외측갑상설골인대"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "오른쪽 가쪽방패목뿔인대",
-   "name_en": "right lateral thyrohyoid ligament",
-   "group": "ligament",
-   "nodes": [
-    "BP_lat_thyrohyoid_ligament_R"
-   ],
-   "aliases_ko": [
-    "가쪽방패목뿔인대",
-    "외측갑상설골인대"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "목뿔후두덮개인대",
-   "name_en": "hyoepiglottic ligament",
-   "group": "ligament",
-   "nodes": [
-    "BP_hyoepiglottic_ligament"
-   ],
-   "aliases_ko": [
-    "설골후두개인대"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "방패후두덮개인대",
-   "name_en": "thyroepiglottic ligament",
-   "group": "ligament",
-   "nodes": [
-    "BP_thyroepiglottic_ligament"
-   ],
-   "aliases_ko": [
-    "갑상후두개인대"
-   ],
-   "made": false,
-   "credit": "BodyParts3D 4.0 (DBCLS), CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 맞춘 VH 연골에 부드러운 변형으로 옮김(모양은 BodyParts3D, 실측 VH 아님)"
-  },
-  {
-   "name_ko": "후두안뜰 점막",
-   "name_en": "laryngeal vestibule mucosa (supraglottic)",
-   "group": "mucosa",
-   "nodes": [
-    "mucosa_vestibule"
-   ],
-   "aliases_ko": [
-    "후두안뜰",
-    "후두 점막",
-    "성문위"
-   ],
-   "made": true,
-   "note": "만든 근사: 후두 속공간(공기)의 둘레 점막(두께 0.6 mm). 이마면 단면 윤곽(Gray 954 비율: 후두안뜰 -> 안뜰주름 -> 후두실과 위로 솟은 후두실주머니 -> 성대주름 날카로운 모서리 -> 탄력원뿔 밑면 -> 반지연골 속)을 성대인대 길이를 따라 앞뒤로 쌓아 만듦"
-  },
-  {
-   "name_ko": "왼쪽 후두실",
-   "name_en": "left laryngeal sinus and saccule mucosa",
-   "group": "mucosa",
-   "nodes": [
-    "mucosa_ventricle_L"
-   ],
-   "aliases_ko": [
-    "후두실",
-    "후두실주머니",
-    "후두 점막",
-    "모르가니방"
-   ],
-   "made": true,
-   "note": "만든 근사: 후두 속공간(공기)의 둘레 점막(두께 0.6 mm). 이마면 단면 윤곽(Gray 954 비율: 후두안뜰 -> 안뜰주름 -> 후두실과 위로 솟은 후두실주머니 -> 성대주름 날카로운 모서리 -> 탄력원뿔 밑면 -> 반지연골 속)을 성대인대 길이를 따라 앞뒤로 쌓아 만듦"
-  },
-  {
-   "name_ko": "오른쪽 후두실",
-   "name_en": "right laryngeal sinus and saccule mucosa",
-   "group": "mucosa",
-   "nodes": [
-    "mucosa_ventricle_R"
-   ],
-   "aliases_ko": [
-    "후두실",
-    "후두실주머니",
-    "후두 점막",
-    "모르가니방"
-   ],
-   "made": true,
-   "note": "만든 근사: 후두 속공간(공기)의 둘레 점막(두께 0.6 mm). 이마면 단면 윤곽(Gray 954 비율: 후두안뜰 -> 안뜰주름 -> 후두실과 위로 솟은 후두실주머니 -> 성대주름 날카로운 모서리 -> 탄력원뿔 밑면 -> 반지연골 속)을 성대인대 길이를 따라 앞뒤로 쌓아 만듦"
-  },
-  {
-   "name_ko": "성문아래공간 점막",
-   "name_en": "infraglottic cavity mucosa (subglottic)",
-   "group": "mucosa",
-   "nodes": [
-    "mucosa_infraglottic"
-   ],
-   "aliases_ko": [
-    "성문아래공간",
-    "성문하",
-    "후두 점막"
-   ],
-   "made": true,
-   "note": "만든 근사: 후두 속공간(공기)의 둘레 점막(두께 0.6 mm). 이마면 단면 윤곽(Gray 954 비율: 후두안뜰 -> 안뜰주름 -> 후두실과 위로 솟은 후두실주머니 -> 성대주름 날카로운 모서리 -> 탄력원뿔 밑면 -> 반지연골 속)을 성대인대 길이를 따라 앞뒤로 쌓아 만듦"
-  },
-  {
-   "name_ko": "왼쪽 성대주름",
-   "name_en": "left vocal fold (mucosa)",
-   "group": "fold",
-   "nodes": [
-    "vocal_fold_L"
-   ],
-   "aliases_ko": [
-    "성대주름",
-    "성대",
-    "참성대"
-   ],
-   "made": true,
-   "note": "만든 근사: 앞뒤로 긴 날카로운 자유모서리(삼각 단면), 성대인대가 그 모서리 속. 위면은 후두실 바닥, 가쪽 아래는 비워 방패모뿔근·성대근(BodyParts3D)이 붙는 자리"
-  },
-  {
-   "name_ko": "오른쪽 성대주름",
-   "name_en": "right vocal fold (mucosa)",
-   "group": "fold",
-   "nodes": [
-    "vocal_fold_R"
-   ],
-   "aliases_ko": [
-    "성대주름",
-    "성대",
-    "참성대"
-   ],
-   "made": true,
-   "note": "만든 근사: 앞뒤로 긴 날카로운 자유모서리(삼각 단면), 성대인대가 그 모서리 속. 위면은 후두실 바닥, 가쪽 아래는 비워 방패모뿔근·성대근(BodyParts3D)이 붙는 자리"
-  },
-  {
-   "name_ko": "왼쪽 안뜰주름",
-   "name_en": "left vestibular fold (mucosa)",
-   "group": "fold",
-   "nodes": [
-    "vestibular_fold_L"
-   ],
-   "aliases_ko": [
-    "안뜰주름",
-    "거짓성대",
-    "가성대",
-    "실주름",
-    "전정주름"
-   ],
-   "made": true,
-   "note": "만든 근사: 성대주름 모서리보다 3.4 mm 위·1.4 mm 가쪽의 두툼하고 둥근 주름. 가쪽에 후두실주머니가 위로 솟음, 속에 네모막"
-  },
-  {
-   "name_ko": "오른쪽 안뜰주름",
-   "name_en": "right vestibular fold (mucosa)",
-   "group": "fold",
-   "nodes": [
-    "vestibular_fold_R"
-   ],
-   "aliases_ko": [
-    "안뜰주름",
-    "거짓성대",
-    "가성대",
-    "실주름",
-    "전정주름"
-   ],
-   "made": true,
-   "note": "만든 근사: 성대주름 모서리보다 3.4 mm 위·1.4 mm 가쪽의 두툼하고 둥근 주름. 가쪽에 후두실주머니가 위로 솟음, 속에 네모막"
-  },
-  {
-   "name_ko": "왼쪽 탄력원뿔",
-   "name_en": "left conus elasticus (cricovocal membrane, elastic ligament)",
-   "group": "ligament",
-   "nodes": [
-    "conus_elasticus_L"
-   ],
-   "aliases_ko": [
-    "탄력원뿔",
-    "반지성대막",
-    "윤상성대막"
-   ],
-   "made": true,
-   "note": "만든 근사: 반지연골 위 테두리 안쪽에서 성대인대로 올라가는 얇은 막(0.3 mm), 성대주름 아래면 바로 밖"
-  },
-  {
-   "name_ko": "오른쪽 탄력원뿔",
-   "name_en": "right conus elasticus (cricovocal membrane, elastic ligament)",
-   "group": "ligament",
-   "nodes": [
-    "conus_elasticus_R"
-   ],
-   "aliases_ko": [
-    "탄력원뿔",
-    "반지성대막",
-    "윤상성대막"
-   ],
-   "made": true,
-   "note": "만든 근사: 반지연골 위 테두리 안쪽에서 성대인대로 올라가는 얇은 막(0.3 mm), 성대주름 아래면 바로 밖"
-  },
-  {
-   "name_ko": "왼쪽 네모막",
-   "name_en": "left quadrangular membrane (ligament sheet)",
-   "group": "ligament",
-   "nodes": [
-    "quadrangular_membrane_L"
-   ],
-   "aliases_ko": [
-    "네모막",
-    "사각막"
-   ],
-   "made": true,
-   "note": "만든 근사: 안뜰주름 속 아래 끝(안뜰인대)에서 후두안뜰 벽을 따라 후두 입구까지 올라가는 얇은 막(0.3 mm)"
-  },
-  {
-   "name_ko": "오른쪽 네모막",
-   "name_en": "right quadrangular membrane (ligament sheet)",
-   "group": "ligament",
-   "nodes": [
-    "quadrangular_membrane_R"
-   ],
-   "aliases_ko": [
-    "네모막",
-    "사각막"
-   ],
-   "made": true,
-   "note": "만든 근사: 안뜰주름 속 아래 끝(안뜰인대)에서 후두안뜰 벽을 따라 후두 입구까지 올라가는 얇은 막(0.3 mm)"
-  },
-  {
-   "name_ko": "왼쪽 가슴샘엽",
-   "name_en": "left lobe of thymus",
-   "group": "thymus",
-   "nodes": [
-    "VH_M_thymus_lobe_R"
-   ],
-   "aliases_ko": [
-    "가슴샘엽",
-    "가슴샘",
-    "흉선"
-   ],
-   "made": false,
-   "note": "원본 노드 이름(VH_M_thymus_lobe_R)과 좌우가 반대: 원본 좌표에서 이 엽이 환자 왼쪽에 있어 자리대로 이름 붙임"
-  },
-  {
-   "name_ko": "오른쪽 가슴샘엽",
-   "name_en": "right lobe of thymus",
-   "group": "thymus",
-   "nodes": [
-    "VH_M_thymus_lobe_L"
-   ],
-   "aliases_ko": [
-    "가슴샘엽",
-    "가슴샘",
-    "흉선"
-   ],
-   "made": false,
-   "note": "원본 노드 이름(VH_M_thymus_lobe_L)과 좌우가 반대: 원본 좌표에서 이 엽이 환자 오른쪽에 있어 자리대로 이름 붙임"
-  }
- ]
+  "catalog_id": "larynx-thymus-3d",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "sources": [
+    {
+      "id": "larynx-male",
+      "title": "3D Reference Organ for Larynx, Male",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM362.HNZB.247",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/larynx-male/v1.1/raw/3d-vh-m-larynx.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/larynx-male/v1.1/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Larynx, Male v1.1.\" https://doi.org/10.48539/HBM362.HNZB.247. Accessed on June 15, 2024.",
+      "description": "This reference organ, Larynx-male (https://humanatlas.io/3d-reference-library) was created using data from the Visible\nHuman Male, provided by the National Library of Medicine (Spitzer et al. 1996; Ackerman 1998). In version v1.0, the\nlarynx was separated from the previous v1.2 lung model.\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Spitzer, V., M. J. Ackerman, A. L. Scherzinger, and D. Whitlock. 1996. “The Visible Human Male: A Technical Report.” *Journal of the American Medical Informatics Association* 3 (2): 118–30. https://doi.org/10.1136/jamia.1996.96236280.",
+      "sha256": "cdb6b3b5b0abd2b06e99913a8f4719e7b0784421b0534ae728e832197d30e287"
+    },
+    {
+      "id": "thymus-male",
+      "title": "3D Reference Organ for Thymus, Male",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM923.RZCC.934",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/thymus-male/v1.3/raw/3d-vh-m-thymus.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/thymus-male/v1.3/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. *3D Reference Organ for Thymus, Male v1.2*. https://doi.org/10.48539/HBM923.RZCC.934. Accessed on June 15, 2024.",
+      "description": "This reference organ, Thymus-male (https://humanatlas.io/3d-reference-library) was created using data from the Visible\nHuman Male, provided by the National Library of Medicine (Spitzer et al. 1996; Ackerman 1998).\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Spitzer, V., M. J. Ackerman, A. L. Scherzinger, and D. Whitlock. 1996. “The Visible Human Male: A Technical Report.” *Journal of the American Medical Informatics Association* 3 (2): 118–30. https://doi.org/10.1136/jamia.1996.96236280.",
+      "sha256": "33119356ac2a1108bf8aeec7d27ab908213464e0dd4a8e0bd390f40a8848c933"
+    },
+    {
+      "id": "trachea-male",
+      "title": "3D Reference Organ for Trachea, Male",
+      "authors": [
+        "Kristen Browne",
+        "Heidi Schlehlein"
+      ],
+      "doi": "https://doi.org/10.48539/HBM357.VGJC.676",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/trachea-male/v1.1/raw/3d-vh-m-trachea.glb",
+      "metadata_url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/trachea-male/v1.1/raw/metadata.yaml",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Browne, Kristen, and Heidi Schlehlein. 2024. *3D Reference Organ for Trachea, Male v1.1*. https://doi.org/10.48539/HBM357.VGJC.676. Accessed on June 15, 2024.",
+      "description": "This reference organ, Trachea-male (https://humanatlas.io/3d-reference-library) was created using data from the\nVisible Human Male, provided by the National Library of Medicine (Spitzer et al. 1996; Ackerman 1998). In version 1.0,\nthe trachea was separated from the previous v1.2 lung model.\n\n**Bibliography:**\n\n* Ackerman, Michael J. 1998. “The Visible Human Project.” *Proceedings of the IEEE* 86 (3): 504–11. https://doi.org/10.1109/5.662875.\n* Spitzer, V., M. J. Ackerman, A. L. Scherzinger, and D. Whitlock. 1996. “The Visible Human Male: A Technical Report.” *Journal of the American Medical Informatics Association* 3 (2): 118–30. https://doi.org/10.1136/jamia.1996.96236280.",
+      "sha256": "bca5616e505baff61dce1bbc31d6602eb72c112bcbe4531931e37e0c254ddd8d"
+    }
+  ],
+  "coords": "own",
+  "modifications": [
+    "같은 Visible Human 남성의 공식 후두·기관·가슴샘 원래 좌표를 함께 사용. 배율·독립 장기 위치 변경 없음. 중심 [-0.0015706662088632584, 0.6001649796962738, 0.02391008846461773] m만 이동.",
+    "BodyParts3D에서 온 근육·인대·쐐기연골과 임의 제작 주름·점막은 제거. 기존 부위 이름/key는 노드 빈 목록과 unavailable 상태로 보존."
+  ],
+  "limitations_ko": [
+    "후두 연골 7개·가슴샘엽 2개·기관(벽·기관연골·용골)만 실제 형상이 있음. 나머지 후두 세부는 허용 원본을 못 구함.",
+    "기관은 후두 아래의 기도와 가슴샘의 앞뒤 위치를 읽기 위한 구조다. 가슴샘으로 통하는 관을 의미하지 않음.",
+    "공식 장기 사이 접합 오차를 임의 변형으로 메우지 않음."
+  ],
+  "stats": [
+    {
+      "node": "VH_M_corniculate_cartilage_R",
+      "faces_source": 338,
+      "faces": 338,
+      "vertices": 171,
+      "bounds_m": [
+        [
+          -0.007124726660549641,
+          0.06490245461463928,
+          0.003738870844244957
+        ],
+        [
+          -0.0018243570812046528,
+          0.06799265742301941,
+          0.009185416623950005
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_corniculate_cartilage_L",
+      "faces_source": 254,
+      "faces": 254,
+      "vertices": 129,
+      "bounds_m": [
+        [
+          0.0023166111786849797,
+          0.06466838717460632,
+          0.003482842817902565
+        ],
+        [
+          0.007418730296194553,
+          0.06799283623695374,
+          0.007854728028178215
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_thyroid_cartilage",
+      "faces_source": 7176,
+      "faces": 7176,
+      "vertices": 3590,
+      "bounds_m": [
+        [
+          -0.02687654085457325,
+          0.037225931882858276,
+          -0.0022025182843208313
+        ],
+        [
+          0.02687654085457325,
+          0.08162638545036316,
+          0.036425793543457985
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_cricoid_cartilage",
+      "faces_source": 2130,
+      "faces": 2130,
+      "vertices": 1065,
+      "bounds_m": [
+        [
+          -0.014768721535801888,
+          0.027399927377700806,
+          -2.220459282398224e-05
+        ],
+        [
+          0.014610336162149906,
+          0.054749995470047,
+          0.027066359296441078
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_epiglottic_cartilage",
+      "faces_source": 814,
+      "faces": 814,
+      "vertices": 409,
+      "bounds_m": [
+        [
+          -0.015081861987709999,
+          0.0647796094417572,
+          0.0036554522812366486
+        ],
+        [
+          0.011199691332876682,
+          0.1000232994556427,
+          0.023112786933779716
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_arytenoid_cartilage_L",
+      "faces_source": 1320,
+      "faces": 1320,
+      "vertices": 662,
+      "bounds_m": [
+        [
+          0.003654959611594677,
+          0.04995569586753845,
+          0.003558468073606491
+        ],
+        [
+          0.012608587741851807,
+          0.06478402018547058,
+          0.01947110705077648
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_arytenoid_cartilage_R",
+      "faces_source": 1206,
+      "faces": 1206,
+      "vertices": 605,
+      "bounds_m": [
+        [
+          -0.011587616987526417,
+          0.05025431513786316,
+          0.004762796685099602
+        ],
+        [
+          -0.0010357829742133617,
+          0.06493785977363586,
+          0.019670376554131508
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_thymus_lobe_R",
+      "faces_source": 1156,
+      "faces": 1156,
+      "vertices": 609,
+      "bounds_m": [
+        [
+          -0.02117334119975567,
+          -0.09973719716072083,
+          0.009342046454548836
+        ],
+        [
+          0.011850989423692226,
+          -0.026541441679000854,
+          0.036918291822075844
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_thymus_lobe_L",
+      "faces_source": 1574,
+      "faces": 1574,
+      "vertices": 789,
+      "bounds_m": [
+        [
+          -0.025148864835500717,
+          -0.1000232994556427,
+          0.0018391609191894531
+        ],
+        [
+          -0.005495697725564241,
+          -0.024334579706192017,
+          0.0344440508633852
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_trachea",
+      "faces_source": 16558,
+      "faces": 16558,
+      "vertices": 8317,
+      "bounds_m": [
+        [
+          -0.015957869589328766,
+          -0.06514450907707214,
+          -0.036918291822075844
+        ],
+        [
+          0.012760604731738567,
+          0.05997613072395325,
+          0.030311541631817818
+        ]
+      ],
+      "watertight": false
+    },
+    {
+      "node": "VH_M_carina",
+      "faces_source": 956,
+      "faces": 956,
+      "vertices": 480,
+      "bounds_m": [
+        [
+          -0.01774250715970993,
+          -0.06601855158805847,
+          -0.036163958720862865
+        ],
+        [
+          0.00986692775040865,
+          -0.05117347836494446,
+          -0.01974753150716424
+        ]
+      ],
+      "watertight": true
+    },
+    {
+      "node": "VH_M_tracheal_cartilage",
+      "faces_source": 26528,
+      "faces": 18000,
+      "vertices": 9016,
+      "bounds_m": [
+        [
+          -0.014983486073882757,
+          -0.054091423749923706,
+          -0.030938005074858665
+        ],
+        [
+          0.014025542015234704,
+          0.03147032856941223,
+          0.023765064747609574
+        ]
+      ],
+      "watertight": true
+    }
+  ]
 }
