@@ -1,0 +1,1050 @@
+{
+  "id": "heart-inner-real-3d",
+  "version": 3,
+  "title_ko": "심장 속 · 사실판 · SIO 실측 심근/HRA 참조 판막",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "HRA 원본 축 유지 (+Y 위, +Z 앞). 원본 월드 좌표에 translation_m 적용. 기존 BodyParts3D 몸 좌표 및 heart-3d와 자동 중첩되지 않음.",
+  "source": "https://doi.org/10.5281/zenodo.15882019 (measured myocardium/pericardium) + https://doi.org/10.48539/HBM564.WKNG.249 (HRA reference valves/papillary muscles)",
+  "license": "CC BY 4.0",
+  "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; Karl Heinz Höhne, Bernhard Pflesser, Andreas Pommert, Martin Riemer, Thomas Schiemann, Rainer Schubert, Udo Schumacher and Ulf Tiede. Segmented Internal Organs of the Visible Human Male (2025), DOI:10.5281/zenodo.15882019, CC BY 4.0. Adapted: label extraction, 0.45 mm Gaussian isosurface smoothing, decimation, rigid alignment, teaching colours.",
+  "notes": "첫 화면은 실측 심근만 앞쪽 절개, 실측 심장막 전체는 hide. HRA 판막·꼭지근은 통째로 유지. SIO 심근 안의 요철은 원래 label에서 유래하나 살기둥·사이막 등으로 별도 라벨링하지 않았다. 같은 Visible Human Male 기반 자료이나 HRA는 재제작 참조 장기임. 표면 거리 통계는 해부학적 내부 표지 정합 정확도의 보장이 아님.",
+  "parts": [
+    {
+      "name_ko": "승모판 앞첨판",
+      "name_en": "anterior cusp of mitral valve",
+      "group": "av_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "승모판 앞엽",
+        "앞첨판",
+        "대동맥첨판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "mitral_ant_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#e2c090"
+    },
+    {
+      "name_ko": "승모판 뒤첨판",
+      "name_en": "posterior cusp of mitral valve",
+      "group": "av_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "승모판 뒤엽",
+        "뒤첨판",
+        "벽첨판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "mitral_post_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#f1d5aa"
+    },
+    {
+      "name_ko": "삼첨판 앞첨판",
+      "name_en": "anterior cusp of tricuspid valve",
+      "group": "av_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "삼첨판 앞엽"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "tricuspid_ant_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#e2c090"
+    },
+    {
+      "name_ko": "삼첨판 뒤첨판",
+      "name_en": "posterior cusp of tricuspid valve",
+      "group": "av_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "삼첨판 뒤엽"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "tricuspid_post_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#f1d5aa"
+    },
+    {
+      "name_ko": "삼첨판 중격첨판",
+      "name_en": "septal cusp of tricuspid valve",
+      "group": "av_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "삼첨판 사이막첨판",
+        "중격엽"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "tricuspid_sept_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d5ad79"
+    },
+    {
+      "name_ko": "대동맥판 오른반달판",
+      "name_en": "right semilunar cusp of aortic valve",
+      "group": "semilunar_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "오른관상반달판",
+        "오른반달첨판",
+        "대동맥판 오른첨판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "aortic_R_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#e2c090"
+    },
+    {
+      "name_ko": "대동맥판 왼반달판",
+      "name_en": "left semilunar cusp of aortic valve",
+      "group": "semilunar_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "왼관상반달판",
+        "왼반달첨판",
+        "대동맥판 왼첨판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "aortic_L_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#f1d5aa"
+    },
+    {
+      "name_ko": "대동맥판 뒤반달판",
+      "name_en": "posterior semilunar cusp of aortic valve",
+      "group": "semilunar_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "비관상반달판",
+        "뒤반달첨판",
+        "대동맥판 뒤첨판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "aortic_N_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d5ad79"
+    },
+    {
+      "name_ko": "폐동맥판 앞반달판",
+      "name_en": "anterior semilunar cusp of pulmonary valve",
+      "group": "semilunar_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "앞반달첨판",
+        "폐동맥판 앞첨판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pulmonary_A_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#e2c090"
+    },
+    {
+      "name_ko": "폐동맥판 오른반달판",
+      "name_en": "right semilunar cusp of pulmonary valve",
+      "group": "semilunar_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "오른반달첨판",
+        "폐동맥판 오른첨판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pulmonary_R_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#f1d5aa"
+    },
+    {
+      "name_ko": "폐동맥판 왼반달판",
+      "name_en": "left semilunar cusp of pulmonary valve",
+      "group": "semilunar_cusp",
+      "nodes": [],
+      "aliases_ko": [
+        "왼반달첨판",
+        "폐동맥판 왼첨판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pulmonary_L_cusp"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d5ad79"
+    },
+    {
+      "name_ko": "승모판 힘줄끈",
+      "name_en": "chordae tendineae of mitral valve",
+      "group": "chordae",
+      "nodes": [],
+      "aliases_ko": [
+        "힘줄끈",
+        "건삭",
+        "건색"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "mitral_chordae_tendineae"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#f1dfb7"
+    },
+    {
+      "name_ko": "삼첨판 힘줄끈",
+      "name_en": "chordae tendineae of tricuspid valve",
+      "group": "chordae",
+      "nodes": [],
+      "aliases_ko": [
+        "힘줄끈",
+        "건삭",
+        "건색"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "tricuspid_chordae_tendineae"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#f1dfb7"
+    },
+    {
+      "name_ko": "왼심실 앞꼭지근",
+      "name_en": "anterior papillary muscle of left ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_LV_A"
+      ],
+      "aliases_ko": [
+        "좌심실 앞유두근",
+        "앞가쪽유두근",
+        "전외측 유두근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA 노드 및 crosswalk 명칭에 따라 대응. LV 앞꼭지근은 anterolateral head만, 뒤꼭지근은 posteromedial head만 포함.",
+      "original_nodes": [
+        "papillary_LV_A"
+      ],
+      "status_ko": "참조 원본 표면 있음",
+      "color": "#ce806a",
+      "source_url": "https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb"
+    },
+    {
+      "name_ko": "왼심실 뒤꼭지근",
+      "name_en": "posterior papillary muscle of left ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_LV_P"
+      ],
+      "aliases_ko": [
+        "좌심실 뒤유두근",
+        "뒤안쪽유두근",
+        "후내측 유두근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA 노드 및 crosswalk 명칭에 따라 대응. LV 앞꼭지근은 anterolateral head만, 뒤꼭지근은 posteromedial head만 포함.",
+      "original_nodes": [
+        "papillary_LV_P"
+      ],
+      "status_ko": "참조 원본 표면 있음",
+      "color": "#ce806a",
+      "source_url": "https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb"
+    },
+    {
+      "name_ko": "오른심실 앞꼭지근",
+      "name_en": "anterior papillary muscle of right ventricle",
+      "group": "papillary",
+      "nodes": [],
+      "aliases_ko": [
+        "우심실 앞유두근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "papillary_RV_A"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#ce806a"
+    },
+    {
+      "name_ko": "오른심실 뒤꼭지근",
+      "name_en": "posterior papillary muscle of right ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_RV_P"
+      ],
+      "aliases_ko": [
+        "우심실 뒤유두근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA 노드 및 crosswalk 명칭에 따라 대응. LV 앞꼭지근은 anterolateral head만, 뒤꼭지근은 posteromedial head만 포함.",
+      "original_nodes": [
+        "papillary_RV_P"
+      ],
+      "status_ko": "참조 원본 표면 있음",
+      "color": "#ce806a",
+      "source_url": "https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb"
+    },
+    {
+      "name_ko": "오른심실 중격꼭지근",
+      "name_en": "septal papillary muscle of right ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_RV_S"
+      ],
+      "aliases_ko": [
+        "우심실 중격유두근",
+        "사이막꼭지근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA 노드 및 crosswalk 명칭에 따라 대응. LV 앞꼭지근은 anterolateral head만, 뒤꼭지근은 posteromedial head만 포함.",
+      "original_nodes": [
+        "papillary_RV_S"
+      ],
+      "status_ko": "참조 원본 표면 있음",
+      "color": "#ce806a",
+      "source_url": "https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb"
+    },
+    {
+      "name_ko": "심장속막",
+      "name_en": "endocardium",
+      "group": "wall_layer",
+      "nodes": [],
+      "aliases_ko": [
+        "심내막",
+        "심장 속막"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "heart_endocardium"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#cf8c7f"
+    },
+    {
+      "name_ko": "심장근육층",
+      "name_en": "myocardium",
+      "group": "wall_layer",
+      "nodes": [
+        "sio_measured_myocardium"
+      ],
+      "aliases_ko": [
+        "심근층",
+        "심근",
+        "심장근육"
+      ],
+      "made": false,
+      "credit": "Karl Heinz Höhne, Bernhard Pflesser, Andreas Pommert, Martin Riemer, Thomas Schiemann, Rainer Schubert, Udo Schumacher and Ulf Tiede. Segmented Internal Organs of the Visible Human Male (2025), DOI:10.5281/zenodo.15882019, CC BY 4.0. Adapted: label extraction, 0.45 mm Gaussian isosurface smoothing, decimation, rigid alignment, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "SIO label 11007, 1 mm voxel, Gaussian sigma 0.45 voxel, marching-cubes level 0.5. HRA에 rigid ICP. 심방/심실/사이막의 별도 실측 라벨로 분리하지 않음.",
+      "original_nodes": [
+        "heart_myocardium"
+      ],
+      "status_ko": "실측 영상 수동 분할 표면 있음",
+      "color": "#ac5954",
+      "source_url": "https://doi.org/10.5281/zenodo.15882019"
+    },
+    {
+      "name_ko": "심장바깥막",
+      "name_en": "epicardium (visceral layer of serous pericardium)",
+      "group": "wall_layer",
+      "nodes": [],
+      "aliases_ko": [
+        "심외막",
+        "장막심장막 내장쪽판",
+        "내장쪽판",
+        "장측 심장막",
+        "심장막 내장쪽판"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "heart_epicardium"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#c18e72"
+    },
+    {
+      "name_ko": "심실사이막 근육부분",
+      "name_en": "muscular part of interventricular septum",
+      "group": "septum",
+      "nodes": [],
+      "aliases_ko": [
+        "심실사이막",
+        "심실중격",
+        "근육부분",
+        "심실중격 근성부"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "ivs_muscular"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#bd6c64"
+    },
+    {
+      "name_ko": "심실사이막 막부분",
+      "name_en": "membranous part of interventricular septum",
+      "group": "septum",
+      "nodes": [],
+      "aliases_ko": [
+        "심실사이막",
+        "심실중격 막성부",
+        "막부분",
+        "막성 중격"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "ivs_membranous"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#e9c9ab"
+    },
+    {
+      "name_ko": "심방사이막",
+      "name_en": "interatrial septum",
+      "group": "septum",
+      "nodes": [],
+      "aliases_ko": [
+        "심방중격"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "interatrial_septum"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#ca897c"
+    },
+    {
+      "name_ko": "타원오목",
+      "name_en": "fossa ovalis (floor)",
+      "group": "septum",
+      "nodes": [],
+      "aliases_ko": [
+        "난원와",
+        "타원와",
+        "난원오목"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "fossa_ovalis"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#e2b7a0"
+    },
+    {
+      "name_ko": "중격모서리살기둥",
+      "name_en": "moderator band (septomarginal band)",
+      "group": "ridge",
+      "nodes": [],
+      "aliases_ko": [
+        "조절띠",
+        "조절 띠",
+        "중격연변육주",
+        "사이막모서리살기둥"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "moderator_band"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#cf806c"
+    },
+    {
+      "name_ko": "분계능선",
+      "name_en": "crista terminalis",
+      "group": "ridge",
+      "nodes": [],
+      "aliases_ko": [
+        "분계릉",
+        "분계 능선"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "crista_terminalis"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#bf7468"
+    },
+    {
+      "name_ko": "오른심방 빗살근",
+      "name_en": "pectinate muscles of right atrium",
+      "group": "ridge",
+      "nodes": [],
+      "aliases_ko": [
+        "빗살근",
+        "즐상근",
+        "빗근"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pectinate_RA"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#bc7066"
+    },
+    {
+      "name_ko": "왼심방귀 빗살근",
+      "name_en": "pectinate muscles of left auricle",
+      "group": "ridge",
+      "nodes": [],
+      "aliases_ko": [
+        "빗살근",
+        "즐상근"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pectinate_LA"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#bc7066"
+    },
+    {
+      "name_ko": "왼심실 살기둥",
+      "name_en": "fleshy ridges of left ventricular wall (carneae)",
+      "group": "ridge",
+      "nodes": [],
+      "aliases_ko": [
+        "살기둥",
+        "육주",
+        "근육기둥"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "carneae_LV"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#bd7566"
+    },
+    {
+      "name_ko": "오른심실 살기둥",
+      "name_en": "fleshy ridges of right ventricular wall (carneae)",
+      "group": "ridge",
+      "nodes": [],
+      "aliases_ko": [
+        "살기둥",
+        "육주",
+        "근육기둥"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "carneae_RV"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#bd7566"
+    },
+    {
+      "name_ko": "섬유심장막",
+      "name_en": "fibrous pericardium",
+      "group": "pericardium",
+      "nodes": [],
+      "aliases_ko": [
+        "섬유성 심낭",
+        "심장막",
+        "심낭"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "fibrous_pericardium"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#c7b4a4"
+    },
+    {
+      "name_ko": "장막심장막 벽쪽판",
+      "name_en": "parietal layer of serous pericardium",
+      "group": "pericardium",
+      "nodes": [],
+      "aliases_ko": [
+        "벽쪽판",
+        "벽측 심장막",
+        "장막심장막",
+        "심장막",
+        "심낭"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "parietal_serous_pericardium"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d3c5b2"
+    },
+    {
+      "name_ko": "심장막안",
+      "name_en": "pericardial cavity (serous fluid layer)",
+      "group": "pericardium",
+      "nodes": [],
+      "aliases_ko": [
+        "심낭강",
+        "심장막강",
+        "심막강"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pericardial_cavity"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#96bac5"
+    },
+    {
+      "name_ko": "뒤대동맥굴",
+      "name_en": "posterior aortic sinus",
+      "group": "root_sinus",
+      "nodes": [],
+      "aliases_ko": [
+        "대동맥굴",
+        "비관상동맥굴",
+        "발살바굴"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "aortic_sinus_N"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d19c83"
+    },
+    {
+      "name_ko": "오른대동맥굴",
+      "name_en": "right aortic sinus",
+      "group": "root_sinus",
+      "nodes": [],
+      "aliases_ko": [
+        "대동맥굴",
+        "오른관상동맥굴",
+        "발살바굴"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "aortic_sinus_R"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d19c83"
+    },
+    {
+      "name_ko": "왼대동맥굴",
+      "name_en": "left aortic sinus",
+      "group": "root_sinus",
+      "nodes": [],
+      "aliases_ko": [
+        "대동맥굴",
+        "왼관상동맥굴",
+        "발살바굴"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "aortic_sinus_L"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d19c83"
+    },
+    {
+      "name_ko": "왼관상동맥구멍",
+      "name_en": "ostium of left coronary artery",
+      "group": "coronary_ostium",
+      "nodes": [],
+      "aliases_ko": [
+        "관상동맥구멍",
+        "왼관상동맥 입구",
+        "좌관상동맥 개구부"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "coronary_ostium_L"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#ab705f"
+    },
+    {
+      "name_ko": "오른관상동맥구멍",
+      "name_en": "ostium of right coronary artery",
+      "group": "coronary_ostium",
+      "nodes": [],
+      "aliases_ko": [
+        "관상동맥구멍",
+        "오른관상동맥 입구",
+        "우관상동맥 개구부"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "coronary_ostium_R"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#ab705f"
+    },
+    {
+      "name_ko": "앞폐동맥굴",
+      "name_en": "anterior pulmonary sinus",
+      "group": "root_sinus",
+      "nodes": [],
+      "aliases_ko": [
+        "폐동맥굴"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pulmonary_sinus_A"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d19c83"
+    },
+    {
+      "name_ko": "오른폐동맥굴",
+      "name_en": "right pulmonary sinus",
+      "group": "root_sinus",
+      "nodes": [],
+      "aliases_ko": [
+        "폐동맥굴"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pulmonary_sinus_R"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d19c83"
+    },
+    {
+      "name_ko": "왼폐동맥굴",
+      "name_en": "left pulmonary sinus",
+      "group": "root_sinus",
+      "nodes": [],
+      "aliases_ko": [
+        "폐동맥굴"
+      ],
+      "made": false,
+      "credit": "",
+      "license": "",
+      "source_note": "허용 라이선스의 부위별 원본 표면을 확보하지 못해 이전 생성 형상을 제거함.",
+      "original_nodes": [
+        "pulmonary_sinus_L"
+      ],
+      "status_ko": "모양 없음(못 구함)",
+      "color": "#d19c83"
+    },
+    {
+      "name_ko": "앞꼭지근(원본 명칭·좌우 대응 미확정)",
+      "name_en": "VH_M_papillary_muscle_of_heart_anterior",
+      "group": "reference_context",
+      "nodes": [
+        "VH_M_papillary_muscle_of_heart_anterior"
+      ],
+      "made": false,
+      "color": "#d59480",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA node는 anterior, crosswalk는 left ventricle로 표기. RV 앞꼭지근으로 임의 재분류하지 않음.",
+      "status_ko": "참조 원본 표면 있음"
+    },
+    {
+      "name_ko": "승모판(참조 원본 전체)",
+      "name_en": "VH_M_mitral_valve",
+      "group": "valve_reference",
+      "nodes": [
+        "VH_M_mitral_valve"
+      ],
+      "made": false,
+      "color": "#e4c8a3",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA 판막 전체 표면. 첨판별·힘줄끈별 라벨 없음. 원본 표면에 보이는 가느다란 구조를 독립 건삭으로 주장하지 않음.",
+      "status_ko": "참조 원본 표면 있음"
+    },
+    {
+      "name_ko": "삼첨판(참조 원본 전체)",
+      "name_en": "VH_M_tricuspid_valve",
+      "group": "valve_reference",
+      "nodes": [
+        "VH_M_tricuspid_valve"
+      ],
+      "made": false,
+      "color": "#e4c8a3",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA 판막 전체 표면. 첨판별·힘줄끈별 라벨 없음. 원본 표면에 보이는 가느다란 구조를 독립 건삭으로 주장하지 않음.",
+      "status_ko": "참조 원본 표면 있음"
+    },
+    {
+      "name_ko": "대동맥판(참조 원본 전체)",
+      "name_en": "VH_M_aortic_valve",
+      "group": "valve_reference",
+      "nodes": [
+        "VH_M_aortic_valve"
+      ],
+      "made": false,
+      "color": "#e9d7b9",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA 판막 전체 표면. 첨판별·힘줄끈별 라벨 없음. 원본 표면에 보이는 가느다란 구조를 독립 건삭으로 주장하지 않음.",
+      "status_ko": "참조 원본 표면 있음"
+    },
+    {
+      "name_ko": "폐동맥판(참조 원본 전체)",
+      "name_en": "VH_M_pulmonary_valve",
+      "group": "valve_reference",
+      "nodes": [
+        "VH_M_pulmonary_valve"
+      ],
+      "made": false,
+      "color": "#e9d7b9",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0",
+      "source_note": "HRA 판막 전체 표면. 첨판별·힘줄끈별 라벨 없음. 원본 표면에 보이는 가느다란 구조를 독립 건삭으로 주장하지 않음.",
+      "status_ko": "참조 원본 표면 있음"
+    },
+    {
+      "name_ko": "심장막(실측 원본 전체)",
+      "name_en": "pericardium, measured whole SIO label",
+      "group": "reference_context",
+      "nodes": [
+        "sio_measured_pericardium"
+      ],
+      "made": false,
+      "color": "#d0bab0",
+      "credit": "Karl Heinz Höhne, Bernhard Pflesser, Andreas Pommert, Martin Riemer, Thomas Schiemann, Rainer Schubert, Udo Schumacher and Ulf Tiede. Segmented Internal Organs of the Visible Human Male (2025), DOI:10.5281/zenodo.15882019, CC BY 4.0. Adapted: label extraction, 0.45 mm Gaussian isosurface smoothing, decimation, rigid alignment, teaching colours.",
+      "license": "CC BY 4.0",
+      "status_ko": "실측 영상 수동 분할 표면 있음",
+      "source_note": "SIO label 11009. 섬유심장막/장막 각 층을 나누지 않은 원본 전체. 첫 화면에서 숨김.",
+      "source_url": "https://doi.org/10.5281/zenodo.15882019"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb",
+      "doi": "10.48539/HBM564.WKNG.249",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind_ko": "Visible Human 이미지 기반, 전문가 검토 참조 장기. 원시 µCT 분할이 아님."
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.15882019",
+      "doi": "10.5281/zenodo.15882019",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind_ko": "정렬 CT·냉동절단 영상의 수동 분할. 사용 label 11007, 11009."
+    }
+  ],
+  "coordinate_system": {
+    "id": "hra-heart-male-v1.3-local",
+    "source_to_output_translation_m": [
+      -0.01875,
+      -0.4761,
+      -0.0376
+    ],
+    "scale": 1,
+    "registration_to_legacy_heart3d": "없음; 기존 heart-3d와 중첩 금지"
+  },
+  "approx_ko": "SIO 1 mm 영상 수동 분할 심근·심장막 및 HRA 원본 판막·꼭지근. 잡음 성분 제거·Taubin 평활화·같은 긴축 평면으로 절개. 새 건삭·첨판 세부·살기둥을 사실판에 넣지 않음. HRA는 전문가 제작 참조 표면이며 직접 µCT 분할과 구분. 두 출처 강체 정합의 1차 오차를 유지한다.",
+  "view": {
+    "from": [
+      0.14983527175183395,
+      0.8590555580438479,
+      0.48946188772265753
+    ],
+    "fit": "tight",
+    "target": "all",
+    "distance": 0.94,
+    "hide": [
+      "심장막(실측 원본 전체)"
+    ]
+  },
+  "source_registration": {
+    "method": "trimmed point-to-point rigid ICP, 80% inliers, no scale/reflection/nonrigid warp",
+    "source_index_to_centered_xyz_m": [
+      [
+        0.0,
+        0.0,
+        0.001
+      ],
+      [
+        -0.001,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.001,
+        0.0
+      ]
+    ],
+    "source_myocardium_centroid_ijk": [
+      192.8639359830182,
+      183.51163310337122,
+      319.24057201910455
+    ],
+    "centered_sio_to_hra_local_matrix": [
+      [
+        0.999863416920207,
+        0.002706691860838422,
+        0.016304027840644407,
+        0.007736793941859546
+      ],
+      [
+        -0.0028297028941355893,
+        0.9999676718684131,
+        0.0075264865375549205,
+        -0.007705035141783558
+      ],
+      [
+        -0.016283128882032788,
+        -0.007571594101611686,
+        0.9998387523378819,
+        0.004758238203451485
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "surface_distance_median_mm": 1.881561746106813,
+    "surface_distance_90percentile_mm": 9.262003368633303,
+    "trimmed_rms_mm": 2.0954587470922847,
+    "clinical_or_landmark_registration_validated": false,
+    "notes_ko": "같은 Visible Human Male 기반 자료이나 HRA는 재제작 참조 장기임. 표면 거리 통계는 해부학적 내부 표지 정합 정확도의 보장이 아님."
+  },
+  "pair_id": "heart-inner-3d",
+  "pair_role": "real",
+  "mesh_cleanup": {
+    "zero_or_sub_nanometre_area_faces_removed": 0,
+    "area_threshold_m2": 1e-18,
+    "evaluated_after_float32_rounding": true
+  }
+}

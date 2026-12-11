@@ -1,726 +1,1132 @@
 {
- "id": "heart-inner-3d",
- "version": 1,
- "title_ko": "심장 속 구조(판막엽·힘줄끈·사이막·살기둥·벽 층·심장막, 몸 좌표, 근사)",
- "file": "heart-inner.glb",
- "units": "m",
- "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
- "source": "BodyParts3D 심장 방 내강·판막 자리·꼭지근·큰 혈관(몸 좌표)을 기준으로 room821 이 만든 근사. 꼭지근 다섯은 BodyParts3D 메시 그대로",
- "license": "CC BY 4.0",
- "credit": "room821 phedy-materials (BodyParts3D 심장 내강·꼭지근을 기준으로 만듦; BodyParts3D, (c) DBCLS, CC BY 4.0)",
- "notes": "판막은 모두 닫힌 모양(심실 수축기 방실판막, 확장기 반달판막을 한 모형에 같이 닫아 둠). 얇은 층은 보이게 실제보다 두껍게 했다: 심장속막 0.6 mm, 심장바깥막 0.8 mm, 장막심장막 벽쪽판 1.0 mm, 섬유심장막 1.6 mm, 심장막안 약 2 mm. 살기둥·빗살근은 무늬를 줄여 만든 근사 경로다. heart-3d·heart-conduction 묶음(models/heart/v1, work/out/heart-conduction)은 meta 에 몸 좌표라고 적혀 있지만 실제로는 심장 가운데를 원점으로 옮긴 좌표다: heart-3d 좌표 = 이 묶음(몸 좌표) + offset_heart3d. 둘을 겹칠 때는 이 묶음 노드에 offset_heart3d 만큼 옮기거나 heart-3d 를 반대로 옮긴다.",
- "offset_heart3d": [
-  -0.0214,
-  -1.24172,
-  -0.11278
- ],
- "parts": [
-  {
-   "name_ko": "승모판 앞첨판",
-   "name_en": "anterior cusp of mitral valve",
-   "group": "av_cusp",
-   "nodes": [
-    "mitral_ant_cusp"
-   ],
-   "aliases_ko": [
-    "승모판 앞엽",
-    "앞첨판",
-    "대동맥첨판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
+  "id": "heart-inner-3d",
+  "version": 3,
+  "title_ko": "심장 속 · 네 방 긴축 절개 · 수치 도식",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "HRA local, +X 환자 왼쪽, +Y 위, +Z 앞; m. 기존 몸/heart-3d와 자동 정합하지 않음.",
+  "source": "https://doi.org/10.48539/HBM564.WKNG.249",
+  "license": "CC BY 4.0",
+  "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+  "notes": "앞벽은 실제 평면 절단·캡 처리한 별도 문으로 첫 화면에서 숨김. 네 방을 동시에 보는 긴축 단면. 숨긴 절개 앞벽을 show하면 원래 외형을 볼 수 있음. 얇은 겉층과 심장막은 가림을 줄이기 위해 첫 화면에서 숨김.",
+  "parts": [
+    {
+      "name_ko": "승모판 앞첨판",
+      "name_en": "anterior cusp of mitral valve",
+      "group": "av_cusp",
+      "nodes": [
+        "mitral_ant_cusp"
+      ],
+      "aliases_ko": [
+        "승모판 앞엽",
+        "앞첨판",
+        "대동맥첨판"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 2개, 두께 1.30 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 AP 29.3 mm·교련 사이 33.8 mm, 앞첨판 고리 1/3·뒤첨판 2/3. A2 높이 17 mm·P2 높이 9 mm(Barry 2023 Table 1)를 참고해 앞/뒤 자유연의 깊이를 다르게 생성.",
+      "original_nodes": [
+        "mitral_ant_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#e2c090",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 2개, 두께 1.30 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 AP 29.3 mm·교련 사이 33.8 mm, 앞첨판 고리 1/3·뒤첨판 2/3. A2 높이 17 mm·P2 높이 9 mm(Barry 2023 Table 1)를 참고해 앞/뒤 자유연의 깊이를 다르게 생성.; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "승모판 뒤첨판",
+      "name_en": "posterior cusp of mitral valve",
+      "group": "av_cusp",
+      "nodes": [
+        "mitral_post_cusp"
+      ],
+      "aliases_ko": [
+        "승모판 뒤엽",
+        "뒤첨판",
+        "벽첨판"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 2개, 두께 1.30 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 AP 29.3 mm·교련 사이 33.8 mm, 앞첨판 고리 1/3·뒤첨판 2/3. A2 높이 17 mm·P2 높이 9 mm(Barry 2023 Table 1)를 참고해 앞/뒤 자유연의 깊이를 다르게 생성.",
+      "original_nodes": [
+        "mitral_post_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#f1d5aa",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 2개, 두께 1.30 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 AP 29.3 mm·교련 사이 33.8 mm, 앞첨판 고리 1/3·뒤첨판 2/3. A2 높이 17 mm·P2 높이 9 mm(Barry 2023 Table 1)를 참고해 앞/뒤 자유연의 깊이를 다르게 생성.; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "삼첨판 앞첨판",
+      "name_en": "anterior cusp of tricuspid valve",
+      "group": "av_cusp",
+      "nodes": [
+        "tricuspid_ant_cusp"
+      ],
+      "aliases_ko": [
+        "삼첨판 앞엽"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.90 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성. 처짐 깊이 18.5 mm; 사람 100심장 연구의 첨판 높이 17–23 mm 범위를 참고(https://thesis.unipd.it/handle/20.500.12608/65753).",
+      "original_nodes": [
+        "tricuspid_ant_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#e2c090",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.90 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성. 처짐 깊이 18.5 mm; 사람 100심장 연구의 첨판 높이 17–23 mm 범위를 참고(https://thesis.unipd.it/handle/20.500.12608/65753).; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "삼첨판 뒤첨판",
+      "name_en": "posterior cusp of tricuspid valve",
+      "group": "av_cusp",
+      "nodes": [
+        "tricuspid_post_cusp"
+      ],
+      "aliases_ko": [
+        "삼첨판 뒤엽"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.90 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성. 처짐 깊이 16.0 mm; 사람 100심장 연구의 첨판 높이 17–23 mm 범위를 참고(https://thesis.unipd.it/handle/20.500.12608/65753).",
+      "original_nodes": [
+        "tricuspid_post_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#f1d5aa",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.90 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성. 처짐 깊이 16.0 mm; 사람 100심장 연구의 첨판 높이 17–23 mm 범위를 참고(https://thesis.unipd.it/handle/20.500.12608/65753).; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "삼첨판 중격첨판",
+      "name_en": "septal cusp of tricuspid valve",
+      "group": "av_cusp",
+      "nodes": [
+        "tricuspid_sept_cusp"
+      ],
+      "aliases_ko": [
+        "삼첨판 사이막첨판",
+        "중격엽"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.90 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성. 처짐 깊이 14.5 mm; 사람 100심장 연구의 첨판 높이 17–23 mm 범위를 참고(https://thesis.unipd.it/handle/20.500.12608/65753).",
+      "original_nodes": [
+        "tricuspid_sept_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d5ad79",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.90 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성. 처짐 깊이 14.5 mm; 사람 100심장 연구의 첨판 높이 17–23 mm 범위를 참고(https://thesis.unipd.it/handle/20.500.12608/65753).; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "대동맥판 오른반달판",
+      "name_en": "right semilunar cusp of aortic valve",
+      "group": "semilunar_cusp",
+      "nodes": [
+        "aortic_R_cusp"
+      ],
+      "aliases_ko": [
+        "오른관상반달판",
+        "오른반달첨판",
+        "대동맥판 오른첨판"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 1.00 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.",
+      "original_nodes": [
+        "aortic_R_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#e2c090",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 1.00 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "대동맥판 왼반달판",
+      "name_en": "left semilunar cusp of aortic valve",
+      "group": "semilunar_cusp",
+      "nodes": [
+        "aortic_L_cusp"
+      ],
+      "aliases_ko": [
+        "왼관상반달판",
+        "왼반달첨판",
+        "대동맥판 왼첨판"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 1.00 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.",
+      "original_nodes": [
+        "aortic_L_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#f1d5aa",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 1.00 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "대동맥판 뒤반달판",
+      "name_en": "posterior semilunar cusp of aortic valve",
+      "group": "semilunar_cusp",
+      "nodes": [
+        "aortic_N_cusp"
+      ],
+      "aliases_ko": [
+        "비관상반달판",
+        "뒤반달첨판",
+        "대동맥판 뒤첨판"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 1.00 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.",
+      "original_nodes": [
+        "aortic_N_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d5ad79",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 1.00 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "폐동맥판 앞반달판",
+      "name_en": "anterior semilunar cusp of pulmonary valve",
+      "group": "semilunar_cusp",
+      "nodes": [
+        "pulmonary_A_cusp"
+      ],
+      "aliases_ko": [
+        "앞반달첨판",
+        "폐동맥판 앞첨판"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.40 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.",
+      "original_nodes": [
+        "pulmonary_A_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#e2c090",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.40 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "폐동맥판 오른반달판",
+      "name_en": "right semilunar cusp of pulmonary valve",
+      "group": "semilunar_cusp",
+      "nodes": [
+        "pulmonary_R_cusp"
+      ],
+      "aliases_ko": [
+        "오른반달첨판",
+        "폐동맥판 오른첨판"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.40 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.",
+      "original_nodes": [
+        "pulmonary_R_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#f1d5aa",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.40 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "폐동맥판 왼반달판",
+      "name_en": "left semilunar cusp of pulmonary valve",
+      "group": "semilunar_cusp",
+      "nodes": [
+        "pulmonary_L_cusp"
+      ],
+      "aliases_ko": [
+        "왼반달첨판",
+        "폐동맥판 왼첨판"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.40 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.",
+      "original_nodes": [
+        "pulmonary_L_cusp"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d5ad79",
+      "source_url": "https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 자리 기준 생성; 첨판 3개, 두께 0.40 mm. 앞/뒤/좌/우/중격 방향은 HRA 환자 축과 대동맥-승모판 연결·사이막 방향으로 대응. 고리 범위는 HRA 참조 표면에서 측정; 비평면 자유연·처짐·모양은 생성.; https://doi.org/10.1186/s13019-023-02232-2 ; https://www.sciencedirect.com/science/article/abs/pii/1054880794900027"
+    },
+    {
+      "name_ko": "승모판 힘줄끈",
+      "name_en": "chordae tendineae of mitral valve",
+      "group": "chordae",
+      "nodes": [
+        "mitral_chordae_tendineae"
+      ],
+      "aliases_ko": [
+        "힘줄끈",
+        "건삭",
+        "건색"
+      ],
+      "made": true,
+      "source_note": "19 본줄기·57 말단의 갈라진 부채형 도식. Barry 2023 Table 2의 첨판 건삭 총수 18.97개를 19개로 표본화. Lam의 뒤첨판 0.65 mm·앞첨판 0.84 mm·strut 1.24 mm를 참고하고 두 strut 줄기를 구별. 개별 길이는 HRA 꼭지근-판막 앵커 거리로 결정되므로 같은 표본의 실측 건삭이 아님.",
+      "original_nodes": [
+        "mitral_chordae_tendineae"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#f1dfb7",
+      "source_url": "https://doi.org/10.1161/01.CIR.41.3.449 ; https://doi.org/10.1186/s13019-023-02232-2",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 19 본줄기·57 말단의 갈라진 부채형 도식. Barry 2023 Table 2의 첨판 건삭 총수 18.97개를 19개로 표본화. Lam의 뒤첨판 0.65 mm·앞첨판 0.84 mm·strut 1.24 mm를 참고하고 두 strut 줄기를 구별. 개별 길이는 HRA 꼭지근-판막 앵커 거리로 결정되므로 같은 표본의 실측 건삭이 아님.; https://doi.org/10.1161/01.CIR.41.3.449 ; https://doi.org/10.1186/s13019-023-02232-2"
+    },
+    {
+      "name_ko": "삼첨판 힘줄끈",
+      "name_en": "chordae tendineae of tricuspid valve",
+      "group": "chordae",
+      "nodes": [
+        "tricuspid_chordae_tendineae"
+      ],
+      "aliases_ko": [
+        "힘줄끈",
+        "건삭",
+        "건색"
+      ],
+      "made": true,
+      "source_note": "25 본줄기·75 말단의 갈라진 부채형 도식. 25개 본줄기는 문헌의 본줄기 계수 범위를 설명하는 교육용 표본 수. 본줄기 지름 0.8 mm ±15%, 말단 57%; 170개 말단 계수와 다름. 개별 길이는 HRA 꼭지근-판막 앵커 거리로 결정되므로 같은 표본의 실측 건삭이 아님.",
+      "original_nodes": [
+        "tricuspid_chordae_tendineae"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#f1dfb7",
+      "source_url": "https://doi.org/10.1161/01.CIR.43.3.333",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 25 본줄기·75 말단의 갈라진 부채형 도식. 25개 본줄기는 문헌의 본줄기 계수 범위를 설명하는 교육용 표본 수. 본줄기 지름 0.8 mm ±15%, 말단 57%; 170개 말단 계수와 다름. 개별 길이는 HRA 꼭지근-판막 앵커 거리로 결정되므로 같은 표본의 실측 건삭이 아님.; https://doi.org/10.1161/01.CIR.43.3.333"
+    },
+    {
+      "name_ko": "왼심실 앞꼭지근",
+      "name_en": "anterior papillary muscle of left ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_LV_A"
+      ],
+      "aliases_ko": [
+        "좌심실 앞유두근",
+        "앞가쪽유두근",
+        "전외측 유두근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "source_note": "HRA 원본 위치·형상. anterior는 +Z 앞쪽 RV 자유벽 위치에 따라 도식에서 RV anterior로 대응. 원본 crosswalk의 LV 표기와 불일치를 그대로 사실 분할로 주장하지 않음.",
+      "original_nodes": [
+        "papillary_LV_A"
+      ],
+      "status_ko": "영상 기반 원본 참조 표면",
+      "color": "#ce806a",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name_ko": "왼심실 뒤꼭지근",
+      "name_en": "posterior papillary muscle of left ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_LV_P"
+      ],
+      "aliases_ko": [
+        "좌심실 뒤유두근",
+        "뒤안쪽유두근",
+        "후내측 유두근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "source_note": "HRA 원본 위치·형상. anterior는 +Z 앞쪽 RV 자유벽 위치에 따라 도식에서 RV anterior로 대응. 원본 crosswalk의 LV 표기와 불일치를 그대로 사실 분할로 주장하지 않음.",
+      "original_nodes": [
+        "papillary_LV_P"
+      ],
+      "status_ko": "영상 기반 원본 참조 표면",
+      "color": "#ce806a",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name_ko": "오른심실 앞꼭지근",
+      "name_en": "anterior papillary muscle of right ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_RV_A"
+      ],
+      "aliases_ko": [
+        "우심실 앞유두근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": true,
+      "source_note": "HRA 원본 위치·형상. anterior는 +Z 앞쪽 RV 자유벽 위치에 따라 도식에서 RV anterior로 대응. 원본 crosswalk의 LV 표기와 불일치를 그대로 사실 분할로 주장하지 않음.",
+      "original_nodes": [
+        "papillary_RV_A"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#ce806a",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 원본 위치·형상. anterior는 +Z 앞쪽 RV 자유벽 위치에 따라 도식에서 RV anterior로 대응. 원본 crosswalk의 LV 표기와 불일치를 그대로 사실 분할로 주장하지 않음.; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "오른심실 뒤꼭지근",
+      "name_en": "posterior papillary muscle of right ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_RV_P"
+      ],
+      "aliases_ko": [
+        "우심실 뒤유두근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "source_note": "HRA 원본 위치·형상. anterior는 +Z 앞쪽 RV 자유벽 위치에 따라 도식에서 RV anterior로 대응. 원본 crosswalk의 LV 표기와 불일치를 그대로 사실 분할로 주장하지 않음.",
+      "original_nodes": [
+        "papillary_RV_P"
+      ],
+      "status_ko": "영상 기반 원본 참조 표면",
+      "color": "#ce806a",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name_ko": "오른심실 중격꼭지근",
+      "name_en": "septal papillary muscle of right ventricle",
+      "group": "papillary",
+      "nodes": [
+        "papillary_RV_S"
+      ],
+      "aliases_ko": [
+        "우심실 중격유두근",
+        "사이막꼭지근",
+        "유두근",
+        "꼭지근"
+      ],
+      "made": false,
+      "source_note": "HRA 원본 위치·형상. anterior는 +Z 앞쪽 RV 자유벽 위치에 따라 도식에서 RV anterior로 대응. 원본 crosswalk의 LV 표기와 불일치를 그대로 사실 분할로 주장하지 않음.",
+      "original_nodes": [
+        "papillary_RV_S"
+      ],
+      "status_ko": "영상 기반 원본 참조 표면",
+      "color": "#ce806a",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name_ko": "심장속막",
+      "name_en": "endocardium",
+      "group": "wall_layer",
+      "nodes": [
+        "endocardium_left_cardiac_atrium",
+        "endocardium_right_cardiac_atrium",
+        "endocardium_heart_right_ventricle",
+        "endocardium_heart_left_ventricle"
+      ],
+      "aliases_ko": [
+        "심내막",
+        "심장 속막"
+      ],
+      "made": true,
+      "source_note": "HRA 벽의 내강 방향 표면을 추출한 층 위치 도식. 0.10 mm 표시 오프셋은 겹침 방지이며 조직 두께 실측값 아님.",
+      "original_nodes": [
+        "heart_endocardium"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#cf8c7f",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 벽의 내강 방향 표면을 추출한 층 위치 도식. 0.10 mm 표시 오프셋은 겹침 방지이며 조직 두께 실측값 아님.; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "심장근육층",
+      "name_en": "myocardium",
+      "group": "wall_layer",
+      "nodes": [
+        "wall_left_cardiac_atrium",
+        "wall_right_cardiac_atrium",
+        "wall_heart_right_ventricle",
+        "wall_heart_left_ventricle",
+        "front_left_cardiac_atrium",
+        "front_right_cardiac_atrium",
+        "front_heart_right_ventricle",
+        "front_heart_left_ventricle"
+      ],
+      "aliases_ko": [
+        "심근층",
+        "심근",
+        "심장근육"
+      ],
+      "made": false,
+      "source_note": "HRA 네 방 벽; 평활화 3회·긴축 평면절개; 원래 크기 보존.",
+      "original_nodes": [
+        "heart_myocardium"
+      ],
+      "status_ko": "영상 기반 원본 참조 표면",
+      "color": "#ac5954",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name_ko": "심장바깥막",
+      "name_en": "epicardium (visceral layer of serous pericardium)",
+      "group": "wall_layer",
+      "nodes": [
+        "epicardium_left_cardiac_atrium",
+        "epicardium_right_cardiac_atrium",
+        "epicardium_heart_right_ventricle",
+        "epicardium_heart_left_ventricle"
+      ],
+      "aliases_ko": [
+        "심외막",
+        "장막심장막 내장쪽판",
+        "내장쪽판",
+        "장측 심장막",
+        "심장막 내장쪽판"
+      ],
+      "made": true,
+      "source_note": "HRA 외부 표면에서 0.18 mm 표시 오프셋; 조직 두께 실측이 아닌 표면 위치 도식.",
+      "original_nodes": [
+        "heart_epicardium"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#c18e72",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 외부 표면에서 0.18 mm 표시 오프셋; 조직 두께 실측이 아닌 표면 위치 도식.; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "심실사이막 근육부분",
+      "name_en": "muscular part of interventricular septum",
+      "group": "septum",
+      "nodes": [
+        "ivs_muscular"
+      ],
+      "aliases_ko": [
+        "심실사이막",
+        "심실중격",
+        "근육부분",
+        "심실중격 근성부"
+      ],
+      "made": true,
+      "source_note": "HRA 사이막의 참조 표면; 대동맥판 바로 아래 14×10×10 mm 선택 영역으로 막부분 경계를 가르는 도식(경계 실측 아님). 막사이막 구성요소 높이 1–10 mm·폭 최대 14 mm의 해부학 보고 범위를 참고.",
+      "original_nodes": [
+        "ivs_muscular"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bd6c64",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13072643/",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 사이막의 참조 표면; 대동맥판 바로 아래 14×10×10 mm 선택 영역으로 막부분 경계를 가르는 도식(경계 실측 아님). 막사이막 구성요소 높이 1–10 mm·폭 최대 14 mm의 해부학 보고 범위를 참고.; https://doi.org/10.48539/HBM564.WKNG.249 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13072643/"
+    },
+    {
+      "name_ko": "심실사이막 막부분",
+      "name_en": "membranous part of interventricular septum",
+      "group": "septum",
+      "nodes": [
+        "ivs_membranous"
+      ],
+      "aliases_ko": [
+        "심실사이막",
+        "심실중격 막성부",
+        "막부분",
+        "막성 중격"
+      ],
+      "made": true,
+      "source_note": "HRA 사이막의 참조 표면; 대동맥판 바로 아래 14×10×10 mm 선택 영역으로 막부분 경계를 가르는 도식(경계 실측 아님). 막사이막 구성요소 높이 1–10 mm·폭 최대 14 mm의 해부학 보고 범위를 참고.",
+      "original_nodes": [
+        "ivs_membranous"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#e9c9ab",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13072643/",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 사이막의 참조 표면; 대동맥판 바로 아래 14×10×10 mm 선택 영역으로 막부분 경계를 가르는 도식(경계 실측 아님). 막사이막 구성요소 높이 1–10 mm·폭 최대 14 mm의 해부학 보고 범위를 참고.; https://doi.org/10.48539/HBM564.WKNG.249 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13072643/"
+    },
+    {
+      "name_ko": "심방사이막",
+      "name_en": "interatrial septum",
+      "group": "septum",
+      "nodes": [
+        "interatrial_septum"
+      ],
+      "aliases_ko": [
+        "심방중격"
+      ],
+      "made": true,
+      "source_note": "HRA 오른심방 속면 중 왼심방 벽까지 거리 5.5 mm 이내 패치. 겹침 영역을 경계로 정한 표면 구역 도식, 별도 실측 라벨 아님.",
+      "original_nodes": [
+        "interatrial_septum"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#ca897c",
+      "source_url": "https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 오른심방 속면 중 왼심방 벽까지 거리 5.5 mm 이내 패치. 겹침 영역을 경계로 정한 표면 구역 도식, 별도 실측 라벨 아님.; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "타원오목",
+      "name_en": "fossa ovalis (floor)",
+      "group": "septum",
+      "nodes": [
+        "fossa_ovalis"
+      ],
+      "aliases_ko": [
+        "난원와",
+        "타원와",
+        "난원오목"
+      ],
+      "made": true,
+      "source_note": "가로 14.53 mm·세로 12.60 mm. HRA 실제 심방사이막 표면 패치를 사용하고 가장자리만 0.55 mm 올려 얕은 오목을 보이게 한 생성 도식. 높이·원래 표본의 정확한 오목 경계는 실측 아님.",
+      "original_nodes": [
+        "fossa_ovalis"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#e2b7a0",
+      "source_url": "https://doi.org/10.1016/j.ihj.2015.08.001",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 가로 14.53 mm·세로 12.60 mm. HRA 실제 심방사이막 표면 패치를 사용하고 가장자리만 0.55 mm 올려 얕은 오목을 보이게 한 생성 도식. 높이·원래 표본의 정확한 오목 경계는 실측 아님.; https://doi.org/10.1016/j.ihj.2015.08.001"
+    },
+    {
+      "name_ko": "중격모서리살기둥",
+      "name_en": "moderator band (septomarginal band)",
+      "group": "ridge",
+      "nodes": [
+        "moderator_band"
+      ],
+      "aliases_ko": [
+        "조절띠",
+        "조절 띠",
+        "중격연변육주",
+        "사이막모서리살기둥"
+      ],
+      "made": true,
+      "source_note": "지름 3.17 mm; 논문 평균 길이 18.9±6.4 mm 참고, 실제 도식 경로는 HRA 사이막-앞꼭지근 앵커 간 19.97 mm.",
+      "original_nodes": [
+        "moderator_band"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#cf806c",
+      "source_url": "https://doi.org/10.1007/s12565-021-00641-8",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 지름 3.17 mm; 논문 평균 길이 18.9±6.4 mm 참고, 실제 도식 경로는 HRA 사이막-앞꼭지근 앵커 간 19.97 mm.; https://doi.org/10.1007/s12565-021-00641-8"
+    },
+    {
+      "name_ko": "분계능선",
+      "name_en": "crista terminalis",
+      "group": "ridge",
+      "nodes": [
+        "crista_terminalis"
+      ],
+      "aliases_ko": [
+        "분계릉",
+        "분계 능선"
+      ],
+      "made": true,
+      "source_note": "평균 두께 4.2 mm·폭 5.6 mm 참고. HRA 우심방 속면에 투영한 C자 경로; 경로/비원형 단면 생성.",
+      "original_nodes": [
+        "crista_terminalis"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bf7468",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10473833/",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 평균 두께 4.2 mm·폭 5.6 mm 참고. HRA 우심방 속면에 투영한 C자 경로; 경로/비원형 단면 생성.; https://pmc.ncbi.nlm.nih.gov/articles/PMC10473833/"
+    },
+    {
+      "name_ko": "오른심방 빗살근",
+      "name_en": "pectinate muscles of right atrium",
+      "group": "ridge",
+      "nodes": [
+        "pectinate_RA"
+      ],
+      "aliases_ko": [
+        "빗살근",
+        "즐상근",
+        "빗근"
+      ],
+      "made": true,
+      "source_note": "우심방 빗살근 두께 1.2–1.3±0.3–0.4 mm를 기준으로 0.9–1.5 mm 지름 생성; 비균일 부채 분포를 HRA 속면에 투영. 개수는 가독성용.",
+      "original_nodes": [
+        "pectinate_RA"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bc7066",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10473833/",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 우심방 빗살근 두께 1.2–1.3±0.3–0.4 mm를 기준으로 0.9–1.5 mm 지름 생성; 비균일 부채 분포를 HRA 속면에 투영. 개수는 가독성용.; https://pmc.ncbi.nlm.nih.gov/articles/PMC10473833/"
+    },
+    {
+      "name_ko": "왼심방귀 빗살근",
+      "name_en": "pectinate muscles of left auricle",
+      "group": "ridge",
+      "nodes": [
+        "pectinate_LA"
+      ],
+      "aliases_ko": [
+        "빗살근",
+        "즐상근"
+      ],
+      "made": true,
+      "source_note": "사람 왼심방귀 빗살근 두께 1.7±0.5 mm를 기준으로 1.2–2.2 mm 지름 생성; HRA 왼심방의 앞·가쪽 귀 영역 속면에 투영. 개수/경로는 생성.",
+      "original_nodes": [
+        "pectinate_LA"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bc7066",
+      "source_url": "https://file.paplino.com/anatoljcardiol/pdfs/AnatolJCardiol_13_6_566_572.pdf",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 사람 왼심방귀 빗살근 두께 1.7±0.5 mm를 기준으로 1.2–2.2 mm 지름 생성; HRA 왼심방의 앞·가쪽 귀 영역 속면에 투영. 개수/경로는 생성.; https://file.paplino.com/anatoljcardiol/pdfs/AnatolJCardiol_13_6_566_572.pdf"
+    },
+    {
+      "name_ko": "왼심실 살기둥",
+      "name_en": "fleshy ridges of left ventricular wall (carneae)",
+      "group": "ridge",
+      "nodes": [
+        "carneae_LV"
+      ],
+      "aliases_ko": [
+        "살기둥",
+        "육주",
+        "근육기둥"
+      ],
+      "made": true,
+      "source_note": "표면 부착 유기적 능선: 지름 0.6–0.96 mm, 경로 기준 길이 5–9 mm. 사람 심실의 1 mm 미만·5–8 mm 실험 조직 범위 참고; 배치/개수는 생성이며 전부 자유 살기둥이라는 뜻 아님.",
+      "original_nodes": [
+        "carneae_LV"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bd7566",
+      "source_url": "https://doi.org/10.1016/S1010-7940(98)00129-8",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 표면 부착 유기적 능선: 지름 0.6–0.96 mm, 경로 기준 길이 5–9 mm. 사람 심실의 1 mm 미만·5–8 mm 실험 조직 범위 참고; 배치/개수는 생성이며 전부 자유 살기둥이라는 뜻 아님.; https://doi.org/10.1016/S1010-7940(98)00129-8"
+    },
+    {
+      "name_ko": "오른심실 살기둥",
+      "name_en": "fleshy ridges of right ventricular wall (carneae)",
+      "group": "ridge",
+      "nodes": [
+        "carneae_RV"
+      ],
+      "aliases_ko": [
+        "살기둥",
+        "육주",
+        "근육기둥"
+      ],
+      "made": true,
+      "source_note": "표면 부착 유기적 능선: 지름 0.6–0.96 mm, 경로 기준 길이 5–9 mm. 사람 심실의 1 mm 미만·5–8 mm 실험 조직 범위 참고; 배치/개수는 생성이며 전부 자유 살기둥이라는 뜻 아님.",
+      "original_nodes": [
+        "carneae_RV"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bd7566",
+      "source_url": "https://doi.org/10.1016/S1010-7940(98)00129-8",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 표면 부착 유기적 능선: 지름 0.6–0.96 mm, 경로 기준 길이 5–9 mm. 사람 심실의 1 mm 미만·5–8 mm 실험 조직 범위 참고; 배치/개수는 생성이며 전부 자유 살기둥이라는 뜻 아님.; https://doi.org/10.1016/S1010-7940(98)00129-8"
+    },
+    {
+      "name_ko": "섬유심장막",
+      "name_en": "fibrous pericardium",
+      "group": "pericardium",
+      "nodes": [
+        "fibrous_pericardium"
+      ],
+      "aliases_ko": [
+        "섬유성 심낭",
+        "심장막",
+        "심낭"
+      ],
+      "made": true,
+      "source_note": "정상 심장막 CT 두께 0.7–2.0 mm 범위와 HRA 외형으로 만든 겉싸개. 표면 오프셋 1.60 mm는 층 위치 도식이며 각 층의 실측 두께 아님. 심장막안은 열린 잠재 공간의 경계 표시이지 고체 조직이 아님.",
+      "original_nodes": [
+        "fibrous_pericardium"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#c7b4a4",
+      "source_url": "https://doi.org/10.1148/radiol.13121059",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 정상 심장막 CT 두께 0.7–2.0 mm 범위와 HRA 외형으로 만든 겉싸개. 표면 오프셋 1.60 mm는 층 위치 도식이며 각 층의 실측 두께 아님. 심장막안은 열린 잠재 공간의 경계 표시이지 고체 조직이 아님.; https://doi.org/10.1148/radiol.13121059"
+    },
+    {
+      "name_ko": "장막심장막 벽쪽판",
+      "name_en": "parietal layer of serous pericardium",
+      "group": "pericardium",
+      "nodes": [
+        "parietal_serous_pericardium"
+      ],
+      "aliases_ko": [
+        "벽쪽판",
+        "벽측 심장막",
+        "장막심장막",
+        "심장막",
+        "심낭"
+      ],
+      "made": true,
+      "source_note": "정상 심장막 CT 두께 0.7–2.0 mm 범위와 HRA 외형으로 만든 겉싸개. 표면 오프셋 1.00 mm는 층 위치 도식이며 각 층의 실측 두께 아님. 심장막안은 열린 잠재 공간의 경계 표시이지 고체 조직이 아님.",
+      "original_nodes": [
+        "parietal_serous_pericardium"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d3c5b2",
+      "source_url": "https://doi.org/10.1148/radiol.13121059",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 정상 심장막 CT 두께 0.7–2.0 mm 범위와 HRA 외형으로 만든 겉싸개. 표면 오프셋 1.00 mm는 층 위치 도식이며 각 층의 실측 두께 아님. 심장막안은 열린 잠재 공간의 경계 표시이지 고체 조직이 아님.; https://doi.org/10.1148/radiol.13121059"
+    },
+    {
+      "name_ko": "심장막안",
+      "name_en": "pericardial cavity (serous fluid layer)",
+      "group": "pericardium",
+      "nodes": [
+        "pericardial_cavity"
+      ],
+      "aliases_ko": [
+        "심낭강",
+        "심장막강",
+        "심막강"
+      ],
+      "made": true,
+      "source_note": "정상 심장막 CT 두께 0.7–2.0 mm 범위와 HRA 외형으로 만든 겉싸개. 표면 오프셋 0.65 mm는 층 위치 도식이며 각 층의 실측 두께 아님. 심장막안은 열린 잠재 공간의 경계 표시이지 고체 조직이 아님.",
+      "original_nodes": [
+        "pericardial_cavity"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#96bac5",
+      "source_url": "https://doi.org/10.1148/radiol.13121059",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 정상 심장막 CT 두께 0.7–2.0 mm 범위와 HRA 외형으로 만든 겉싸개. 표면 오프셋 0.65 mm는 층 위치 도식이며 각 층의 실측 두께 아님. 심장막안은 열린 잠재 공간의 경계 표시이지 고체 조직이 아님.; https://doi.org/10.1148/radiol.13121059"
+    },
+    {
+      "name_ko": "뒤대동맥굴",
+      "name_en": "posterior aortic sinus",
+      "group": "root_sinus",
+      "nodes": [
+        "aortic_sinus_N"
+      ],
+      "aliases_ko": [
+        "대동맥굴",
+        "비관상동맥굴",
+        "발살바굴"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.",
+      "original_nodes": [
+        "aortic_sinus_N"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d19c83",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.; https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "오른대동맥굴",
+      "name_en": "right aortic sinus",
+      "group": "root_sinus",
+      "nodes": [
+        "aortic_sinus_R"
+      ],
+      "aliases_ko": [
+        "대동맥굴",
+        "오른관상동맥굴",
+        "발살바굴"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.",
+      "original_nodes": [
+        "aortic_sinus_R"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d19c83",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.; https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "왼대동맥굴",
+      "name_en": "left aortic sinus",
+      "group": "root_sinus",
+      "nodes": [
+        "aortic_sinus_L"
+      ],
+      "aliases_ko": [
+        "대동맥굴",
+        "왼관상동맥굴",
+        "발살바굴"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.",
+      "original_nodes": [
+        "aortic_sinus_L"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d19c83",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.; https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "왼관상동맥구멍",
+      "name_en": "ostium of left coronary artery",
+      "group": "coronary_ostium",
+      "nodes": [
+        "coronary_ostium_L"
+      ],
+      "aliases_ko": [
+        "관상동맥구멍",
+        "왼관상동맥 입구",
+        "좌관상동맥 개구부"
+      ],
+      "made": true,
+      "source_note": "입구 안지름 기준 4.46 mm, 굴바닥 위 14 mm. 구멍의 열린 테두리 도식. 위치는 HRA 대동맥뿌리 기준 생성.",
+      "original_nodes": [
+        "coronary_ostium_L"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#ab705f",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 입구 안지름 기준 4.46 mm, 굴바닥 위 14 mm. 구멍의 열린 테두리 도식. 위치는 HRA 대동맥뿌리 기준 생성.; https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/"
+    },
+    {
+      "name_ko": "오른관상동맥구멍",
+      "name_en": "ostium of right coronary artery",
+      "group": "coronary_ostium",
+      "nodes": [
+        "coronary_ostium_R"
+      ],
+      "aliases_ko": [
+        "관상동맥구멍",
+        "오른관상동맥 입구",
+        "우관상동맥 개구부"
+      ],
+      "made": true,
+      "source_note": "입구 안지름 기준 3.43 mm, 굴바닥 위 14 mm. 구멍의 열린 테두리 도식. 위치는 HRA 대동맥뿌리 기준 생성.",
+      "original_nodes": [
+        "coronary_ostium_R"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#ab705f",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 입구 안지름 기준 3.43 mm, 굴바닥 위 14 mm. 구멍의 열린 테두리 도식. 위치는 HRA 대동맥뿌리 기준 생성.; https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/"
+    },
+    {
+      "name_ko": "앞폐동맥굴",
+      "name_en": "anterior pulmonary sinus",
+      "group": "root_sinus",
+      "nodes": [
+        "pulmonary_sinus_A"
+      ],
+      "aliases_ko": [
+        "폐동맥굴"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.",
+      "original_nodes": [
+        "pulmonary_sinus_A"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d19c83",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.; https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "오른폐동맥굴",
+      "name_en": "right pulmonary sinus",
+      "group": "root_sinus",
+      "nodes": [
+        "pulmonary_sinus_R"
+      ],
+      "aliases_ko": [
+        "폐동맥굴"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.",
+      "original_nodes": [
+        "pulmonary_sinus_R"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d19c83",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.; https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "왼폐동맥굴",
+      "name_en": "left pulmonary sinus",
+      "group": "root_sinus",
+      "nodes": [
+        "pulmonary_sinus_L"
+      ],
+      "aliases_ko": [
+        "폐동맥굴"
+      ],
+      "made": true,
+      "source_note": "HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.",
+      "original_nodes": [
+        "pulmonary_sinus_L"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d19c83",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 판막 고리 반지름을 기준으로 세 엽 주머니를 생성. 높이 15 mm는 관상동맥 입구-굴바닥 약 14 mm 참고; 폐동맥굴에도 적용한 비율 도식, 독립 실측 분할 아님.; https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/ ; https://doi.org/10.48539/HBM564.WKNG.249"
+    },
+    {
+      "name_ko": "절개 앞벽",
+      "name_en": "front_left_cardiac_atrium",
+      "nodes": [
+        "front_left_cardiac_atrium",
+        "front_right_cardiac_atrium",
+        "front_heart_right_ventricle",
+        "front_heart_left_ventricle"
+      ],
+      "color": "#ac5954",
+      "group": "context",
+      "made": false,
+      "source_note": "네 방의 앞쪽 절개 문; show로 복원",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "coordinate_system": {
+    "id": "hra-heart-male-v1.3-local",
+    "source_to_output_translation_m": [
+      -0.01875,
+      -0.4761,
+      -0.0376
+    ],
+    "legacy_body_overlay_validated": false
   },
-  {
-   "name_ko": "승모판 뒤첨판",
-   "name_en": "posterior cusp of mitral valve",
-   "group": "av_cusp",
-   "nodes": [
-    "mitral_post_cusp"
-   ],
-   "aliases_ko": [
-    "승모판 뒤엽",
-    "뒤첨판",
-    "벽첨판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
+  "sources": [
+    {
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb",
+      "doi": "10.48539/HBM564.WKNG.249",
+      "license": "CC BY 4.0",
+      "kind_ko": "영상 기반 전문가 검토 참조 표면; 직접 µCT 분할 아님"
+    },
+    {
+      "url": "https://doi.org/10.1186/s13019-023-02232-2",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://doi.org/10.1161/01.CIR.41.3.449",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://doi.org/10.1161/01.CIR.43.3.333",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/1054880794900027",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10473833/",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.ihj.2015.08.001",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://doi.org/10.1007/s12565-021-00641-8",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172585/",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://doi.org/10.1148/radiol.13121059",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    },
+    {
+      "url": "https://doi.org/10.1115/1.4035585",
+      "kind_ko": "논문 수치/해부학적 관계만 사용; 그림/형상 복제 없음"
+    }
+  ],
+  "pair_role": "diagram",
+  "pair_id": "heart-inner-real-3d",
+  "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 네 방의 벽과 꼭지근은 HRA 참조 형상을 유지. 첨판·힘줄끈·얇은 층·작은 근육 융기는 아래 논문 수치로 생성. 수치의 서로 다른 표본을 합친 수업 도식이며 HRA 표본의 실측 세부 분할이 아니다.",
+  "view": {
+    "from": [
+      0.14983527175183395,
+      0.8590555580438479,
+      0.48946188772265753
+    ],
+    "target": "all",
+    "fit": "tight",
+    "distance": 0.94,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "hide": [
+      "절개 앞벽",
+      "심장바깥막",
+      "섬유심장막",
+      "장막심장막 벽쪽판",
+      "심장막안",
+      "왼심방귀 빗살근"
+    ],
+    "ghost": [
+      "group:root_sinus",
+      "group:coronary_ostium"
+    ],
+    "ghostOpacity": 0.15
   },
-  {
-   "name_ko": "삼첨판 앞첨판",
-   "name_en": "anterior cusp of tricuspid valve",
-   "group": "av_cusp",
-   "nodes": [
-    "tricuspid_ant_cusp"
-   ],
-   "aliases_ko": [
-    "삼첨판 앞엽"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "삼첨판 뒤첨판",
-   "name_en": "posterior cusp of tricuspid valve",
-   "group": "av_cusp",
-   "nodes": [
-    "tricuspid_post_cusp"
-   ],
-   "aliases_ko": [
-    "삼첨판 뒤엽"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "삼첨판 중격첨판",
-   "name_en": "septal cusp of tricuspid valve",
-   "group": "av_cusp",
-   "nodes": [
-    "tricuspid_sept_cusp"
-   ],
-   "aliases_ko": [
-    "삼첨판 사이막첨판",
-    "중격엽"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "대동맥판 오른반달판",
-   "name_en": "right semilunar cusp of aortic valve",
-   "group": "semilunar_cusp",
-   "nodes": [
-    "aortic_R_cusp"
-   ],
-   "aliases_ko": [
-    "오른관상반달판",
-    "오른반달첨판",
-    "대동맥판 오른첨판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "대동맥판 왼반달판",
-   "name_en": "left semilunar cusp of aortic valve",
-   "group": "semilunar_cusp",
-   "nodes": [
-    "aortic_L_cusp"
-   ],
-   "aliases_ko": [
-    "왼관상반달판",
-    "왼반달첨판",
-    "대동맥판 왼첨판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "대동맥판 뒤반달판",
-   "name_en": "posterior semilunar cusp of aortic valve",
-   "group": "semilunar_cusp",
-   "nodes": [
-    "aortic_N_cusp"
-   ],
-   "aliases_ko": [
-    "비관상반달판",
-    "뒤반달첨판",
-    "대동맥판 뒤첨판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "폐동맥판 앞반달판",
-   "name_en": "anterior semilunar cusp of pulmonary valve",
-   "group": "semilunar_cusp",
-   "nodes": [
-    "pulmonary_A_cusp"
-   ],
-   "aliases_ko": [
-    "앞반달첨판",
-    "폐동맥판 앞첨판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "폐동맥판 오른반달판",
-   "name_en": "right semilunar cusp of pulmonary valve",
-   "group": "semilunar_cusp",
-   "nodes": [
-    "pulmonary_R_cusp"
-   ],
-   "aliases_ko": [
-    "오른반달첨판",
-    "폐동맥판 오른첨판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "폐동맥판 왼반달판",
-   "name_en": "left semilunar cusp of pulmonary valve",
-   "group": "semilunar_cusp",
-   "nodes": [
-    "pulmonary_L_cusp"
-   ],
-   "aliases_ko": [
-    "왼반달첨판",
-    "폐동맥판 왼첨판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "승모판 힘줄끈",
-   "name_en": "chordae tendineae of mitral valve",
-   "group": "chordae",
-   "nodes": [
-    "mitral_chordae_tendineae"
-   ],
-   "aliases_ko": [
-    "힘줄끈",
-    "건삭",
-    "건색"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "삼첨판 힘줄끈",
-   "name_en": "chordae tendineae of tricuspid valve",
-   "group": "chordae",
-   "nodes": [
-    "tricuspid_chordae_tendineae"
-   ],
-   "aliases_ko": [
-    "힘줄끈",
-    "건삭",
-    "건색"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "왼심실 앞꼭지근",
-   "name_en": "anterior papillary muscle of left ventricle",
-   "group": "papillary",
-   "nodes": [
-    "papillary_LV_A"
-   ],
-   "aliases_ko": [
-    "좌심실 앞유두근",
-    "앞가쪽유두근",
-    "전외측 유두근",
-    "유두근",
-    "꼭지근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
-   "license": "CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
-  },
-  {
-   "name_ko": "왼심실 뒤꼭지근",
-   "name_en": "posterior papillary muscle of left ventricle",
-   "group": "papillary",
-   "nodes": [
-    "papillary_LV_P"
-   ],
-   "aliases_ko": [
-    "좌심실 뒤유두근",
-    "뒤안쪽유두근",
-    "후내측 유두근",
-    "유두근",
-    "꼭지근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
-   "license": "CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
-  },
-  {
-   "name_ko": "오른심실 앞꼭지근",
-   "name_en": "anterior papillary muscle of right ventricle",
-   "group": "papillary",
-   "nodes": [
-    "papillary_RV_A"
-   ],
-   "aliases_ko": [
-    "우심실 앞유두근",
-    "유두근",
-    "꼭지근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
-   "license": "CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
-  },
-  {
-   "name_ko": "오른심실 뒤꼭지근",
-   "name_en": "posterior papillary muscle of right ventricle",
-   "group": "papillary",
-   "nodes": [
-    "papillary_RV_P"
-   ],
-   "aliases_ko": [
-    "우심실 뒤유두근",
-    "유두근",
-    "꼭지근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
-   "license": "CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
-  },
-  {
-   "name_ko": "오른심실 중격꼭지근",
-   "name_en": "septal papillary muscle of right ventricle",
-   "group": "papillary",
-   "nodes": [
-    "papillary_RV_S"
-   ],
-   "aliases_ko": [
-    "우심실 중격유두근",
-    "사이막꼭지근",
-    "유두근",
-    "꼭지근"
-   ],
-   "made": false,
-   "credit": "BodyParts3D, (c) DBCLS, CC BY 4.0",
-   "license": "CC BY 4.0",
-   "source_note": "BodyParts3D 메시를 그대로(매끈하게만 함)"
-  },
-  {
-   "name_ko": "심장속막",
-   "name_en": "endocardium",
-   "group": "wall_layer",
-   "nodes": [
-    "heart_endocardium"
-   ],
-   "aliases_ko": [
-    "심내막",
-    "심장 속막"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "심장근육층",
-   "name_en": "myocardium",
-   "group": "wall_layer",
-   "nodes": [
-    "heart_myocardium"
-   ],
-   "aliases_ko": [
-    "심근층",
-    "심근",
-    "심장근육"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "심장바깥막",
-   "name_en": "epicardium (visceral layer of serous pericardium)",
-   "group": "wall_layer",
-   "nodes": [
-    "heart_epicardium"
-   ],
-   "aliases_ko": [
-    "심외막",
-    "장막심장막 내장쪽판",
-    "내장쪽판",
-    "장측 심장막",
-    "심장막 내장쪽판"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "심실사이막 근육부분",
-   "name_en": "muscular part of interventricular septum",
-   "group": "septum",
-   "nodes": [
-    "ivs_muscular"
-   ],
-   "aliases_ko": [
-    "심실사이막",
-    "심실중격",
-    "근육부분",
-    "심실중격 근성부"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "심실사이막 막부분",
-   "name_en": "membranous part of interventricular septum",
-   "group": "septum",
-   "nodes": [
-    "ivs_membranous"
-   ],
-   "aliases_ko": [
-    "심실사이막",
-    "심실중격 막성부",
-    "막부분",
-    "막성 중격"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "심방사이막",
-   "name_en": "interatrial septum",
-   "group": "septum",
-   "nodes": [
-    "interatrial_septum"
-   ],
-   "aliases_ko": [
-    "심방중격"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "타원오목",
-   "name_en": "fossa ovalis (floor)",
-   "group": "septum",
-   "nodes": [
-    "fossa_ovalis"
-   ],
-   "aliases_ko": [
-    "난원와",
-    "타원와",
-    "난원오목"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "중격모서리살기둥",
-   "name_en": "moderator band (septomarginal band)",
-   "group": "ridge",
-   "nodes": [
-    "moderator_band"
-   ],
-   "aliases_ko": [
-    "조절띠",
-    "조절 띠",
-    "중격연변육주",
-    "사이막모서리살기둥"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "분계능선",
-   "name_en": "crista terminalis",
-   "group": "ridge",
-   "nodes": [
-    "crista_terminalis"
-   ],
-   "aliases_ko": [
-    "분계릉",
-    "분계 능선"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "오른심방 빗살근",
-   "name_en": "pectinate muscles of right atrium",
-   "group": "ridge",
-   "nodes": [
-    "pectinate_RA"
-   ],
-   "aliases_ko": [
-    "빗살근",
-    "즐상근",
-    "빗근"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "왼심방귀 빗살근",
-   "name_en": "pectinate muscles of left auricle",
-   "group": "ridge",
-   "nodes": [
-    "pectinate_LA"
-   ],
-   "aliases_ko": [
-    "빗살근",
-    "즐상근"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "왼심실 살기둥",
-   "name_en": "fleshy ridges of left ventricular wall (carneae)",
-   "group": "ridge",
-   "nodes": [
-    "carneae_LV"
-   ],
-   "aliases_ko": [
-    "살기둥",
-    "육주",
-    "근육기둥"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "오른심실 살기둥",
-   "name_en": "fleshy ridges of right ventricular wall (carneae)",
-   "group": "ridge",
-   "nodes": [
-    "carneae_RV"
-   ],
-   "aliases_ko": [
-    "살기둥",
-    "육주",
-    "근육기둥"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "섬유심장막",
-   "name_en": "fibrous pericardium",
-   "group": "pericardium",
-   "nodes": [
-    "fibrous_pericardium"
-   ],
-   "aliases_ko": [
-    "섬유성 심낭",
-    "심장막",
-    "심낭"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "장막심장막 벽쪽판",
-   "name_en": "parietal layer of serous pericardium",
-   "group": "pericardium",
-   "nodes": [
-    "parietal_serous_pericardium"
-   ],
-   "aliases_ko": [
-    "벽쪽판",
-    "벽측 심장막",
-    "장막심장막",
-    "심장막",
-    "심낭"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "심장막안",
-   "name_en": "pericardial cavity (serous fluid layer)",
-   "group": "pericardium",
-   "nodes": [
-    "pericardial_cavity"
-   ],
-   "aliases_ko": [
-    "심낭강",
-    "심장막강",
-    "심막강"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "뒤대동맥굴",
-   "name_en": "posterior aortic sinus",
-   "group": "root_sinus",
-   "nodes": [
-    "aortic_sinus_N"
-   ],
-   "aliases_ko": [
-    "대동맥굴",
-    "비관상동맥굴",
-    "발살바굴"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "오른대동맥굴",
-   "name_en": "right aortic sinus",
-   "group": "root_sinus",
-   "nodes": [
-    "aortic_sinus_R"
-   ],
-   "aliases_ko": [
-    "대동맥굴",
-    "오른관상동맥굴",
-    "발살바굴"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "왼대동맥굴",
-   "name_en": "left aortic sinus",
-   "group": "root_sinus",
-   "nodes": [
-    "aortic_sinus_L"
-   ],
-   "aliases_ko": [
-    "대동맥굴",
-    "왼관상동맥굴",
-    "발살바굴"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "왼관상동맥구멍",
-   "name_en": "ostium of left coronary artery",
-   "group": "coronary_ostium",
-   "nodes": [
-    "coronary_ostium_L"
-   ],
-   "aliases_ko": [
-    "관상동맥구멍",
-    "왼관상동맥 입구",
-    "좌관상동맥 개구부"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "오른관상동맥구멍",
-   "name_en": "ostium of right coronary artery",
-   "group": "coronary_ostium",
-   "nodes": [
-    "coronary_ostium_R"
-   ],
-   "aliases_ko": [
-    "관상동맥구멍",
-    "오른관상동맥 입구",
-    "우관상동맥 개구부"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "앞폐동맥굴",
-   "name_en": "anterior pulmonary sinus",
-   "group": "root_sinus",
-   "nodes": [
-    "pulmonary_sinus_A"
-   ],
-   "aliases_ko": [
-    "폐동맥굴"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "오른폐동맥굴",
-   "name_en": "right pulmonary sinus",
-   "group": "root_sinus",
-   "nodes": [
-    "pulmonary_sinus_R"
-   ],
-   "aliases_ko": [
-    "폐동맥굴"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
-  },
-  {
-   "name_ko": "왼폐동맥굴",
-   "name_en": "left pulmonary sinus",
-   "group": "root_sinus",
-   "nodes": [
-    "pulmonary_sinus_L"
-   ],
-   "aliases_ko": [
-    "폐동맥굴"
-   ],
-   "made": true,
-   "credit": "room821 phedy-materials",
-   "license": "CC BY 4.0",
-   "source_note": ""
+  "mesh_cleanup": {
+    "zero_or_sub_nanometre_area_faces_removed": 540,
+    "area_threshold_m2": 1e-18,
+    "evaluated_after_float32_rounding": true
   }
- ]
 }

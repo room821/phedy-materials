@@ -1,341 +1,1242 @@
 {
- "id": "skin-3d",
- "version": 1,
- "title_ko": "피부",
- "file": "skin.glb",
- "units": "m",
- "axes": "Y=위(피부 겉), 아래=피부밑조직. Z: 진피·피부밑조직 앞면 z=0 이 자른 면, +Z 가 보는 쪽",
- "source": "조직학 교과서(Ross, Junqueira) 표준 치수로 만든 모형",
- "license": "CC BY 4.0",
- "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
- "parts": [
-  {
-   "name_ko": "각질층",
-   "name_en": "Stratum corneum",
-   "group": "epidermis",
-   "nodes": [
-    "stratum_corneum"
-   ],
-   "aliases_ko": [
-    "각질 세포층"
-   ],
-   "made": true,
-   "desc_ko": "죽은 각질세포가 납작하게 쌓인 맨 바깥층이에요."
+  "id": "skin-3d",
+  "version": "2.1.0-remake",
+  "title_ko": "피부",
+  "parts": [
+    {
+      "name_ko": "각질층",
+      "name_en": "Stratum corneum",
+      "group": "epidermis",
+      "nodes": [
+        "stratum_corneum__0"
+      ],
+      "aliases_ko": [
+        "각질 세포층"
+      ],
+      "made": true,
+      "desc_ko": "죽은 각질세포가 납작하게 쌓인 맨 바깥층이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d8b39a",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 대표 두께: 각질20/과립12/바닥14um. 가시층은 총표피 약120um의 굴곡에 맞춤. 층 경계는 생성이며 각질/과립/바닥의 치수는 비융선 피부 문헌범위 대표값. 공간을 벌려 쌓지 않음.",
+      "source_ids": [
+        "strata2"
+      ]
+    },
+    {
+      "name_ko": "과립층",
+      "name_en": "Stratum granulosum",
+      "group": "epidermis",
+      "nodes": [
+        "stratum_granulosum__1"
+      ],
+      "aliases_ko": [
+        "과립 세포층"
+      ],
+      "made": true,
+      "desc_ko": "케라토히알린 과립이 생기는 층이에요. 여기서 세포가 죽기 시작해요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#ac7887",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 대표 두께: 각질20/과립12/바닥14um. 가시층은 총표피 약120um의 굴곡에 맞춤. 층 경계는 생성이며 각질/과립/바닥의 치수는 비융선 피부 문헌범위 대표값. 공간을 벌려 쌓지 않음.",
+      "source_ids": [
+        "strata2"
+      ]
+    },
+    {
+      "name_ko": "가시층",
+      "name_en": "Stratum spinosum",
+      "group": "epidermis",
+      "nodes": [
+        "stratum_spinosum__2"
+      ],
+      "aliases_ko": [
+        "유극층"
+      ],
+      "made": true,
+      "desc_ko": "세포끼리 데스모솜으로 단단히 붙은 두꺼운 층이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#cc9395",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 대표 두께: 각질20/과립12/바닥14um. 가시층은 총표피 약120um의 굴곡에 맞춤. 층 경계는 생성이며 각질/과립/바닥의 치수는 비융선 피부 문헌범위 대표값. 공간을 벌려 쌓지 않음.",
+      "source_ids": [
+        "strata2"
+      ]
+    },
+    {
+      "name_ko": "바닥층",
+      "name_en": "Stratum basale",
+      "group": "epidermis",
+      "nodes": [
+        "stratum_basale__3"
+      ],
+      "aliases_ko": [
+        "기저층",
+        "배아층"
+      ],
+      "made": true,
+      "desc_ko": "줄기세포가 나뉘어 위층 세포를 만드는 한 줄 층이에요. 멜라닌세포도 여기 있어요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#865c79",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 대표 두께: 각질20/과립12/바닥14um. 가시층은 총표피 약120um의 굴곡에 맞춤. 층 경계는 생성이며 각질/과립/바닥의 치수는 비융선 피부 문헌범위 대표값. 공간을 벌려 쌓지 않음.",
+      "source_ids": [
+        "strata2"
+      ]
+    },
+    {
+      "name_ko": "진피 유두층",
+      "name_en": "Papillary layer of dermis",
+      "group": "dermis",
+      "nodes": [
+        "papillary_dermis__4"
+      ],
+      "aliases_ko": [
+        "유두층",
+        "진피유두"
+      ],
+      "made": true,
+      "desc_ko": "표피 밑으로 손가락처럼 올라온 성긴 결합조직이에요. 모세혈관 고리와 촉각소체가 있어요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#dfaba8",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 대표 두께: 각질20/과립12/바닥14um. 가시층은 총표피 약120um의 굴곡에 맞춤. 층 경계는 생성이며 각질/과립/바닥의 치수는 비융선 피부 문헌범위 대표값. 공간을 벌려 쌓지 않음.",
+      "source_ids": [
+        "strata2"
+      ]
+    },
+    {
+      "name_ko": "진피 그물층",
+      "name_en": "Reticular layer of dermis",
+      "group": "dermis",
+      "nodes": [
+        "reticular_dermis__5",
+        "reticular_dermis__6"
+      ],
+      "aliases_ko": [
+        "그물층",
+        "망상층"
+      ],
+      "made": true,
+      "desc_ko": "굵은 아교섬유가 얽힌 치밀결합조직이에요. 피부가 질긴 것은 이 층 덕분이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d7a59e",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 콜라겐 다발 위치·폭은 생성한 조직 문맥. 실측 분할이 아님.",
+      "source_ids": [
+        "strata2"
+      ]
+    },
+    {
+      "name_ko": "피부밑조직 지방소엽",
+      "name_en": "Hypodermis (subcutaneous fat lobules)",
+      "group": "hypodermis",
+      "nodes": [
+        "fat_lobules__7"
+      ],
+      "aliases_ko": [
+        "피하조직",
+        "피하지방",
+        "지방소엽"
+      ],
+      "made": true,
+      "desc_ko": "지방세포가 모인 소엽이에요. 얇은 결합조직 사이막으로 나뉘어요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d9b966",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 500–1000um급의 불균일한 다면 소엽. 개별 지방세포를 구체로 대체하지 않음.",
+      "source_ids": [
+        "fat2"
+      ]
+    },
+    {
+      "name_ko": "털집",
+      "name_en": "Hair follicle",
+      "group": "hair",
+      "nodes": [
+        "hair_follicle__9"
+      ],
+      "aliases_ko": [
+        "모낭"
+      ],
+      "made": true,
+      "desc_ko": "털을 싸는 표피성 칼집이에요. 피부 겉에서 진피 깊이까지 비스듬히 내려가요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#b97982",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 상부 외경약314um. 깊이1.93mm와 경사는 생성 대표형. 앞면을 잘라 털줄기를 노출.",
+      "source_ids": [
+        "hair"
+      ]
+    },
+    {
+      "name_ko": "털망울",
+      "name_en": "Hair bulb",
+      "group": "hair",
+      "nodes": [
+        "hair_bulb__10"
+      ],
+      "aliases_ko": [
+        "모구"
+      ],
+      "made": true,
+      "desc_ko": "털집 아래 끝이 부푼 곳이에요. 여기서 털이 만들어져요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#ad6878",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 털집 지름에서 이어지는 팽대부의 비율 생성. 털집 말단에 연결된 털망울.",
+      "source_ids": [
+        "hair"
+      ]
+    },
+    {
+      "name_ko": "털유두",
+      "name_en": "Dermal papilla of hair",
+      "group": "hair",
+      "nodes": [
+        "hair_papilla__11"
+      ],
+      "aliases_ko": [
+        "모유두"
+      ],
+      "made": true,
+      "desc_ko": "털망울 밑에서 파고든 결합조직이에요. 털을 만드는 세포에 영양을 줘요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#c58d95",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 털망울 아래에 묻힌 털유두. 치수 비례는 생성.",
+      "source_ids": [
+        "hair"
+      ]
+    },
+    {
+      "name_ko": "털줄기",
+      "name_en": "Hair shaft",
+      "group": "hair",
+      "nodes": [
+        "hair_shaft__12"
+      ],
+      "aliases_ko": [
+        "모간",
+        "털"
+      ],
+      "made": true,
+      "desc_ko": "피부 밖으로 나온 털이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#57453c",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 털줄기 지름56–70um. 임상 형태를 참고해 생성한 곡선.",
+      "source_ids": [
+        "hair"
+      ]
+    },
+    {
+      "name_ko": "피지샘",
+      "name_en": "Sebaceous gland",
+      "group": "gland",
+      "nodes": [
+        "sebaceous_gland__13"
+      ],
+      "aliases_ko": [
+        "기름샘",
+        "피지선"
+      ],
+      "made": true,
+      "desc_ko": "털집에 붙은 꽈리 모양 샘이에요. 기름(피지)을 털집 안으로 내요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#c4ad7e",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 털집 지름334um를 척도로 삼은 가지샘방 무리. 샘방 수·지름250–340um는 생성 상대비이며 개별 실측 아님.",
+      "source_ids": [
+        "hair"
+      ]
+    },
+    {
+      "name_ko": "털세움근",
+      "name_en": "Arrector pili muscle",
+      "group": "hair",
+      "nodes": [
+        "arrector_pili__14"
+      ],
+      "aliases_ko": [
+        "입모근",
+        "털세움 근육"
+      ],
+      "made": true,
+      "desc_ko": "털집과 진피 유두층을 잇는 민무늬근이에요. 줄어들면 털이 서요(소름).",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#b85e6e",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 길이1657.9um, 표면각28.8도 제약; 방추단면은 체적약20million um³의 근사 선택. 곡률·부착점은 생성.",
+      "source_ids": [
+        "apm2"
+      ]
+    },
+    {
+      "name_ko": "땀샘 분비부",
+      "name_en": "Eccrine sweat gland, secretory coil",
+      "group": "gland",
+      "nodes": [
+        "sweat_coil__15"
+      ],
+      "aliases_ko": [
+        "에크린땀샘",
+        "땀샘 몸통"
+      ],
+      "made": true,
+      "desc_ko": "진피 깊은 곳에 실타래처럼 감긴 에크린땀샘의 분비 부분이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#a37eac",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 분비관 외경84um, 묶음620um; 자기회피 경로길이2470.4um. 길이 범위2–5mm. 실제 샘 분할 아님.",
+      "source_ids": [
+        "sweat"
+      ]
+    },
+    {
+      "name_ko": "땀샘관",
+      "name_en": "Eccrine sweat duct",
+      "group": "gland",
+      "nodes": [
+        "sweat_duct__16"
+      ],
+      "aliases_ko": [
+        "땀관",
+        "한관"
+      ],
+      "made": true,
+      "desc_ko": "분비부에서 피부 겉 땀구멍까지 가는 관이에요. 표피 안에서는 꼬여 올라가요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#a37eac",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 진피관 외경60um. 분비관 끝에서 표피관 시작까지 실제 연결.",
+      "source_ids": [
+        "sweat"
+      ]
+    },
+    {
+      "name_ko": "피부 동맥",
+      "name_en": "Cutaneous arteries (deep and subpapillary plexus)",
+      "group": "vessel",
+      "nodes": [
+        "arteries__19",
+        "arteries__22"
+      ],
+      "aliases_ko": [
+        "깊은 혈관얼기",
+        "유두밑 혈관얼기"
+      ],
+      "made": true,
+      "desc_ko": "진피와 피부밑조직 경계(깊은 얼기)와 유두층 밑(얕은 얼기)을 달리는 동맥이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bf4355",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 유두고리 유입 끝점과 얕은 동맥얼기를 잇는 생성 연결관. 샘플 경로에서 가장 가까운 지점에 접합.",
+      "source_ids": [
+        "dp"
+      ]
+    },
+    {
+      "name_ko": "피부 정맥",
+      "name_en": "Cutaneous veins (deep and subpapillary plexus)",
+      "group": "vessel",
+      "nodes": [
+        "veins__20",
+        "veins__23"
+      ],
+      "aliases_ko": [
+        "깊은 혈관얼기",
+        "유두밑 혈관얼기"
+      ],
+      "made": true,
+      "desc_ko": "동맥과 나란히 두 층의 얼기를 이루는 정맥이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#527eaa",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 각 고리 유출 끝점이 얕은 정맥얼기에 닿도록 만든 연결관.",
+      "source_ids": [
+        "dp"
+      ]
+    },
+    {
+      "name_ko": "유두 모세혈관 고리",
+      "name_en": "Capillary loops of dermal papillae",
+      "group": "vessel",
+      "nodes": [
+        "papillary_capillaries__21"
+      ],
+      "aliases_ko": [
+        "진피유두 모세혈관"
+      ],
+      "made": true,
+      "desc_ko": "진피유두마다 올라갔다 내려오는 모세혈관 고리예요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bf4355",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 동맥쪽7.6um/정맥쪽11um, 유두 아래 혈관얼기에 닿는 비대칭 고리. 유두 위치는 생성.",
+      "source_ids": [
+        "dp",
+        "nailfold"
+      ]
+    },
+    {
+      "name_ko": "층판소체",
+      "name_en": "Pacinian (lamellated) corpuscle",
+      "group": "receptor",
+      "nodes": [
+        "pacinian_lamellae__24"
+      ],
+      "aliases_ko": [
+        "파치니소체",
+        "파터-파치니소체"
+      ],
+      "made": true,
+      "desc_ko": "양파처럼 겹겹이 싼 큰 감각 수용기예요. 진동과 누르는 힘을 느껴요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#dbb958",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 길이0.94mm의 층판소체. 16개 불균일 층판은 단면 설명을 위한 생성 축약이며 실측 층판 수 아님.",
+      "source_ids": [
+        "dimension_review"
+      ]
+    },
+    {
+      "name_ko": "층판소체 속알",
+      "name_en": "Pacinian corpuscle, inner core",
+      "group": "receptor",
+      "nodes": [
+        "pacinian_core__25"
+      ],
+      "aliases_ko": [
+        "파치니소체 속알"
+      ],
+      "made": true,
+      "desc_ko": "층판소체 가운데에서 신경 끝을 싸는 부분이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#b38b3e",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 소체 속알과 들어오는 축삭의 생성 경로.",
+      "source_ids": [
+        "dimension_review"
+      ]
+    },
+    {
+      "name_ko": "촉각소체",
+      "name_en": "Meissner's (tactile) corpuscle",
+      "group": "receptor",
+      "nodes": [
+        "meissner_cells__27"
+      ],
+      "aliases_ko": [
+        "마이스너소체"
+      ],
+      "made": true,
+      "desc_ko": "진피유두 속에 있는 가벼운 촉각 수용기예요. 납작한 세포가 층층이 쌓여 있어요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d5ba74",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 불규칙한 횡방향 층판세포. 표시7층은 생성 축약.",
+      "source_ids": [
+        "receptors2",
+        "dimension_review"
+      ]
+    },
+    {
+      "name_ko": "촉각소체 피막",
+      "name_en": "Meissner's corpuscle capsule",
+      "group": "receptor",
+      "nodes": [
+        "meissner_capsule__26"
+      ],
+      "aliases_ko": [
+        "마이스너소체 피막"
+      ],
+      "made": true,
+      "desc_ko": "촉각소체를 싸는 얇은 피막이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#dbb958",
+      "display_alpha": 0.26,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 촉각소체 지름40um, 길이130um. 투명 피막.",
+      "source_ids": [
+        "dimension_review"
+      ]
+    },
+    {
+      "name_ko": "피부 신경",
+      "name_en": "Cutaneous nerves",
+      "group": "receptor",
+      "nodes": [
+        "nerves__28"
+      ],
+      "aliases_ko": [
+        "피부신경",
+        "털 둘레 신경종말"
+      ],
+      "made": true,
+      "desc_ko": "피부밑에서 올라와 수용기와 털 둘레로 가는 신경이에요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#dbb958",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 수용기로 올라가는 생성 피부 신경 경로.",
+      "source_ids": [
+        "dimension_review"
+      ]
+    },
+    {
+      "name_ko": "자유신경종말",
+      "name_en": "Free nerve endings",
+      "group": "receptor",
+      "nodes": [
+        "free_nerve_endings__29"
+      ],
+      "aliases_ko": [
+        "자유 신경 끝"
+      ],
+      "made": true,
+      "desc_ko": "피막 없이 표피 속으로 들어가는 신경 끝이에요. 통증과 온도를 느껴요.",
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#dbb958",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 표피 밑에서 분기하는 가는 생성 말단. 위치·밀도는 설명용.",
+      "source_ids": [
+        "dimension_review"
+      ]
+    },
+    {
+      "key": "fat_fibrous_septa",
+      "name_ko": "피부밑 지방 섬유 사이막",
+      "name_en": "Subcutaneous fibrous septa",
+      "group": "hypodermis",
+      "nodes": [
+        "fat_fibrous_septa__8"
+      ],
+      "made": true,
+      "color": "#f1ddbc",
+      "display_alpha": 1,
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 소엽 사이 실제 틈에 남는 섬유 사이막. 두께는 소엽축4.4%의 시각화 선택값.",
+      "source_ids": [
+        "fat2"
+      ]
+    },
+    {
+      "key": "apocrine_coil",
+      "name_ko": "아포크린 땀샘(부위 비교)",
+      "name_en": "Apocrine secretory coil, regional comparison",
+      "group": "glands",
+      "nodes": [
+        "apocrine_coil__17"
+      ],
+      "made": true,
+      "color": "#a9829b",
+      "display_alpha": 1,
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 에크린보다 큰 관강의 부위 비교 도식. 이 블록은 실제 전완 한 표본의 공등록 장면이 아닌 여러 피부 구조의 합성. 아포크린 치수·위치는 생성 비교값.",
+      "source_ids": [
+        "sweat"
+      ]
+    },
+    {
+      "key": "apocrine_duct",
+      "name_ko": "아포크린 털집 연결관",
+      "name_en": "Apocrine duct to follicle",
+      "group": "glands",
+      "nodes": [
+        "apocrine_duct__18"
+      ],
+      "made": true,
+      "color": "#a9829b",
+      "display_alpha": 1,
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 생성 분비부가 털집으로 들어가는 연결 도식. 독립 실측치 아님.",
+      "source_ids": [
+        "sweat"
+      ]
+    }
+  ],
+  "axes": "Y=위(피부 겉), 아래=피부밑조직. Z: 진피·피부밑조직 앞면 z=0 이 자른 면, +Z 가 보는 쪽",
+  "file": "model.glb",
+  "units": "m",
+  "license": "CC BY 4.0 for attributed source geometry; CC0-1.0 for original generated geometry",
+  "credit": "Soumya Ghose, Yingnan Ju, Elizabeth McDonough et al.; Vela-Romera et al. 2018, Characterization of human ridged and non-ridged skin, Table 1; Multiphoton microscopy hair follicle diameter measurements (PMID 30248187); Sonner et al. 2015, The microfluidics of the eccrine sweat gland; Ezure et al. 2022, Quantitative characterization of 3D structure of vellus hair arrector pili muscles by micro CT; Esteve et al. 2019, Lobular architecture of human adipose tissue defines the niche and fate of progenitor cells; Lin et al. 2014, Quantitative analysis of intrinsic skin aging in dermal papillae by in vivo harmonic generation microscopy; García-Piqueras et al. 2020, Peripheral Mechanobiology of Touch, sections 2.1.2–2.1.3; Cauna & Ross 1960, The fine structure of Meissner touch corpuscles of human fingers; human receptor dimensions",
+  "source": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907649/",
+    "https://www.mdpi.com/1422-0067/21/17/6221",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4230862/",
+    "https://www.nature.com/articles/s41467-019-09992-3",
+    "https://escholarship.org/content/qt6fj0p9bw/qt6fj0p9bw_noSplash_72392c3ceccc3bca9cc45e35f3a50d49.pdf",
+    "https://doi.org/10.1371/journal.pone.0269661",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2224947/",
+    "https://zenodo.org/records/7565670",
+    "https://d-nb.info/1167690044/34",
+    "https://doi.org/10.1063/1.4921039"
+  ],
+  "sources": {
+    "apm2": {
+      "title": "Ezure et al. 2022, Quantitative characterization of 3D structure of vellus hair arrector pili muscles by micro CT",
+      "doi": "10.1111/srt.13168",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907649/",
+      "use_ko": "길이1657.9um, 각28.8도, 깊이943.6um, 체적약20million um³의 수치만. NC-ND 논문 그림·분할·좌표는 사용하지 않음.",
+      "geometry_license": "수치 인용만; 생성 코드·생성 좌표 CC0-1.0"
+    },
+    "dimension_review": {
+      "title": "García-Piqueras et al. 2020, Peripheral Mechanobiology of Touch, sections 2.1.2–2.1.3",
+      "url": "https://www.mdpi.com/1422-0067/21/17/6221",
+      "doi": "10.3390/ijms21176221",
+      "use_ko": "촉각소체20–40×80–150um, 층판소체길이약1mm를 대표 크기로 선택. 층판 수·배치는 생성, 원본 좌표 아님.",
+      "geometry_license": "수치 인용만; 생성 코드·생성 좌표 CC0-1.0"
+    },
+    "dp": {
+      "title": "Lin et al. 2014, Quantitative analysis of intrinsic skin aging in dermal papillae by in vivo harmonic generation microscopy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4230862/",
+      "use_ko": "피부 모세혈관 지름7–12 um. 정상 유두 형상은 원본 볼륨 확보 못 함. 생성 경계는 도식임.",
+      "geometry_license": "생성 코드·생성 좌표 CC0; 논문 수치 인용"
+    },
+    "fat2": {
+      "title": "Esteve et al. 2019, Lobular architecture of human adipose tissue defines the niche and fate of progenitor cells",
+      "doi": "10.1038/s41467-019-09992-3",
+      "url": "https://www.nature.com/articles/s41467-019-09992-3",
+      "license": "CC BY 4.0",
+      "use_ko": "인체 지방 소엽과 사이막의 형태적 문맥. 생성 Voronoi 소엽500–1000um는 문헌 범위 대표값; 실제 세포·사이막 좌표를 복제하지 않음."
+    },
+    "hair": {
+      "title": "Multiphoton microscopy hair follicle diameter measurements (PMID 30248187)",
+      "url": "https://escholarship.org/content/qt6fj0p9bw/qt6fj0p9bw_noSplash_72392c3ceccc3bca9cc45e35f3a50d49.pdf",
+      "use_ko": "관측 털집 Feret 지름334±7 um 예시를 상부 털집 치수 제약으로 사용. 깊이·각도·벌브·피지샘 외형·개별 소엽 크기 근거 미확보 부분은 생성하지 않음.",
+      "geometry_license": "생성 코드·생성 좌표 CC0; 논문 수치 인용"
+    },
+    "nailfold": {
+      "title": "Nakajima et al. 2022, Nailfold capillary patterns correlate with age, gender, lifestyle habits, and fingertip temperature, Fig 4A",
+      "url": "https://doi.org/10.1371/journal.pone.0269661",
+      "doi": "10.1371/journal.pone.0269661",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Nakajima et al., PLOS ONE 2022",
+      "use_ko": "건강형 상단 왼쪽 영상의 네 고리 중심선과 폭을 수동 판독. 100 um 척도막대=126 px. 흐릿한 경계 판독 오차 약 ±3 px. 깊이 측정 없음. 측정 요약: 가지 지름9.4±3.3 um, 투영 길이180±62 um, 평행 가지 폭14.7±5.9 um, 고리 사이거리142±37 um."
+    },
+    "receptors2": {
+      "title": "Cauna & Ross 1960, The fine structure of Meissner touch corpuscles of human fingers; human receptor dimensions",
+      "doi": "10.1083/jcb.8.2.467",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2224947/",
+      "use_ko": "사람 손가락 층판세포의 불규칙한 횡방향 배열. 크기 제약 촉각소체20–40×80–150um 및 층판소체길이 약1mm는 별도 dimension_review 출처. 원본 그림 좌표 복제 없음.",
+      "geometry_license": "수치 인용만; 생성 코드·생성 좌표 CC0-1.0"
+    },
+    "skin": {
+      "title": "Ghose et al. 2023, MATRICS-A, skin region 7, original registered skin contours",
+      "url": "https://zenodo.org/records/7565670",
+      "doi": "10.1038/s42003-023-04991-z",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Soumya Ghose, Yingnan Ju, Elizabeth McDonough et al.",
+      "use_ko": "registered skin.csv 표면 윤곽. 5.2 um 표본 좌표. 지문 피부가 아닌 전완 피부; 표피 아래 경계나 샘 분할 자료가 아님."
+    },
+    "strata2": {
+      "title": "Vela-Romera et al. 2018, Characterization of human ridged and non-ridged skin, Table 1",
+      "doi": "10.1007/s00418-018-1701-x",
+      "url": "https://d-nb.info/1167690044/34",
+      "use_ko": "층별 두께 표의 수치만 사용. 비융선 손등/발등과 손바닥 수치의 범위 내 대표값을 선택. 부위별 선택값과 생성 비율은 measurement_constraints에 별도 기록. 좌표·그림 복제 없음.",
+      "geometry_license": "수치 인용만; 생성 코드·생성 좌표 CC0-1.0"
+    },
+    "sweat": {
+      "title": "Sonner et al. 2015, The microfluidics of the eccrine sweat gland",
+      "url": "https://doi.org/10.1063/1.4921039",
+      "use_ko": "Table I의 치수 수치만 인용. 분비관 길이2000–5000 um, 외경60–120 um, 코일 묶음 지름500–700 um, 진피관 외경50–80 um. 생성 경로는 관측 좌표가 아님.",
+      "geometry_license": "생성 코드·생성 좌표 CC0; 논문 수치 인용"
+    }
   },
-  {
-   "name_ko": "과립층",
-   "name_en": "Stratum granulosum",
-   "group": "epidermis",
-   "nodes": [
-    "stratum_granulosum"
-   ],
-   "aliases_ko": [
-    "과립 세포층"
-   ],
-   "made": true,
-   "desc_ko": "케라토히알린 과립이 생기는 층이에요. 여기서 세포가 죽기 시작해요."
+  "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 수치의 문헌 범위와 선택값, 관측/참조 표면은 부위별 approx_ko와 measurement_constraints에 구분.",
+  "notes_ko": "색은 수업 구별색. 회전·투명화·가림은 v7 meta.view에 저장. 원래 meta의 id, 부위 key(있을 때), name_ko를 유지. 신뢰할 수 없는 기존 기하는 승계하지 않음.",
+  "coordinate_system": {
+    "unit": "m",
+    "orientation_ko": "모형별 자체 좌표, Y 위, Z 관찰자 쪽"
   },
-  {
-   "name_ko": "가시층",
-   "name_en": "Stratum spinosum",
-   "group": "epidermis",
-   "nodes": [
-    "stratum_spinosum"
-   ],
-   "aliases_ko": [
-    "유극층"
-   ],
-   "made": true,
-   "desc_ko": "세포끼리 데스모솜으로 단단히 붙은 두꺼운 층이에요."
+  "status_ko": "2차 도식판 — 원래 부위 모두 수록, 형태 검토용",
+  "round": 2,
+  "measurement_constraints": {
+    "epidermis_um": {
+      "corneum": 20,
+      "granulosum": 12,
+      "basale": 14,
+      "total_nominal": 120
+    },
+    "follicle_upper_diameter_um": 314,
+    "hair_shaft_diameter_um": [
+      56,
+      70
+    ],
+    "apm_length_um": 1657.9,
+    "apm_surface_angle_deg": 28.8,
+    "fat_lobule_target_um": [
+      500,
+      1000
+    ],
+    "composition_ko": "털피부와 무모피부 수용기·아포크린의 부위 비교를 합친 교육용 합성. 단일 부위 표본 아님."
   },
-  {
-   "name_ko": "바닥층",
-   "name_en": "Stratum basale",
-   "group": "epidermis",
-   "nodes": [
-    "stratum_basale"
-   ],
-   "aliases_ko": [
-    "기저층",
-    "배아층"
-   ],
-   "made": true,
-   "desc_ko": "줄기세포가 나뉘어 위층 세포를 만드는 한 줄 층이에요. 멜라닌세포도 여기 있어요."
+  "original_title_ko": "피부",
+  "view": {
+    "from": [
+      0.42,
+      0.38,
+      1
+    ],
+    "fit": "tight",
+    "distance": 1.05,
+    "target": "all",
+    "up": [
+      0,
+      1,
+      0
+    ]
   },
-  {
-   "name_ko": "진피 유두층",
-   "name_en": "Papillary layer of dermis",
-   "group": "dermis",
-   "nodes": [
-    "papillary_dermis"
-   ],
-   "aliases_ko": [
-    "유두층",
-    "진피유두"
-   ],
-   "made": true,
-   "desc_ko": "표피 밑으로 손가락처럼 올라온 성긴 결합조직이에요. 모세혈관 고리와 촉각소체가 있어요."
+  "geometry_audit": {
+    "stratum_corneum__0": {
+      "vertices": 8268,
+      "triangles": 16532,
+      "bounds_m": [
+        [
+          -0.001819847729328028,
+          -4.287053371326279e-05,
+          -0.0007089927154775205
+        ],
+        [
+          0.0018184497287777111,
+          2.2514793721131197e-05,
+          0.0007089957408691561
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "stratum_granulosum__1": {
+      "vertices": 8268,
+      "triangles": 16532,
+      "bounds_m": [
+        [
+          -0.0018206960246503268,
+          -5.487053371326278e-05,
+          -0.0007089939324765573
+        ],
+        [
+          0.0018169368698893575,
+          2.5147937211311982e-06,
+          0.0007089938611728474
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "stratum_spinosum__2": {
+      "vertices": 8268,
+      "triangles": 16532,
+      "bounds_m": [
+        [
+          -0.0018241213775084214,
+          -0.00012887053371326277,
+          -0.0007089978302893582
+        ],
+        [
+          0.001816052455879528,
+          -9.485206278868801e-06,
+          0.0007089926472264261
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "stratum_basale__3": {
+      "vertices": 8268,
+      "triangles": 16532,
+      "bounds_m": [
+        [
+          -0.001824282181872865,
+          -0.00014287053371326276,
+          -0.0007089981196392192
+        ],
+        [
+          0.0018120996978730124,
+          -3.71290077562654e-05,
+          0.0007089868242968507
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "papillary_dermis__4": {
+      "vertices": 8268,
+      "triangles": 16532,
+      "bounds_m": [
+        [
+          -0.001824282181872865,
+          -0.00041287053371326274,
+          -0.0007089981196392192
+        ],
+        [
+          0.0018242506992619412,
+          -5.11290077562654e-05,
+          0.000708999977487225
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "reticular_dermis__5": {
+      "vertices": 4664,
+      "triangles": 9324,
+      "bounds_m": [
+        [
+          -0.0018237857844734843,
+          -0.0022699801745180897,
+          -0.0007089974982888388
+        ],
+        [
+          0.0018071477400076722,
+          -0.0003683723862749972,
+          -0.0003810000408261514
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "reticular_dermis__6": {
+      "vertices": 5530,
+      "triangles": 10920,
+      "bounds_m": [
+        [
+          -0.0019709704288164995,
+          -0.002168512605812505,
+          -0.00040175182513359323
+        ],
+        [
+          0.0017758747290041177,
+          -0.0005188282864951585,
+          -0.00032810856590305794
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "fat_lobules__7": {
+      "vertices": 2364,
+      "triangles": 4560,
+      "bounds_m": [
+        [
+          -0.0017724148127771667,
+          -0.00321194000286201,
+          -0.0006633891958251338
+        ],
+        [
+          0.0017726962459443036,
+          -0.002197711424256691,
+          0.0006629461697010768
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "fat_fibrous_septa__8": {
+      "vertices": 646,
+      "triangles": 900,
+      "bounds_m": [
+        [
+          -0.0017699999999999999,
+          -0.0032099999999999997,
+          -0.00066
+        ],
+        [
+          0.0017699999999999999,
+          -0.0021999999999999997,
+          0.00066
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "hair_follicle__9": {
+      "vertices": 2352,
+      "triangles": 3337,
+      "bounds_m": [
+        [
+          -0.0008099853470584167,
+          -0.0019443257077062146,
+          -0.00010670643542080662
+        ],
+        [
+          2.254056448907849e-05,
+          -5.896279380276316e-07,
+          0.00015999999999999999
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "hair_bulb__10": {
+      "vertices": 598,
+      "triangles": 804,
+      "bounds_m": [
+        [
+          -0.0008798775664407128,
+          -0.0022546240027308583,
+          -3.991281934114306e-05
+        ],
+        [
+          -0.0004792064500742668,
+          -0.001685043997901705,
+          0.00017999999999999998
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "hair_papilla__11": {
+      "vertices": 576,
+      "triangles": 1088,
+      "bounds_m": [
+        [
+          -0.0007456008423190032,
+          -0.002170687112173111,
+          0.00011031311392135503
+        ],
+        [
+          -0.0006140686416958855,
+          -0.001949183776961774,
+          0.00022621801377744867
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "hair_shaft__12": {
+      "vertices": 1562,
+      "triangles": 3120,
+      "bounds_m": [
+        [
+          -0.0007149401251506504,
+          -0.002013825986061273,
+          -4.756791426715546e-05
+        ],
+        [
+          0.0001863152479733418,
+          0.0008606557539498639,
+          0.00018484953134339043
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "sebaceous_gland__13": {
+      "vertices": 3332,
+      "triangles": 6340,
+      "bounds_m": [
+        [
+          -0.0003449600843557308,
+          -0.0011692077054231331,
+          -2.02259332624981e-05
+        ],
+        [
+          0.00039452662102526834,
+          -0.00047058325793811054,
+          0.0002726574846053425
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "arrector_pili__14": {
+      "vertices": 1442,
+      "triangles": 2880,
+      "bounds_m": [
+        [
+          -0.0004710560545745297,
+          -0.0010174287627469196,
+          8.605352794241064e-05
+        ],
+        [
+          0.0010016202786516026,
+          -0.00018262683749798635,
+          0.00019170242947998852
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "sweat_coil__15": {
+      "vertices": 3170,
+      "triangles": 6336,
+      "bounds_m": [
+        [
+          0.0007811292822168164,
+          -0.001991706684653998,
+          0.00017186972983721636
+        ],
+        [
+          0.001178696911639744,
+          -0.0015380458707510475,
+          0.0005652026676685433
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "sweat_duct__16": {
+      "vertices": 1322,
+      "triangles": 2640,
+      "bounds_m": [
+        [
+          0.0008601671280460565,
+          -0.0016063849528570996,
+          0.0002649126457335762
+        ],
+        [
+          0.0010650881280194148,
+          -0.00043355348744436204,
+          0.0004948346773768139
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "apocrine_coil__17": {
+      "vertices": 914,
+      "triangles": 1824,
+      "bounds_m": [
+        [
+          -0.0012447439449245737,
+          -0.001679372557197425,
+          -6.848932682360796e-05
+        ],
+        [
+          -0.0009833136047844606,
+          -0.0013981489313555106,
+          0.0003613117690771092
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "apocrine_duct__18": {
+      "vertices": 702,
+      "triangles": 1400,
+      "bounds_m": [
+        [
+          -0.0012074301663139294,
+          -0.001628122872649187,
+          9.117680513945377e-06
+        ],
+        [
+          -0.00047049974264780456,
+          -0.0010252221465935454,
+          0.0003224829291749252
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "arteries__19": {
+      "vertices": 10434,
+      "triangles": 20800,
+      "bounds_m": [
+        [
+          -0.001731006812557628,
+          -0.0022186802513029153,
+          -0.0006252722564759615
+        ],
+        [
+          0.001689587452522379,
+          -0.0004232054760325222,
+          0.0004954080481842934
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "veins__20": {
+      "vertices": 10434,
+      "triangles": 20800,
+      "bounds_m": [
+        [
+          -0.0017392939045127501,
+          -0.0022965052587590857,
+          -0.0007267215318181753
+        ],
+        [
+          0.0016947230212449275,
+          -0.00049122292510945,
+          0.00031611869354319396
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "papillary_capillaries__21": {
+      "vertices": 7631,
+      "triangles": 15210,
+      "bounds_m": [
+        [
+          -0.0015406710251529303,
+          -0.0008223182750979368,
+          0.0001648588967353984
+        ],
+        [
+          0.002013754685457027,
+          -7.185416397250754e-05,
+          0.00042761609365597996
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "arteries__22": {
+      "vertices": 2730,
+      "triangles": 5408,
+      "bounds_m": [
+        [
+          -0.0015415732177872523,
+          -0.0005044416991644213,
+          0.00011426651157689399
+        ],
+        [
+          0.0015565877982077884,
+          -0.00043516874766455895,
+          0.000475845618399114
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "veins__23": {
+      "vertices": 2730,
+      "triangles": 5408,
+      "bounds_m": [
+        [
+          -0.0014930824011844866,
+          -0.0005824575122243608,
+          -0.00010509877795274327
+        ],
+        [
+          0.0015930437058047668,
+          -0.0005012104160797753,
+          0.0002977896516587238
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "pacinian_lamellae__24": {
+      "vertices": 7640,
+      "triangles": 9648,
+      "bounds_m": [
+        [
+          -0.0012808253123790074,
+          -0.0029319158540769955,
+          0.0004210349165557975
+        ],
+        [
+          -0.00031753840487932166,
+          -0.002468077967741964,
+          0.0006799999999999999
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "pacinian_core__25": {
+      "vertices": 602,
+      "triangles": 1200,
+      "bounds_m": [
+        [
+          -0.001250745533353183,
+          -0.0027150870649461766,
+          0.0006467647728240082
+        ],
+        [
+          -0.000529335245144247,
+          -0.002686062828298654,
+          0.0006813666091082675
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "meissner_capsule__26": {
+      "vertices": 240,
+      "triangles": 440,
+      "bounds_m": [
+        [
+          0.0013795393484094037,
+          -0.00021352059325544661,
+          0.00044650140519484044
+        ],
+        [
+          0.001420522377490653,
+          -7.647758137288245e-05,
+          0.0004923062737981167
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "meissner_cells__27": {
+      "vertices": 896,
+      "triangles": 1568,
+      "bounds_m": [
+        [
+          0.0013799387610688085,
+          -0.00019368957040577037,
+          0.0004498518401238145
+        ],
+        [
+          0.001419997139088398,
+          -9.63103313049858e-05,
+          0.0004887081752157968
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "nerves__28": {
+      "vertices": 3608,
+      "triangles": 7200,
+      "bounds_m": [
+        [
+          -0.001540986211724165,
+          -0.0027375248116502755,
+          0.00039356547083299853
+        ],
+        [
+          0.0015028036100046718,
+          -0.00032468683227622843,
+          0.0005151826673317763
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "free_nerve_endings__29": {
+      "vertices": 2576,
+      "triangles": 5120,
+      "bounds_m": [
+        [
+          -0.0014681157111926055,
+          -0.0004113680681952338,
+          0.00044547801194039086
+        ],
+        [
+          0.001508361120772703,
+          -8.926855380832412e-05,
+          0.000463817819623705
+        ]
+      ],
+      "kind": "generated_morphometry"
+    }
   },
-  {
-   "name_ko": "진피 그물층",
-   "name_en": "Reticular layer of dermis",
-   "group": "dermis",
-   "nodes": [
-    "reticular_dermis"
-   ],
-   "aliases_ko": [
-    "그물층",
-    "망상층"
-   ],
-   "made": true,
-   "desc_ko": "굵은 아교섬유가 얽힌 치밀결합조직이에요. 피부가 질긴 것은 이 층 덕분이에요."
-  },
-  {
-   "name_ko": "피부밑조직 지방소엽",
-   "name_en": "Hypodermis (subcutaneous fat lobules)",
-   "group": "hypodermis",
-   "nodes": [
-    "fat_lobules"
-   ],
-   "aliases_ko": [
-    "피하조직",
-    "피하지방",
-    "지방소엽"
-   ],
-   "made": true,
-   "desc_ko": "지방세포가 모인 소엽이에요. 얇은 결합조직 사이막으로 나뉘어요."
-  },
-  {
-   "name_ko": "털집",
-   "name_en": "Hair follicle",
-   "group": "hair",
-   "nodes": [
-    "hair_follicle"
-   ],
-   "aliases_ko": [
-    "모낭"
-   ],
-   "made": true,
-   "desc_ko": "털을 싸는 표피성 칼집이에요. 피부 겉에서 진피 깊이까지 비스듬히 내려가요."
-  },
-  {
-   "name_ko": "털망울",
-   "name_en": "Hair bulb",
-   "group": "hair",
-   "nodes": [
-    "hair_bulb"
-   ],
-   "aliases_ko": [
-    "모구"
-   ],
-   "made": true,
-   "desc_ko": "털집 아래 끝이 부푼 곳이에요. 여기서 털이 만들어져요."
-  },
-  {
-   "name_ko": "털유두",
-   "name_en": "Dermal papilla of hair",
-   "group": "hair",
-   "nodes": [
-    "hair_papilla"
-   ],
-   "aliases_ko": [
-    "모유두"
-   ],
-   "made": true,
-   "desc_ko": "털망울 밑에서 파고든 결합조직이에요. 털을 만드는 세포에 영양을 줘요."
-  },
-  {
-   "name_ko": "털줄기",
-   "name_en": "Hair shaft",
-   "group": "hair",
-   "nodes": [
-    "hair_shaft"
-   ],
-   "aliases_ko": [
-    "모간",
-    "털"
-   ],
-   "made": true,
-   "desc_ko": "피부 밖으로 나온 털이에요."
-  },
-  {
-   "name_ko": "피지샘",
-   "name_en": "Sebaceous gland",
-   "group": "gland",
-   "nodes": [
-    "sebaceous_gland"
-   ],
-   "aliases_ko": [
-    "기름샘",
-    "피지선"
-   ],
-   "made": true,
-   "desc_ko": "털집에 붙은 꽈리 모양 샘이에요. 기름(피지)을 털집 안으로 내요."
-  },
-  {
-   "name_ko": "털세움근",
-   "name_en": "Arrector pili muscle",
-   "group": "hair",
-   "nodes": [
-    "arrector_pili"
-   ],
-   "aliases_ko": [
-    "입모근",
-    "털세움 근육"
-   ],
-   "made": true,
-   "desc_ko": "털집과 진피 유두층을 잇는 민무늬근이에요. 줄어들면 털이 서요(소름)."
-  },
-  {
-   "name_ko": "땀샘 분비부",
-   "name_en": "Eccrine sweat gland, secretory coil",
-   "group": "gland",
-   "nodes": [
-    "sweat_coil"
-   ],
-   "aliases_ko": [
-    "에크린땀샘",
-    "땀샘 몸통"
-   ],
-   "made": true,
-   "desc_ko": "진피 깊은 곳에 실타래처럼 감긴 에크린땀샘의 분비 부분이에요."
-  },
-  {
-   "name_ko": "땀샘관",
-   "name_en": "Eccrine sweat duct",
-   "group": "gland",
-   "nodes": [
-    "sweat_duct"
-   ],
-   "aliases_ko": [
-    "땀관",
-    "한관"
-   ],
-   "made": true,
-   "desc_ko": "분비부에서 피부 겉 땀구멍까지 가는 관이에요. 표피 안에서는 꼬여 올라가요."
-  },
-  {
-   "name_ko": "피부 동맥",
-   "name_en": "Cutaneous arteries (deep and subpapillary plexus)",
-   "group": "vessel",
-   "nodes": [
-    "arteries"
-   ],
-   "aliases_ko": [
-    "깊은 혈관얼기",
-    "유두밑 혈관얼기"
-   ],
-   "made": true,
-   "desc_ko": "진피와 피부밑조직 경계(깊은 얼기)와 유두층 밑(얕은 얼기)을 달리는 동맥이에요."
-  },
-  {
-   "name_ko": "피부 정맥",
-   "name_en": "Cutaneous veins (deep and subpapillary plexus)",
-   "group": "vessel",
-   "nodes": [
-    "veins"
-   ],
-   "aliases_ko": [
-    "깊은 혈관얼기",
-    "유두밑 혈관얼기"
-   ],
-   "made": true,
-   "desc_ko": "동맥과 나란히 두 층의 얼기를 이루는 정맥이에요."
-  },
-  {
-   "name_ko": "유두 모세혈관 고리",
-   "name_en": "Capillary loops of dermal papillae",
-   "group": "vessel",
-   "nodes": [
-    "papillary_capillaries"
-   ],
-   "aliases_ko": [
-    "진피유두 모세혈관"
-   ],
-   "made": true,
-   "desc_ko": "진피유두마다 올라갔다 내려오는 모세혈관 고리예요."
-  },
-  {
-   "name_ko": "층판소체",
-   "name_en": "Pacinian (lamellated) corpuscle",
-   "group": "receptor",
-   "nodes": [
-    "pacinian_lamellae"
-   ],
-   "aliases_ko": [
-    "파치니소체",
-    "파터-파치니소체"
-   ],
-   "made": true,
-   "desc_ko": "양파처럼 겹겹이 싼 큰 감각 수용기예요. 진동과 누르는 힘을 느껴요."
-  },
-  {
-   "name_ko": "층판소체 속알",
-   "name_en": "Pacinian corpuscle, inner core",
-   "group": "receptor",
-   "nodes": [
-    "pacinian_core"
-   ],
-   "aliases_ko": [
-    "파치니소체 속알"
-   ],
-   "made": true,
-   "desc_ko": "층판소체 가운데에서 신경 끝을 싸는 부분이에요."
-  },
-  {
-   "name_ko": "촉각소체",
-   "name_en": "Meissner's (tactile) corpuscle",
-   "group": "receptor",
-   "nodes": [
-    "meissner_cells"
-   ],
-   "aliases_ko": [
-    "마이스너소체"
-   ],
-   "made": true,
-   "desc_ko": "진피유두 속에 있는 가벼운 촉각 수용기예요. 납작한 세포가 층층이 쌓여 있어요."
-  },
-  {
-   "name_ko": "촉각소체 피막",
-   "name_en": "Meissner's corpuscle capsule",
-   "group": "receptor",
-   "nodes": [
-    "meissner_capsule"
-   ],
-   "aliases_ko": [
-    "마이스너소체 피막"
-   ],
-   "made": true,
-   "desc_ko": "촉각소체를 싸는 얇은 피막이에요."
-  },
-  {
-   "name_ko": "피부 신경",
-   "name_en": "Cutaneous nerves",
-   "group": "receptor",
-   "nodes": [
-    "nerves"
-   ],
-   "aliases_ko": [
-    "피부신경",
-    "털 둘레 신경종말"
-   ],
-   "made": true,
-   "desc_ko": "피부밑에서 올라와 수용기와 털 둘레로 가는 신경이에요."
-  },
-  {
-   "name_ko": "자유신경종말",
-   "name_en": "Free nerve endings",
-   "group": "receptor",
-   "nodes": [
-    "free_nerve_endings"
-   ],
-   "aliases_ko": [
-    "자유 신경 끝"
-   ],
-   "made": true,
-   "desc_ko": "피막 없이 표피 속으로 들어가는 신경 끝이에요. 통증과 온도를 느껴요."
+  "missing_parts_ko": [],
+  "delivery_status": "ready_for_review",
+  "release_status": "REVIEW",
+  "brief2_generated_diagram": true,
+  "geometry_provenance": {
+    "legacy_package_geometry_reused": false,
+    "generated_shape_is_scan": false,
+    "coordinates_unit": "m",
+    "first_view": "meta.view",
+    "report": "REPORT2.md",
+    "factual_reference_is_complete_volumetric_scan": null
   }
- ],
- "scale": "1 m = 12 mm (덩어리 가로 3 mm, 깊이 약 1.3 mm, 높이 약 3.5 mm). 표피만 약 2배 두껍게(실제 약 0.1 mm -> 그림 약 0.2 mm). 털집 지름 약 0.2 mm, 땀샘 분비부 관 지름 약 60 µm, 층판소체 길이 약 0.7 mm.",
- "notes": "털 있는 얇은 피부 덩어리. 표피는 4층(투명층은 손발바닥 두꺼운 피부에만 있어 없음). 진피·피부밑조직은 z<=0 쪽만 있고 앞면(z=0)이 자른 면이라, 털집·샘·혈관·수용기가 앞으로 반쯤 드러나 보임. 털집 속 속뿌리집·겉뿌리집 구분, 멜라닌세포·랑게르한스세포·메르켈세포, 아포크린땀샘은 없음."
 }

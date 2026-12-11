@@ -1,128 +1,70 @@
 {
   "id": "fingertip-3d",
-  "version": 1,
+  "version": "3.0.0-remake",
   "title_ko": "오른쪽 집게손가락 끝마디 · 원본 피부와 손톱",
-  "file": "fingertip.glb",
-  "units": "m",
-  "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽; (raw x,z,-y)/1000; no recenter",
-  "source": "BodyParts3D landmarks + cited anatomy/histology; constructed details marked made: true",
-  "license": "CC BY 4.0",
-  "credit": "BodyParts3D, © DBCLS, CC BY 4.0; 근사 구조: room821 phedy-materials / ladder-hand",
   "parts": [
     {
       "name_ko": "손끝 손바닥면 피부와 지문 융선",
       "name_en": "Source fingertip skin with incised friction grooves",
       "group": "skin",
       "nodes": [
-        "volar_pad"
+        "volar_pad__0"
       ],
       "aliases_ko": [],
-      "made": true,
+      "made": false,
       "kind": "skin",
-      "closed": true,
-      "bounds": [
-        [
-          -0.31969699263572693,
-          0.6559829711914062,
-          0.16709665954113007
-        ],
-        [
-          -0.297722727060318,
-          0.6823493242263794,
-          0.19975602626800537
-        ]
-      ],
       "note_ko": "오른쪽 집게손가락 피부의 DIP 원위부 전 둘레를 직접 잘랐다. 원본 곡면에서 지문 고랑만 최대 40 um 안으로 파였다. 타원체 패드가 아니다.",
+      "geometry_status_ko": "실측/참조 자료에서 추출",
+      "color": "#d8b39a",
+      "display_alpha": 1,
+      "geometry_kind": "reference_surface_with_generated_ridges",
+      "approx_ko": "HuBMAP 피부 참조 손끝 외피. 1차 대각선 축을 단면중심선 회귀로 강체 정렬. 지문능선만500um 간격/75um높이 생성 변위. 지문 경로는 측정 아님. 전체 외피를 임의 엄지 모양으로 바꾸지 않음.",
       "source_ids": [
-        "bp3d",
-        "skin_oct"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.021974265575408936,
-          0.026366353034973145,
-          0.032659366726875305
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "hra",
+        "ridge",
+        "ridge_height"
+      ]
     },
     {
       "name_ko": "손톱판",
       "name_en": "Nail plate",
       "group": "keratin",
       "nodes": [
-        "nail_plate"
+        "nail_plate__2"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "keratin",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3185369372367859,
-          0.6554327011108398,
-          0.17724040150642395
-        ],
-        [
-          -0.3094836473464966,
-          0.6644036769866943,
-          0.19478660821914673
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#ded2c3",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 손톱판450um, 가로곡률반경8.9mm(집게손톱 실측 평균). 세로 곡률비는 별도 실측 초음파Figure3D의 수동추적 원호. 원영상 축척이 없어 선택 길이13mm로 비례 환산. HRA 등면의 접선 방향에 맞춤; 절대 반경 실측 아님. 비스듬한 첫 화면에서 휘어진 판과 층 단면이 보임.",
       "source_ids": [
         "nail",
-        "nail_ultrasound"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.009053289890289307,
-          0.008970975875854492,
-          0.01754620671272278
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "finger2",
+        "nail_curvature3",
+        "nail_longitudinal3",
+        "hra"
+      ]
     },
     {
       "name_ko": "손톱바닥",
       "name_en": "Nail bed",
       "group": "dermis",
       "nodes": [
-        "nail_bed"
+        "nail_bed__3"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "dermis",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3180384635925293,
-          0.6560221314430237,
-          0.17746883630752563
-        ],
-        [
-          -0.30943945050239563,
-          0.6645948886871338,
-          0.19404542446136475
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.008599013090133667,
-          0.008572757244110107,
-          0.01657658815383911
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#b67e82",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 손톱판 아래 생성 손톱바닥. 경계·두께280um는 설명용 선택.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "finger2"
       ]
     },
     {
@@ -130,40 +72,18 @@
       "name_en": "Nail root beneath proximal fold",
       "group": "keratin",
       "nodes": [
-        "nail_root"
+        "nail_root__4"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "keratin",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3165130317211151,
-          0.6610584259033203,
-          0.174130380153656
-        ],
-        [
-          -0.30845698714256287,
-          0.666118323802948,
-          0.1779884248971939
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.008056044578552246,
-          0.0050598978996276855,
-          0.003858044743537903
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#dac2b7",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 뿌리길이 약4.6mm의 수치 비례. 개별 경계는 생성.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "finger2"
       ]
     },
     {
@@ -171,78 +91,39 @@
       "name_en": "Nail matrix under root and proximal plate",
       "group": "epithelium",
       "nodes": [
-        "nail_matrix"
+        "nail_matrix__5"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "epithelium",
-      "closed": true,
-      "bounds": [
-        [
-          -0.31613072752952576,
-          0.6615139842033386,
-          0.17437447607517242
-        ],
-        [
-          -0.3084195554256439,
-          0.6663144826889038,
-          0.17815479636192322
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#aa6f7e",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 뿌리길이 약4.6mm의 수치 비례. 개별 경계는 생성.",
       "source_ids": [
-        "nail_ultrasound"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.007711172103881836,
-          0.0048004984855651855,
-          0.0037803202867507935
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "finger2"
+      ]
     },
     {
       "name_ko": "손톱반달",
       "name_en": "Lunula over distal matrix",
       "group": "nail_region",
       "nodes": [
-        "lunula"
+        "lunula__6"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "nail_region",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3158795237541199,
-          0.6609113812446594,
-          0.17742182314395905
-        ],
-        [
-          -0.30992013216018677,
-          0.6638283133506775,
-          0.17863211035728455
-        ]
-      ],
       "note_ko": "손톱판 곡면을 따르는 얇은 색 영역 표식. 별도 조직층이 아니다.",
       "role": "region_marker",
-      "dimensions_from_mesh": {
-        "extents": [
-          0.0059593915939331055,
-          0.0029169321060180664,
-          0.0012102872133255005
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#eee5d7",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 몸쪽 반달의 생성 표면. 개별 형상 실측 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "finger2"
       ]
     },
     {
@@ -250,40 +131,18 @@
       "name_en": "Proximal nail fold covering nail root",
       "group": "skin",
       "nodes": [
-        "proximal_fold"
+        "proximal_fold__7"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "skin",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3175402283668518,
-          0.660690426826477,
-          0.17302140593528748
-        ],
-        [
-          -0.3073858320713043,
-          0.6671023368835449,
-          0.17716023325920105
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.010154396295547485,
-          0.006411910057067871,
-          0.004138827323913574
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d8b39a",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 참조 외피에 붙인 생성 손톱주름/손톱위·아래층. 주름의 세부 단면 치수는 실측 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "finger2"
       ]
     },
     {
@@ -291,40 +150,18 @@
       "name_en": "Lateral nail fold 노쪽",
       "group": "skin",
       "nodes": [
-        "lateral_fold_노쪽"
+        "lateral_fold_노쪽__8"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "skin",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3192504048347473,
-          0.6591417789459229,
-          0.1759263426065445
-        ],
-        [
-          -0.3157292306423187,
-          0.6667788028717041,
-          0.19417472183704376
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.003521174192428589,
-          0.00763702392578125,
-          0.018248379230499268
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d8b39a",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 참조 외피에 붙인 생성 손톱주름/손톱위·아래층. 주름의 세부 단면 치수는 실측 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "finger2"
       ]
     },
     {
@@ -332,40 +169,18 @@
       "name_en": "Lateral nail fold 자쪽",
       "group": "skin",
       "nodes": [
-        "lateral_fold_자쪽"
+        "lateral_fold_자쪽__9"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "skin",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3107534348964691,
-          0.655957043170929,
-          0.17521943151950836
-        ],
-        [
-          -0.30771440267562866,
-          0.6626315712928772,
-          0.19424283504486084
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.003039032220840454,
-          0.006674528121948242,
-          0.019023403525352478
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d8b39a",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 참조 외피에 붙인 생성 손톱주름/손톱위·아래층. 주름의 세부 단면 치수는 실측 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "finger2"
       ]
     },
     {
@@ -373,40 +188,18 @@
       "name_en": "Cuticle sealing proximal plate",
       "group": "keratin",
       "nodes": [
-        "eponychium"
+        "eponychium__10"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "keratin",
-      "closed": true,
-      "bounds": [
-        [
-          -0.31668463349342346,
-          0.6611717343330383,
-          0.17570817470550537
-        ],
-        [
-          -0.3086305260658264,
-          0.6653113961219788,
-          0.17722980678081512
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.008054107427597046,
-          0.00413966178894043,
-          0.0015216320753097534
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d5b49c",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 참조 외피에 붙인 생성 손톱주름/손톱위·아래층. 주름의 세부 단면 치수는 실측 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "finger2"
       ]
     },
     {
@@ -414,40 +207,18 @@
       "name_en": "Hyponychium beneath free edge",
       "group": "epithelium",
       "nodes": [
-        "hyponychium"
+        "hyponychium__11"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "epithelium",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3183777630329132,
-          0.6559422016143799,
-          0.19254575669765472
-        ],
-        [
-          -0.3109752833843231,
-          0.6594536304473877,
-          0.19458559155464172
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.007402479648590088,
-          0.0035114288330078125,
-          0.0020398348569869995
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#cb9a88",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 참조 외피에 붙인 생성 손톱주름/손톱위·아래층. 주름의 세부 단면 치수는 실측 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "finger2"
       ]
     },
     {
@@ -455,48 +226,19 @@
       "name_en": "Fingertip pulp fat compartments",
       "group": "adipose",
       "nodes": [
-        "pulp_fat_0_0",
-        "pulp_fat_0_1",
-        "pulp_fat_0_2",
-        "pulp_fat_1_0",
-        "pulp_fat_1_1",
-        "pulp_fat_1_2",
-        "pulp_fat_2_0",
-        "pulp_fat_2_1",
-        "pulp_fat_2_2"
+        "pulp_fat_0_0__13"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "adipose",
-      "closed": true,
-      "bounds": [
-        [
-          -0.31308943033218384,
-          0.6667283177375793,
-          0.17949940264225006
-        ],
-        [
-          -0.3032217025756836,
-          0.6767817735671997,
-          0.19138841331005096
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.009867727756500244,
-          0.010053455829620361,
-          0.011889010667800903
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d9b966",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 외피 안쪽 손끝 지방패드. 0.5–1mm급 소엽의 생성 집합, 실제 지방세포 확대구 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "fat2",
+        "finger2"
       ]
     },
     {
@@ -504,43 +246,19 @@
       "name_en": "Fibrous pulp septa",
       "group": "connective",
       "nodes": [
-        "pulp_septum_0",
-        "pulp_septum_1",
-        "pulp_septum_2",
-        "pulp_septum_3"
+        "pulp_septum_0__14"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "connective",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3148653209209442,
-          0.6635837554931641,
-          0.17790326476097107
-        ],
-        [
-          -0.30211061239242554,
-          0.6782658100128174,
-          0.19369575381278992
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.012754708528518677,
-          0.01468205451965332,
-          0.015792489051818848
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#f1ddbc",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 조직외피·골막 사이를 가르는 생성 다면 섬유 사이막. 실제 분할 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "fat2",
+        "finger2"
       ]
     },
     {
@@ -548,40 +266,18 @@
       "name_en": "Proper palmar digital artery 노쪽",
       "group": "artery",
       "nodes": [
-        "digital_artery_노쪽"
+        "digital_artery_노쪽__15"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "artery",
-      "closed": true,
-      "bounds": [
-        [
-          -0.31324347853660583,
-          0.6681164503097534,
-          0.17425255477428436
-        ],
-        [
-          -0.30864718556404114,
-          0.6788513660430908,
-          0.18838399648666382
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.004596292972564697,
-          0.010734915733337402,
-          0.014131441712379456
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bf4355",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 굴곡진 고유손가락동맥의 설명 투영. 직경420/490um는 수업 선택값; 관측 표본 좌표 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "digital_arch3"
       ]
     },
     {
@@ -589,40 +285,18 @@
       "name_en": "Proper palmar digital artery 자쪽",
       "group": "artery",
       "nodes": [
-        "digital_artery_자쪽"
+        "digital_artery_자쪽__16"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "artery",
-      "closed": true,
-      "bounds": [
-        [
-          -0.307270884513855,
-          0.6658168435096741,
-          0.17425255477428436
-        ],
-        [
-          -0.3026745915412903,
-          0.6765517592430115,
-          0.18838399648666382
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.004596292972564697,
-          0.010734915733337402,
-          0.014131441712379456
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bf4355",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 굴곡진 고유손가락동맥의 설명 투영. 직경420/490um는 수업 선택값; 관측 표본 좌표 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "digital_arch3"
       ]
     },
     {
@@ -630,40 +304,18 @@
       "name_en": "Terminal digital arterial arcade within pulp",
       "group": "artery",
       "nodes": [
-        "terminal_arterial_arch"
+        "terminal_arterial_arch__17"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "artery",
-      "closed": true,
-      "bounds": [
-        [
-          -0.313286155462265,
-          0.6652665138244629,
-          0.18794824182987213
-        ],
-        [
-          -0.3065909743309021,
-          0.6686826348304749,
-          0.1900785118341446
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.006695181131362915,
-          0.003416121006011963,
-          0.002130270004272461
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bf4355",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 원위 횡문합에서 3개 손끝 방사가지, 각 가지 분기 및 손톱바닥 쪽 돌아가는 가지. 연결점 공유. 깊이/개수/지름은 생성 설명값; 실측 분할 재현 아님.",
       "source_ids": [
-        "nail_ultrasound",
-        "nail",
-        "skin_oct",
-        "brief",
-        "bp3d",
-        "glomus"
+        "digital_arch3"
       ]
     },
     {
@@ -671,431 +323,718 @@
       "name_en": "Glomus body capsule",
       "group": "connective",
       "nodes": [
-        "glomus_capsule_0",
-        "glomus_capsule_1",
-        "glomus_capsule_2"
+        "glomus_capsule_0__18",
+        "glomus_capsule_0__20",
+        "glomus_capsule_0__22"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "connective",
-      "closed": true,
-      "bounds": [
-        [
-          -0.30991166830062866,
-          0.6687555909156799,
-          0.1823844462633133
-        ],
-        [
-          -0.30543866753578186,
-          0.6738400459289551,
-          0.18910956382751465
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bb97b7",
+      "display_alpha": 0.35,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 생성 AV문합 피막, 실제 소체 분할 아님.",
       "source_ids": [
-        "glomus"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.004473000764846802,
-          0.0050844550132751465,
-          0.006725117564201355
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "shunt2"
+      ]
     },
     {
       "name_ko": "글로무스 세동맥-세정맥 문합관",
       "name_en": "Glomus AV shunt canal",
       "group": "artery",
       "nodes": [
-        "glomus_canal_0",
-        "glomus_canal_1",
-        "glomus_canal_2"
+        "glomus_canal_0__19",
+        "glomus_canal_0__21",
+        "glomus_canal_0__23"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "artery",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3098453879356384,
-          0.6688600182533264,
-          0.182503342628479
-        ],
-        [
-          -0.30550047755241394,
-          0.6737663745880127,
-          0.18903230130672455
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#b55c8b",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). AV문합 직경100um(문헌10–150um). 납작한 굽은 경로는 생성.",
       "source_ids": [
-        "glomus",
-        "glomus_3d"
+        "shunt2"
+      ]
+    },
+    {
+      "key": "sagittal_connective_context",
+      "name_ko": "손끝 절개면 결합조직(도식)",
+      "name_en": "Sagittal connective tissue context",
+      "group": "context",
+      "nodes": [
+        "sagittal_connective_context__1"
       ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.004344910383224487,
-          0.004906356334686279,
-          0.006528958678245544
-        ],
-        "unit": "m",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+      "made": true,
+      "color": "#dfbcb2",
+      "display_alpha": 1,
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). HRA 손끝 절개면 외곽의 볼록껍질로 채운 결합조직 문맥. 조직 분할 실측 아님. 골·지방·손톱 뒤에 놓은 생성 단면.",
+      "source_ids": [
+        "hra",
+        "finger2"
+      ]
+    },
+    {
+      "key": "distal_phalanx",
+      "name_ko": "끝마디뼈(절개)",
+      "name_en": "Distal phalanx, section",
+      "group": "bone",
+      "nodes": [
+        "distal_phalanx__12"
+      ],
+      "made": true,
+      "color": "#ede0c4",
+      "display_alpha": 1,
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 길이20.3mm(문헌모델22.5mm를 참조 외피 길이에 맞춤), 원위폭약7.6mm. 근위부와 원위 다발이 넓은 비원통 형상. 실제 CT 분할 아님.",
+      "source_ids": [
+        "finger2"
+      ]
     }
   ],
-  "level": 2,
-  "unit_um": 1000000,
-  "coordinate_system": "bp3d_body_metre",
-  "dimensions": [
-    {
-      "name_ko": "손톱판 법선 두께",
-      "made_value": 0.5,
-      "unit": "mm",
-      "reference": "plate 0.3–0.65 mm",
-      "source_ids": [
-        "nail",
-        "nail_ultrasound"
-      ],
-      "tolerance": "±0.005 mm",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "손톱바탕질 길이",
-      "made_value": 3.4,
-      "unit": "mm",
-      "reference": "mean 3.4, range 1–5.3",
-      "source_ids": [
-        "nail_ultrasound"
-      ],
-      "tolerance": "±0.01 mm",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "손톱판 길이·너비",
-      "made_value": [
-        17,
-        8.4
-      ],
-      "unit": "mm",
-      "reference": "source-skin fitted illustrative footprint",
-      "source_ids": [
-        "bp3d"
-      ],
-      "tolerance": "not population reference",
-      "status": "illustrative"
-    },
-    {
-      "name_ko": "지문 간격",
-      "made_value": 450,
-      "unit": "um",
-      "reference": "representative ridge period",
-      "source_ids": [
-        "skin_oct"
-      ],
-      "tolerance": "±50 um",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "지문 고랑 깊이",
-      "made_value": 40,
-      "unit": "um",
-      "reference": "shallow incision on source surface",
-      "source_ids": [
-        "skin_oct"
-      ],
-      "tolerance": "0–40 um; choice not measured",
-      "status": "illustrative"
-    },
-    {
-      "name_ko": "글로무스 피막 크기",
-      "made_value": [
-        400,
-        400,
-        500
-      ],
-      "unit": "um",
-      "reference": "clusters 300–600 um",
-      "source_ids": [
-        "glomus"
-      ],
-      "tolerance": "within range",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "동맥 내경",
-      "made_value": 460,
-      "unit": "um",
-      "reference": "illustrative digital terminal segment",
-      "source_ids": [
-        "brief"
-      ],
-      "tolerance": "not measured",
-      "status": "illustrative"
-    }
+  "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽; (raw x,z,-y)/1000; no recenter",
+  "file": "model.glb",
+  "units": "m",
+  "license": "CC BY 4.0 for attributed source geometry; CC0-1.0 for original generated geometry",
+  "credit": "Sole Cruz et al. 2021, Synchrotron phase-contrast imaging applied to the anatomical study of the hand and its vascularization; Esteve et al. 2019, Lobular architecture of human adipose tissue defines the niche and fate of progenitor cells; Serhat & Kuchenbecker 2021, Free and Forced Vibration Modes of the Human Fingertip, Table 1; Kristen Browne, Heidi Schlehlein, HuBMAP / Human Reference Atlas; based on NLM Visible Human Female; Wollina et al. 2001, Calculation of nail plate and nail matrix parameters by 20 MHz ultrasound; Jung et al. 2015, Fingernail Configuration, 300 volunteers; Krajewska-Wlodarczyk and Owczarczyk-Saczonek, 2022, Figure3D, modified by manual outline tracing; Adams et al. 2013, Finger pad friction and its role in grip and touch; Derler et al., finger-pad surface measurements as reported by Tomlinson et al. 2011; Taylor et al. 2024, Arteriovenous Shunts: Their Location and Role in Physiology, Pathology, and Tissue Transfer",
+  "source": [
+    "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.13427",
+    "https://www.nature.com/articles/s41467-019-09992-3",
+    "https://www.mdpi.com/2076-3417/11/12/5709",
+    "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/blob/main/VH_Female/v1.3/VH_F_skin.glb",
+    "https://pubmed.ncbi.nlm.nih.gov/11301643/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4659990/",
+    "https://www.mdpi.com/1660-4601/19/9/5611",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3565724/",
+    "https://doi.org/10.1016/j.wear.2011.04.019",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11379487/"
   ],
   "sources": {
-    "bp3d": {
-      "title": "BodyParts3D 4.0, DBCLS: FJ2810 / FMA7163 and skeleton landmarks",
-      "url": "https://lifesciencedb.jp/bp3d/",
+    "digital_arch3": {
+      "title": "Sole Cruz et al. 2021, Synchrotron phase-contrast imaging applied to the anatomical study of the hand and its vascularization",
+      "doi": "10.1111/joa.13427",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.13427",
+      "use_ko": "sPCI 84/21um 관측: 말단 횡문합·고유손가락동맥 굴곡·분지 문맥. 관측 그림·좌표는 복제하지 않고 수치/기술만 사용. 분지66–309um는 신경주위 가지 범위이며 손끝 가지 전체의 실측으로 혼동하지 않음. 도식 배치·분지 개수는 생성.",
+      "geometry_license": "수치/기술 인용; 생성 좌표 CC0-1.0"
+    },
+    "fat2": {
+      "title": "Esteve et al. 2019, Lobular architecture of human adipose tissue defines the niche and fate of progenitor cells",
+      "doi": "10.1038/s41467-019-09992-3",
+      "url": "https://www.nature.com/articles/s41467-019-09992-3",
       "license": "CC BY 4.0",
-      "evidence": "supplied local OBJ and existing skeleton GLB; load: (x,z,-y)/1000"
+      "use_ko": "인체 지방 소엽과 사이막의 형태적 문맥. 생성 Voronoi 소엽500–1000um는 문헌 범위 대표값; 실제 세포·사이막 좌표를 복제하지 않음."
+    },
+    "finger2": {
+      "title": "Serhat & Kuchenbecker 2021, Free and Forced Vibration Modes of the Human Fingertip, Table 1",
+      "doi": "10.3390/app11125709",
+      "url": "https://www.mdpi.com/2076-3417/11/12/5709",
+      "license": "CC BY 4.0",
+      "use_ko": "Table1: 손끝28×18×15mm, 손톱17.6(노출13+뿌리4.6)×12.3mm, 두께0.4mm; 끝마디뼈22.5mm, 원위폭8.6/높이4.2mm. 생성 속구조 비례의 집단/모델 치수이며 HRA 표본의 실측 분할 아님.",
+      "geometry_license": "수치 인용만; 생성 코드·생성 좌표 CC0-1.0"
+    },
+    "hra": {
+      "title": "HuBMAP CCF 3D Reference Object Library, Visible Human Female skin v1.3",
+      "url": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/blob/main/VH_Female/v1.3/VH_F_skin.glb",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Kristen Browne, Heidi Schlehlein, HuBMAP / Human Reference Atlas; based on NLM Visible Human Female",
+      "use_ko": "외피 참조 장기의 오른쪽 집게손가락 끝마디만 잘라냄. 생체 표면 스캔 원자료가 아닌 참조 장기. 지문·손톱 분할 없음."
     },
     "nail": {
-      "title": "Wollina et al. 2001. Calculation of nail plate and nail matrix parameters by 20 MHz ultrasound",
+      "title": "Wollina et al. 2001, Calculation of nail plate and nail matrix parameters by 20 MHz ultrasound",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11301643/",
-      "evidence": "control means 0.397–0.481 mm across digits; not an index-specific 0.5 mm measurement"
+      "use_ko": "손톱판 제어군 평균두께0.397–0.481 mm 범위에서0.45 mm 선택. 측면 경계는 손끝 참조 외피에 맞춘 생성 경계, 실측 손톱 분할 아님.",
+      "geometry_license": "생성 코드·생성 좌표 CC0; 논문 수치 인용"
     },
-    "nail_ultrasound": {
-      "title": "Nail unit ultrasound: a complete guide of the nail diseases (2017)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5573700/",
-      "evidence": "plate 0.3–0.65 mm; matrix length 1–5.3 mm, mean 3.4 mm"
+    "nail_curvature3": {
+      "title": "Jung et al. 2015, Fingernail Configuration, 300 volunteers",
+      "doi": "10.5999/aps.2015.42.6.753",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4659990/",
+      "use_ko": "수치만: 집게손톱 가로 곡률반경 남8.9±1.2mm/여7.4±0.7mm. 도식 대표값8.9mm; 원그림 좌표 미사용. 세로는 별도 CC BY4.0 실측 초음파의 윤곽비를 사용; 해당 영상의 절대 반경은 미확보.",
+      "geometry_license": "수치 인용; 생성 좌표 CC0-1.0"
     },
-    "skin_oct": {
-      "title": "Adams et al. Finger pad friction and its role in grip and touch (2013), Fig 1",
+    "nail_longitudinal3": {
+      "title": "Krajewska-Wlodarczyk & Owczarczyk-Saczonek 2022, Figure3D actual nail ultrasound",
+      "doi": "10.3390/ijerph19095611",
+      "url": "https://www.mdpi.com/1660-4601/19/9/5611",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Krajewska-Wlodarczyk and Owczarczyk-Saczonek, 2022, Figure3D, modified by manual outline tracing",
+      "use_ko": "저자 초음파 영상의 세로 손톱 윤곽을 수동 추적해 원호 곡률비를 측정. 축척 미제공으로 길이13mm의 도식에 비례 적용. 원표본 절대 반경 실측이라고 주장하지 않음. 상세 sources/nail-longitudinal-trace3.json."
+    },
+    "ridge": {
+      "title": "Adams et al. 2013, Finger pad friction and its role in grip and touch",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3565724/",
-      "evidence": "finger-pad OCT, stratum corneum about 300 um; fingerprint ridge dimensions in Fig 1"
+      "use_ko": "OCT 각질층 약300 um; 능선 가로 간격 약500 um를 대표 제약으로 사용. 능선 경로·층별 비율·깊이는 생성.",
+      "geometry_license": "생성 코드·생성 좌표 CC0; 논문 수치 인용"
     },
-    "skin_histology": {
-      "title": "Vela-Romera et al. 2019. Characterization of the human ridged and non-ridged skin",
-      "url": "https://doi.org/10.1007/s00418-018-1701-x",
-      "evidence": "ridged skin 30–60 viable epithelial layers; layer proportions here are teaching choices, not copied measurements"
+    "ridge_height": {
+      "title": "Derler et al., finger-pad surface measurements as reported by Tomlinson et al. 2011",
+      "url": "https://doi.org/10.1016/j.wear.2011.04.019",
+      "use_ko": "손끝 Rz62–99 um 측정 범위에서 도식 능선 높이75 um 선택. 특정 표본을 재현하지 않음.",
+      "geometry_license": "생성 코드·생성 좌표 CC0; 논문 수치 인용"
     },
-    "duke": {
-      "title": "Duke Histology: UCSF 180 human fingertip and UMich 112 plantar skin",
-      "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-Skin/SS-Skin.html",
-      "evidence": "deep interlocking rete ridges; eccrine coils; Meissner in papillae; Pacinian at dermis/hypodermis"
-    },
-    "meissner": {
-      "title": "Histology, Meissner Corpuscle, StatPearls",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK518980/",
-      "evidence": "diameter 20–40 um, length 80–150 um"
-    },
-    "duke_size": {
-      "title": "Duke DPT Histology: Skin",
-      "url": "https://histology.oit.duke.edu/DPT/Skin/skinHistology.html",
-      "evidence": "Meissner about 150 um long; Pacinian up to 1 mm diameter"
-    },
-    "capillary": {
-      "title": "Braverman 2000. The Cutaneous Microcirculation",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15528510",
-      "evidence": "continuous cutaneous endothelium; external basement membrane can be multilaminar; thin laminae 25–100 nm"
-    },
-    "wall": {
-      "title": "Dermal Capillary Clearance: Physiology and Modeling (2005)",
-      "url": "https://stacks.cdc.gov/view/cdc/189941/cdc_189941_DS1.pdf",
-      "evidence": "non-nuclear capillary endothelium 0.2–0.7 um; simplified model uses 0.35 um"
-    },
-    "basement": {
-      "title": "Sarin 2010. Physiologic upper limits of pore size of different blood capillary types",
-      "url": "https://vascularcell.com/index.php/vc/article/download/10.1186-2040-2384-2-14/68?inline=1",
-      "evidence": "continuous non-sinusoidal basement membrane 60–100 nm"
-    },
-    "nailfold": {
-      "title": "Ingegnoli et al. 2013. Nailfold capillary patterns in healthy subjects",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0026286213001027",
-      "evidence": "median projected loop length 207 um; intercapillary distance 143 um. This is axial length, not total centerline arc length"
-    },
-    "glomus": {
-      "title": "Arteriovenous Anastomosis in Human Hand Digital Skin (2021)",
-      "url": "https://www.jstage.jst.go.jp/article/tdcpublication/62/2/62_2020-0036/_pdf",
-      "evidence": "clusters 0.3–0.6 mm; 0.5–1.5 mm below basal layer; channels 10–30 um"
-    },
-    "glomus_3d": {
-      "title": "Arterio-venous Anastomoses of the Sucquet–Hoyer Type (2024)",
-      "url": "https://doi.org/10.1093/mam/ozae012",
-      "evidence": "coiled AV channels, lumina 10–30 um; epithelioid smooth muscle wall"
-    },
-    "rbc": {
-      "title": "Evans and Fung 1972. Improved measurements of the erythrocyte geometry",
-      "url": "https://doi.org/10.1016/0026-2862(72)90069-6",
-      "evidence": "resting biconcave geometry; representative measured diameter 7.82 ± 0.62 um, min thickness 0.81 ± 0.35, max 2.58 ± 0.27 (reported again in RBC shape study Table 1)"
-    },
-    "rbc_table": {
-      "title": "Non-uniform distribution of myosin-mediated forces governs red blood cell membrane curvature (2020), Table 1",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7274484/",
-      "evidence": "Evans–Fung measured ranges, supporting BRIEF target 7.5 / 2.5 / 1.0 um"
-    },
-    "brief": {
-      "title": "BRIEF.md project dimensions",
-      "url": "BRIEF.md",
-      "evidence": "required lumen diameter 5–8 um and RBC targets; other unsourced choices explicitly marked illustrative"
+    "shunt2": {
+      "title": "Taylor et al. 2024, Arteriovenous Shunts: Their Location and Role in Physiology, Pathology, and Tissue Transfer",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11379487/",
+      "use_ko": "손발 무모피부 AV문합 지름10–150um. 생성 문합관외경100um 선택. 피막 윤곽은 생성.",
+      "geometry_license": "수치 인용만; 생성 코드·생성 좌표 CC0-1.0"
     }
   },
-  "notes_ko": "겹쳐 띄우기/확대 연결: body-skin-3d 오른쪽 집게손가락 피부의 DIP 원위부를 같은 면으로 잘랐다. skeleton-body FJ3193과 같은 몸 좌표, 한 단위=1000000 um. 표면점 [-0.3047839705485151, 0.6711434264043591, 0.1912548607400527] m에서 thick-skin-fingertip-3d로 확대한다. 겹쳐 보면 지문 고랑을 제외한 외형이 한 손가락이다.",
-  "notes": "겹쳐 띄우기/확대 연결: body-skin-3d 오른쪽 집게손가락 피부의 DIP 원위부를 같은 면으로 잘랐다. skeleton-body FJ3193과 같은 몸 좌표, 한 단위=1000000 um. 표면점 [-0.3047839705485151, 0.6711434264043591, 0.1912548607400527] m에서 thick-skin-fingertip-3d로 확대한다. 겹쳐 보면 지문 고랑을 제외한 외형이 한 손가락이다.",
-  "limitations_ko": [
-    "피부 곡면은 원본을 직접 재사용하며 지문 고랑만 최대 40 um 들어간다. 손톱·혈관·격실은 그 피부와 뼈에 맞춘 교육용 근사다.",
-    "손톱판은 원본 등쪽 피부 광선 교점을 직접 따라간다. 개인의 실측 손톱 경계가 아니며 손톱바닥·바탕질과 원본 피부 조직 체적은 겹친다. 단면 수업에서는 피부를 숨긴다.",
-    "지문은 실제 개인 지문 복원이 아니다. 섬유 사이막은 대표 격실벽이다. L1 기존 joint-wrist-hand는 왼손이므로 연결하지 않는다."
-  ],
-  "children": [
-    "thick-skin-fingertip-3d",
-    "papillary-capillary-3d"
-  ],
-  "made": true,
-  "revision": 2,
-  "parent": "body-skin-3d",
-  "skin_reuse": {
-    "parent_part": "오른쪽 집게손가락 피부",
-    "distal_cut_z_mm": -7.6,
-    "max_incision_mm": 0.03999999957197982,
-    "source_surface_triangles": 1567,
-    "source_surface_triangle_count_refined": 132684,
-    "cut_wall_triangle_count_refined": 4000,
-    "method": "exact round-two grooved faces retained; boundary-locked simplification outside palmar grooves; source/cut interface locked independently; surface faces precede planar DIP closure",
-    "round3_protected_groove_triangles": 122687
+  "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). HuBMAP 외피를 강체 정렬하고 반쪽을 열어 지문·손톱주름·끝마디뼈·지방패드와 혈관을 표시. 전체가 한 표본의 공등록 분할은 아님.",
+  "notes_ko": "색은 수업 구별색. 회전·투명화·가림은 v7 meta.view에 저장. 원래 meta의 id, 부위 key(있을 때), name_ko를 유지. 신뢰할 수 없는 기존 기하는 승계하지 않음.",
+  "coordinate_system": {
+    "unit": "m",
+    "orientation_ko": "모형별 자체 좌표, Y 위, Z 관찰자 쪽"
   },
-  "nail_surface_fit": {
-    "coefficients": [
-      -7.655243363542611,
-      0.31564121765563846,
-      0.25470486015621757,
-      0.05881287921447302,
-      0.0048488651986331645,
-      0.00290369189076904
-    ],
-    "basis_terms": [
-      "1",
-      "x",
-      "z",
-      "x*x",
-      "x*z",
-      "z*z"
-    ],
-    "units": "mm",
-    "normal_thickness_mm": 0.5,
-    "center_x_mm": -3.5,
-    "method": "direct source-skin ray sampling, finite-difference local normal; coefficients are summary only",
-    "plate_z_mm": [
-      5,
-      22
-    ],
-    "base_offset_mm": 0.1
+  "status_ko": "3차 형태 검토본",
+  "round": 3,
+  "measurement_constraints": {
+    "reference_transform": "rigid only",
+    "ridge_pitch_um": 500,
+    "ridge_height_um": 75,
+    "nail_thickness_um": 450,
+    "exposed_nail_length_um": 13000,
+    "selected_bone_length_um": 20300,
+    "nail_transverse_radius_um": 8900,
+    "nail_longitudinal_curve": {
+      "source_doi": "10.3390/ijerph19095611",
+      "source_url": "https://www.mdpi.com/1660-4601/19/9/5611",
+      "image_url": "https://mdpi-res.com/ijerph/ijerph-19-05611/article_deploy/html/images/ijerph-19-05611-g003.png",
+      "credit": "Magdalena Krajewska-Wlodarczyk and Agnieszka Owczarczyk-Saczonek, 2022, Figure3D",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "image_sha256": "b9202bac5c3696e74ea50ecf91887d7e57eb49af93f41222a8d36dba20b70e49",
+      "points_original_px": [
+        [
+          1703.0,
+          1127.0
+        ],
+        [
+          1745.0,
+          1121.0
+        ],
+        [
+          1800.0,
+          1124.0
+        ],
+        [
+          1860.0,
+          1131.0
+        ],
+        [
+          1920.0,
+          1138.0
+        ],
+        [
+          1980.0,
+          1140.0
+        ],
+        [
+          2040.0,
+          1149.0
+        ],
+        [
+          2100.0,
+          1157.0
+        ],
+        [
+          2160.0,
+          1166.0
+        ],
+        [
+          2220.0,
+          1175.0
+        ],
+        [
+          2280.0,
+          1187.0
+        ],
+        [
+          2340.0,
+          1202.0
+        ],
+        [
+          2400.0,
+          1221.0
+        ],
+        [
+          2460.0,
+          1244.0
+        ],
+        [
+          2510.0,
+          1267.0
+        ]
+      ],
+      "circle_radius_px": 2271.062140126878,
+      "trace_error_px": 6,
+      "circle_residual_rms_px": 3.3100790044559427,
+      "chosen_model_length_um": 13000,
+      "chosen_um_per_px": 16.1090458488228,
+      "scaled_radius_um": 36584.64414082951,
+      "radius_to_projected_length_ratio": 2.814203395448424,
+      "limitations_ko": "절대 축척이 없는 저자 초음파 영상의 주석 윤곽을 수동 추적. 관측 범위의 세로 곡률비만 측정.13mm 길이로 환산한 반경은 도식 크기 선택이며 원표본 절대 반경 실측값 아님. 저자 주석과 판독 오차 포함; 손톱 전체/3D 스캔이 아님."
+    },
+    "factual_limit_ko": "도식만 생성; 사실판의 생성 손톱과 지문은 제거."
   },
-  "bone_landmark": {
-    "parent": "skeleton-body-3d",
-    "part": "오른쪽 집게손가락 끝마디뼈",
-    "node": "FJ3193",
-    "centroid_m": [
-      -0.3064712130489297,
-      0.6692406022909878,
-      0.17784996686380616
+  "original_title_ko": "오른쪽 집게손가락 끝마디 · 원본 피부와 손톱",
+  "vascular_branch_junctions_um": [
+    [
+      -57.679774735586456,
+      5869.745447430025,
+      1417.7919824591497
     ],
-    "distal_volar_bone_point_m": [
-      -0.3074758134747802,
-      0.6641521485881072,
-      0.18529583370282185
+    [
+      -57.77652807316594,
+      5891.678368320646,
+      2750.026205758291
     ],
-    "source_skin_face": 4014,
-    "skin_ray_intersection_m": [
-      -0.3047839705218648,
-      0.6711434264735755,
-      0.19125486079904938
+    [
+      -61.57364837440352,
+      5001.867909995409,
+      4293.336249833983
+    ]
+  ],
+  "view": {
+    "from": [
+      1,
+      0.15,
+      -0.7
     ],
-    "grooved_skin_intersection_m": [
-      -0.3047839705485151,
-      0.6711434264043591,
-      0.1912548607400527
-    ],
-    "frame_columns": [
-      [
-        0.9332162978946419,
-        0.2812039538093172,
-        -0.223677620037916
-      ],
-      [
-        -0.3593151003559674,
-        0.7303453499930499,
-        -0.5809374565301417
-      ],
-      [
-        0.0,
-        0.6225110489826962,
-        0.7826110105885703
-      ]
+    "fit": "tight",
+    "distance": 1.09,
+    "target": "all",
+    "up": [
+      0,
+      1,
+      0
     ]
   },
-  "child_links": [
-    {
-      "child": "thick-skin-fingertip-3d",
-      "part": "손끝 손바닥면 피부와 지문 융선",
-      "anchor": [
-        -0.3047839705485151,
-        0.6711434264043591,
-        0.1912548607400527
-      ],
-      "normal": [
-        0.6451079278140561,
-        0.5385073005288527,
-        0.5420753164907833
-      ],
-      "unit_um": 1,
-      "basis_parent": [
-        [
-          0.7367524684036486,
-          0.6451079278140561,
-          -0.20256248856238313
-        ],
-        [
-          -0.6264578417539206,
-          0.5385073005288527,
-          -0.5635250303066829
-        ],
-        [
-          -0.25445308566836183,
-          0.5420753164907833,
-          0.8008795030747551
-        ]
-      ]
-    },
-    {
-      "child": "papillary-capillary-3d",
-      "part": "몸쪽손톱주름",
-      "anchor": [
-        -0.31291462273003867,
-        0.6625786190044061,
-        0.17495955001218744
-      ],
-      "normal": [
-        -0.4060763513158081,
-        -0.7931356736417867,
-        -0.4539138685905397
-      ],
-      "unit_um": 1,
-      "basis_parent": [
-        [
-          -0.9019709585513972,
-          -0.4060763513158081,
-          -0.1468005001078479
-        ],
-        [
-          0.42765536957334616,
-          -0.7931356736417867,
-          -0.4336435034355686
-        ],
-        [
-          0.05965965810293067,
-          -0.4539138685905397,
-          0.8890460759129483
-        ]
-      ],
-      "child_local_origin": [
-        1000,
-        0,
-        0
-      ],
-      "view": "nailfold_comparison_only"
-    }
-  ],
-  "optimization3": {
-    "method": "protected fingerprint faces; sparse planar slab surfaces; topology-checked quadric edge collapse; float32 positions and topology-checked index packing",
-    "glb_extensions": [
-      "KHR_mesh_quantization"
-    ],
-    "bytes": 4415120,
-    "base64_bytes": 5886828,
-    "triangles": 222302
+  "geometry_provenance": {
+    "report": "REPORT3.md",
+    "generated_shape_is_scan": false,
+    "coordinates_unit": "m",
+    "first_view": "meta.view"
   },
-  "quantization_ko": "KHR_mesh_quantization: 법선만 정규화 int16(8바이트 정렬); 위치는 float32 그대로이며 별도 디코더가 필요 없다."
+  "geometry_audit": {
+    "volar_pad__0": {
+      "vertices": 33309,
+      "triangles": 62868,
+      "bounds_m": [
+        [
+          -0.007924701215374743,
+          -0.01,
+          -0.008649111968697512
+        ],
+        [
+          7.105427357601002e-21,
+          0.01350004011001245,
+          0.008953025590207855
+        ]
+      ],
+      "kind": "reference_organ"
+    },
+    "sagittal_connective_context__1": {
+      "vertices": 168,
+      "triangles": 167,
+      "bounds_m": [
+        [
+          -0.00035,
+          -0.01,
+          -0.00862514946967932
+        ],
+        [
+          -0.00035,
+          0.01335555967009973,
+          0.008881915553271304
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "nail_plate__2": {
+      "vertices": 3952,
+      "triangles": 7900,
+      "bounds_m": [
+        [
+          -0.005983223782929913,
+          -0.0025,
+          -0.007522486647096783
+        ],
+        [
+          0.0,
+          0.010676889074550937,
+          -0.002503065830084505
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "nail_bed__3": {
+      "vertices": 3952,
+      "triangles": 7900,
+      "bounds_m": [
+        [
+          -0.005876194127275146,
+          -0.0025,
+          -0.007052860340140254
+        ],
+        [
+          0.0,
+          0.010610064313053917,
+          -0.002203065830084505
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "nail_root__4": {
+      "vertices": 3952,
+      "triangles": 7900,
+      "bounds_m": [
+        [
+          -0.005185301082984893,
+          -0.006113280823206184,
+          -0.007479412265620257
+        ],
+        [
+          0.0,
+          -0.002377192012693771,
+          -0.005608768676767382
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "nail_matrix__5": {
+      "vertices": 3952,
+      "triangles": 7900,
+      "bounds_m": [
+        [
+          -0.005237426948342174,
+          -0.0063111359614783785,
+          -0.006989412105572041
+        ],
+        [
+          0.0,
+          -0.0016786699842450269,
+          -0.005134445753221807
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "lunula__6": {
+      "vertices": 3952,
+      "triangles": 7750,
+      "bounds_m": [
+        [
+          -0.0046205221123054585,
+          -0.0024,
+          -0.007586595365929732
+        ],
+        [
+          0.0,
+          0.00010553598171847928,
+          -0.006155821655720599
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "proximal_fold__7": {
+      "vertices": 505,
+      "triangles": 924,
+      "bounds_m": [
+        [
+          -0.005725469702633799,
+          -0.003537523894281137,
+          -0.00738104804798878
+        ],
+        [
+          0.0,
+          -0.0025254444647323424,
+          -0.005009679059176405
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "lateral_fold_노쪽__8": {
+      "vertices": 912,
+      "triangles": 1820,
+      "bounds_m": [
+        [
+          -0.00600399194517706,
+          -0.0026176817976787036,
+          -0.005243605366209195
+        ],
+        [
+          -0.005214715848566722,
+          0.009641097599270237,
+          -0.0023669817587981257
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "lateral_fold_자쪽__9": {
+      "vertices": 912,
+      "triangles": 1820,
+      "bounds_m": [
+        [
+          -0.0004352796483376778,
+          -0.002617672154563906,
+          -0.00524360533351976
+        ],
+        [
+          0.00038060397168134387,
+          0.00964111099720136,
+          -0.0023669757217002893
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "eponychium__10": {
+      "vertices": 505,
+      "triangles": 924,
+      "bounds_m": [
+        [
+          -0.005234833024209793,
+          -0.0028586858331961615,
+          -0.007207475533276116
+        ],
+        [
+          8.881784197001252e-22,
+          -0.0023439339045317024,
+          -0.00539353330406639
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "hyponychium__11": {
+      "vertices": 505,
+      "triangles": 924,
+      "bounds_m": [
+        [
+          -0.00507194691508781,
+          0.009965798286956502,
+          -0.0040420695253203555
+        ],
+        [
+          1.7763568394002504e-21,
+          0.010684135935280892,
+          -0.0024322876744027936
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "distal_phalanx__12": {
+      "vertices": 2103,
+      "triangles": 4202,
+      "bounds_m": [
+        [
+          -0.0036530816181006114,
+          -0.009503611939108142,
+          -0.003580264582794545
+        ],
+        [
+          2.8421709430404006e-20,
+          0.010755673208396965,
+          0.0005953125124140308
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "pulp_fat_0_0__13": {
+      "vertices": 62944,
+      "triangles": 118000,
+      "bounds_m": [
+        [
+          -0.006503018112813226,
+          -0.009803099498164061,
+          0.0004962824252334626
+        ],
+        [
+          5.515599917399291e-06,
+          0.012885853905797098,
+          0.007403925848271577
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "pulp_septum_0__14": {
+      "vertices": 27770,
+      "triangles": 46568,
+      "bounds_m": [
+        [
+          -0.0065,
+          -0.0098,
+          0.0005
+        ],
+        [
+          0.0,
+          0.0129,
+          0.0073999999999999995
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "digital_artery_노쪽__15": {
+      "vertices": 1542,
+      "triangles": 3080,
+      "bounds_m": [
+        [
+          -0.0003346729811331755,
+          -0.009757789825431028,
+          0.0018008828826598304
+        ],
+        [
+          0.00019373670332363074,
+          -0.0005817376439457688,
+          0.0033008608040517706
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "digital_artery_자쪽__16": {
+      "vertices": 1542,
+      "triangles": 3080,
+      "bounds_m": [
+        [
+          -0.0003878986012028186,
+          -0.009690271587344658,
+          0.003672006644846789
+        ],
+        [
+          0.00022230418072043739,
+          -0.0004887529309244263,
+          0.004963147703081167
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "terminal_arterial_arch__17": {
+      "vertices": 11804,
+      "triangles": 23560,
+      "bounds_m": [
+        [
+          -0.0002501369844060586,
+          -0.0007903594432227101,
+          -0.00587333339947345
+        ],
+        [
+          0.0001514535445091348,
+          0.010929236994470416,
+          0.005281269566590753
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "glomus_capsule_0__18": {
+      "vertices": 280,
+      "triangles": 520,
+      "bounds_m": [
+        [
+          -0.00029463722043180155,
+          0.004725917626978214,
+          0.004407732350862898
+        ],
+        [
+          9.515163031027699e-05,
+          0.00527408967450847,
+          0.0047828057668699445
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "glomus_canal_0__19": {
+      "vertices": 752,
+      "triangles": 1500,
+      "bounds_m": [
+        [
+          -0.00023911732269226455,
+          0.004766483554834448,
+          0.004525815088286797
+        ],
+        [
+          9.332227370797437e-05,
+          0.005250863658297338,
+          0.004694638757157848
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "glomus_capsule_0__20": {
+      "vertices": 280,
+      "triangles": 520,
+      "bounds_m": [
+        [
+          -0.00029463722043180155,
+          0.007525917626978213,
+          0.0031077323508628984
+        ],
+        [
+          9.515163031027699e-05,
+          0.00807408967450847,
+          0.003482805766869945
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "glomus_canal_0__21": {
+      "vertices": 752,
+      "triangles": 1500,
+      "bounds_m": [
+        [
+          -0.00023911732269226455,
+          0.007566483554834448,
+          0.0032258150882867984
+        ],
+        [
+          9.332227370797435e-05,
+          0.008050863658297339,
+          0.0033946387571578483
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "glomus_capsule_0__22": {
+      "vertices": 280,
+      "triangles": 520,
+      "bounds_m": [
+        [
+          -0.00029463722043180155,
+          -0.0012740823730217864,
+          0.004207732350862897
+        ],
+        [
+          9.515163031027699e-05,
+          -0.0007259103254915299,
+          0.004582805766869945
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "glomus_canal_0__23": {
+      "vertices": 752,
+      "triangles": 1500,
+      "bounds_m": [
+        [
+          -0.00023911732269226463,
+          -0.001233516445165552,
+          0.004325815088286797
+        ],
+        [
+          9.332227370797423e-05,
+          -0.0007491363417026611,
+          0.004494638757157847
+        ]
+      ],
+      "kind": "generated_morphometry"
+    }
+  },
+  "missing_parts_ko": [],
+  "delivery_status": "ready_for_review",
+  "release_status": "REVIEW",
+  "brief3_removals_ko": []
 }

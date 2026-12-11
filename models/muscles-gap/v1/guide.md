@@ -1,97 +1,19 @@
-# 근사 근육 묶음(gap) 쓰는 법
+# 근육 · Visible Human 머리와 몸통 · 표면 정리 도식판
 
-이 문서는 묶음에 무엇이 들어 있고, 수업에서 무엇을 어떻게 보여 줄 수 있는지 적은 것이다.
-이 묶음의 근육은 모두 원본(BodyParts3D 4.0)에 없어서 room821 이 뼈·이웃 근육 겉에 맞춰 만든 근사다(meta 의 made: true).
-실제 몸을 분할한 자료가 아니다. 이는 곳·닿는 곳은 교과서 그림을 따랐지만 두께·폭·경계는 틀릴 수 있다.
-교안·화면에 이 묶음 근육이 보이면 반드시 "근사"를 적는다.
+`model.glb`와 `meta.json`을 기존 model-viewer/v7에 함께 전달한다. 단위는 m. 첫 화면은 meta.view가 지정한다.
 
-## 같은 몸 좌표
+CT·수동 분할에서 얻은 실제 외형을 바탕으로 표면을 더 정리한 도식. 근육 외형을 새로 지어내지 않음. 섬유/힘줄/근막을 임의 생성하지 않음.
 
-- 모든 계통 묶음은 한 몸 좌표(Y 위, +Z 몸 앞, +X 환자 왼쪽, m)를 쓴다. 그대로 겹친다.
-- 이 묶음은 혼자보다 원본 묶음과 겹쳐 쓴다:
-  ```js
-  // 배벽 층
-  const v = await mount(el, {
-    model: ['skeleton/skeleton-body.glb', 'muscles-trunk/muscles-trunk.glb', 'gap/muscles-gap.glb'],
-    meta:  ['skeleton/meta.json', 'muscles-trunk/meta.json', 'gap/meta.json'],
-  });
-  ```
-  게시본에서는 같은 자리의 .glb.js·meta.js 를 준다. 모형마다 노드 이름을 따로 찾으므로 이름이 겹쳐도 섞이지 않는다. 아래에서 다른 묶음 이름이 나오는 코드는 그 묶음을 함께 띄운 상태를 전제로 한다.
+공개 CT에 로컬 CPU 추론만 사용; cloud inference 0. 얼굴 표정근·분리 힘줄/근막/배곧은근 나눔힘줄/배세모근은 해당 과제에 독립 라벨 없음. 직접 분할을 확보하지 못한 부위만 이름을 남기고 비움. 머리와 몸통을 함께 보는 정면 첫 화면; 같은 공여자 CT 윤곽을 희미하게 표시.
 
-## 들어 있는 것
+짝: `muscles-gap-real-3d`. 원래 부위 이름·영문 이름·key를 보존했고 같은 이름의 색은 두 판에서 같다. `parts[].nodes`가 비어 있는 부위의 사유는 source_note에 있다.
 
-group 은 `muscle` 과 `tendon` 둘. 모든 부위가 made: true 라 `(p) => p.made` 로 근사 부위만 고른다. 다른 이름(aliases_ko)에 좌우 없는 이름이 있어 '깨물근'처럼 주면 양쪽이 같이 잡힌다.
+이 파일의 실제 v7 검수·전/1차/2차 비교는 remake-heart/review2/index.html, 수치와 한계는 remake-heart/REPORT2.md에 있다.
 
-| 자리 | 부위(name_ko) | group |
-|---|---|---|
-| 씹기근육 | 왼쪽·오른쪽 깨물근, 관자근, 안쪽날개근, 가쪽날개근 | muscle |
-| 등 | 왼쪽·오른쪽 넓은등근 | muscle |
-| | 왼쪽·오른쪽 넓은등근 널힘줄(등허리근막), 넓은등근 힘줄 | tendon |
-| 배벽 | 왼쪽·오른쪽 배곧은근, 배속빗근, 배가로근, 배세모근, 허리네모근 | muscle |
-| | 왼쪽·오른쪽 배곧은근 나눔힘줄 1, 2, 3 | tendon |
-| 얼굴 | 뒤통수이마근 이마힘살(하나), 입둘레근(하나), 왼쪽·오른쪽 눈둘레근, 큰광대근, 작은광대근, 윗입술올림근, 입꼬리내림근, 볼근 | muscle |
+Courtesy of the U.S. National Library of Medicine. Visible Human Project® Male frozen CT, public domain. Local automatic segmentation: TotalSegmentator 2.18.0, open head_muscles Dataset777 and abdominal_muscles Dataset952, Apache-2.0 weights; Wasserthal et al., DOI:10.1148/ryai.230024. SIO abdominal manual labels: Höhne et al., DOI:10.5281/zenodo.15882019, CC BY 4.0. Mesh processing by room821, CC BY 4.0.
 
-없는 것: 얼굴 근육 나머지(눈썹주름근, 코근, 입꼬리올림근, 웃음근, 아랫입술내림근, 턱끝근, 뒤통수이마근 뒤통수힘살 등), 배곧은근집·백색선·샅고랑인대, 씹기근육을 맡은 아래턱신경. 넓은목근은 원본이 muscles-head_neck 에 있다.
-- 이마힘살·입둘레근은 좌우 하나로 만들어 한쪽만 고를 수 없다.
+## 출처
 
-## 보이게 하는 법·보기 고르기
-
-- 근사 근육은 원본과 구분되게 둔다: `v.highlight((p) => p.made && p.group === 'muscle', { color: '#9aa4b2' })` 로 회청색, 이름표에는 "(근사)".
-- nerves-added 도 made: true 다. 둘을 같이 띄우면 `(p) => p.made` 에 신경까지 잡히므로 group 을 함께 건다.
-- 보기: `'schematic'`(기본)을 권한다. `'realistic'` 은 근육결을 입혀 실제 해부처럼 보이게 하므로 근사 근육에는 쓰지 않는다. 이름 익히기는 `'atlas'` 까지.
-
-## 수업에서 자주 보여 주는 것
-
-### 1. 씹기근육(+ skeleton)
-
-```js
-const chew = ['오른쪽 깨물근','오른쪽 관자근','오른쪽 안쪽날개근','오른쪽 가쪽날개근'];
-v.isolate([...chew, '아래턱뼈', '오른쪽 관자뼈', '오른쪽 광대뼈', '나비뼈']);
-chew.forEach((n) => v.label(n, n.replace('오른쪽 ', '') + '(근사)'));
-v.focus('오른쪽 깨물근', { from: [-1, 0, 0.2] });
-```
-- 입 다물기: 깨물근·관자근·안쪽날개근. 입 벌리기·내밀기: 가쪽날개근(+ 목뿔위근육, muscles-head_neck).
-- 날개근은 아래턱뼈 가지 안쪽에 있다. `v.ghost('오른쪽 깨물근', 0.15)` 하거나 `v.clip({ part: '오른쪽 깨물근', normal: [-1,0,0] })` 로 깨물근 가운데보다 가쪽(환자 오른쪽, -X)을 걷어 본다. 걷어 낸 면이 아래턱뼈 가지를 지나지 않으면 offset 을 조금 준다.
-
-### 2. 얼굴신경 마비(+ nerves-added, 둘 다 근사)
-
-| 얼굴신경 가지(nerves-added) | 근육(gap) | 마비되면 |
-|---|---|---|
-| 오른쪽 얼굴신경 관자가지 | 뒤통수이마근 이마힘살(오른쪽 절반), 오른쪽 눈둘레근 위쪽 | 이마 주름 못 잡음 |
-| 오른쪽 얼굴신경 광대가지 | 오른쪽 눈둘레근 | 눈 못 감음 |
-| 오른쪽 얼굴신경 볼가지 | 오른쪽 큰광대근, 오른쪽 작은광대근, 오른쪽 윗입술올림근, 오른쪽 볼근 | 웃을 때 입꼬리 안 올라감, 음식이 볼에 고임 |
-| 오른쪽 얼굴신경 턱모서리가지 | 오른쪽 입꼬리내림근 | 아랫입술 비대칭 |
-
-- 말초성(벨 마비)은 한쪽 이마까지 전부, 중추성은 이마가 살아남는다(양쪽 피질 지배). 이마힘살이 한 개라 "오른쪽 절반"은 이름표로만 말한다.
-- 깨물근·관자근은 삼차신경이라 얼굴신경 마비에서 정상으로 둔다.
-
-### 3. 배벽 층(+ muscles-trunk)
-
-```js
-const layers = ['오른쪽 배바깥빗근','오른쪽 배속빗근','오른쪽 배가로근'];
-v.clip({ part: '오른쪽 배속빗근', normal: [0, 1, 0] });           // 배꼽 높이 가로단면
-v.focus('오른쪽 배속빗근', { from: [0, 1, 0] });
-layers.forEach((m, i) => v.label(m, ['바깥(원본)', '가운데(근사)', '안(근사)'][i]));
-v.highlight(['오른쪽 배곧은근','왼쪽 배곧은근'], { color: '#d9412b' });
-```
-- 섬유 방향 차이는 이 근사 모형에 결로 나타나지 않는다. 도식으로 그린다.
-- 나눔힘줄 1~3 은 배곧은근 칸 경계 설명에 쓴다.
-- 허리네모근은 뒤배벽이다. 큰허리근(muscles-lower_limb)과 나란히 보여 주면 콩팥 뒤 근육 바닥이 된다.
-
-### 4. 넓은등근
-
-- 이는 곳(등허리근막·아래 등뼈 가시돌기·엉덩뼈능선) → 닿는 곳(위팔뼈 결절사이고랑). '오른쪽 넓은등근 널힘줄(등허리근막)'·'오른쪽 넓은등근 힘줄'을 함께 강조한다.
-- 작용: 어깨 폄·모음·안쪽돌림. 큰원근(muscles-upper_limb)과 짝으로 보여 준다. 가슴등신경은 어느 묶음에도 없다.
-
-## 이 묶음으로 못 보여 주는 것
-
-- 실제 근육 두께·경계를 근거로 한 계측(근사라서).
-- 표정 전체(근육 일부만 있음).
-- 서혜관 벽(배속빗근·배가로근 아래 모서리가 근사이고 샅고랑인대가 없음).
-
-## 흔한 실수
-
-- 이 묶음을 원본처럼 보여 주고 "근사"를 빼먹는다.
-- `'realistic'` 보기로 근사 근육을 실물처럼 보이게 한다.
-- 왼쪽·오른쪽은 환자 기준(+X 가 환자 왼쪽).
-- 근사 근육을 앞에 두고 원본 근육을 가린다. 원본 위에 근사를 겹칠 때는 근사를 `v.ghost((p) => p.made && p.group === 'muscle', 0.3)` 로 둔다.
+- https://www.nlm.nih.gov/research/visible/visible_human.html — public domain
+- https://github.com/wasserth/TotalSegmentator — Apache-2.0
+- https://doi.org/10.5281/zenodo.15882019 — CC BY 4.0

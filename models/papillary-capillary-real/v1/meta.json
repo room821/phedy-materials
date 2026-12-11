@@ -1,0 +1,207 @@
+{
+  "id": "papillary-capillary-real-3d",
+  "version": "3.0.0-remake",
+  "title_ko": "진피유두 모세혈관망 · 손톱주름 별도 비교 · 사실판",
+  "parts": [
+    {
+      "name_ko": "진피유두 조직 조각(투명)",
+      "name_en": "Papillary dermal field with five papillae",
+      "group": "dermis",
+      "nodes": [],
+      "aliases_ko": [],
+      "made": false,
+      "kind": "dermis",
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존.",
+      "color": "#dfaba8"
+    },
+    {
+      "name_ko": "진피유두 모세혈관 고리",
+      "name_en": "Dermal papillary capillary loops",
+      "group": "capillary",
+      "nodes": [],
+      "aliases_ko": [],
+      "made": false,
+      "kind": "capillary",
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존.",
+      "color": "#bf4355"
+    },
+    {
+      "name_ko": "유두밑 세동맥 가지",
+      "name_en": "Branches of subpapillary arterial plexus",
+      "group": "artery",
+      "nodes": [],
+      "aliases_ko": [],
+      "made": false,
+      "kind": "artery",
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존.",
+      "color": "#bf4355"
+    },
+    {
+      "name_ko": "유두밑 세정맥 가지",
+      "name_en": "Branches of subpapillary venous plexus",
+      "group": "vein",
+      "nodes": [],
+      "aliases_ko": [],
+      "made": false,
+      "kind": "vein",
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존.",
+      "color": "#527eaa"
+    },
+    {
+      "name_ko": "유두밑 세동맥 망",
+      "name_en": "Shared subpapillary arterial plexus",
+      "group": "artery",
+      "nodes": [],
+      "aliases_ko": [],
+      "made": false,
+      "kind": "artery",
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존.",
+      "color": "#bf4355"
+    },
+    {
+      "name_ko": "유두밑 세정맥 망",
+      "name_en": "Shared subpapillary venous plexus",
+      "group": "vein",
+      "nodes": [],
+      "aliases_ko": [],
+      "made": false,
+      "kind": "vein",
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존.",
+      "color": "#527eaa"
+    },
+    {
+      "name_ko": "손톱주름 모세혈관 고리(별도 비교)",
+      "name_en": "Nailfold capillary loops, separate site inset",
+      "group": "capillary",
+      "nodes": [
+        "nailfold_loop_0__0"
+      ],
+      "aliases_ko": [],
+      "made": false,
+      "kind": "capillary",
+      "role": "separate_site_comparison",
+      "geometry_status_ko": "실측/참조 자료에서 추출",
+      "color": "#bf4355",
+      "display_alpha": 1,
+      "geometry_kind": "measured_projection",
+      "approx_ko": "PLOS Figure4A의 원래 수동추적 중심선, 깊이0. 폭9.4um는 집단평균. 실제3D가 아닌 관측2D 투영.",
+      "source_ids": [
+        "nailfold"
+      ]
+    },
+    {
+      "name_ko": "손톱주름 조직(별도 비교·투명)",
+      "name_en": "Nailfold dermal context, separate site inset",
+      "group": "dermis",
+      "nodes": [],
+      "aliases_ko": [],
+      "made": false,
+      "kind": "dermis",
+      "role": "separate_site_comparison",
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존.",
+      "color": "#dfaba8"
+    },
+    {
+      "name_ko": "진피유두 부가 모세혈관 고리",
+      "name_en": "Additional capillary in a papilla",
+      "group": "capillary",
+      "kind": "capillary",
+      "nodes": [],
+      "aliases_ko": [],
+      "made": false,
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존."
+    }
+  ],
+  "axes": "X=가로, Y=피부 바깥, Z=접선 (um); orientation is in zoom.basis_parent",
+  "file": "model.glb",
+  "units": "m",
+  "license": "CC BY 4.0 for attributed source geometry; CC0-1.0 for original generated geometry",
+  "credit": "Nakajima et al., PLOS ONE 2022",
+  "source": [
+    "https://doi.org/10.1371/journal.pone.0269661"
+  ],
+  "sources": {
+    "nailfold": {
+      "title": "Nakajima et al. 2022, Nailfold capillary patterns correlate with age, gender, lifestyle habits, and fingertip temperature, Fig 4A",
+      "url": "https://doi.org/10.1371/journal.pone.0269661",
+      "doi": "10.1371/journal.pone.0269661",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Nakajima et al., PLOS ONE 2022",
+      "use_ko": "건강형 상단 왼쪽 영상의 네 고리 중심선과 폭을 수동 판독. 100 um 척도막대=126 px. 흐릿한 경계 판독 오차 약 ±3 px. 깊이 측정 없음. 측정 요약: 가지 지름9.4±3.3 um, 투영 길이180±62 um, 평행 가지 폭14.7±5.9 um, 고리 사이거리142±37 um."
+    }
+  },
+  "approx_ko": "실측 사진 수동추적 고리 중심선의 2D 투영만 표시. 녹색 원본영상 면은 GLB에서 제거. 폭9.4um는 집단평균 적용, 실제3D 깊이·유입출망은 미확보.",
+  "notes_ko": "색은 수업 구별색. 회전·투명화·가림은 v7 meta.view에 저장. 원래 meta의 id, 부위 key(있을 때), name_ko를 유지. 신뢰할 수 없는 기존 기하는 승계하지 않음.",
+  "coordinate_system": {
+    "unit": "m",
+    "orientation_ko": "모형별 자체 좌표, Y 위, Z 관찰자 쪽"
+  },
+  "status_ko": "3차 형태 검토본",
+  "round": 3,
+  "measurement_constraints": {},
+  "original_title_ko": "진피유두 모세혈관망 · 손톱주름 별도 비교 · 사실판",
+  "view": {
+    "from": [
+      0,
+      0,
+      1
+    ],
+    "fit": "tight",
+    "distance": 1.09,
+    "target": "all",
+    "up": [
+      0,
+      1,
+      0
+    ]
+  },
+  "geometry_audit": {
+    "nailfold_loop_0__0": {
+      "vertices": 1800,
+      "triangles": 1790,
+      "bounds_m": [
+        [
+          -0.0002056779751275705,
+          -1.3265091010987228e-05,
+          0.0
+        ],
+        [
+          0.00023645473323715533,
+          0.00017416712275828252,
+          0.0
+        ]
+      ],
+      "kind": "measured_projection"
+    }
+  },
+  "missing_parts_ko": [
+    "진피유두 조직 조각(투명)",
+    "진피유두 모세혈관 고리",
+    "유두밑 세동맥 가지",
+    "유두밑 세정맥 가지",
+    "유두밑 세동맥 망",
+    "유두밑 세정맥 망",
+    "손톱주름 조직(별도 비교·투명)",
+    "진피유두 부가 모세혈관 고리"
+  ],
+  "delivery_status": "reference_with_limits",
+  "release_status": "REVIEW",
+  "brief3_removals_ko": []
+}

@@ -1,353 +1,690 @@
 {
- "id": "heart-conduction-3d",
- "version": 1,
- "title_ko": "심장 전도계(heart-3d 와 같은 좌표, 교과서 경로로 만든 근사)",
- "file": "heart-conduction.glb",
- "units": "m",
- "axes": "Y=위, +Z=몸 앞, +X=환자 왼쪽 (모든 계통 묶음이 같은 몸 좌표)",
- "source": "heart-3d(BodyParts3D) 방 속면·판막·대정맥 자리를 기준으로 room821 이 만든 근사 경로",
- "license": "CC BY 4.0",
- "credit": "room821 phedy-materials (BodyParts3D 뼈·동맥을 기준으로 길을 잡음; BodyParts3D, (c) DBCLS, CC BY 4.0)",
- "parts": [
-  {
-   "name_ko": "굴심방결절",
-   "name_en": "sinoatrial node",
-   "group": "conduction",
-   "nodes": [
-    "sinoatrial_node"
-   ],
-   "aliases_ko": [
-    "동방결절",
-    "SA 결절",
-    "동결절",
-    "심박조율기"
-   ],
-   "made": true
+  "id": "heart-conduction-3d",
+  "version": 3,
+  "title_ko": "심장 전도계 · 결절부터 푸르키녜 그물까지 · 수치 도식",
+  "file": "model.glb",
+  "units": "m",
+  "axes": "HRA local, +X 환자 왼쪽, +Y 위, +Z 앞; m. 기존 몸/heart-3d와 자동 정합하지 않음.",
+  "source": "https://doi.org/10.48539/HBM564.WKNG.249",
+  "license": "CC BY 4.0",
+  "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+  "parts": [
+    {
+      "name_ko": "굴심방결절",
+      "name_en": "sinoatrial node",
+      "group": "conduction",
+      "nodes": [
+        "sinoatrial_node"
+      ],
+      "aliases_ko": [
+        "동방결절",
+        "SA 결절",
+        "동결절",
+        "심박조율기"
+      ],
+      "made": true,
+      "original_nodes": [
+        "sinoatrial_node"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "2017 µCT SAN 투영 윤곽 및 14.8×4.3 mm. 2 mm 깊이는 2026 문헌 평균 모형값. 깊이·HRA 부착 위치는 생성.",
+      "color": "#d99712",
+      "source_url": "https://doi.org/10.1038/s41598-017-07694-8 ; https://doi.org/10.3389/fcvm.2026.1872859",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 2017 µCT SAN 투영 윤곽 및 14.8×4.3 mm. 2 mm 깊이는 2026 문헌 평균 모형값. 깊이·HRA 부착 위치는 생성.; https://doi.org/10.1038/s41598-017-07694-8 ; https://doi.org/10.3389/fcvm.2026.1872859"
+    },
+    {
+      "name_ko": "방실결절",
+      "name_en": "atrioventricular node",
+      "group": "conduction",
+      "nodes": [
+        "atrioventricular_node"
+      ],
+      "aliases_ko": [
+        "AV 결절",
+        "방실 결절"
+      ],
+      "made": true,
+      "original_nodes": [
+        "atrioventricular_node"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "2017 AVN 투영 윤곽, 5 mm 평면 지름·2 mm 두께는 2026 문헌 평균 모형값. 깊이·HRA 부착 위치는 생성.",
+      "color": "#dc662c",
+      "source_url": "https://doi.org/10.1038/s41598-017-07694-8 ; https://doi.org/10.3389/fcvm.2026.1872859",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 2017 AVN 투영 윤곽, 5 mm 평면 지름·2 mm 두께는 2026 문헌 평균 모형값. 깊이·HRA 부착 위치는 생성.; https://doi.org/10.1038/s41598-017-07694-8 ; https://doi.org/10.3389/fcvm.2026.1872859"
+    },
+    {
+      "name_ko": "앞결절사이길",
+      "name_en": "anterior internodal tract",
+      "group": "internodal",
+      "nodes": [
+        "anterior_internodal_tract"
+      ],
+      "aliases_ko": [
+        "결절사이길",
+        "결절간 경로"
+      ],
+      "made": true,
+      "original_nodes": [
+        "anterior_internodal_tract"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 오른심방 표면을 따라 SAN–AVN을 잇는 기능적 경로 도식. 지름 0.96 mm는 시각 표지용, 독립 섬유 다발 실측 굵기가 아님; 길이는 HRA 부착 경로에서 계산.",
+      "color": "#d9a33a",
+      "source_url": "https://doi.org/10.3389/fcvm.2026.1872859",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 오른심방 표면을 따라 SAN–AVN을 잇는 기능적 경로 도식. 지름 0.96 mm는 시각 표지용, 독립 섬유 다발 실측 굵기가 아님; 길이는 HRA 부착 경로에서 계산.; https://doi.org/10.3389/fcvm.2026.1872859"
+    },
+    {
+      "name_ko": "중간결절사이길",
+      "name_en": "middle internodal tract",
+      "group": "internodal",
+      "nodes": [
+        "middle_internodal_tract"
+      ],
+      "aliases_ko": [
+        "결절사이길",
+        "결절간 경로"
+      ],
+      "made": true,
+      "original_nodes": [
+        "middle_internodal_tract"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 오른심방 표면을 따라 SAN–AVN을 잇는 기능적 경로 도식. 지름 0.96 mm는 시각 표지용, 독립 섬유 다발 실측 굵기가 아님; 길이는 HRA 부착 경로에서 계산.",
+      "color": "#d9a33a",
+      "source_url": "https://doi.org/10.3389/fcvm.2026.1872859",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 오른심방 표면을 따라 SAN–AVN을 잇는 기능적 경로 도식. 지름 0.96 mm는 시각 표지용, 독립 섬유 다발 실측 굵기가 아님; 길이는 HRA 부착 경로에서 계산.; https://doi.org/10.3389/fcvm.2026.1872859"
+    },
+    {
+      "name_ko": "뒤결절사이길",
+      "name_en": "posterior internodal tract",
+      "group": "internodal",
+      "nodes": [
+        "posterior_internodal_tract"
+      ],
+      "aliases_ko": [
+        "결절사이길",
+        "결절간 경로"
+      ],
+      "made": true,
+      "original_nodes": [
+        "posterior_internodal_tract"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 오른심방 표면을 따라 SAN–AVN을 잇는 기능적 경로 도식. 지름 0.96 mm는 시각 표지용, 독립 섬유 다발 실측 굵기가 아님; 길이는 HRA 부착 경로에서 계산.",
+      "color": "#d9a33a",
+      "source_url": "https://doi.org/10.3389/fcvm.2026.1872859",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 오른심방 표면을 따라 SAN–AVN을 잇는 기능적 경로 도식. 지름 0.96 mm는 시각 표지용, 독립 섬유 다발 실측 굵기가 아님; 길이는 HRA 부착 경로에서 계산.; https://doi.org/10.3389/fcvm.2026.1872859"
+    },
+    {
+      "name_ko": "바흐만다발",
+      "name_en": "Bachmann's bundle",
+      "group": "internodal",
+      "nodes": [
+        "Bachmann's_bundle"
+      ],
+      "aliases_ko": [
+        "심방사이 다발"
+      ],
+      "made": true,
+      "original_nodes": [
+        "Bachmann's_bundle"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "15개 사람 부검심 연구의 평균 폭 21.4 mm·두께 3.67 mm 참고. HRA 실제 심방 지붕에서 경로 주변 반폭 10.7 mm의 표면 구역을 골라 경계를 평활화하고 다시 원래 표면에 투영. 주변 심방근과 섞이는 근육띠이며 독립된 두꺼운 관이 아님. 1.1 mm 중심선과 표면 0.25 mm 오프셋은 식별용 표지; 독립 분할/두께 측정 아님.",
+      "color": "#d4ab46",
+      "source_url": "https://www.jstage.jst.go.jp/article/jshowaunivsoc/75/5/75_561/_pdf",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 15개 사람 부검심 연구의 평균 폭 21.4 mm·두께 3.67 mm 참고. HRA 실제 심방 지붕에서 경로 주변 반폭 10.7 mm의 표면 구역을 골라 경계를 평활화하고 다시 원래 표면에 투영. 주변 심방근과 섞이는 근육띠이며 독립된 두꺼운 관이 아님. 1.1 mm 중심선과 표면 0.25 mm 오프셋은 식별용 표지; 독립 분할/두께 측정 아님.; https://www.jstage.jst.go.jp/article/jshowaunivsoc/75/5/75_561/_pdf",
+      "display_alpha": 0.72
+    },
+    {
+      "name_ko": "히스다발",
+      "name_en": "bundle of His",
+      "group": "conduction",
+      "nodes": [
+        "bundle_of_His"
+      ],
+      "aliases_ko": [
+        "방실다발",
+        "His 다발",
+        "히스속"
+      ],
+      "made": true,
+      "original_nodes": [
+        "bundle_of_His"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "길이 약 20 mm·지름 1.5–2 mm 문헌 범위; HRA AVN 앵커→막사이막→근육사이막 능선. 실제 생성 길이 18.38 mm.",
+      "color": "#cf5132",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10105878/ ; https://www.sciencedirect.com/science/article/pii/S0025619626079413",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 길이 약 20 mm·지름 1.5–2 mm 문헌 범위; HRA AVN 앵커→막사이막→근육사이막 능선. 실제 생성 길이 18.38 mm.; https://pmc.ncbi.nlm.nih.gov/articles/PMC10105878/ ; https://www.sciencedirect.com/science/article/pii/S0025619626079413"
+    },
+    {
+      "name_ko": "왼다발갈래",
+      "name_en": "left bundle branch",
+      "group": "conduction",
+      "nodes": [
+        "left_bundle_branch"
+      ],
+      "aliases_ko": [
+        "좌각",
+        "왼쪽 다발갈래",
+        "좌측 각"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_bundle_branch"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "실측 해부 LBB 폭 10 mm·길이 30 mm 및 기원 폭 2–14 mm 참고. HRA 좌측 사이막에 부착한 비대칭 부채형 얇은 띠; 두께 0.30 mm는 표시용, 정확한 개별 경계/갈래는 생성.",
+      "color": "#8761ba",
+      "source_url": "https://doi.org/10.1038/s41598-017-00504-1",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 실측 해부 LBB 폭 10 mm·길이 30 mm 및 기원 폭 2–14 mm 참고. HRA 좌측 사이막에 부착한 비대칭 부채형 얇은 띠; 두께 0.30 mm는 표시용, 정확한 개별 경계/갈래는 생성.; https://doi.org/10.1038/s41598-017-00504-1"
+    },
+    {
+      "name_ko": "왼다발갈래 앞가지",
+      "name_en": "left anterior fascicle",
+      "group": "conduction",
+      "nodes": [
+        "left_anterior_fascicle"
+      ],
+      "aliases_ko": [
+        "좌전각"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_anterior_fascicle"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "LBB 원위에서 LV 앞/뒤 꼭지근 부위로 나누는 경로. HRA 속면과 꼭지근 위치에 근거; 1.1 mm 표시 굵기와 각도는 생성. 추가 중격가지도 실제에는 존재할 수 있음.",
+      "color": "#8e63c3",
+      "source_url": "https://doi.org/10.3389/fcvm.2026.1872859 ; https://doi.org/10.1038/s41598-017-00504-1",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); LBB 원위에서 LV 앞/뒤 꼭지근 부위로 나누는 경로. HRA 속면과 꼭지근 위치에 근거; 1.1 mm 표시 굵기와 각도는 생성. 추가 중격가지도 실제에는 존재할 수 있음.; https://doi.org/10.3389/fcvm.2026.1872859 ; https://doi.org/10.1038/s41598-017-00504-1"
+    },
+    {
+      "name_ko": "왼다발갈래 뒤가지",
+      "name_en": "left posterior fascicle",
+      "group": "conduction",
+      "nodes": [
+        "left_posterior_fascicle"
+      ],
+      "aliases_ko": [
+        "좌후각"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_posterior_fascicle"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "LBB 원위에서 LV 앞/뒤 꼭지근 부위로 나누는 경로. HRA 속면과 꼭지근 위치에 근거; 1.1 mm 표시 굵기와 각도는 생성. 추가 중격가지도 실제에는 존재할 수 있음.",
+      "color": "#7455af",
+      "source_url": "https://doi.org/10.3389/fcvm.2026.1872859 ; https://doi.org/10.1038/s41598-017-00504-1",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); LBB 원위에서 LV 앞/뒤 꼭지근 부위로 나누는 경로. HRA 속면과 꼭지근 위치에 근거; 1.1 mm 표시 굵기와 각도는 생성. 추가 중격가지도 실제에는 존재할 수 있음.; https://doi.org/10.3389/fcvm.2026.1872859 ; https://doi.org/10.1038/s41598-017-00504-1"
+    },
+    {
+      "name_ko": "오른다발갈래",
+      "name_en": "right bundle branch",
+      "group": "conduction",
+      "nodes": [
+        "right_bundle_branch"
+      ],
+      "aliases_ko": [
+        "우각",
+        "오른쪽 다발갈래",
+        "우측 각"
+      ],
+      "made": true,
+      "original_nodes": [
+        "right_bundle_branch"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "근위 지름 약 1 mm 참고. HRA RV쪽 사이막을 내려가 앞꼭지근·조절띠 부위로; 길이는 HRA 경로에 의존하며 평균 40–55 mm 문헌 범위 비교.",
+      "color": "#218eae",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0025619626079413 ; https://doi.org/10.1038/s41598-017-07694-8",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 근위 지름 약 1 mm 참고. HRA RV쪽 사이막을 내려가 앞꼭지근·조절띠 부위로; 길이는 HRA 경로에 의존하며 평균 40–55 mm 문헌 범위 비교.; https://www.sciencedirect.com/science/article/pii/S0025619626079413 ; https://doi.org/10.1038/s41598-017-07694-8"
+    },
+    {
+      "name_ko": "조절띠",
+      "name_en": "moderator band",
+      "group": "conduction",
+      "nodes": [
+        "moderator_band"
+      ],
+      "aliases_ko": [
+        "중격연변육주",
+        "조절 띠"
+      ],
+      "made": true,
+      "original_nodes": [
+        "moderator_band"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "평균 지름 3.17 mm·길이 18.9±6.4 mm 참고; HRA 사이막-앞꼭지근 앵커 간 비균일 근육다리. RBB가 따라가는 위치 설명용.",
+      "color": "#c9967d",
+      "source_url": "https://doi.org/10.1007/s12565-021-00641-8",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); 평균 지름 3.17 mm·길이 18.9±6.4 mm 참고; HRA 사이막-앞꼭지근 앵커 간 비균일 근육다리. RBB가 따라가는 위치 설명용.; https://doi.org/10.1007/s12565-021-00641-8",
+      "display_alpha": 0.4
+    },
+    {
+      "name_ko": "좌심실 푸르키녜 섬유 1",
+      "name_en": "left ventricular Purkinje fibers 1",
+      "group": "purkinje",
+      "nodes": [
+        "left_ventricular_Purkinje_fibers_1"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_ventricular_Purkinje_fibers_1"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#8760bd",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "좌심실 푸르키녜 섬유 2",
+      "name_en": "left ventricular Purkinje fibers 2",
+      "group": "purkinje",
+      "nodes": [
+        "left_ventricular_Purkinje_fibers_2"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_ventricular_Purkinje_fibers_2"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#8760bd",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "좌심실 푸르키녜 섬유 3",
+      "name_en": "left ventricular Purkinje fibers 3",
+      "group": "purkinje",
+      "nodes": [
+        "left_ventricular_Purkinje_fibers_3"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_ventricular_Purkinje_fibers_3"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#8760bd",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "좌심실 푸르키녜 섬유 4",
+      "name_en": "left ventricular Purkinje fibers 4",
+      "group": "purkinje",
+      "nodes": [
+        "left_ventricular_Purkinje_fibers_4"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_ventricular_Purkinje_fibers_4"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#8760bd",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "좌심실 푸르키녜 섬유 5",
+      "name_en": "left ventricular Purkinje fibers 5",
+      "group": "purkinje",
+      "nodes": [
+        "left_ventricular_Purkinje_fibers_5"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_ventricular_Purkinje_fibers_5"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#8760bd",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "좌심실 푸르키녜 섬유 6",
+      "name_en": "left ventricular Purkinje fibers 6",
+      "group": "purkinje",
+      "nodes": [
+        "left_ventricular_Purkinje_fibers_6"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_ventricular_Purkinje_fibers_6"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#8760bd",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "좌심실 푸르키녜 섬유 7",
+      "name_en": "left ventricular Purkinje fibers 7",
+      "group": "purkinje",
+      "nodes": [
+        "left_ventricular_Purkinje_fibers_7"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_ventricular_Purkinje_fibers_7"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#8760bd",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "좌심실 푸르키녜 섬유 8",
+      "name_en": "left ventricular Purkinje fibers 8",
+      "group": "purkinje",
+      "nodes": [
+        "left_ventricular_Purkinje_fibers_8"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "left_ventricular_Purkinje_fibers_8"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#8760bd",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "우심실 푸르키녜 섬유 1",
+      "name_en": "right ventricular Purkinje fibers 1",
+      "group": "purkinje",
+      "nodes": [
+        "right_ventricular_Purkinje_fibers_1"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "right_ventricular_Purkinje_fibers_1"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#268eaa",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "우심실 푸르키녜 섬유 2",
+      "name_en": "right ventricular Purkinje fibers 2",
+      "group": "purkinje",
+      "nodes": [
+        "right_ventricular_Purkinje_fibers_2"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "right_ventricular_Purkinje_fibers_2"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#268eaa",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "우심실 푸르키녜 섬유 3",
+      "name_en": "right ventricular Purkinje fibers 3",
+      "group": "purkinje",
+      "nodes": [
+        "right_ventricular_Purkinje_fibers_3"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "right_ventricular_Purkinje_fibers_3"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#268eaa",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "우심실 푸르키녜 섬유 4",
+      "name_en": "right ventricular Purkinje fibers 4",
+      "group": "purkinje",
+      "nodes": [
+        "right_ventricular_Purkinje_fibers_4"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "right_ventricular_Purkinje_fibers_4"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#268eaa",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "우심실 푸르키녜 섬유 5",
+      "name_en": "right ventricular Purkinje fibers 5",
+      "group": "purkinje",
+      "nodes": [
+        "right_ventricular_Purkinje_fibers_5"
+      ],
+      "aliases_ko": [
+        "푸르키녜 섬유",
+        "푸르킨예 섬유",
+        "Purkinje 섬유"
+      ],
+      "made": true,
+      "original_nodes": [
+        "right_ventricular_Purkinje_fibers_5"
+      ],
+      "status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "source_note": "HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.",
+      "color": "#268eaa",
+      "source_url": "https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.; numerical adaptations by room821, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심실 심내막의 연결 삼각형을 따른 불규칙 망·문합. 8 mm 가지 길이 수치 모형을 참고한 Poisson 표본(최소 간격 5.5–8.5 mm). 망 선은 세포가 아닌 0.44–0.68 mm 화면 표지이며 밀도·분기 topology는 생성. 8/5개 선택 묶음은 교육용 구역, 실제 독립 다발 개수 아님.; https://doi.org/10.1016/j.jbiomech.2015.12.025 ; https://doi.org/10.1002/ar.a.20109"
+    },
+    {
+      "name_ko": "참조 심장",
+      "name_en": "context_left_cardiac_atrium",
+      "nodes": [
+        "context_left_cardiac_atrium",
+        "context_right_cardiac_atrium",
+        "context_heart_right_ventricle",
+        "context_heart_left_ventricle",
+        "context_septum"
+      ],
+      "color": "#c7ada3",
+      "group": "context",
+      "made": false,
+      "source_note": "HRA 원본 참조 표면; 전도계 분할 아님",
+      "credit": "Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, Heart Male v1.3 (2024), DOI:10.48539/HBM564.WKNG.249; based on NLM Visible Human Male. Adapted: mesh extraction, translation, teaching colours.",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "coordinate_system": {
+    "id": "hra-heart-male-v1.3-local",
+    "source_to_output_translation_m": [
+      -0.01875,
+      -0.4761,
+      -0.0376
+    ],
+    "legacy_body_overlay_validated": false
   },
-  {
-   "name_ko": "방실결절",
-   "name_en": "atrioventricular node",
-   "group": "conduction",
-   "nodes": [
-    "atrioventricular_node"
-   ],
-   "aliases_ko": [
-    "AV 결절",
-    "방실 결절"
-   ],
-   "made": true
+  "sources": [
+    {
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb",
+      "doi": "10.48539/HBM564.WKNG.249",
+      "license": "CC BY 4.0",
+      "kind_ko": "영상 기반 전문가 검토 참조 표면; 직접 µCT 분할 아님"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-017-07694-8",
+      "kind_ko": "수치·해부학적 배치 참고; 형상은 생성"
+    },
+    {
+      "url": "https://doi.org/10.3389/fcvm.2026.1872859",
+      "kind_ko": "수치·해부학적 배치 참고; 형상은 생성"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-017-00504-1",
+      "kind_ko": "수치·해부학적 배치 참고; 형상은 생성"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10105878/",
+      "kind_ko": "수치·해부학적 배치 참고; 형상은 생성"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0025619626079413",
+      "kind_ko": "수치·해부학적 배치 참고; 형상은 생성"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jbiomech.2015.12.025",
+      "kind_ko": "수치·해부학적 배치 참고; 형상은 생성"
+    },
+    {
+      "url": "https://doi.org/10.1002/ar.a.20109",
+      "kind_ko": "수치·해부학적 배치 참고; 형상은 생성"
+    }
+  ],
+  "pair_role": "diagram",
+  "pair_id": "heart-conduction-real-3d",
+  "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님); HRA 심장 사이막·실제 심실 속면에 투영한 수업 도식. SAN 14.8×4.3×2 mm, AVN 5×5×2 mm, His 약 20 mm·지름 1.5–2 mm, LBB 원위 확장 폭 10 mm·길이 30 mm, RBB 근위 지름 약 1 mm 문헌 참고. 그물 생성은 8 mm 가지 길이의 수치 모형 참고(사람 실측 밀도 아님). 가는 망 선의 0.44–0.68 mm 굵기는 화면 식별용이며 20–40 µm 개별 세포를 뜻하지 않음.",
+  "notes": "모든 전도 조직은 생성 도식이며 환자 전도계 CT 분할이 아니다. 심내막 그물은 HRA 실제 속면의 연결 삼각형을 따라 생성; 불규칙 표본의 최단경로 나무와 국소 문합. 결절사이 세 경로는 기능적 우선 전달 경로를 시각화한 것으로, 조직학적으로 독립된 세 절연 다발이라고 주장하지 않음.",
+  "view": {
+    "from": [
+      0.14983527175183395,
+      0.8590555580438479,
+      0.48946188772265753
+    ],
+    "fit": "tight",
+    "target": "all",
+    "distance": 0.94,
+    "ghost": [
+      "참조 심장"
+    ],
+    "ghostOpacity": 0.065
   },
-  {
-   "name_ko": "앞결절사이길",
-   "name_en": "anterior internodal tract",
-   "group": "internodal",
-   "nodes": [
-    "anterior_internodal_tract"
-   ],
-   "aliases_ko": [
-    "결절사이길",
-    "결절간 경로"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "중간결절사이길",
-   "name_en": "middle internodal tract",
-   "group": "internodal",
-   "nodes": [
-    "middle_internodal_tract"
-   ],
-   "aliases_ko": [
-    "결절사이길",
-    "결절간 경로"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "뒤결절사이길",
-   "name_en": "posterior internodal tract",
-   "group": "internodal",
-   "nodes": [
-    "posterior_internodal_tract"
-   ],
-   "aliases_ko": [
-    "결절사이길",
-    "결절간 경로"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "바흐만다발",
-   "name_en": "Bachmann's bundle",
-   "group": "internodal",
-   "nodes": [
-    "Bachmann's_bundle"
-   ],
-   "aliases_ko": [
-    "심방사이 다발"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "히스다발",
-   "name_en": "bundle of His",
-   "group": "conduction",
-   "nodes": [
-    "bundle_of_His"
-   ],
-   "aliases_ko": [
-    "방실다발",
-    "His 다발",
-    "히스속"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "왼다발갈래",
-   "name_en": "left bundle branch",
-   "group": "conduction",
-   "nodes": [
-    "left_bundle_branch"
-   ],
-   "aliases_ko": [
-    "좌각",
-    "왼쪽 다발갈래",
-    "좌측 각"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "왼다발갈래 앞가지",
-   "name_en": "left anterior fascicle",
-   "group": "conduction",
-   "nodes": [
-    "left_anterior_fascicle"
-   ],
-   "aliases_ko": [
-    "좌전각"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "왼다발갈래 뒤가지",
-   "name_en": "left posterior fascicle",
-   "group": "conduction",
-   "nodes": [
-    "left_posterior_fascicle"
-   ],
-   "aliases_ko": [
-    "좌후각"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "오른다발갈래",
-   "name_en": "right bundle branch",
-   "group": "conduction",
-   "nodes": [
-    "right_bundle_branch"
-   ],
-   "aliases_ko": [
-    "우각",
-    "오른쪽 다발갈래",
-    "우측 각"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "조절띠",
-   "name_en": "moderator band",
-   "group": "conduction",
-   "nodes": [
-    "moderator_band"
-   ],
-   "aliases_ko": [
-    "중격연변육주",
-    "조절 띠"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "좌심실 푸르키녜 섬유 1",
-   "name_en": "left ventricular Purkinje fibers 1",
-   "group": "purkinje",
-   "nodes": [
-    "left_ventricular_Purkinje_fibers_1"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "좌심실 푸르키녜 섬유 2",
-   "name_en": "left ventricular Purkinje fibers 2",
-   "group": "purkinje",
-   "nodes": [
-    "left_ventricular_Purkinje_fibers_2"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "좌심실 푸르키녜 섬유 3",
-   "name_en": "left ventricular Purkinje fibers 3",
-   "group": "purkinje",
-   "nodes": [
-    "left_ventricular_Purkinje_fibers_3"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "좌심실 푸르키녜 섬유 4",
-   "name_en": "left ventricular Purkinje fibers 4",
-   "group": "purkinje",
-   "nodes": [
-    "left_ventricular_Purkinje_fibers_4"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "좌심실 푸르키녜 섬유 5",
-   "name_en": "left ventricular Purkinje fibers 5",
-   "group": "purkinje",
-   "nodes": [
-    "left_ventricular_Purkinje_fibers_5"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "좌심실 푸르키녜 섬유 6",
-   "name_en": "left ventricular Purkinje fibers 6",
-   "group": "purkinje",
-   "nodes": [
-    "left_ventricular_Purkinje_fibers_6"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "좌심실 푸르키녜 섬유 7",
-   "name_en": "left ventricular Purkinje fibers 7",
-   "group": "purkinje",
-   "nodes": [
-    "left_ventricular_Purkinje_fibers_7"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "좌심실 푸르키녜 섬유 8",
-   "name_en": "left ventricular Purkinje fibers 8",
-   "group": "purkinje",
-   "nodes": [
-    "left_ventricular_Purkinje_fibers_8"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "우심실 푸르키녜 섬유 1",
-   "name_en": "right ventricular Purkinje fibers 1",
-   "group": "purkinje",
-   "nodes": [
-    "right_ventricular_Purkinje_fibers_1"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "우심실 푸르키녜 섬유 2",
-   "name_en": "right ventricular Purkinje fibers 2",
-   "group": "purkinje",
-   "nodes": [
-    "right_ventricular_Purkinje_fibers_2"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "우심실 푸르키녜 섬유 3",
-   "name_en": "right ventricular Purkinje fibers 3",
-   "group": "purkinje",
-   "nodes": [
-    "right_ventricular_Purkinje_fibers_3"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "우심실 푸르키녜 섬유 4",
-   "name_en": "right ventricular Purkinje fibers 4",
-   "group": "purkinje",
-   "nodes": [
-    "right_ventricular_Purkinje_fibers_4"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "우심실 푸르키녜 섬유 5",
-   "name_en": "right ventricular Purkinje fibers 5",
-   "group": "purkinje",
-   "nodes": [
-    "right_ventricular_Purkinje_fibers_5"
-   ],
-   "aliases_ko": [
-    "푸르키녜 섬유",
-    "푸르킨예 섬유",
-    "Purkinje 섬유"
-   ],
-   "made": true
+  "mesh_cleanup": {
+    "zero_or_sub_nanometre_area_faces_removed": 92,
+    "area_threshold_m2": 1e-18,
+    "evaluated_after_float32_rounding": true
   }
- ]
 }

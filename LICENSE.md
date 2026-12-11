@@ -27,6 +27,10 @@ https://creativecommons.org/licenses/by/4.0/
 - 물리 기준판(data/phys-*): CODATA 2022 (NIST), QUDT (CC BY 4.0), PDG 수치; 크기 사다리 그림은 NASA·NOAA·USGS·CDC PHIL (미국 정부 저작물), ESO (CC BY 4.0), RCSB PDB (CC0), 칸마다 meta·data 의 출처가 정본
 - 방사선 표(data/photon-*, xray-lines): NIST 표준 참조 자료 (미국 정부 저작물)
 - 간 짝(models/liver-*): HuBMAP CCF v1.2 (CC BY 4.0), Human Organ Atlas HiP-CT (CC BY 4.0, DOI 10.15151/ESRF-DC-2222689488, 10.15151/ESRF-DC-2222688790), OpenOrganelle jrc_mus-liver (CC BY 4.0)
+- 심장 속·전도계(models/heart-inner*, heart-conduction): HuBMAP Heart Male v1.3 (Browne & Schlehlein, DOI 10.48539/HBM564.WKNG.249, CC BY 4.0); 사실판 심근·심장막: Höhne et al., Segmented Internal Organs of the Visible Human Male, Zenodo 10.5281/zenodo.15882019 (CC BY 4.0)
+- 빠진 근육(models/muscles-gap): NLM Visible Human Project Male 냉동 CT (퍼블릭 도메인), TotalSegmentator 공개 과제 head_muscles·abdominal_muscles 로 로컬 분할 (Wasserthal et al., DOI 10.1148/ryai.230024, 가중치 Apache-2.0), Höhne et al. Zenodo 10.5281/zenodo.15882019 (CC BY 4.0)
+- 모세혈관·적혈구(models/capillary-rbc*): BioImage Archive S-BIAD3187 (Vanderleest & Arboleda-Velasquez), H01 (Shapson-Coe et al. 2024, doi 10.1126/science.adk4858), 적혈구 형상 Waibel et al. (원 세포 Simionato et al.) — 모두 CC BY 4.0, 세부는 meta
+- 피부·손끝·조직 도식(models/skin, thick-skin-fingertip, fingertip, papillary-capillary*, gut-wall, gland-micro, spleen-micro, seminiferous-micro, basic-tissues): 문헌 수치만 썼고 그림·메시는 옮기지 않음(수치 출처는 각 meta). 손끝 겉면 HuBMAP Skin (CC BY 4.0), 진피유두 고리 실측 Nakajima et al. PLOS ONE 2022 (CC BY 4.0)
 - 뼈단위 사실판(models/osteon-real): Østergaard et al. 2023, Zenodo 10.5281/zenodo.7743859 (CC BY 4.0); 내분비 일부 TotalSegmentator (Wasserthal et al., CC BY 4.0)
 - 역사 기준판(data/hist-*): Wikidata (CC0), 국사편찬위원회 우리역사넷 교과 용어·연대기와 숫자 사실만 대조(문장 복제 없음), 현재 지도 Natural Earth (퍼블릭 도메인)
 - 우리가 정리·번역·계산한 부분은 CC BY 4.0 으로 냅니다. 같은 조건 공개(BY-SA) 원자료는 이 패키지에 넣지 않습니다.

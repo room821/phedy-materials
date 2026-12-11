@@ -1,53 +1,26 @@
 {
   "id": "capillary-rbc-3d",
-  "version": 1,
+  "version": "3.0.0-remake",
   "title_ko": "열린 모세혈관 반관과 한 줄 적혈구",
-  "file": "capillary-rbc.glb",
-  "units": "um",
-  "axes": "X=가로, Y=피부 바깥, Z=접선 (um); orientation is in zoom.basis_parent",
-  "source": "BodyParts3D landmarks + cited anatomy/histology; constructed details marked made: true",
-  "license": "CC BY 4.0",
-  "credit": "BodyParts3D, © DBCLS, CC BY 4.0; 근사 구조: room821 phedy-materials / ladder-hand",
   "parts": [
     {
       "name_ko": "내피세포 1",
       "name_en": "Endothelial cell 1",
       "group": "endothelium",
       "nodes": [
-        "endothelial_0_0"
+        "endothelial_0_0__0"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "endothelium",
-      "closed": true,
-      "bounds": [
-        [
-          -3.85,
-          -3.334197804570088,
-          -22.5
-        ],
-        [
-          -1.7500000000000016,
-          4.71489017671731e-16,
-          0.0
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          2.0999999999999988,
-          3.3341978045700884,
-          22.5
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d2afa2",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 요구 내피두께0.2–0.5um 범위에서0.25um 선택(관강6.4um의3.91%). 원본 뇌혈관의 굽이 문맥을 참고하되 관강6.4um를 생성한 도식. 개별 세포 경계는 생성; 원본 세포 분할이 아님.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
         "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -55,45 +28,18 @@
       "name_en": "Endothelial nuclei",
       "group": "nucleus",
       "nodes": [
-        "endothelial_nucleus_0_0",
-        "endothelial_nucleus_0_1",
-        "endothelial_nucleus_1_0",
-        "endothelial_nucleus_1_1",
-        "endothelial_nucleus_2_0",
-        "endothelial_nucleus_2_1"
+        "endothelial_nucleus_0_0__6"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "nucleus",
-      "closed": true,
-      "bounds": [
-        [
-          -4.3507041555161985,
-          -4.8999999999999995,
-          -14.25
-        ],
-        [
-          4.3507041555161985,
-          -1.2499999999999984,
-          14.25
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          8.701408311032397,
-          3.6500000000000012,
-          28.5
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#9c7c94",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 원본의 길쭉한 핵 비례를 참고한 생성 핵. 길이4.2um는 설명용 선택.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
-        "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -101,40 +47,19 @@
       "name_en": "Endothelial cell 2",
       "group": "endothelium",
       "nodes": [
-        "endothelial_0_1"
+        "endothelial_0_1__1"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "endothelium",
-      "closed": true,
-      "bounds": [
-        [
-          -3.85,
-          -3.334197804570088,
-          0.0
-        ],
-        [
-          -1.7500000000000016,
-          4.71489017671731e-16,
-          22.5
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          2.0999999999999988,
-          3.3341978045700884,
-          22.5
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#c99d94",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 요구 내피두께0.2–0.5um 범위에서0.25um 선택(관강6.4um의3.91%). 원본 뇌혈관의 굽이 문맥을 참고하되 관강6.4um를 생성한 도식. 개별 세포 경계는 생성; 원본 세포 분할이 아님.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
         "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -142,40 +67,19 @@
       "name_en": "Endothelial cell 3",
       "group": "endothelium",
       "nodes": [
-        "endothelial_1_0"
+        "endothelial_1_0__2"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "endothelium",
-      "closed": true,
-      "bounds": [
-        [
-          -1.9250000000000018,
-          -3.849761093607235,
-          -22.5
-        ],
-        [
-          1.9249999999999974,
-          -3.0310889132455343,
-          0.0
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          3.849999999999999,
-          0.8186721803617005,
-          22.5
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d6b4a2",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 요구 내피두께0.2–0.5um 범위에서0.25um 선택(관강6.4um의3.91%). 원본 뇌혈관의 굽이 문맥을 참고하되 관강6.4um를 생성한 도식. 개별 세포 경계는 생성; 원본 세포 분할이 아님.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
         "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -183,40 +87,19 @@
       "name_en": "Endothelial cell 4",
       "group": "endothelium",
       "nodes": [
-        "endothelial_1_1"
+        "endothelial_1_1__3"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "endothelium",
-      "closed": true,
-      "bounds": [
-        [
-          -1.9250000000000018,
-          -3.849761093607235,
-          0.0
-        ],
-        [
-          1.9249999999999974,
-          -3.0310889132455343,
-          22.5
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          3.849999999999999,
-          0.8186721803617005,
-          22.5
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#cda69e",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 요구 내피두께0.2–0.5um 범위에서0.25um 선택(관강6.4um의3.91%). 원본 뇌혈관의 굽이 문맥을 참고하되 관강6.4um를 생성한 도식. 개별 세포 경계는 생성; 원본 세포 분할이 아님.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
         "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -224,40 +107,19 @@
       "name_en": "Endothelial cell 5",
       "group": "endothelium",
       "nodes": [
-        "endothelial_2_0"
+        "endothelial_2_0__4"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "endothelium",
-      "closed": true,
-      "bounds": [
-        [
-          1.7499999999999978,
-          -3.33419780457009,
-          -22.5
-        ],
-        [
-          3.85,
-          -8.572527594031472e-16,
-          0.0
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          2.1000000000000023,
-          3.3341978045700893,
-          22.5
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d7b4aa",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 요구 내피두께0.2–0.5um 범위에서0.25um 선택(관강6.4um의3.91%). 원본 뇌혈관의 굽이 문맥을 참고하되 관강6.4um를 생성한 도식. 개별 세포 경계는 생성; 원본 세포 분할이 아님.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
         "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -265,40 +127,19 @@
       "name_en": "Endothelial cell 6",
       "group": "endothelium",
       "nodes": [
-        "endothelial_2_1"
+        "endothelial_2_1__5"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "endothelium",
-      "closed": true,
-      "bounds": [
-        [
-          1.7499999999999978,
-          -3.33419780457009,
-          0.0
-        ],
-        [
-          3.85,
-          -8.572527594031472e-16,
-          22.5
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          2.1000000000000023,
-          3.3341978045700893,
-          22.5
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#bf9693",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 요구 내피두께0.2–0.5um 범위에서0.25um 선택(관강6.4um의3.91%). 원본 뇌혈관의 굽이 문맥을 참고하되 관강6.4um를 생성한 도식. 개별 세포 경계는 생성; 원본 세포 분할이 아님.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
         "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -306,42 +147,18 @@
       "name_en": "Endothelial intercellular junctions",
       "group": "junction",
       "nodes": [
-        "junction_long_0",
-        "junction_long_1",
-        "junction_long_2"
+        "junction_long_0__7"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "junction",
-      "closed": true,
-      "bounds": [
-        [
-          -3.6942658477444277,
-          -3.201973485926736,
-          -22.5
-        ],
-        [
-          1.854265847744425,
-          0.01500000000000045,
-          22.5
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          5.548531695488853,
-          3.2169734859267365,
-          45.0
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#9d706b",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 불규칙한 긴 세포 접합선. 실제 원본 경계가 아님.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
-        "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -349,40 +166,18 @@
       "name_en": "Transverse endothelial junction on half-vessel",
       "group": "junction",
       "nodes": [
-        "junction_circumferential"
+        "junction_circumferential__8"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "junction",
-      "closed": true,
-      "bounds": [
-        [
-          -3.6942650550044065,
-          -3.6940605607934773,
-          -0.015
-        ],
-        [
-          3.6942650550044065,
-          0.00015039145071400734,
-          0.015
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          7.388530110008813,
-          3.6942109522441915,
-          0.03
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#9d706b",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 생성 세포끝을 따라 이어지는 가로 접합선.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
-        "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -390,114 +185,56 @@
       "name_en": "Cutaway capillary basement membrane",
       "group": "basement_membrane",
       "nodes": [
-        "basement_membrane"
+        "basement_membrane__9"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "basement_membrane",
-      "closed": true,
-      "bounds": [
-        [
-          -3.93,
-          -3.93,
-          -22.5
-        ],
-        [
-          3.93,
-          4.812861920649099e-16,
-          22.5
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#d6c8ac",
+      "display_alpha": 0.16,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 열린 반관의 바깥 바닥막.0.12um는 표시 선택값.",
       "source_ids": [
-        "basement"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          7.86,
-          3.9300000000000006,
-          45.0
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "wall"
+      ]
     },
     {
       "name_ko": "혈관주위세포 몸통",
       "name_en": "Pericyte soma",
       "group": "pericyte",
       "nodes": [
-        "pericyte_soma"
+        "pericyte_soma__10"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "pericyte",
-      "closed": true,
-      "bounds": [
-        [
-          -1.2,
-          -5.949999999999999,
-          1.7000000000000002
-        ],
-        [
-          1.2,
-          -3.15,
-          8.3
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#927f9f",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 원본 주피세포의 길쭉한 몸통과 바깥 포옹 형태를 참고한 생성 세포.",
       "source_ids": [
-        "capillary"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          2.4,
-          2.7999999999999994,
-          6.6000000000000005
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "capillary_em"
+      ]
     },
     {
       "name_ko": "혈관주위세포 돌기",
       "name_en": "Circumferential pericyte processes",
       "group": "pericyte",
       "nodes": [
-        "pericyte_process_0",
-        "pericyte_process_1",
-        "pericyte_process_2"
+        "pericyte_process_0__12"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "pericyte",
-      "closed": true,
-      "bounds": [
-        [
-          -4.691258744905009,
-          -4.748831641983339,
-          -11.799158071993988
-        ],
-        [
-          4.691258744905008,
-          -0.5899961067682888,
-          10.049632258450877
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          9.382517489810017,
-          4.158835535215051,
-          21.848790330444864
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#927f9f",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 혈관 바깥을 감싸는 분기 돌기. 표면과 접하며 내부 적혈구와 겹치지 않음.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
-        "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -505,40 +242,18 @@
       "name_en": "Longitudinal pericyte process",
       "group": "pericyte",
       "nodes": [
-        "pericyte_longitudinal"
+        "pericyte_longitudinal__11"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "pericyte",
-      "closed": true,
-      "bounds": [
-        [
-          -0.3,
-          -4.8,
-          -15.0
-        ],
-        [
-          0.3,
-          -4.2,
-          16.0
-        ]
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          0.6,
-          0.5999999999999996,
-          31.0
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      },
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#927f9f",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 몸통에서 길게 뻗는 생성 세로돌기. 원본 좌표 복제가 아님.",
       "source_ids": [
-        "rbc_table",
-        "brief",
-        "rbc",
-        "wall",
-        "capillary",
-        "basement"
+        "capillary_em"
       ]
     },
     {
@@ -546,476 +261,491 @@
       "name_en": "Deformed intraluminal erythrocyte 1",
       "group": "rbc",
       "nodes": [
-        "rbc_0"
+        "rbc_0__13"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "rbc",
-      "closed": true,
-      "bounds": [
-        [
-          -3.1125,
-          -3.1125,
-          -15.813872531722058
-        ],
-        [
-          3.1125,
-          3.1125,
-          -11.555799867999546
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#b73e57",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 관측 적혈구 표면을 기준94um³로 교정 후 반경0.65배/길이2.367배와 컵 전단으로 변형. 낙하산·슬리퍼의 수치 생성 도식. 실제 혈류 영상 분할·막면적 보존·유체해석 아님.",
       "source_ids": [
-        "rbc",
-        "rbc_table"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          6.225,
-          6.225,
-          4.258072663722512
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "rbc_scan",
+        "evans",
+        "rbc_flow2"
+      ]
     },
     {
       "name_ko": "모세혈관 속 적혈구 2",
       "name_en": "Deformed intraluminal erythrocyte 2",
       "group": "rbc",
       "nodes": [
-        "rbc_1"
+        "rbc_1__14"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "rbc",
-      "closed": true,
-      "bounds": [
-        [
-          -3.1125,
-          -3.1125,
-          -1.8138725317220583
-        ],
-        [
-          3.1125,
-          3.1125,
-          2.4442001320004545
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#b73e57",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 관측 적혈구 표면을 기준94um³로 교정 후 반경0.65배/길이2.367배와 컵 전단으로 변형. 낙하산·슬리퍼의 수치 생성 도식. 실제 혈류 영상 분할·막면적 보존·유체해석 아님.",
       "source_ids": [
-        "rbc",
-        "rbc_table"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          6.225,
-          6.225,
-          4.258072663722513
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "rbc_scan",
+        "evans",
+        "rbc_flow2"
+      ]
     },
     {
       "name_ko": "모세혈관 속 적혈구 3",
       "name_en": "Deformed intraluminal erythrocyte 3",
       "group": "rbc",
       "nodes": [
-        "rbc_2"
+        "rbc_2__15"
       ],
       "aliases_ko": [],
       "made": true,
       "kind": "rbc",
-      "closed": true,
-      "bounds": [
-        [
-          -3.1125,
-          -3.1125,
-          12.186127468277942
-        ],
-        [
-          3.1125,
-          3.1125,
-          16.444200132000454
-        ]
-      ],
+      "geometry_status_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님)",
+      "color": "#b73e57",
+      "display_alpha": 1,
+      "geometry_kind": "generated_morphometry",
+      "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 관측 적혈구 표면을 기준94um³로 교정 후 반경0.65배/길이2.367배와 컵 전단으로 변형. 낙하산·슬리퍼의 수치 생성 도식. 실제 혈류 영상 분할·막면적 보존·유체해석 아님.",
       "source_ids": [
-        "rbc",
-        "rbc_table"
-      ],
-      "dimensions_from_mesh": {
-        "extents": [
-          6.225,
-          6.225,
-          4.258072663722512
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+        "rbc_scan",
+        "evans",
+        "rbc_flow2"
+      ]
     },
     {
       "name_ko": "비교용 자유 적혈구(안정 상태)",
       "name_en": "Free comparison erythrocyte, resting biconcave form",
       "group": "rbc_reference",
-      "nodes": [
-        "rbc_rest_reference"
-      ],
+      "nodes": [],
       "aliases_ko": [],
-      "made": true,
+      "made": false,
       "kind": "rbc_reference",
-      "closed": true,
-      "bounds": [
-        [
-          4.75,
-          -3.75,
-          -1.2495767871033259
-        ],
-        [
-          12.25,
-          3.75,
-          1.2495767871033259
-        ]
-      ],
-      "source_ids": [
-        "rbc",
-        "rbc_table"
-      ],
       "role": "reference_outside_lumen",
-      "dimensions_from_mesh": {
-        "extents": [
-          7.5,
-          7.5,
-          2.4991535742066517
-        ],
-        "unit": "um",
-        "meaning_ko": "출력 메시의 경계 상자 범위이며 조직의 정상치가 아니다. 근사 치수의 근거는 dimensions에서 따로 확인한다."
-      }
+      "geometry_status_ko": "모양 없음(못 구함)",
+      "geometry_kind": "unavailable",
+      "approx_ko": "3차 지시로 생성 보충 형상 또는 별도 비교를 제거. 같은 표본의 허용 라이선스 실측 분할 미확보. 원래 부위 이름은 보존.",
+      "color": "#b73e57"
     }
   ],
-  "level": 5,
-  "unit_um": 1,
-  "coordinate_system": "local_micrometre",
-  "dimensions": [
-    {
-      "name_ko": "모세혈관 내경",
-      "made_value": 7,
-      "unit": "um",
-      "reference": "5–8 um BRIEF target",
-      "source_ids": [
-        "brief"
-      ],
-      "tolerance": "±0.01 um",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "혈관 토막 길이",
-      "made_value": 45,
-      "unit": "um",
-      "reference": "illustrative segment",
-      "source_ids": [
-        "brief"
-      ],
-      "tolerance": "±0.01 um",
-      "status": "illustrative"
-    },
-    {
-      "name_ko": "내피세포 벽 두께",
-      "made_value": 0.35,
-      "unit": "um",
-      "reference": "non-nuclear thickness 0.2–0.7 um",
-      "source_ids": [
-        "wall"
-      ],
-      "tolerance": "±0.005 um",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "바닥막 두께",
-      "made_value": 0.08,
-      "unit": "um",
-      "reference": "60–100 nm",
-      "source_ids": [
-        "basement"
-      ],
-      "tolerance": "±0.002 um",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "안정 적혈구 지름",
-      "made_value": 7.5,
-      "unit": "um",
-      "reference": "7.82 ± 0.62 um, BRIEF 7.5",
-      "source_ids": [
-        "rbc",
-        "rbc_table",
-        "brief"
-      ],
-      "tolerance": "±0.01 um",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "안정 적혈구 가장자리 최대 두께",
-      "made_value": 2.5,
-      "unit": "um",
-      "reference": "2.58 ± 0.27 um, BRIEF 2.5",
-      "source_ids": [
-        "rbc",
-        "rbc_table",
-        "brief"
-      ],
-      "tolerance": "±0.01 um",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "안정 적혈구 가운데 두께",
-      "made_value": 1.0,
-      "unit": "um",
-      "reference": "0.81 ± 0.35 um, BRIEF 1.0",
-      "source_ids": [
-        "rbc",
-        "rbc_table",
-        "brief"
-      ],
-      "tolerance": "±0.001 um",
-      "status": "supported_representative"
-    },
-    {
-      "name_ko": "휘어진 적혈구 가로 지름",
-      "made_value": 6.225,
-      "unit": "um",
-      "reference": "7.5 * 0.83; illustrative volume-preserving deformation",
-      "source_ids": [
-        "brief"
-      ],
-      "tolerance": "radial clearance at least 0.38 um",
-      "status": "illustrative"
-    },
-    {
-      "name_ko": "내피 이음부 표시 너비",
-      "made_value": 0.03,
-      "unit": "um",
-      "reference": "geometric marker, not molecular junction measurement",
-      "source_ids": [
-        "brief"
-      ],
-      "tolerance": "±0.001 um",
-      "status": "illustrative"
-    },
-    {
-      "name_ko": "혈관주위세포 크기",
-      "made_value": [
-        2.4,
-        2.8,
-        6.6
-      ],
-      "unit": "um",
-      "reference": "illustrative soma; not population reference",
-      "source_ids": [
-        "capillary"
-      ],
-      "tolerance": "no biological tolerance asserted",
-      "status": "illustrative"
-    }
+  "axes": "X=가로, Y=피부 바깥, Z=접선 (um); orientation is in zoom.basis_parent",
+  "file": "model.glb",
+  "units": "m",
+  "license": "CC BY 4.0 for attributed source geometry; CC0-1.0 for original generated geometry",
+  "credit": "Timothy E. Vanderleest, Joseph F. Arboleda-Velasquez (2026), S-BIAD3187; H01: Alexander Shapson-Coe et al., Lichtman Laboratory / Harvard University and Connectomics at Google (2024), Science doi:10.1126/science.adk4858; Evans & Fung 1972, Improved measurements of the erythrocyte geometry; Guckenberger et al. 2018, Numerical-experimental observation of shape bistability of red blood cells flowing in a microchannel; Dominik J. E. Waibel, Niklas Kiermeyer, Scott Atwell, Bastian Rieck, Matthias Meier, Carsten Marr; original cells Greta Simionato, Konrad Hinkelmann et al.; Dermal Capillary Clearance: Physiology and Modeling, 2005",
+  "source": [
+    "https://www.ebi.ac.uk/biostudies/BioImages/studies/S-BIAD3187",
+    "https://doi.org/10.1016/0026-2862(72)90069-6",
+    "https://arxiv.org/abs/1711.06986",
+    "https://zenodo.org/records/7031924",
+    "https://stacks.cdc.gov/view/cdc/189941/cdc_189941_DS1.pdf"
   ],
   "sources": {
-    "bp3d": {
-      "title": "BodyParts3D 4.0, DBCLS: FJ2810 / FMA7163 and skeleton landmarks",
-      "url": "https://lifesciencedb.jp/bp3d/",
+    "capillary_em": {
+      "title": "Vanderleest & Arboleda-Velasquez 2026, H01 human cerebral cortex vessel V2, corrected 3D labels",
+      "url": "https://www.ebi.ac.uk/biostudies/BioImages/studies/S-BIAD3187",
+      "doi": "10.3389/fcell.2026.1788958",
+      "raw_source": "https://h01-release.storage.googleapis.com/data.html#license",
+      "license": "CC BY 4.0 (underlying H01 data); annotation archive permits unrestricted use under EMBL-EBI terms",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "annotation_license_evidence": "https://www.ebi.ac.uk/bioimage-archive/help-policies/",
+      "license_caveat_ko": "S-BIAD3187 항목 자체에는 License 속성 없음. H01 원자료 CC BY4.0은 명시적으로 확인. 분할 자료에는 BIA 신규 직접제출 CC0/CCBY4 정책 및 별도표기 없는 자료의 EMBL-EBI 무제한 재사용 정책이 적용되는 것으로 판단했음. 항목별 CC0/CCBY 값이 직접 적힌 자료만 허용하는 엄격한 해석에서는 재배포 보류 대상이다.",
+      "credit": "Timothy E. Vanderleest, Joseph F. Arboleda-Velasquez (2026), S-BIAD3187; H01: Alexander Shapson-Coe et al., Lichtman Laboratory / Harvard University and Connectomics at Google (2024), Science doi:10.1126/science.adk4858",
+      "use_ko": "피부 혈관 아님: 성인 사람 대뇌피질. 원본 V2 image00000..00996, 간격4장의 실제 분할. XY4nm 중8칸마다 추출=32nm, Z33nm 중4장마다=132nm. 3600² PNG아닌 TIFF mask. 33um 길이의 한 표본. 26 클래스의 관측 분할에서 표면 추출·경미 평활·단순화; 원형관 생성 없음."
+    },
+    "evans": {
+      "title": "Evans & Fung 1972, Improved measurements of the erythrocyte geometry",
+      "url": "https://doi.org/10.1016/0026-2862(72)90069-6",
+      "doi": "10.1016/0026-2862(72)90069-6",
+      "use_ko": "수치 인용만, 출판 그림·좌표 복제 없음. R0 3.91 um; C0 .207161, C1 2.002558, C2 -1.122762; 기준 체적 94 um³.",
+      "geometry_license": "생성 코드·생성 좌표 CC0; 논문 수치 인용"
+    },
+    "rbc_flow2": {
+      "title": "Guckenberger et al. 2018, Numerical-experimental observation of shape bistability of red blood cells flowing in a microchannel",
+      "url": "https://arxiv.org/abs/1711.06986",
+      "doi": "10.1039/C7SM02272G",
+      "use_ko": "정상 RBC지름약8um와 유동시 croissant/slipper 관찰. 생성 관강지름6.4um는 RBC보다 작게 선택. 생성 RBC는 체적94um³로 맞추되 막면적·유동해석은 하지 않음.",
+      "geometry_license": "수치 인용만; 생성 코드·생성 좌표 CC0-1.0"
+    },
+    "rbc_scan": {
+      "title": "Waibel et al., SHAPR datasets; observed RBC ground-truth volumes from Simionato et al.",
+      "url": "https://zenodo.org/records/7031924",
+      "doi": "10.5281/zenodo.7031924",
       "license": "CC BY 4.0",
-      "evidence": "supplied local OBJ and existing skeleton GLB; load: (x,z,-y)/1000"
-    },
-    "nail": {
-      "title": "Wollina et al. 2001. Calculation of nail plate and nail matrix parameters by 20 MHz ultrasound",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/11301643/",
-      "evidence": "control means 0.397–0.481 mm across digits; not an index-specific 0.5 mm measurement"
-    },
-    "nail_ultrasound": {
-      "title": "Nail unit ultrasound: a complete guide of the nail diseases (2017)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5573700/",
-      "evidence": "plate 0.3–0.65 mm; matrix length 1–5.3 mm, mean 3.4 mm"
-    },
-    "skin_oct": {
-      "title": "Adams et al. Finger pad friction and its role in grip and touch (2013), Fig 1",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3565724/",
-      "evidence": "finger-pad OCT, stratum corneum about 300 um; fingerprint ridge dimensions in Fig 1"
-    },
-    "skin_histology": {
-      "title": "Vela-Romera et al. 2019. Characterization of the human ridged and non-ridged skin",
-      "url": "https://doi.org/10.1007/s00418-018-1701-x",
-      "evidence": "ridged skin 30–60 viable epithelial layers; layer proportions here are teaching choices, not copied measurements"
-    },
-    "duke": {
-      "title": "Duke Histology: UCSF 180 human fingertip and UMich 112 plantar skin",
-      "url": "https://histology.oit.duke.edu/MBS/SysSci/SS-Skin/SS-Skin.html",
-      "evidence": "deep interlocking rete ridges; eccrine coils; Meissner in papillae; Pacinian at dermis/hypodermis"
-    },
-    "meissner": {
-      "title": "Histology, Meissner Corpuscle, StatPearls",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK518980/",
-      "evidence": "diameter 20–40 um, length 80–150 um"
-    },
-    "duke_size": {
-      "title": "Duke DPT Histology: Skin",
-      "url": "https://histology.oit.duke.edu/DPT/Skin/skinHistology.html",
-      "evidence": "Meissner about 150 um long; Pacinian up to 1 mm diameter"
-    },
-    "capillary": {
-      "title": "Braverman 2000. The Cutaneous Microcirculation",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15528510",
-      "evidence": "continuous cutaneous endothelium; external basement membrane can be multilaminar; thin laminae 25–100 nm"
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Dominik J. E. Waibel, Niklas Kiermeyer, Scott Atwell, Bastian Rieck, Matthias Meier, Carsten Marr; original cells Greta Simionato, Konrad Hinkelmann et al.",
+      "use_ko": "obj/0.00_discocyte000306–311.tif의 관측 자료 기반 3D 정답만 사용. SHAPR_results·diffusion predictions 미사용. 64³ 정규화 자료의 표본별 원래 스케일 미제공: 출력은 기준 체적 94 um³로 보정한 실측 모양이며 개별 세포의 실측 크기는 아님."
     },
     "wall": {
-      "title": "Dermal Capillary Clearance: Physiology and Modeling (2005)",
+      "title": "Dermal Capillary Clearance: Physiology and Modeling, 2005",
       "url": "https://stacks.cdc.gov/view/cdc/189941/cdc_189941_DS1.pdf",
-      "evidence": "non-nuclear capillary endothelium 0.2–0.7 um; simplified model uses 0.35 um"
-    },
-    "basement": {
-      "title": "Sarin 2010. Physiologic upper limits of pore size of different blood capillary types",
-      "url": "https://vascularcell.com/index.php/vc/article/download/10.1186-2040-2384-2-14/68?inline=1",
-      "evidence": "continuous non-sinusoidal basement membrane 60–100 nm"
-    },
-    "nailfold": {
-      "title": "Ingegnoli et al. 2013. Nailfold capillary patterns in healthy subjects",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0026286213001027",
-      "evidence": "median projected loop length 207 um; intercapillary distance 143 um. This is axial length, not total centerline arc length"
-    },
-    "glomus": {
-      "title": "Arteriovenous Anastomosis in Human Hand Digital Skin (2021)",
-      "url": "https://www.jstage.jst.go.jp/article/tdcpublication/62/2/62_2020-0036/_pdf",
-      "evidence": "clusters 0.3–0.6 mm; 0.5–1.5 mm below basal layer; channels 10–30 um"
-    },
-    "glomus_3d": {
-      "title": "Arterio-venous Anastomoses of the Sucquet–Hoyer Type (2024)",
-      "url": "https://doi.org/10.1093/mam/ozae012",
-      "evidence": "coiled AV channels, lumina 10–30 um; epithelioid smooth muscle wall"
-    },
-    "rbc": {
-      "title": "Evans and Fung 1972. Improved measurements of the erythrocyte geometry",
-      "url": "https://doi.org/10.1016/0026-2862(72)90069-6",
-      "evidence": "resting biconcave geometry; representative measured diameter 7.82 ± 0.62 um, min thickness 0.81 ± 0.35, max 2.58 ± 0.27 (reported again in RBC shape study Table 1)"
-    },
-    "rbc_table": {
-      "title": "Non-uniform distribution of myosin-mediated forces governs red blood cell membrane curvature (2020), Table 1",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7274484/",
-      "evidence": "Evans–Fung measured ranges, supporting BRIEF target 7.5 / 2.5 / 1.0 um"
-    },
-    "brief": {
-      "title": "BRIEF.md project dimensions",
-      "url": "BRIEF.md",
-      "evidence": "required lumen diameter 5–8 um and RBC targets; other unsourced choices explicitly marked illustrative"
+      "use_ko": "비핵 부위 내피 두께0.2–0.7 um 중0.35 um 선택. 내피 세포 길이·핵·주피세포의 피부 표본별 수치 확보 못 함.",
+      "geometry_license": "생성 코드·생성 좌표 CC0; 논문 수치 인용"
     }
   },
-  "notes_ko": "겹쳐 띄우기/확대 연결: papillary-capillary-3d의 진피유두 모세혈관 고리 유입다리 중심 [-12.0, 44.08163265306122, 0.0] um. 한 단위=1 um. +Y 쪽 절반을 실제로 제거한 반관으로 관 속 휘어진 적혈구 세 개가 한 줄로 보인다. 로컬 +Z가 혈류 방향이고 +Y가 혈관 바깥 방향. 모세혈관 속 적혈구 2 중심 [0,0,0] um에서 기존 hemoglobin-oxy / hemoglobin-deoxy를 별도 분자 좌표로 확대한다. 양오목 안정 치수 7.5 / 2.5 / 1.0 um, 관 내 변형 후 최대 가로지름 6.225 um.",
-  "notes": "겹쳐 띄우기/확대 연결: papillary-capillary-3d의 진피유두 모세혈관 고리 유입다리 중심 [-12.0, 44.08163265306122, 0.0] um. 한 단위=1 um. +Y 쪽 절반을 실제로 제거한 반관으로 관 속 휘어진 적혈구 세 개가 한 줄로 보인다. 로컬 +Z가 혈류 방향이고 +Y가 혈관 바깥 방향. 모세혈관 속 적혈구 2 중심 [0,0,0] um에서 기존 hemoglobin-oxy / hemoglobin-deoxy를 별도 분자 좌표로 확대한다. 양오목 안정 치수 7.5 / 2.5 / 1.0 um, 관 내 변형 후 최대 가로지름 6.225 um.",
-  "limitations_ko": [
-    "적혈구의 안정 형태는 BRIEF 치수로 보정한 양오목 원반이다. 관 안 변형은 체적을 보존하는 압축·굽힘 좌표변환이며 유체-막 역학 계산이나 실측 변형이 아니다. 표면적은 보존하지 않는다.",
-    "혈관주위세포 돌기는 대표 세 개만 보였다. 실제 바닥막은 혈관주위세포도 감싸지만 이 모형의 바닥막은 반원통으로 단순화해 내피만 감싼다.",
-    "내피 이음부는 선택 가능한 가는 표시다. tight/adherens junction 단백질 구조, 소포, glycocalyx는 생략했다. 핵은 세포벽과 겹치는 별도 부품이다.",
-    "비교용 자유 적혈구는 관 옆 x=8.5 um에 놓았다. 관 안 세포로 세지 않는다. 헤모글로빈 파일은 기존 것을 연결하며 기존 분자 meta는 변경하지 않았다."
-  ],
-  "children": [
-    "hemoglobin-oxy",
-    "hemoglobin-deoxy"
-  ],
-  "made": true,
-  "zoom": {
-    "parent": "papillary-capillary-3d",
-    "part": "진피유두 모세혈관 고리",
-    "anchor": [
-      -12.0,
-      44.08163265306122,
-      0.0
+  "approx_ko": "실측 수치로 생성한 도식(모양은 생성, 실측 아님).6.4um 관강 안에 체적94um³ 적혈구3개를 변형해 한 줄로 배치. 내피세포6개와 경계·주피세포는 생성 설명판. 사실판의 납작한 실측 혈관과 구분.",
+  "notes_ko": "색은 수업 구별색. 회전·투명화·가림은 v7 meta.view에 저장. 원래 meta의 id, 부위 key(있을 때), name_ko를 유지. 신뢰할 수 없는 기존 기하는 승계하지 않음.",
+  "coordinate_system": {
+    "unit": "m",
+    "orientation_ko": "모형별 자체 좌표, Y 위, Z 관찰자 쪽"
+  },
+  "status_ko": "3차 형태 검토본",
+  "round": 3,
+  "measurement_constraints": {
+    "nominal_lumen_diameter_um": 6.4,
+    "observed_free_rbc_diameter_um": [
+      8.255900567108313,
+      2.9779363296272914,
+      7.947352062658508
     ],
-    "normal": [
-      0.0,
-      0.0,
-      1.0
-    ],
-    "unit_um": 1,
-    "basis_parent": [
-      [
-        -1.0,
-        0.0,
-        0.0
+    "rbc_reference_volume_um3": 94,
+    "wall_thickness_um": 0.25,
+    "centerline_ko": "관측 뇌혈관 중심선 곡률을0.22배로 완화한 생성 경로. 실제 표본 관강을 확대해서 사실이라 표시한 것이 아님."
+  },
+  "original_title_ko": "열린 모세혈관 반관과 한 줄 적혈구",
+  "constructed_rbc_validation": [
+    {
+      "rbc": 1,
+      "volume_um3": 94.00000000000001,
+      "min_radial_clearance_um": 0.2602664350073045,
+      "all_vertices_inside": true,
+      "x_range_um": [
+        -14.266207725096915,
+        -7.133792274903083
       ],
-      [
-        0.0,
-        0.0,
-        1.0
+      "surface_area_um2": 142.39837336493983
+    },
+    {
+      "rbc": 2,
+      "volume_um3": 93.99999999999999,
+      "min_radial_clearance_um": 0.3692668355789883,
+      "all_vertices_inside": true,
+      "x_range_um": [
+        -3.5661978089769244,
+        3.5661978089769244
       ],
-      [
-        0.0,
-        1.0,
-        0.0
-      ]
+      "surface_area_um2": 141.9865254286249
+    },
+    {
+      "rbc": 3,
+      "volume_um3": 94.0,
+      "min_radial_clearance_um": 0.393219682063882,
+      "all_vertices_inside": true,
+      "x_range_um": [
+        7.133803693714189,
+        14.26619630628581
+      ],
+      "surface_area_um2": 142.3271004086854
+    }
+  ],
+  "view": {
+    "from": [
+      0.12,
+      0.65,
+      1
     ],
-    "local_origin": [
+    "fit": "tight",
+    "distance": 1.09,
+    "target": "all",
+    "up": [
       0,
-      0,
+      1,
       0
-    ],
-    "children": [
-      "hemoglobin-oxy",
-      "hemoglobin-deoxy"
-    ],
-    "anchor_kind": "lumen_center_on_afferent_limb"
-  },
-  "revision": 2,
-  "cutaway": {
-    "removed_half": "Y>0",
-    "remaining_angle_rad": [
-      3.141592653589793,
-      6.283185307179586
-    ],
-    "wall_closed_as_solid": true
-  },
-  "reference_center_um": [
-    8.5,
-    0,
-    0
-  ],
-  "deformation": {
-    "method": "xy *= 0.83; z /= 0.83**2; z += 0.10*x**2; then translate along flow",
-    "volume_conserving_analytic": true,
-    "surface_area_conserving": false,
-    "rest_volume_um3": 87.29970856311934,
-    "deformed_volumes_um3": [
-      87.29970856311934,
-      87.29970856311934,
-      87.29970856311934
     ]
   },
-  "child_links": [
-    {
-      "child": "hemoglobin-oxy",
-      "part": "모세혈관 속 적혈구 2",
-      "anchor": [
-        0,
-        0,
-        0
+  "license_review_ko": "H01 원자료CC BY4.0. S-BIAD3187 파생 주석 항목 자체에는 License 속성이 없어 1차의 엄격한 재배포 라이선스 유보를 유지. 도식판은 생성 망·세포 경계이며 사실판은 원본 표면.",
+  "release_status": "REVIEW_LICENSE_CAVEAT",
+  "geometry_provenance": {
+    "report": "REPORT3.md",
+    "generated_shape_is_scan": false,
+    "coordinates_unit": "m",
+    "first_view": "meta.view"
+  },
+  "geometry_audit": {
+    "endothelial_0_0__0": {
+      "vertices": 3220,
+      "triangles": 6436,
+      "bounds_m": [
+        [
+          -1.6528812451044444e-05,
+          -3.6516956515844164e-06,
+          -4.0476244043445e-06
+        ],
+        [
+          -4.898880357500536e-06,
+          7.309422820206022e-07,
+          -3.039316281602114e-07
+        ]
       ],
-      "normal": [
-        0,
-        1,
-        0
-      ],
-      "unit_um": 0.001,
-      "note_ko": "기존 분자 좌표는 nm: 1 nm=0.001 um. 별도 보기로 열고 기존 meta의 배율을 확인한다."
+      "kind": "generated_morphometry"
     },
-    {
-      "child": "hemoglobin-deoxy",
-      "part": "모세혈관 속 적혈구 2",
-      "anchor": [
-        0,
-        0,
-        0
+    "endothelial_0_1__1": {
+      "vertices": 3220,
+      "triangles": 6436,
+      "bounds_m": [
+        [
+          -1.6548425188873217e-05,
+          -2.667448703133489e-07,
+          -4.049642691613442e-06
+        ],
+        [
+          -4.939603128243728e-06,
+          4.169307993086012e-06,
+          -3.118877876403401e-07
+        ]
       ],
-      "normal": [
-        0,
-        1,
-        0
+      "kind": "generated_morphometry"
+    },
+    "endothelial_1_0__2": {
+      "vertices": 3220,
+      "triangles": 6436,
+      "bounds_m": [
+        [
+          -5.640090100124891e-06,
+          -3.7943209439295455e-06,
+          -3.846023567702042e-06
+        ],
+        [
+          5.60758850608403e-06,
+          -1.7034684436046646e-07,
+          1.4978396734233075e-07
+        ]
       ],
-      "unit_um": 0.001,
-      "note_ko": "기존 분자 좌표는 nm: 1 nm=0.001 um. 별도 보기로 열고 기존 meta의 배율을 확인한다."
+      "kind": "generated_morphometry"
+    },
+    "endothelial_1_1__3": {
+      "vertices": 3220,
+      "triangles": 6436,
+      "bounds_m": [
+        [
+          -5.617912698969437e-06,
+          -3.345430662189375e-07,
+          -3.857638897265122e-06
+        ],
+        [
+          5.404972702366809e-06,
+          3.3488683863782804e-06,
+          1.377468386202689e-07
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "endothelial_2_0__4": {
+      "vertices": 3220,
+      "triangles": 6436,
+      "bounds_m": [
+        [
+          4.808769168193764e-06,
+          -3.657948656811237e-06,
+          -3.314852658793162e-06
+        ],
+        [
+          1.6497765684927176e-05,
+          5.056813560965084e-07,
+          1.2945529926160149e-06
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "endothelial_2_1__5": {
+      "vertices": 3220,
+      "triangles": 6436,
+      "bounds_m": [
+        [
+          4.816430290134745e-06,
+          -1.7299904376322795e-07,
+          -3.3173688748352475e-06
+        ],
+        [
+          1.653680401141086e-05,
+          3.7858716106068493e-06,
+          1.3006384586880123e-06
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "endothelial_nucleus_0_0__6": {
+      "vertices": 1950,
+      "triangles": 3600,
+      "bounds_m": [
+        [
+          -1.288962568399251e-05,
+          -3.2868848028187373e-06,
+          -3.735764501491716e-06
+        ],
+        [
+          1.2852718842468802e-05,
+          3.2036696434378826e-06,
+          -1.2840115650400325e-06
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "junction_long_0__7": {
+      "vertices": 3792,
+      "triangles": 7560,
+      "bounds_m": [
+        [
+          -1.621305169946503e-05,
+          -3.839462516034194e-06,
+          -4.0938274984014615e-06
+        ],
+        [
+          1.6209683605861636e-05,
+          7.521449550768728e-07,
+          1.2956006198832436e-06
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "junction_circumferential__8": {
+      "vertices": 1544,
+      "triangles": 3080,
+      "bounds_m": [
+        [
+          -5.740507227870725e-06,
+          -3.731017655495365e-06,
+          -3.9388403456499856e-06
+        ],
+        [
+          5.6441411953141e-06,
+          3.4612746451631255e-06,
+          1.8142547743851402e-07
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "basement_membrane__9": {
+      "vertices": 3220,
+      "triangles": 6436,
+      "bounds_m": [
+        [
+          -1.687974285537905e-05,
+          -3.964368738577744e-06,
+          -4.2173687803265315e-06
+        ],
+        [
+          1.687092486710458e-05,
+          4.360319798189054e-06,
+          1.298471919503153e-06
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "pericyte_soma__10": {
+      "vertices": 540,
+      "triangles": 1020,
+      "bounds_m": [
+        [
+          -2.4850447481970466e-06,
+          -5.3852599036964185e-06,
+          -2.903660864345341e-06
+        ],
+        [
+          4.499819352438204e-06,
+          -3.276905874733893e-06,
+          4.060952630856551e-08
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "pericyte_longitudinal__11": {
+      "vertices": 1604,
+      "triangles": 3200,
+      "bounds_m": [
+        [
+          -1.6136826098577998e-05,
+          -4.6784391596160515e-06,
+          -2.412445844375895e-06
+        ],
+        [
+          1.604633560273285e-05,
+          -2.592381439868747e-06,
+          -1.513719678030564e-07
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "pericyte_process_0__12": {
+      "vertices": 2808,
+      "triangles": 5600,
+      "bounds_m": [
+        [
+          -9.031901496544009e-06,
+          -4.469932908290039e-06,
+          -4.804350108819835e-06
+        ],
+        [
+          1.2086436269049067e-05,
+          4.464638063765271e-06,
+          -1.0956223562413742e-09
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "rbc_0__13": {
+      "vertices": 12206,
+      "triangles": 24408,
+      "bounds_m": [
+        [
+          -1.4266207725096915e-05,
+          -2.8199341601102834e-06,
+          -3.192918314094318e-06
+        ],
+        [
+          -7.133792274903083e-06,
+          2.661590180408143e-06,
+          1.9757989957370542e-06
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "rbc_1__14": {
+      "vertices": 12206,
+      "triangles": 24408,
+      "bounds_m": [
+        [
+          -3.566197808976924e-06,
+          -2.9602186572529095e-06,
+          -2.8679428755594503e-06
+        ],
+        [
+          3.566197808976924e-06,
+          2.402389862209861e-06,
+          2.315751456247174e-06
+        ]
+      ],
+      "kind": "generated_morphometry"
+    },
+    "rbc_2__15": {
+      "vertices": 12206,
+      "triangles": 24408,
+      "bounds_m": [
+        [
+          7.1338036937141885e-06,
+          -2.4653430625527712e-06,
+          -2.0783373432712806e-06
+        ],
+        [
+          1.4266196306285809e-05,
+          2.9630037892856664e-06,
+          3.1425791867959995e-06
+        ]
+      ],
+      "kind": "generated_morphometry"
     }
+  },
+  "missing_parts_ko": [
+    "비교용 자유 적혈구(안정 상태)"
+  ],
+  "delivery_status": "ready_for_review",
+  "brief3_removals_ko": [
+    "비교용 자유 적혈구(안정 상태)"
   ]
 }

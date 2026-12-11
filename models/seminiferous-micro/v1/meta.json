@@ -1,602 +1,718 @@
 {
- "id": "micro-seminiferous-3d",
- "version": 1,
- "title_ko": "굽슬세정관 단면(버팀세포·생식세포 층·혈액고환장벽·사이질세포)",
- "file": "micro-seminiferous.glb",
- "units": "m",
- "axes": "자기 좌표(몸 좌표 아님, 현미경 묶음). Y=위, 덩이 밑면 y=0. +Z=앞, 앞면 z=0 이 자른 면(조직 슬라이드 면), 덩이는 z<=0. 덩이 가로 x -0.050~+0.050 m, 높이 y 0~0.080 m, 깊이 z -0.0128~0 m. 세정관 축이 Z 라 앞면이 모든 관을 가로로 한가운데에서 자른다.",
- "source": "조직학 교과서(Ross & Pawlina, Junqueira) 표준 치수로 만든 모형. 비교 그림: Wikimedia Commons 고환 조직 사진(Nephron, CC BY-SA 3.0), Zivkovic 외 고환 그림 B(CC BY 4.0)",
- "license": "CC BY 4.0",
- "credit": "room821 phedy-materials, 구조는 조직학 교과서 표준 치수로 만든 모형",
- "parts": [
-  {
-   "name_ko": "세정관 사이 결합조직",
-   "name_en": "Interstitial connective tissue between tubules",
-   "group": "interstitium",
-   "nodes": [
-    "interstitial_ct"
-   ],
-   "aliases_ko": [
-    "사이질",
-    "간질 결합조직",
-    "사이 결합조직"
-   ],
-   "made": true
+  "id": "micro-seminiferous-3d",
+  "title_ko": "굽슬세정관 단면(버팀세포·생식세포 층·혈액고환장벽·사이질세포)",
+  "version": 2,
+  "parts": [
+    {
+      "name_ko": "세정관 사이 결합조직",
+      "name_en": "Interstitial connective tissue between tubules",
+      "group": "interstitium",
+      "nodes": [
+        "p00"
+      ],
+      "aliases_ko": [
+        "사이질",
+        "간질 결합조직",
+        "사이 결합조직"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#f7ebe6",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "사이질세포",
+      "name_en": "Leydig cells (interstitial endocrine cells) in clusters",
+      "group": "interstitium",
+      "nodes": [
+        "p01"
+      ],
+      "aliases_ko": [
+        "라이디히세포",
+        "레이디히세포",
+        "간질세포",
+        "고환사이질세포"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#ed8c8c",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "사이질세포 핵",
+      "name_en": "Leydig cell nucleus",
+      "group": "interstitium",
+      "nodes": [
+        "p02"
+      ],
+      "aliases_ko": [
+        "라이디히세포 핵"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#573d85",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "사이질 모세혈관",
+      "name_en": "Interstitial capillaries between tubules",
+      "group": "interstitium",
+      "nodes": [
+        "p03"
+      ],
+      "aliases_ko": [
+        "모세혈관",
+        "세정관 사이 모세혈관"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#d6292e",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "근육모양세포층",
+      "name_en": "Peritubular myoid cells (smooth muscle-like layer of tubule wall)",
+      "group": "tubule_wall",
+      "nodes": [
+        "p04"
+      ],
+      "aliases_ko": [
+        "근양세포",
+        "근육모양세포",
+        "세정관 둘레 근양세포",
+        "고유층"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#cc6b6b",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "근육모양세포 핵",
+      "name_en": "Myoid cell nucleus (flattened)",
+      "group": "tubule_wall",
+      "nodes": [
+        "p05"
+      ],
+      "aliases_ko": [
+        "근양세포 핵"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#543d80",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "바닥막",
+      "name_en": "Basement membrane of seminiferous tubule",
+      "group": "tubule_wall",
+      "nodes": [
+        "p06"
+      ],
+      "aliases_ko": [
+        "기저막",
+        "세정관 바닥막"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#faf5e6",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "버팀세포",
+      "name_en": "Sertoli cell cytoplasm (supporting cells spanning basement membrane to lumen)",
+      "group": "epithelium",
+      "nodes": [
+        "p07"
+      ],
+      "aliases_ko": [
+        "세르톨리세포",
+        "지지세포",
+        "버팀세포 세포질",
+        "서톨리세포"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#edd6e0",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "버팀세포 핵",
+      "name_en": "Sertoli cell nucleus",
+      "group": "epithelium",
+      "nodes": [
+        "p08"
+      ],
+      "aliases_ko": [
+        "세르톨리세포 핵"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#b8a8d6",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "버팀세포 치밀이음",
+      "name_en": "Sertoli-Sertoli tight junction level (blood-testis barrier)",
+      "group": "epithelium",
+      "nodes": [
+        "p09"
+      ],
+      "aliases_ko": [
+        "혈액고환장벽",
+        "혈액-고환 장벽",
+        "치밀이음",
+        "밀착연접"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#4cb29e",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "정조세포",
+      "name_en": "Spermatogonia (basal compartment germ cells)",
+      "group": "germ",
+      "nodes": [
+        "p10"
+      ],
+      "aliases_ko": [
+        "정원세포",
+        "정조세포"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#ccb2db",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "정조세포 핵",
+      "name_en": "Spermatogonium nucleus",
+      "group": "germ",
+      "nodes": [
+        "p11"
+      ],
+      "aliases_ko": [
+        "정원세포 핵"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#453378",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "일차정모세포",
+      "name_en": "Primary spermatocytes",
+      "group": "germ",
+      "nodes": [
+        "p12"
+      ],
+      "aliases_ko": [
+        "제1정모세포",
+        "1차 정모세포",
+        "정모세포"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#e6c7e0",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "일차정모세포 핵",
+      "name_en": "Primary spermatocyte nucleus",
+      "group": "germ",
+      "nodes": [
+        "p13"
+      ],
+      "aliases_ko": [
+        "정모세포 핵"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#664794",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "둥근 정자세포",
+      "name_en": "Round (early) spermatids",
+      "group": "germ",
+      "nodes": [
+        "p14"
+      ],
+      "aliases_ko": [
+        "정자세포",
+        "정세포",
+        "초기 정자세포"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#f2d4e6",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "둥근 정자세포 핵",
+      "name_en": "Round spermatid nucleus",
+      "group": "germ",
+      "nodes": [
+        "p15"
+      ],
+      "aliases_ko": [
+        "정자세포 핵"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#4c3885",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "긴 정자세포 머리",
+      "name_en": "Elongated spermatid heads (condensed nucleus)",
+      "group": "germ",
+      "nodes": [
+        "p16"
+      ],
+      "aliases_ko": [
+        "후기 정자세포",
+        "정자 머리",
+        "늘어난 정자세포"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#291a4c",
+      "display_alpha": 1
+    },
+    {
+      "name_ko": "정자 꼬리",
+      "name_en": "Spermatozoa tails (flagella) in lumen",
+      "group": "germ",
+      "nodes": [
+        "p17"
+      ],
+      "aliases_ko": [
+        "편모",
+        "정자 편모",
+        "꼬리"
+      ],
+      "made": true,
+      "status": "generated",
+      "status_ko": "수치生成 도식",
+      "evidence_ko": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+      "color": "#9e8cb2",
+      "display_alpha": 1
+    }
+  ],
+  "revision": "remake-tissue-2",
+  "file": "model.glb",
+  "units": "m",
+  "meters_per_unit": 1,
+  "coords": "own",
+  "axes": "Source-specific orientation in metres; see source_evidence. Separate specimens are translated for comparison, never rescaled.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "view": {
+    "from": [
+      0.06,
+      0.16,
+      1
+    ],
+    "target": "all",
+    "fit": "tight",
+    "distance": 1.04,
+    "up": [
+      0,
+      1,
+      0
+    ]
   },
-  {
-   "name_ko": "사이질세포",
-   "name_en": "Leydig cells (interstitial endocrine cells) in clusters",
-   "group": "interstitium",
-   "nodes": [
-    "leydig_cells"
-   ],
-   "aliases_ko": [
-    "라이디히세포",
-    "레이디히세포",
-    "간질세포",
-    "고환사이질세포"
-   ],
-   "made": true
+  "approx_ko": [
+    "실측 수치로 생성한 도식(모양은 생성, 실측 아님). 사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+    "세포 접촉면·위치·분기·뒤틀림·절단 범위는 수업용 생성 매개변수이며 실측 좌표가 아니다. 문헌 수치의 종·표본 차이와 보기용 가정은 source_evidence 및 부위 evidence_ko에 구분했다."
+  ],
+  "limitations_ko": [
+    "개별 표본의 실측 3D 복원이 아니다. 대표 크기와 공간 관계를 읽기 위한 절단 도식이다.",
+    "색은 원래 부위와 공유하는 수업용 구별색이며 실제 조직 고유색이 아니다."
+  ],
+  "sources": [
+    {
+      "url": "https://link.springer.com/article/10.1186/1477-7827-1-107",
+      "role": "numerical facts / morphology description only; no image or coordinates reused",
+      "values": "human tubule mean diameter180µm; germinal epithelium80µm; peritubular layer8µm",
+      "doi": "10.1186/1477-7827-1-107"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0042382",
+      "role": "numerical facts / morphology description only; no image or coordinates reused",
+      "values": "human tubules120–300µm; basal spermatogonia and centripetal differentiation",
+      "doi": "10.1371/journal.pone.0042382"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12685185/",
+      "role": "numerical facts / morphology description only; no image or coordinates reused",
+      "values": "PT-CLEAR3D source shapes used for qualitative comparison only; treated specimen not normal spermatogenesis"
+    }
+  ],
+  "source_evidence": {
+    "seed": 121126,
+    "numeric_constraints": "사람 세정관 지름120–300µm 범위에서180–240µm, 근육모양층8µm. DOI10.1186/1477-7827-1-107 및10.1371/journal.pone.0042382. 세포별 평면 폭·성숙단계 배치는 생성 가정이며 정상 정자발생 순서를 표시한다.",
+    "display_assumptions_um": {
+      "germ_cell_width_range": [
+        8,
+        19
+      ],
+      "nuclei_diameter_range": [
+        4,
+        13
+      ],
+      "tail_diameter": 0.96,
+      "lumen_fraction_of_outer_diameter": 0.29,
+      "cut_depth": 63,
+      "note": "stage-specific cell dimensions and selected cell count are illustrative; not donor measurements"
+    }
   },
-  {
-   "name_ko": "사이질세포 핵",
-   "name_en": "Leydig cell nucleus",
-   "group": "interstitium",
-   "nodes": [
-    "leydig_nucleus"
-   ],
-   "aliases_ko": [
-    "라이디히세포 핵"
-   ],
-   "made": true
+  "original_meta_sha256": "0e0fc09d6aea8fd518dc94feca395bf1567309866b52dc908c792a65c2af5a89",
+  "geometry_provenance": {
+    "method": "irregular contact polygons, stochastic membrane surfaces and nonuniform anatomical lofts",
+    "measured_shape": false,
+    "generated": true,
+    "draco": false
   },
-  {
-   "name_ko": "사이질 모세혈관",
-   "name_en": "Interstitial capillaries between tubules",
-   "group": "interstitium",
-   "nodes": [
-    "interstitial_capillaries"
-   ],
-   "aliases_ko": [
-    "모세혈관",
-    "세정관 사이 모세혈관"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "근육모양세포층",
-   "name_en": "Peritubular myoid cells (smooth muscle-like layer of tubule wall)",
-   "group": "tubule_wall",
-   "nodes": [
-    "myoid_layer"
-   ],
-   "aliases_ko": [
-    "근양세포",
-    "근육모양세포",
-    "세정관 둘레 근양세포",
-    "고유층"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "근육모양세포 핵",
-   "name_en": "Myoid cell nucleus (flattened)",
-   "group": "tubule_wall",
-   "nodes": [
-    "myoid_nucleus"
-   ],
-   "aliases_ko": [
-    "근양세포 핵"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "바닥막",
-   "name_en": "Basement membrane of seminiferous tubule",
-   "group": "tubule_wall",
-   "nodes": [
-    "basement_membrane"
-   ],
-   "aliases_ko": [
-    "기저막",
-    "세정관 바닥막"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "버팀세포",
-   "name_en": "Sertoli cell cytoplasm (supporting cells spanning basement membrane to lumen)",
-   "group": "epithelium",
-   "nodes": [
-    "sertoli_cytoplasm"
-   ],
-   "aliases_ko": [
-    "세르톨리세포",
-    "지지세포",
-    "버팀세포 세포질",
-    "서톨리세포"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "버팀세포 핵",
-   "name_en": "Sertoli cell nucleus",
-   "group": "epithelium",
-   "nodes": [
-    "sertoli_nucleus"
-   ],
-   "aliases_ko": [
-    "세르톨리세포 핵"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "버팀세포 치밀이음",
-   "name_en": "Sertoli-Sertoli tight junction level (blood-testis barrier)",
-   "group": "epithelium",
-   "nodes": [
-    "tight_junction_level"
-   ],
-   "aliases_ko": [
-    "혈액고환장벽",
-    "혈액-고환 장벽",
-    "치밀이음",
-    "밀착연접"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "정조세포",
-   "name_en": "Spermatogonia (basal compartment germ cells)",
-   "group": "germ",
-   "nodes": [
-    "spermatogonia"
-   ],
-   "aliases_ko": [
-    "정원세포",
-    "정조세포"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "정조세포 핵",
-   "name_en": "Spermatogonium nucleus",
-   "group": "germ",
-   "nodes": [
-    "spermatogonium_nucleus"
-   ],
-   "aliases_ko": [
-    "정원세포 핵"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "일차정모세포",
-   "name_en": "Primary spermatocytes",
-   "group": "germ",
-   "nodes": [
-    "primary_spermatocytes"
-   ],
-   "aliases_ko": [
-    "제1정모세포",
-    "1차 정모세포",
-    "정모세포"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "일차정모세포 핵",
-   "name_en": "Primary spermatocyte nucleus",
-   "group": "germ",
-   "nodes": [
-    "spermatocyte_nucleus"
-   ],
-   "aliases_ko": [
-    "정모세포 핵"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "둥근 정자세포",
-   "name_en": "Round (early) spermatids",
-   "group": "germ",
-   "nodes": [
-    "round_spermatids"
-   ],
-   "aliases_ko": [
-    "정자세포",
-    "정세포",
-    "초기 정자세포"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "둥근 정자세포 핵",
-   "name_en": "Round spermatid nucleus",
-   "group": "germ",
-   "nodes": [
-    "spermatid_nucleus"
-   ],
-   "aliases_ko": [
-    "정자세포 핵"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "긴 정자세포 머리",
-   "name_en": "Elongated spermatid heads (condensed nucleus)",
-   "group": "germ",
-   "nodes": [
-    "elongated_spermatid_heads"
-   ],
-   "aliases_ko": [
-    "후기 정자세포",
-    "정자 머리",
-    "늘어난 정자세포"
-   ],
-   "made": true
-  },
-  {
-   "name_ko": "정자 꼬리",
-   "name_en": "Spermatozoa tails (flagella) in lumen",
-   "group": "germ",
-   "nodes": [
-    "sperm_tails"
-   ],
-   "aliases_ko": [
-    "편모",
-    "정자 편모",
-    "꼬리"
-   ],
-   "made": true
+  "source": "Published morphometry constrained teaching schematic",
+  "credit": "Generated tissue geometry: remake-tissue (2026), CC BY 4.0. Numerical facts only from sources; no publication image or mesh copied.",
+  "bytes": 3024040,
+  "glb_sha256": "28c8166a1a96062ea132e060ff313f90a996d43f3092e2c1e7e5e9339c15e961",
+  "mesh_statistics": [
+    {
+      "node": "p00",
+      "triangles": 3840,
+      "bounds_m": [
+        [
+          -0.0002611176629610047,
+          -0.00024870433835432794,
+          -4.542247286502793e-05
+        ],
+        [
+          0.0002530659725892807,
+          0.00024448020115294656,
+          2.5486175611059456e-05
+        ]
+      ]
+    },
+    {
+      "node": "p04",
+      "triangles": 3840,
+      "bounds_m": [
+        [
+          -0.00022321937689506171,
+          -0.0002265663963479204,
+          -3.15e-05
+        ],
+        [
+          0.0002486951969697211,
+          0.00022741846239648483,
+          3.15e-05
+        ]
+      ]
+    },
+    {
+      "node": "p06",
+      "triangles": 3840,
+      "bounds_m": [
+        [
+          -0.00021544182674345676,
+          -0.00021684108464008675,
+          -3.15e-05
+        ],
+        [
+          0.0002377595812121434,
+          0.00021882498540476604,
+          3.15e-05
+        ]
+      ]
+    },
+    {
+      "node": "p12",
+      "triangles": 17222,
+      "bounds_m": [
+        [
+          -0.00020536002597236561,
+          -0.0001959870748237136,
+          -2.0980261998308088e-05
+        ],
+        [
+          0.00019903125632716,
+          0.0001978132445144527,
+          3.098003506224171e-05
+        ]
+      ]
+    },
+    {
+      "node": "p13",
+      "triangles": 17222,
+      "bounds_m": [
+        [
+          -0.00020141393269609845,
+          -0.00019400313168445798,
+          3.0557539780705124e-05
+        ],
+        [
+          0.00019643227890017248,
+          0.00019458081971433997,
+          3.748461719264107e-05
+        ]
+      ]
+    },
+    {
+      "node": "p10",
+      "triangles": 18520,
+      "bounds_m": [
+        [
+          -0.0002132585637389772,
+          -0.0002142820114722101,
+          -2.096712123419786e-05
+        ],
+        [
+          0.00023450093974115496,
+          0.00021636744375790043,
+          3.096713500803498e-05
+        ]
+      ]
+    },
+    {
+      "node": "p11",
+      "triangles": 17222,
+      "bounds_m": [
+        [
+          -0.0002118300331195455,
+          -0.00021516736770288818,
+          3.054251768256076e-05
+        ],
+        [
+          0.0002309698190827062,
+          0.0002153508870439461,
+          3.777108470513589e-05
+        ]
+      ]
+    },
+    {
+      "node": "p14",
+      "triangles": 17580,
+      "bounds_m": [
+        [
+          -0.0001807873484053163,
+          -0.0001709476564759704,
+          -2.0964606578963678e-05
+        ],
+        [
+          0.00016824191471773587,
+          0.0001737897877142376,
+          3.096085847011981e-05
+        ]
+      ]
+    },
+    {
+      "node": "p15",
+      "triangles": 34048,
+      "bounds_m": [
+        [
+          -0.00017761236998637897,
+          -0.0001668955208331283,
+          3.056348494620402e-05
+        ],
+        [
+          0.00016758824827481144,
+          0.00016941224996639843,
+          3.7311652888856e-05
+        ]
+      ]
+    },
+    {
+      "node": "p07",
+      "triangles": 9216,
+      "bounds_m": [
+        [
+          -0.00020910252938963932,
+          -0.00020468382729490052,
+          2.4205136321774157e-05
+        ],
+        [
+          0.00020603672815866408,
+          0.0002081402455054465,
+          2.979486367822584e-05
+        ]
+      ]
+    },
+    {
+      "node": "p08",
+      "triangles": 11664,
+      "bounds_m": [
+        [
+          -0.00021421220784390805,
+          -0.00021271152832325472,
+          3.305601332338855e-05
+        ],
+        [
+          0.0002093514084010155,
+          0.00021842989616918857,
+          3.883218726553137e-05
+        ]
+      ]
+    },
+    {
+      "node": "p09",
+      "triangles": 3888,
+      "bounds_m": [
+        [
+          -0.00020376435078030283,
+          -0.00019417621387657447,
+          2.8143234137058823e-05
+        ],
+        [
+          0.00020315055956684358,
+          0.00020193265077685248,
+          3.225676586294118e-05
+        ]
+      ]
+    },
+    {
+      "node": "p16",
+      "triangles": 29792,
+      "bounds_m": [
+        [
+          -0.00016463082779779345,
+          -0.00015491785201771804,
+          2.9986206032864364e-05
+        ],
+        [
+          0.00015266533317761212,
+          0.00015879311635726072,
+          3.395448400897121e-05
+        ]
+      ]
+    },
+    {
+      "node": "p17",
+      "triangles": 27360,
+      "bounds_m": [
+        [
+          -0.00016312052166282345,
+          -0.00015031741503265727,
+          2.4641428399452726e-05
+        ],
+        [
+          0.00015152598062368556,
+          0.00015727763440261743,
+          3.6260141707937256e-05
+        ]
+      ]
+    },
+    {
+      "node": "p05",
+      "triangles": 10192,
+      "bounds_m": [
+        [
+          -0.00022690696252779312,
+          -0.00022343553567122333,
+          3.224838454280797e-05
+        ],
+        [
+          0.000223136533238035,
+          0.00022574920964280767,
+          3.576561560354856e-05
+        ]
+      ]
+    },
+    {
+      "node": "p01",
+      "triangles": 11340,
+      "bounds_m": [
+        [
+          -0.0002396096574880311,
+          -0.0002368660403433408,
+          1.6464967438751237e-05
+        ],
+        [
+          0.00022743867936459065,
+          0.0002387117973670306,
+          3.514003513460956e-05
+        ]
+      ]
+    },
+    {
+      "node": "p02",
+      "triangles": 8960,
+      "bounds_m": [
+        [
+          -0.00023836419027494288,
+          -0.00023162257372162613,
+          3.077504608634284e-05
+        ],
+        [
+          0.0002243072768988475,
+          0.00023571827348343303,
+          3.520985834633188e-05
+        ]
+      ]
+    },
+    {
+      "node": "p03",
+      "triangles": 774,
+      "bounds_m": [
+        [
+          -3.776043705957038e-05,
+          -0.00023064639250895068,
+          2.3052527176006864e-05
+        ],
+        [
+          8.850235183729984e-06,
+          0.00022826062999394122,
+          3.411063891430363e-05
+        ]
+      ]
+    }
+  ],
+  "missing_parts": [],
+  "status": "generated_schematic",
+  "status_ko": "문헌 수치 기반 도식",
+  "quality_gate": {
+    "structural_validation": "pass",
+    "human_anatomy_review": "BRIEF3.md에서 2차 도식 통과; 형상 그대로 보존",
+    "v7_webgl": "pass",
+    "khronos_errors": 0,
+    "khronos_warnings": 0,
+    "screenshots": "review3/micro-seminiferous-3d.png"
   }
- ],
- "coords": "own",
- "scale": "1 m = 5 mm, 1 µm = 0.0002 m(micro-glands·간소엽·콩팥단위 묶음과 같은 배율). 덩이 500 x 400 x 64 µm. 세정관 바깥 지름 약 196~209 µm(이웃과 약 18 µm 틈), 근육모양세포층 4 µm, 바닥막 1.6 µm(실제 약 0.5~1 µm, 보이게 두껍게), 상피 높이 약 60~70 µm, 속공간 지름 약 65~80 µm. 정조세포 약 10 x 12 µm, 버팀세포 핵 약 12 x 7 µm, 일차정모세포 지름 약 16 µm(핵 10 µm), 둥근 정자세포 지름 약 8.4 µm(핵 6 µm), 긴 정자세포 머리 약 4.8 x 2.6 µm, 정자 꼬리 굵기 약 1.3 µm(실제 약 0.5~1 µm, 보이게 굵게). 치밀이음 높이: 바닥막 안쪽에서 13.5 µm. 사이질세포 지름 약 15~17 µm(핵 7.7 µm), 모세혈관 지름 10 µm.",
- "notes": "굽슬세정관 여러 개를 가로로 자른 덩이(앞면 z=0 이 조직 슬라이드 면). 세정관 벽은 바깥에서부터 근육모양세포층(납작한 핵) -> 바닥막 -> 상피. 상피는 버팀세포 세포질이 바닥막에서 속공간까지 이어진 매끈한 덩이이고(세포 경계는 광학현미경에서 잘 안 보여 홈을 파지 않음), 생식세포가 그 사이에 층으로 박혀 있음: 바닥에 정조세포와 버팀세포 핵, 그 위 치밀이음 높이(혈액고환장벽: 아래는 바닥 칸, 위는 속공간 쪽 칸), 가운데 일차정모세포, 그 위 둥근 정자세포, 속공간 가장자리에 긴 정자세포 머리(버팀세포 오목에 박힘)와 속공간으로 뻗은 정자 꼬리. 앞면·뒷면·옆면·윗면·밑면에 보이는 세포는 모두 가운데가 그 면 위에 있어 한가운데가 잘려 보인다(세포 몸·핵 단면). 덩이 안쪽(보이지 않는 곳)에는 생식세포를 두지 않았다(속공간 가장자리 긴 정자세포 머리와 꼬리만 덩이 안에 온전히). 세정관 사이(특히 세 관이 만나는 세모꼴 자리)에 사이질세포 무리와 모세혈관, 남는 곳은 결합조직. 이차정모세포·림프관·대식세포·적혈구는 없음. 관마다 정자 발생 단계 차이는 속공간 머리·꼬리 수로만 조금 다르게 했다.",
- "regions": {
-  "tubule_wall": "세정관 벽(근육모양세포층·바닥막)",
-  "epithelium": "버팀세포와 치밀이음",
-  "germ": "생식세포 층",
-  "interstitium": "세정관 사이(사이질세포·모세혈관·결합조직)"
- },
- "paths": {
-  "정자 발생 길": [
-   [
-    0.00783,
-    0.03627,
-    0.0
-   ],
-   [
-    0.00745,
-    0.03562,
-    0.0
-   ],
-   [
-    0.00708,
-    0.03497,
-    0.0
-   ],
-   [
-    0.00672,
-    0.03435,
-    0.0
-   ],
-   [
-    0.00635,
-    0.03372,
-    0.0
-   ],
-   [
-    0.00599,
-    0.03309,
-    0.0
-   ],
-   [
-    0.00563,
-    0.03246,
-    0.0
-   ],
-   [
-    0.00528,
-    0.03186,
-    0.0
-   ],
-   [
-    0.00493,
-    0.03125,
-    0.0
-   ],
-   [
-    0.00458,
-    0.03064,
-    0.0
-   ],
-   [
-    0.00423,
-    0.03004,
-    0.0
-   ],
-   [
-    0.0039,
-    0.02946,
-    0.0
-   ],
-   [
-    0.00356,
-    0.02888,
-    0.0
-   ],
-   [
-    0.00323,
-    0.02831,
-    0.0
-   ],
-   [
-    0.00293,
-    0.02778,
-    0.0
-   ],
-   [
-    0.00262,
-    0.02726,
-    0.0
-   ],
-   [
-    0.00232,
-    0.02673,
-    0.0
-   ],
-   [
-    0.00202,
-    0.0262,
-    0.0
-   ],
-   [
-    0.00171,
-    0.02568,
-    0.0
-   ],
-   [
-    0.00139,
-    0.02512,
-    0.0
-   ],
-   [
-    0.00107,
-    0.02457,
-    0.0
-   ],
-   [
-    0.00075,
-    0.02401,
-    0.0
-   ],
-   [
-    0.00043,
-    0.02346,
-    0.0
-   ],
-   [
-    0.00011,
-    0.0229,
-    0.0
-   ],
-   [
-    -0.00021,
-    0.02235,
-    0.0
-   ]
-  ],
-  "테스토스테론 길(세정관 쪽)": [
-   [
-    0.00983,
-    0.03913,
-    0.0
-   ],
-   [
-    0.01029,
-    0.03987,
-    0.0
-   ],
-   [
-    0.01063,
-    0.0404,
-    0.0
-   ],
-   [
-    0.01096,
-    0.04094,
-    0.0
-   ],
-   [
-    0.01137,
-    0.0416,
-    0.0
-   ],
-   [
-    0.01178,
-    0.04225,
-    0.0
-   ],
-   [
-    0.01219,
-    0.04291,
-    0.0
-   ],
-   [
-    0.01257,
-    0.0435,
-    0.0
-   ],
-   [
-    0.01294,
-    0.04409,
-    0.0
-   ],
-   [
-    0.01331,
-    0.04469,
-    0.0
-   ],
-   [
-    0.01368,
-    0.04528,
-    0.0
-   ]
-  ],
-  "테스토스테론 길(모세혈관 쪽)": [
-   [
-    0.00983,
-    0.03913,
-    0.0
-   ],
-   [
-    0.00892,
-    0.03944,
-    0.0
-   ],
-   [
-    0.008,
-    0.03974,
-    -0.0004
-   ]
-  ]
- },
- "stats": {
-  "tubules_in_block": 10,
-  "tubule_diam_um": [
-   196,
-   209
-  ],
-  "cells": {
-   "sertoli_nucleus": 210,
-   "spermatogonia": 227,
-   "spermatocytes": 292,
-   "spermatids": 429,
-   "heads_plane": 449,
-   "myoid_nucleus": 134
-  },
-  "lumen_heads": 388,
-  "tails": 269,
-  "leydig_cells": 514,
-  "leydig_front_nuclei": 94,
-  "capillaries": 16
- },
- "check": {
-  "sertoli cytoplasm": {
-   "bodies": 33,
-   "watertight": 33,
-   "inverted": 0,
-   "faces": 59116
-  },
-  "tight junction level": {
-   "bodies": 13,
-   "watertight": 13,
-   "inverted": 0,
-   "faces": 8958
-  },
-  "myoid layer": {
-   "bodies": 58,
-   "watertight": 58,
-   "inverted": 0,
-   "faces": 11026
-  },
-  "basement membrane": {
-   "bodies": 54,
-   "watertight": 54,
-   "inverted": 0,
-   "faces": 7624
-  },
-  "leydig cells": {
-   "bodies": 514,
-   "watertight": 514,
-   "inverted": 0,
-   "faces": 40000
-  },
-  "capillaries": {
-   "bodies": 16,
-   "watertight": 16,
-   "inverted": 0,
-   "faces": 4998
-  },
-  "interstitial CT": {
-   "bodies": 132,
-   "watertight": 132,
-   "inverted": 0,
-   "faces": 8728
-  },
-  "spermatogonia body": {
-   "bodies": 227,
-   "watertight": 227,
-   "inverted": 0,
-   "faces": 25424
-  },
-  "spermatogonia nucleus": {
-   "bodies": 227,
-   "watertight": 227,
-   "inverted": 0,
-   "faces": 12712
-  },
-  "spermatocytes body": {
-   "bodies": 292,
-   "watertight": 292,
-   "inverted": 0,
-   "faces": 56064
-  },
-  "spermatocytes nucleus": {
-   "bodies": 292,
-   "watertight": 292,
-   "inverted": 0,
-   "faces": 28032
-  },
-  "spermatids body": {
-   "bodies": 429,
-   "watertight": 429,
-   "inverted": 0,
-   "faces": 34320
-  },
-  "spermatids nucleus": {
-   "bodies": 429,
-   "watertight": 429,
-   "inverted": 0,
-   "faces": 17160
-  },
-  "sertoli_nucleus": {
-   "bodies": 210,
-   "watertight": 210,
-   "inverted": 0,
-   "faces": 17640
-  },
-  "heads_plane": {
-   "bodies": 449,
-   "watertight": 449,
-   "inverted": 0,
-   "faces": 14368
-  },
-  "myoid_nucleus": {
-   "bodies": 134,
-   "watertight": 134,
-   "inverted": 0,
-   "faces": 6432
-  },
-  "lumen heads": {
-   "bodies": 388,
-   "watertight": 388,
-   "inverted": 0,
-   "faces": 31040
-  },
-  "leydig nuclei": {
-   "bodies": 94,
-   "watertight": 94,
-   "inverted": 0,
-   "faces": 7896
-  },
-  "tails": {
-   "bodies": 269,
-   "watertight": 269,
-   "inverted": 0,
-   "faces": 34432
-  }
- }
 }
