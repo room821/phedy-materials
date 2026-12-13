@@ -1032,7 +1032,7 @@
     {
       "id": "model-viewer",
       "kind": "part",
-      "ref": "1.17.0-dev.1",
+      "ref": "1.16.1",
       "title_ko": "3D 모형 보기 부품",
       "title_en": "3D model viewer part",
       "keywords": [
@@ -4149,7 +4149,7 @@
     {
       "id": "heart-conduction-3d",
       "kind": "model3d",
-      "ref": "1.17.0-dev.1",
+      "ref": "1.16.1",
       "title_ko": "(도식) 심장 전도계(굴심방결절·방실결절·히스다발·다발갈래·푸르키녜 그물, 반투명 실측 심장 안, heart-inner-3d 와 겹쳐 씀)",
       "subject_ko": [
         "해부학",
@@ -16649,7 +16649,7 @@
     {
       "id": "papillary-capillary-real-3d",
       "kind": "model3d",
-      "ref": "1.17.0-dev.1",
+      "ref": "1.16.1",
       "title_ko": "손톱주름 모세혈관 2D 추적선 · 깊이 미확보",
       "subject_ko": [
         "해부학",
@@ -16698,7 +16698,7 @@
     {
       "id": "capillary-rbc-real-3d",
       "kind": "model3d",
-      "ref": "1.17.0-dev.1",
+      "ref": "1.16.1",
       "title_ko": "고정 뇌 모세혈관과 별도 자유 적혈구 표면",
       "subject_ko": [
         "해부학",
@@ -17215,7 +17215,7 @@
     {
       "id": "science-kit",
       "kind": "dataset",
-      "ref": "1.17.0-dev.1",
+      "ref": "1.16.1",
       "title_ko": "과학 실험 재료 · 기구 명세와 계산 모듈",
       "subject_ko": [
         "물리학",
@@ -17253,21 +17253,291 @@
         "방사성붕괴",
         "흡수판",
         "물질별 감쇠",
-        "감쇠 실험"
+        "감쇠 실험",
+        "탄성력",
+        "용수철 상수",
+        "훅의 법칙",
+        "진자 운동",
+        "진자 주기",
+        "옴의 법칙",
+        "직류 회로",
+        "분취량",
+        "부피 플라스크",
+        "광로",
+        "흡광계수",
+        "비어 법칙",
+        "빛의 투과율",
+        "투광도",
+        "흡광도에 따른 투과율",
+        "총배율",
+        "현미경 배율",
+        "시야 지름",
+        "대물 마이크로미터",
+        "진원 거리",
+        "초기 미동",
+        "도착 시간차",
+        "PS시",
+        "PS 시간",
+        "감쇠계수",
+        "선감약계수",
+        "광자 감쇠",
+        "반감기",
+        "방사성 붕괴"
       ],
       "files": {
         "module": "data/science-kit/v1/index.js",
         "guide": "data/science-kit/v1/guide.md"
       },
-      "notes_ko": "# 과학 실험 재료\nindex.js의 kit.tools는 기구의 역할과 물리량을 나타내는 명세다. 기구 사진이나 3D 형상은 제공하지 않는다.\nkit.models는 식과 입력 단위·예시 범위·근거·한계다. find('큐벳')으로 필요한 기구를 쓰는 모델을 찾는다.\nrun('current',{voltage:6,resistance:300})은 20 mA를 반환한다. 모든 수치는 명시 단위로 입력한다.\n기본 범위는 가상 실험용이다. 장비 사양이나 안전 한계에 사용할 수 없다. origin=calculated를 실측으로 표시하지 않는다.\n기본 물 감쇠계수만 NIST SRD 126의 photon-attenuation 표를 따른다. 나머지 초기값은 예시다.\n\n물질과 에너지를 바꿀 때는 별도 photon-attenuation의 data.js 기본 객체를 coefficient(data,'water',60)에 전달한다. 반환한 mu를 run('attenuation',{mu,thickness:1})에 사용한다. 에너지 단위는 keV, 두께는 cm다. 단일 행으로 특정할 수 없는 에너지와 중복 흡수단은 거절한다. 물질·밀도·에너지·근거를 결과에 함께 보관한다.\n\n기구 형상은 science-equipment에서 같은 도구 ID로 조회한다. 실제 실험 조건과 표시 사양은 checkFit으로 대조한다.\n",
+      "notes_ko": "# 과학 실험 재료\nindex.js의 kit.tools는 기구의 역할과 물리량을 나타내는 명세다. 기구 사진이나 3D 형상은 제공하지 않는다.\nkit.models는 식과 입력 단위·예시 범위·근거·한계다. find('큐벳')으로 필요한 기구를 쓰는 모델을 찾는다.\nrun('current',{voltage:6,resistance:300})은 20 mA를 반환한다. 모든 수치는 명시 단위로 입력한다.\n기본 범위는 가상 실험용이다. 장비 사양이나 안전 한계에 사용할 수 없다. origin=calculated를 실측으로 표시하지 않는다.\n기본 물 감쇠계수만 NIST SRD 126의 photon-attenuation 표를 따른다. 나머지 초기값은 예시다.\n\n물질과 에너지를 바꿀 때는 별도 photon-attenuation의 data.js 기본 객체를 coefficient(data,'water',60)에 전달한다. 반환한 mu를 run('attenuation',{mu,thickness:1})에 사용한다. 에너지 단위는 keV, 두께는 cm다. 단일 행으로 특정할 수 없는 에너지와 중복 흡수단은 거절한다. 물질·밀도·에너지·근거를 결과에 함께 보관한다.\n\n기구 형상은 science-equipment에서 같은 도구 ID로 조회한다. 실제 실험 조건과 표시 사양은 checkFit으로 대조한다.\n\n반가층을 묻는 경우 run('attenuation')의 투과율(%)을 그대로 답하면 안 된다. related에서 photon-attenuation의 data 모듈을 불러온다. 같은 에너지에서 halfValueLayer(data,'water',60)과 halfValueLayer(data,'cortical-bone',60)을 비교한다. value는 단색 좁은 빔에서 ln(2)/μ로 계산한 두께(cm)다. basis에 물질·밀도·에너지·선감쇠계수를 보존한다. 1 cm 고정 흡수판 모형으로 다른 두께를 표현하지 않는다.\n",
       "credit": "Room821 · 물 기본값 NIST SRD 126",
       "license": "PolyForm Noncommercial 1.0.0 (상업 사용은 주식회사 룸821 허락)",
-      "approx_ko": "이상식 계산값이며 실제 측정 데이터 아님"
+      "approx_ko": "이상식 계산값이며 실제 측정 데이터 아님",
+      "experiments": [
+        {
+          "id": "spring",
+          "name": "훅의 법칙",
+          "terms": [
+            "훅의 법칙",
+            "용수철",
+            "탄성력",
+            "용수철 상수",
+            "훅의 법칙"
+          ],
+          "tools": [
+            "spring",
+            "ruler"
+          ],
+          "output": {
+            "key": "force",
+            "label": "힘의 크기",
+            "unit": "N"
+          }
+        },
+        {
+          "id": "pendulum",
+          "name": "단진자 주기",
+          "terms": [
+            "단진자 주기",
+            "진자 운동",
+            "단진자",
+            "진자 주기"
+          ],
+          "tools": [
+            "bob",
+            "ruler",
+            "timer"
+          ],
+          "output": {
+            "key": "period",
+            "label": "주기",
+            "unit": "s"
+          }
+        },
+        {
+          "id": "current",
+          "name": "옴의 법칙",
+          "terms": [
+            "옴의 법칙",
+            "전류계",
+            "옴의 법칙",
+            "직류 회로"
+          ],
+          "tools": [
+            "source",
+            "resistor",
+            "ammeter"
+          ],
+          "output": {
+            "key": "current",
+            "label": "전류",
+            "unit": "mA"
+          }
+        },
+        {
+          "id": "dilution",
+          "name": "용액 희석",
+          "terms": [
+            "용액 희석",
+            "피펫",
+            "분취량",
+            "희석",
+            "부피 플라스크"
+          ],
+          "tools": [
+            "pipette",
+            "flask"
+          ],
+          "output": {
+            "key": "concentration",
+            "label": "농도",
+            "unit": "mol/L"
+          }
+        },
+        {
+          "id": "absorbance",
+          "name": "비어 람베르트 법칙",
+          "terms": [
+            "비어 람베르트 법칙",
+            "광로",
+            "흡광계수",
+            "비어 법칙",
+            "흡광도"
+          ],
+          "tools": [
+            "cuvette",
+            "photometer"
+          ],
+          "output": {
+            "key": "absorbance",
+            "label": "흡광도",
+            "unit": "1"
+          }
+        },
+        {
+          "id": "transmission",
+          "name": "빛의 투과율",
+          "terms": [
+            "빛의 투과율",
+            "빛의 투과율",
+            "투광도",
+            "흡광도에 따른 투과율"
+          ],
+          "tools": [
+            "cuvette",
+            "photometer"
+          ],
+          "output": {
+            "key": "transmission",
+            "label": "투과율",
+            "unit": "%"
+          }
+        },
+        {
+          "id": "microscope",
+          "name": "현미경 총배율",
+          "terms": [
+            "현미경 총배율",
+            "총배율",
+            "현미경 배율"
+          ],
+          "tools": [
+            "eyepiece",
+            "objective"
+          ],
+          "output": {
+            "key": "magnification",
+            "label": "총배율",
+            "unit": "×"
+          }
+        },
+        {
+          "id": "field",
+          "name": "현미경 시야 지름",
+          "terms": [
+            "현미경 시야 지름",
+            "시야수",
+            "시야 지름",
+            "대물 마이크로미터"
+          ],
+          "tools": [
+            "eyepiece",
+            "objective",
+            "scale"
+          ],
+          "output": {
+            "key": "field",
+            "label": "시야 지름",
+            "unit": "mm"
+          }
+        },
+        {
+          "id": "travel",
+          "name": "지진파 주시",
+          "terms": [
+            "지진파 주시",
+            "지진파",
+            "진원 거리"
+          ],
+          "tools": [
+            "station",
+            "layer",
+            "timer"
+          ],
+          "output": {
+            "key": "time",
+            "label": "도달 시간",
+            "unit": "s"
+          }
+        },
+        {
+          "id": "arrivalGap",
+          "name": "P파 S파 도착 시간차",
+          "terms": [
+            "P파 S파 도착 시간차",
+            "초기 미동",
+            "도착 시간차",
+            "PS시",
+            "PS 시간"
+          ],
+          "tools": [
+            "station",
+            "layer",
+            "timer"
+          ],
+          "output": {
+            "key": "gap",
+            "label": "도착 시간차",
+            "unit": "s"
+          }
+        },
+        {
+          "id": "attenuation",
+          "name": "감쇠 반가층",
+          "terms": [
+            "감쇠 반가층",
+            "반가층",
+            "감쇠계수",
+            "선감약계수",
+            "광자 감쇠"
+          ],
+          "tools": [
+            "slab",
+            "counter"
+          ],
+          "output": {
+            "key": "relative",
+            "label": "상대 투과율",
+            "unit": "%"
+          }
+        },
+        {
+          "id": "decay",
+          "name": "방사성 붕괴",
+          "terms": [
+            "방사성 붕괴",
+            "반감기",
+            "방사성 붕괴"
+          ],
+          "tools": [
+            "counter",
+            "timer"
+          ],
+          "output": {
+            "key": "relative",
+            "label": "남은 비율",
+            "unit": "%"
+          }
+        }
+      ],
+      "related": [
+        "science-equipment",
+        "photon-attenuation"
+      ]
     },
     {
       "id": "science-equipment",
       "kind": "dataset",
-      "ref": "1.17.0-dev.1",
+      "ref": "1.16.1",
       "title_ko": "실험 기구 3D 형상 · 기구 18종과 부위별 연결점",
       "subject_ko": [
         "물리학",
@@ -17324,7 +17594,116 @@
       "notes_ko": "# 실험 기구 형상 18종\n\n영점·입구·광축·단자를 가진 독립 GLB 모음. 수업 화면·색칠 정책·측정 순서는 포함하지 않는다. 특정 제조사 기기의 스캔이 아니다. 설계 형상과 기구 규격 예시의 차이는 각 항목의 approx_ko와 sources에서 확인한다.\n\n## 선택해서 불러오기\n\nscience-kit의 도구 ID와 equipment의 키가 같다. 이 폴더의 index.js를 실제 배포된 URL 또는 로컬에서 import한다. 모듈은 목록만 읽고 선택한 파일 하나를 추가 import한다. 아래 코드는 외부의 Three.js GLTFLoader 인스턴스를 사용한다.\n\n```js\nconst {equipment, load, level, seat, checkFit} = await import(moduleURL);\nconst model = async id => (await loader.parseAsync((await load(id)).buffer, '')).scene;\nconst meter = await model('photometer');\nconst cell = await model('cuvette');\ncell.position.set(...seat('photometer','cuvette'));\nmeter.add(cell);\nconst entry = cell.getObjectByName('window_0');\nconst heightM = level('cuvette',2) / 1000;\ncheckFit('pipette',{aliquot:5});\n```\n\n- GLB는 m, Y축 위쪽. ports.xyz_mm과 bounds_mm은 기구 로컬 좌표 mm. seat의 반환은 m다. 몸체에 따라 배율을 따로 정규화하면 조립할 수 없다.\n- parts[].key가 GLB 노드 이름이다. 각 기구 루트 안에서 조회한다. 숫자 표시창은 값을 쓸 수 있도록 비웠다. display_mm과 display 연결점을 사용한다.\n- detail_center_mm과 detail_width_mm이 있으면 세부 관찰용 카메라에 사용한다. 대물 마이크로미터는 +Z에서 정면으로 본다.\n- level(id,mL)은 플라스크·피펫의 내부 단면 부피와 큐벳의 바닥 두께를 반영한 액면 Y값이다. 액체 메시, 메니스커스, 굴절 및 교정 오차는 포함되지 않는다. 마개는 stopper와 ribs를 함께 움직인다.\n- checkFit은 inputs에 포함된 고정 치수만 검사한다. 5 mL 피펫, 50 mL 플라스크, 1 cm 큐벳, 300 Ω 저항기, 40배 대물렌즈, 0.204 m 진자, 1 cm 흡수판과 다른 조건을 같은 외형으로 표시하지 않는다. 다른 값에는 별도 형상 또는 치수 재계산이 필요하다.\n- 분광광도계 원점 기준 셀 바닥은 (71,51,10) mm, 광축 높이는 66 mm다. 광축이 액면보다 높은 조건에는 용액 측정값을 표시하지 않는다. 물리적으로 확인한 결합은 이 기구 쌍뿐이다.\n- layer는 경로 계산용 균질 영역이다. slab은 물성값을 넣기 전의 측정용 판이다. 전자 기기의 내부 회로·광학계, 실제 센서 응답, 교정 자료는 포함하지 않는다.\n- 생성 스크립트는 scripts/equipment/build.py에 있다. NumPy·SciPy·trimesh 4.12.2를 사용했다. 생성한 바이트의 해시는 catalog.json에 기록한다.\n\nspring — 양 끝 고리 인장 용수철\nruler — 150 mm 눈금자\nbob — 단진자 추와 줄\nflask — 50 mL 단일 표선 부피 플라스크\npipette — 5 mL 단일 표선 피펫\ncuvette — 광로 10 mm 큐벳\ntimer — 디지털 초시계\nsource — 가변 직류 전원 공급기\nammeter — 직류 전류계\nresistor — 축형 고정 저항기\nphotometer — 단일 셀 분광광도계\neyepiece — 현미경 접안렌즈\nobjective — 현미경 대물렌즈\nscale — 대물 마이크로미터\nslab — 교체형 흡수판\ncounter — 가상 계수기와 검출 헤드\nstation — 지진 관측용 센서\nlayer — 균질 매질 표본 블록",
       "credit": "Room821, original procedural geometry. Dimensional references in catalog.json.",
       "license": "PolyForm Noncommercial 1.0.0 (상업 사용은 주식회사 룸821 허락)",
-      "approx_ko": "교육용 생성 형상. 기기 스캔·실측·교정 데이터 없음."
+      "approx_ko": "교육용 생성 형상. 기기 스캔·실측·교정 데이터 없음.",
+      "related": [
+        "science-kit"
+      ],
+      "assets": [
+        {
+          "id": "spring",
+          "name_ko": "양 끝 고리 인장 용수철",
+          "fixed": {}
+        },
+        {
+          "id": "ruler",
+          "name_ko": "150 mm 눈금자",
+          "fixed": {}
+        },
+        {
+          "id": "bob",
+          "name_ko": "단진자 추와 줄",
+          "fixed": {
+            "length_m": 0.204
+          }
+        },
+        {
+          "id": "flask",
+          "name_ko": "50 mL 단일 표선 부피 플라스크",
+          "fixed": {
+            "capacity_mL": 50
+          }
+        },
+        {
+          "id": "pipette",
+          "name_ko": "5 mL 단일 표선 피펫",
+          "fixed": {
+            "capacity_mL": 5
+          }
+        },
+        {
+          "id": "cuvette",
+          "name_ko": "광로 10 mm 큐벳",
+          "fixed": {
+            "path_cm": 1
+          }
+        },
+        {
+          "id": "timer",
+          "name_ko": "디지털 초시계",
+          "fixed": {}
+        },
+        {
+          "id": "source",
+          "name_ko": "가변 직류 전원 공급기",
+          "fixed": {}
+        },
+        {
+          "id": "ammeter",
+          "name_ko": "직류 전류계",
+          "fixed": {}
+        },
+        {
+          "id": "resistor",
+          "name_ko": "축형 고정 저항기",
+          "fixed": {
+            "resistance_ohm": 300
+          }
+        },
+        {
+          "id": "photometer",
+          "name_ko": "단일 셀 분광광도계",
+          "fixed": {}
+        },
+        {
+          "id": "eyepiece",
+          "name_ko": "현미경 접안렌즈",
+          "fixed": {}
+        },
+        {
+          "id": "objective",
+          "name_ko": "현미경 대물렌즈",
+          "fixed": {
+            "objective": 40
+          }
+        },
+        {
+          "id": "scale",
+          "name_ko": "대물 마이크로미터",
+          "fixed": {}
+        },
+        {
+          "id": "slab",
+          "name_ko": "교체형 흡수판",
+          "fixed": {
+            "thickness_cm": 1
+          }
+        },
+        {
+          "id": "counter",
+          "name_ko": "가상 계수기와 검출 헤드",
+          "fixed": {}
+        },
+        {
+          "id": "station",
+          "name_ko": "지진 관측용 센서",
+          "fixed": {}
+        },
+        {
+          "id": "layer",
+          "name_ko": "균질 매질 표본 블록",
+          "fixed": {}
+        }
+      ]
     }
   ]
 }

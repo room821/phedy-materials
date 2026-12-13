@@ -81,3 +81,8 @@ export function coefficient(data,material,energyKeV){
  if(!(mu>0&&Number.isFinite(mu)))throw new RangeError('계수 확인');
  return {material,energyKeV,mu,unit:'cm⁻¹',density_g_cm3:m.density_g_cm3,source:data.id};
 }
+
+export function halfValueLayer(data,material,energyKeV){
+ const basis=coefficient(data,material,energyKeV);
+ return {key:'hvl',unit:'cm',value:Math.LN2/basis.mu,basis,origin:'calculated'};
+}

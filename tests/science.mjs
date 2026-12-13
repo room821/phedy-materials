@@ -68,3 +68,13 @@ test('declared selections have existing GLB nodes or aliases',()=>{
  }
  assert(checked>=4788);
 });
+test('HVL is a length and halves the incident beam',async()=>{
+ const {halfValueLayer}=await import('../data/science-kit/v1/index.js');
+ const data=JSON.parse(fs.readFileSync('data/photon-attenuation/v1/data.json'));
+ for(const key of ['water','cortical-bone']){
+  const h=halfValueLayer(data,key,60);
+  assert.equal(h.unit,'cm');
+  assert(Math.abs(run('attenuation',{mu:h.basis.mu,thickness:h.value}).value-50)<1e-9);
+ }
+ assert.throws(()=>halfValueLayer(data,'water',61));
+});
