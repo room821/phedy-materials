@@ -50,7 +50,7 @@
 - 심장 속·전도계: HuBMAP 심장 위에 다시 만듦(heart-inner·heart-conduction 은 서로 같은 심장 좌표, 몸 전체·heart-3d 와는 겹치지 않음)
 - 빠진 근육(muscles-gap): 실제 CT 분할(깨물근·관자근·날개근·배근육 등)로 교체, 얼굴 표정근·넓은등근은 못 구해 뺌
 
-과목 기준판 (1.16.0)
+과목 기준판 (1.16.1)
 - 언어: data/lang-families(어족·언어 1,426, Glottolog)·lang-korean(방언·한글 자모·표준 발음·로마자)·lang-phonemes(IPA 107)·lang-features(WALS·Grambank)·lang-ladder·lang-articulation(실측 MRI 성도 단면 22소리), 보기 parts/lang-viewer/v1(언어 지도·계통 나무·IPA 표·자모 표·방언 지도). 이 판에는 지도 보기와 세계 경계도 함께 실음
 - 넙다리뼈 몸통 도식·사실 짝: models/femoral-diaphysis(-real), 사람 CT 실측
 

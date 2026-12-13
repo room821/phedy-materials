@@ -16863,7 +16863,7 @@
     {
       "id": "femoral-diaphysis-3d",
       "kind": "model3d",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "title_ko": "(도식) 넙다리뼈 몸통 반절단(치밀뼈·뼈막·뼈속막·골수안·적색·황색골수·영양동맥, 실측 CT 모양을 정리)",
       "subject_ko": [
         "해부학",
@@ -16927,7 +16927,7 @@
     {
       "id": "femoral-diaphysis-real-3d",
       "kind": "model3d",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "title_ko": "(사실) 넙다리뼈 몸통 반절단(사람 CT 실측: 치밀뼈 두께 변화·골수안·끝 쪽 해면뼈)",
       "subject_ko": [
         "해부학",
@@ -17012,7 +17012,7 @@
       "usage": "const d = (await import('<data>')).default; // 칸 이름·단위는 meta, 쓰는 법은 guide",
       "credit": "[{\"id\": \"glottolog\", \"name\": \"Glottolog 5.4\", \"url\": \"https://github.com/glottolog/glottolog-cldf/tree/84977fcab99ddca540550ba99984a32e908a7fcf\", \"license\": \"CC BY 4.0\", \"license_url\": \"https://creativecommons.org/licenses/by/4.0/\", \"attribution\": \"Hammarström, Forkel, Haspelmath & Bank (2026). Glottolog 5.4.\", \"verified_on\": \"2026-12-12\"}, {\"id\": \"wikidata\", \"name\": \"Wikidata structured data (P13",
       "license": "CC BY 4.0 (new curation); source licenses retained",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "notes_ko": "# 세계 어족·언어\n\n어족 계통·언어 지도에 쓴다. `records`에서 parent_id/child_ids를 그대로 따라가고, 최상위 parent_id=null에서 시작한다. 고립어는 가짜 어족을 붙이지 않는다. 한국어족은 `glotto:kore1284`를 조회한다.\n\n## 공통 사용 규칙\n\n`data.json` 또는 동등한 로컬 ES 모듈 `data.js`를 읽는다. 표준 코드는 `external_ids`를 이용한다. 로컬 id를 ISO나 Glottocode로 소개하지 않는다. null을 추정값으로 채우지 않는다. `meta.json`의 출처·라이선스와 행별 근거를 함께 표시한다.\n\n- 표본은 화자 수 순위가 아니다. 현재 인구 수·언어별 화자 수를 제공하지 않는다.\n- 좌표는 Glottolog의 대표점이며 언어가 쓰이는 모든 영역을 뜻하지 않는다.\n- Wikidata P1394 매핑은 일대일이 아니다. 같은 Q를 공유하는 Glottolog 노드 8쌍을 합치지 않았다. 다중 Q 후보 7개는 Q 필드를 비웠다.\n- 한국어족 전체는 이 스냅샷의 모든 노드라는 뜻이다. 실제 모든 지역어를 전수 수집했다는 뜻은 아니다.\n- 중세국어도 Glottolog 원본의 dialect 분류를 보존한다. 계통 노드와 시대 구분을 동일시하지 않는다.\n- 중간 family를 모두 어족으로 부르지 않는다. 한국어 미확인 이름은 원문을 사용한다.\n"
     },
     {
@@ -17048,7 +17048,7 @@
       "usage": "const d = (await import('<data>')).default; // 칸 이름·단위는 meta, 쓰는 법은 guide",
       "credit": "[{\"id\": \"nikl\", \"name\": \"국립국어원 어문 규범·알고 싶은 한글\", \"url\": \"https://www.korean.go.kr/front/page/pageView.do?page_id=P000098&mn_id=95\", \"license\": \"공공누리 제1유형\", \"license_url\": \"https://www.korean.go.kr/front/page/pageView.do?page_id=P000189&mn_id=105\", \"attribution\": \"국립국어원, 표준 발음법 제2장·국어의 로마자 표기법·알고 싶은 한글. 용어·기호 사실을 다시 정리함; 원문 그림 미사용.\", \"verified_on\": \"2026-12-12\"}, {\"id\": \"glottolog\", \"name\": \"Glottol",
       "license": "CC BY 4.0 (new curation); source licenses retained",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "notes_ko": "# 한국어 방언·자모·소리 체계\n\n국어학·국어교육·한국어교육·언어치료·유아 언어교육용 문자/소리 비교에 쓴다. records를 slot별로 고르면 자모 표가 된다. 자모는 grapheme이고 IPA는 음성 기호이므로 같은 계층의 생물학적 크기처럼 해석하지 않는다. 단모음 10/7은 vowel_systems로 선택한다.\n\n## 공통 사용 규칙\n\n`data.json` 또는 동등한 로컬 ES 모듈 `data.js`를 읽는다. 표준 코드는 `external_ids`를 이용한다. 로컬 id를 ISO나 Glottocode로 소개하지 않는다. null을 추정값으로 채우지 않는다. `meta.json`의 출처·라이선스와 행별 근거를 함께 표시한다.\n\n- 초성 19·중성 21·종성 27은 글자 수다. 한국어 음소 개수와 동일하지 않다.\n- 종성 로마자는 휴지·자음 앞의 대표 표면음 기준이다. 연음 전사·겹받침 예외는 공식 규정을 확인한다.\n- 종성 27개와 대표 종성 표면음 7개를 구별한다. 받침은 연음·동화·겹받침 예외에 따라 달라진다.\n- 모든 현대 자모를 상형·가획 두 원리로 단순 분류하지 않는다. ㄹ 이체와 역사적 요소를 보존한다.\n- 전통적 방언 6구획과 Glottolog의 중간 계통·제주어 language 판정은 다른 분류 관점이다.\n- 로마자 대응은 완전한 변환기가 아니다. 인명·고유명사·음운 변화 특례를 포함하려면 공식 규정 전체를 적용한다.\n"
     },
     {
@@ -17081,7 +17081,7 @@
       "usage": "const d = (await import('<data>')).default; // 칸 이름·단위는 meta, 쓰는 법은 guide",
       "credit": "[{\"id\": \"editorial\", \"name\": \"언어 기준판 자체 정리\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\", \"license\": \"CC BY 4.0\", \"license_url\": \"https://creativecommons.org/licenses/by/4.0/\", \"attribution\": \"언어 기준판 / phedy, 2026. IPA factual descriptors independently transcribed; official chart artwork not used.\", \"verified_on\": \"2026-12-12\"}]",
       "license": "CC BY 4.0 (new curation); source licenses retained",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "notes_ko": "# IPA 자음·모음 사실표\n\nIPA 조음 위치/방법 표와 모음 표에 쓴다. 단어의 음운 분석을 할 때는 별도 언어별 음소 목록을 확인한다. 표에서 소리를 선택하면 lang-articulation을 조회하되 결측 시 도식·손그림으로 대체하지 않는다.\n\n## 공통 사용 규칙\n\n`data.json` 또는 동등한 로컬 ES 모듈 `data.js`를 읽는다. 표준 코드는 `external_ids`를 이용한다. 로컬 id를 ISO나 Glottocode로 소개하지 않는다. null을 추정값으로 채우지 않는다. `meta.json`의 출처·라이선스와 행별 근거를 함께 표시한다.\n\n- IPA 공식 도표 이미지·배치 디자인과 PHOIBLE 데이터를 복제하지 않았다. 조음 사실과 기호를 자체 표로 정리했다.\n- 음성 기호의 목록은 개별 언어의 음소 목록이 아니다. 모든 언어에 이 소리가 있다는 뜻이 아니다.\n- 세계 분포 빈도 없음. 모음은 혀 위치 범주이며 실제 성도 단면을 추정하는 좌표가 아니다.\n- 기본 기호 107개 (자음 79·모음 28). 방출음은 기본 자음+ʼ로 기술한다.\n"
     },
     {
@@ -17113,7 +17113,7 @@
       "usage": "const d = (await import('<data>')).default; // 칸 이름·단위는 meta, 쓰는 법은 guide",
       "credit": "[{\"id\": \"wals\", \"name\": \"WALS Online 2013 / CLDF pinned snapshot\", \"url\": \"https://github.com/cldf-datasets/wals/tree/81298aa26d01fdc11b769bcc7fa87ad9e43d7ccd\", \"license\": \"CC BY 4.0\", \"license_url\": \"https://creativecommons.org/licenses/by/4.0/\", \"attribution\": \"Dryer & Haspelmath (eds.), WALS Online; chapter author and original bibliography retained per value.\", \"verified_on\": \"2026-12-12\"}, {\"i",
       "license": "CC BY 4.0 (new curation); source licenses retained",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "notes_ko": "# 언어 유형론 핵심 특징\n\n어순·성조·형태 유형 비교에 쓴다. lang-families와 observations.language_id로 조인한다. WALS 81A는 SOV/SVO 등 6순서와 지배적 순서 없음, 13A는 성조 체계, 20A/21A/22A는 형태론 차원을 보여준다. Grambank의 0도 유효 값이므로 truthy로 필터하지 않는다.\n\n## 공통 사용 규칙\n\n`data.json` 또는 동등한 로컬 ES 모듈 `data.js`를 읽는다. 표준 코드는 `external_ids`를 이용한다. 로컬 id를 ISO나 Glottocode로 소개하지 않는다. null을 추정값으로 채우지 않는다. `meta.json`의 출처·라이선스와 행별 근거를 함께 표시한다.\n\n- WALS의 융합·누적 표현·종합성은 형태 유형을 설명하는 별도 차원이다. 한 언어를 무조건 고립어/교착어/굴절어 하나로 단정하지 않는다.\n- Grambank의 동사 위치와 WALS SOV/SVO는 정의·표본이 다르므로 일대일 동의어로 합치지 않는다.\n- ? 또는 미수록은 특성 없음(0)이 아니다. 해당 특성 문서를 읽고 비교한다.\n- 유형론 관찰은 해당 출처의 언어 범위·문헌 시점에 한정된다.\n"
     },
     {
@@ -17142,7 +17142,7 @@
       "usage": "const d = (await import('<data>')).default; // 칸 이름·단위는 meta, 쓰는 법은 guide",
       "credit": "[{\"id\": \"glottolog\", \"name\": \"Glottolog 5.4\", \"url\": \"https://github.com/glottolog/glottolog-cldf/tree/84977fcab99ddca540550ba99984a32e908a7fcf\", \"license\": \"CC BY 4.0\", \"license_url\": \"https://creativecommons.org/licenses/by/4.0/\", \"attribution\": \"Hammarström, Forkel, Haspelmath & Bank (2026). Glottolog 5.4.\", \"verified_on\": \"2026-12-12\"}, {\"id\": \"wikidata\", \"name\": \"Wikidata structured data (P13",
       "license": "CC BY 4.0 (new curation); source licenses retained",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "notes_ko": "# 언어 계층·자모·지도 연결\n\n개념 크기 사다리와 지도 연결에 쓴다. 계통도는 glottolog_classification만 따라간다. 자모/소리는 written_with·representative_sound_correspondence로 이동한다. geo_refs는 외부 ID를 검증한 연결이며 좌표를 임의 지역 중심으로 스냅하지 않는다.\n\n## 공통 사용 규칙\n\n`data.json` 또는 동등한 로컬 ES 모듈 `data.js`를 읽는다. 표준 코드는 `external_ids`를 이용한다. 로컬 id를 ISO나 Glottocode로 소개하지 않는다. null을 추정값으로 채우지 않는다. `meta.json`의 출처·라이선스와 행별 근거를 함께 표시한다.\n\n- written_with는 자모 소속이며 음소의 생물학적 하위 분류가 아니다.\n- 한 언어에 여러 나라 연결 가능. 지도 점은 국적·영토·주권 주장을 뜻하지 않는다.\n- parent_id는 각 묶음의 1차 트리. 다른 관계는 edges로만 잇는다. 제주어를 한국어의 Glottolog 자식으로 재분류하지 않는다.\n"
     },
     {
@@ -17175,7 +17175,7 @@
       "usage": "const d = (await import('<data>')).default; // 칸 이름·단위는 meta, 쓰는 법은 guide",
       "credit": "[{\"id\": \"dvtd\", \"name\": \"Dresden Vocal Tract Dataset v1 — subject 1\", \"url\": \"https://doi.org/10.6084/m9.figshare.11897187.v1\", \"license\": \"CC0 1.0\", \"license_url\": \"https://creativecommons.org/publicdomain/zero/1.0/\", \"attribution\": \"Birkholz, Kürbis, Stone, Häsner, Blandin & Fleischer (2020). Printable 3D vocal tract shapes from MRI data and their acoustic and aerodynamic properties. Scientific ",
       "license": "CC BY 4.0 (new curation); source licenses retained",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "notes_ko": "# 실측 MRI 기반 조음 단면\n\nIPA의 symbol과 category_ipa를 대조하여 contours를 조회한다. 길이 표지 ː는 원래 발화 ipa에 보존한다. 한국어 단모음 중 직접 범주가 없을 때만 korean_proxies를 쓰고 difference_ko를 표시한다. 자음의 유기·경음·무성/유성 대립, 이중모음을 지워 근사하지 않는다. paths는 [앞뒤, 위아래] mm 점 배열이며 화면 y는 아래가 양수다. 경로는 절대로 닫거나 끊긴 곳을 보간하지 않는다. structures의 빈 paths는 해당 기관 전체를 측정·분할하지 않았다는 뜻이다. 선택 소리가 없으면 「못 구함」과 여섯 구조 이름표를 유지한다.\n\n## 공통 사용 규칙\n\n`data.json` 또는 동등한 로컬 ES 모듈 `data.js`를 읽는다. 표준 코드는 `external_ids`를 이용한다. 로컬 id를 ISO나 Glottocode로 소개하지 않는다. null을 추정값으로 채우지 않는다. `meta.json`의 출처·라이선스와 행별 근거를 함께 표시한다.\n\n- 독일어 모어 화자 s1의 22개 지속 발화, 20개 서로 다른 기본 IPA 범주. 한국어 화자의 측정이 아님.\n- 원본 MRI 반자동 분할·치아 스캔 결합·평활화 표면에서 절단. 원시 MRI 픽셀 경계나 6기관 독립 분할이 아님.\n- 입술 중심을 지나는 시상면. 엄밀한 해부학적 정중면으로 보장하지 않음. 비강은 제외되고 성문·입술 끝은 열려 있음.\n- 기관별 독립 윤곽·성대 모양·동영상·파열음·비음 등 미수록 소리는 못 구함. 음성 범주 사이를 보간하지 않음.\n- ɑ→a, ʌ→ə, ɯ→u는 제한적인 비교용 근사. 특히 ɯ→u에서 입술 원순성이 다름. 원자료 발음으로 읽고 차이를 함께 표시.\n",
       "approx_ko": "한국어 대체음 기본 해제. ɯ와 u는 입술 모양이 다르다."
     },
@@ -17209,7 +17209,7 @@
       },
       "usage": "const { mount } = await import('<module>'); const v = await mount(el, { /* guide 참고 */ }); // 데이터는 같은 패키지 data/ 에서 스스로 읽는다",
       "license": "CC BY 4.0 room821",
-      "ref": "1.16.0",
+      "ref": "1.16.1",
       "notes_ko": "# lang-viewer v1\n\n언어 지도, Glottolog 계통 나무, IPA 자음·모음 표, 한글 자모 표, 전통적 6방언 대표 도시 지도를 제공합니다. 먼저 묶음 루트의 README대로 로컬 서버를 실행합니다. `demo.html`은 기존 map-viewer를 실제 mount하여 씁니다.\n\n```js\nimport {mount} from './index.js';\nconst viewer = mount(document.querySelector('#viewer'), {\n  dataBase: '/out-data/',       // 설치 구조에서는 /data/\n  mapBase: '/parts/map-viewer/v1/',\n  geoDataBase: '/data/',        // 기존 geo-world 모듈·JSON·경계\n  urlState: true,\n  onSelect(record) { console.log(record.id); }\n});\nawait viewer.ready;\nawait viewer.show('ipa');      // map, tree, ipa, jamo, dialects\nviewer.select('ipa:0070');     // 무성 양순 파열음 p\nconsole.log(viewer.state);\nviewer.destroy();\n```\n\n`mount`는 즉시 핸들을 돌려주며 초기 로드는 `ready` Promise로 확인합니다. 데이터 실패는 화면에 재시도 버튼을 표시합니다. `select`는 알려진 ID만 받고 그 외에는 예외를 냅니다. `show`는 비동기이며 늦게 끝난 이전 지도 로드가 새 화면을 덮어쓰지 않습니다. `destroy`는 UI·지도를 해제합니다. 선택 항목과 보기는 `urlState:true`일 때 URL에 남습니다. 검색·어족 필터는 보기 전환 때 초기화됩니다.\n\n기본 dataBase는 `/out-parts/`에서 실행할 때 `/out-data/`, 정식 `/parts/`에서 실행할 때 `/data/` 구조를 고릅니다. 지도 코드·지리 입력은 기존 패키지에서 제공해야 합니다. 기존 map-viewer와 vendor 파일은 새 배포물에 복제하지 않았습니다.\n\n세계 지도는 표본 language 수 상위 12개 실제 어족에 고정 색을 주고 나머지 어족·고립어·계통 외 묶음은 회색 「그 밖」으로 표시합니다. 범례는 기본 접힘이며 필터를 바꿔도 색은 바뀌지 않습니다. 인구 순위가 아닙니다. 기본은 language 단계만 표시하며 “언어와 방언”을 고르면 dialect 단계도 포함합니다. 원본 대표점이 겹칠 수 있으므로 위치를 임의 이동하지 않고 아래 목록으로도 선택할 수 있습니다. 한국어 방언 지도는 같은 기존 세계 경계를 한반도 범위로 확대하고 대표 도시 6점을 겹칩니다. 방언 경계 폴리곤은 없습니다.\n\n계통 나무는 검색어 없이 모든 상위 가지를 1단계 펼쳐 시작합니다. 「어족 목록으로」는 검색을 비우고 이 상태로 돌아갑니다. 계통 나무의 삼각형은 펼치기·접기, 이름 버튼은 선택입니다. 검색하면 해당 결과와 조상 경로가 남습니다. family에는 중간 분류와 계통 외 묶음도 있으므로 모든 family를 ‘어족’으로 번역하지 마세요. 한국어족은 `glotto:kore1284`, 한국어는 `glotto:kore1280`, 제주어는 별도 language인 `glotto:jeju1234`입니다.\n\nIPA 표는 기호 버튼, 자모 표는 결합용 유니코드 ID로 선택합니다. 모바일은 표 내부 가로 스크롤을 지원하며, 소리 선택 후 상세로 이동하고 “보기로 돌아가기”로 복귀합니다. 표 버튼·지도점은 키보드로도 선택할 수 있습니다.\n\n**실측 단면은 일부 확보**: `lang-articulation.status=partial`, 22개 독일어 지속 발화의 측정 기반 내벽 단면입니다. `category_ipa`로 직접 범주를 연결하고 원래 `ipa`의 길이 표지를 표시합니다. 동일 범주에 두 측정이 있으면 원자료 발화를 선택할 수 있습니다. 선택에 따라 원본 폴리라인 자체가 교체되며 보간하지 않습니다. 파란 점은 실측 또는 명시된 한국어 근사 범주가 있음을 뜻합니다.\n\n한국어 단모음에 직접 범주가 없을 때만 `korean_proxies`(ɑ→a, ʌ→ə, ɯ→u)를 참조합니다. 실제 발화 IPA·독일어 화자·차이 안내를 함께 표시하며, ɯ→u에서는 입술 모양이 다름을 명시합니다. 이중모음을 일부 문자로 쪼개거나 경음·유기음·무성/유성을 지워 연결하지 않습니다. 무음·미수록 음성은 「못 구함」이며 구조 이름표 여섯 개를 유지합니다.\n\n파란 윤곽은 MRI 분할 성도 내벽의 시상 절단이며 입술·혀·입천장·여린입천장·인두·성문을 모두 독립 분할한 윤곽이 아닙니다. 기관 전체의 독립 윤곽은 미분할이고, 비강은 제외되며 성문은 열린 절단 개구부입니다. 구조 이름표는 측정되지 않은 기관의 모양으로 연결하지 않습니다. 정확한 정중면 일치는 보장하지 않으며 입술 개구부 중심 시상면을 씁니다.\n\n이 부품의 새 코드는 CC BY 4.0 / 언어 기준판·phedy, 2026입니다. 기존 지도 코드는 PolyForm Noncommercial 의존성입니다. 원자료 출처는 각 데이터의 meta.json, 전체 조건은 루트 LICENSE.md를 읽습니다. CDN·원격 글꼴·런타임 외부 데이터 요청은 없습니다.\n"
     },
     {
