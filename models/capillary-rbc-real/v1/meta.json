@@ -1,7 +1,7 @@
 {
   "id": "capillary-rbc-real-3d",
   "version": "2.1.0-remake",
-  "title_ko": "열린 모세혈관 반관과 한 줄 적혈구 · 사실판 — 참조 범위 확인",
+  "title_ko": "고정 뇌 모세혈관과 별도 자유 적혈구 표면",
   "parts": [
     {
       "name_ko": "내피세포 1",

@@ -371,7 +371,8 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
     reset() { meshes.forEach(restore); api.clearLabels(); return api; },
     show(q) { meshSet(q).forEach((m) => { m.visible = true; }); return api; },
     hide(q) { meshSet(q).forEach((m) => { m.visible = false; }); return api; },
-    isolate(q) { const keep = meshSet(q); meshes.forEach((m) => { m.visible = keep.has(m); }); return api; },
+    selectionCount(q) { return meshSet(q).size; },
+    isolate(q) { const keep = meshSet(q); if (!keep.size) return api; meshes.forEach((m) => { m.visible = keep.has(m); }); return api; },
     ghost(q, opacity = 0.15) { meshSet(q).forEach((m) => setGhost(m, opacity)); return api; },
     unghost(q) { meshSet(q).forEach((m) => { const v = m.visible; restore(m); m.visible = v; }); return api; },
     highlight(q, { color = '#ffb020', dim = false } = {}) {

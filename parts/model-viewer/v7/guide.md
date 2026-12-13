@@ -120,3 +120,5 @@ marker.position.set(0, 1, 0);
 자르기 중 geometry를 교체했다면 `unclip()` 후 `clip(...)`을 다시 호출해 단면 보조 메시도 갱신한다. 직접 추가한 메시의 숨기기·재질·수명은 직접 관리한다(`v.parts`에는 자동 등록되지 않는다).
 
 몸 좌표 묶음의 단위는 **m**, **+Y 위, +Z 몸 앞, +X 환자 왼쪽**이다. 앞에서 볼 때 화면 오른쪽이 환자의 왼쪽이다. 실제 생성 코드 `tools/anat_common.py`는 원본 `(x,y,z)`를 `(x/1000,z/1000,-y/1000)`으로 바꾸고, `tools/lungs_build.py`는 x<0을 오른쪽으로 분류한다. viewer는 가져온 좌표를 다시 회전·정규화하지 않는다. 자체 좌표 모형(심장 전용 등)과 분자(nm)는 각각 meta의 `units`·`axes`를 따른다. 위 정점 속성은 메시 **로컬 좌표**이므로 장면 좌표에서 계산하려면 `localToWorld`/`worldToLocal` 또는 `matrixWorld`와 그 역행렬을 쓴다.
+
+선택할 메시가 없으면 isolate는 기존 화면을 유지한다. selectionCount(q)로 먼저 확인한다.
