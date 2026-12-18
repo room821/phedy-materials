@@ -288,6 +288,7 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
       cap.scale.setScalar(sizeAll * 4); cap.quaternion.copy(q); cap.position.copy(at);
       cap.onBeforeRender = () => { capMat.userData._capM.copy(m.matrixWorld).invert().multiply(cap.matrixWorld); };
       cap.renderOrder = base + 2; cap.raycast = () => {};
+      cap.userData.source = m;
       cap.onAfterRender = (rr) => rr.clearStencil();
       capRoot.add(cap);
     });
@@ -519,6 +520,36 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
   ctl.target.copy(c); cam.position.set(c.x, c.y, c.z + sizeAll * 1.1); cam.near = sizeAll / 100; cam.far = sizeAll * 10; cam.updateProjectionMatrix();
   let anim = null;
 
+  // The renderer discards intersections on the negative side of the clip plane.
+  function renderedSurface(hit) {
+    return hit.object.material.clippingPlanes?.every(plane => plane.distanceToPoint(hit.point) >= -sizeAll * 1e-7) ?? true;
+  }
+
+  // Filled sections are stencil masks, not full rectangular pick targets.
+  // Cast from the cut point through the retained half of the source mesh.
+  const sectionRay = new THREE.Raycaster();
+  const sectionMaterial = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide });
+  function containsCutPoint(mesh, point, normal) {
+    const epsilon = sizeAll * 1e-7;
+    sectionRay.set(point, normal);
+    sectionRay.near = epsilon;
+    const material = mesh.material;
+    let intersections;
+    try {
+      mesh.material = sectionMaterial;
+      intersections = sectionRay.intersectObject(mesh, false);
+    } finally {
+      mesh.material = material;
+    }
+    let crossings = 0, previous = -Infinity;
+    for (const hit of intersections) {
+      if (hit.distance - previous <= epsilon) continue;
+      previous = hit.distance;
+      crossings++;
+    }
+    return crossings % 2 === 1;
+  }
+
   // 누르기: 감췄거나 비치게 한 부위는 지나쳐 안쪽을 고른다.
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
   let down = null;
@@ -528,7 +559,18 @@ export async function mount(el, { model, meta, onPick, background = null, autoRo
     const b = canvas.getBoundingClientRect();
     ndc.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1);
     ray.setFromCamera(ndc, cam);
-    const hit = ray.intersectObjects(meshes.filter((m) => m.visible && !m.userData._ghost), false)[0];
+    const pickable = meshes.filter((m) => m.visible && !m.userData._ghost);
+    let hit = ray.intersectObjects(pickable, false).find(renderedSurface);
+    if (clipState?.fill) {
+      const plane = clipState.plane;
+      const point = ray.ray.intersectPlane(plane, new THREE.Vector3());
+      if (point && (!hit || ray.ray.origin.distanceTo(point) <= hit.distance)) {
+        // The stencil draws in this order; the last matching layer is on top.
+        const cap = [...capRoot.children].reverse().find(({ userData: { source } }) =>
+          pickable.includes(source) && containsCutPoint(source, point, plane.normal));
+        if (cap) hit = { object: cap.userData.source };
+      }
+    }
     let o = hit && hit.object, p = null;
     while (o && !(p = partOfNode.get(o))) o = o.parent;
     const x = hit && hit.object.userData;

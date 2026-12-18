@@ -122,3 +122,5 @@ marker.position.set(0, 1, 0);
 몸 좌표 묶음의 단위는 **m**, **+Y 위, +Z 몸 앞, +X 환자 왼쪽**이다. 앞에서 볼 때 화면 오른쪽이 환자의 왼쪽이다. 실제 생성 코드 `tools/anat_common.py`는 원본 `(x,y,z)`를 `(x/1000,z/1000,-y/1000)`으로 바꾸고, `tools/lungs_build.py`는 x<0을 오른쪽으로 분류한다. viewer는 가져온 좌표를 다시 회전·정규화하지 않는다. 자체 좌표 모형(심장 전용 등)과 분자(nm)는 각각 meta의 `units`·`axes`를 따른다. 위 정점 속성은 메시 **로컬 좌표**이므로 장면 좌표에서 계산하려면 `localToWorld`/`worldToLocal` 또는 `matrixWorld`와 그 역행렬을 쓴다.
 
 선택할 메시가 없으면 isolate는 기존 화면을 유지한다. selectionCount(q)로 먼저 확인한다.
+
+단면 선택은 화면에 남은 조직을 대상으로 합니다. 연속 선택에서는 dim 없이 강조하여 다른 부위를 계속 선택할 수 있게 합니다.
