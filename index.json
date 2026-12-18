@@ -1032,7 +1032,8 @@
     {
       "id": "model-viewer",
       "kind": "part",
-      "ref": "1.16.2",
+      "ref": "viewer-1.16.2",
+      "distribution": "github",
       "title_ko": "3D 모형 보기 부품",
       "title_en": "3D model viewer part",
       "keywords": [
